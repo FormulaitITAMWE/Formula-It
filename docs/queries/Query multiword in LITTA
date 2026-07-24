@@ -1,0 +1,15 @@
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+
+SELECT ?entry ?form
+WHERE {
+
+ ?entry a ontolex:LexicalEntry .
+
+ ?entry ontolex:canonicalForm ?f .
+
+ ?f ontolex:writtenRep ?form .
+
+ FILTER regex(str(?form), "\\s+")
+
+}
+ORDER BY ?form
