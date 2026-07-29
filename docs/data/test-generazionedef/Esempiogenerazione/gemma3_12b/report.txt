@@ -1,0 +1,29 @@
+FormulaIT — LLM definition generation report
+==========================================================
+
+Model:                     gemma3:12b
+Mode:                      test
+Prompt version:            plain-definition-v3
+Temperature:               0.1
+Seed:                      42
+Started (UTC):             2026-07-29T11:34:18.954096+00:00
+Ended (UTC):               2026-07-29T11:34:28.474124+00:00
+Total execution time:      9.52 s
+
+PROCESSING
+  Entries selected:        1
+  Entries processed:       1
+  Generated:               1
+  Needs review:            0
+  Errors:                  0
+
+AGGREGATE METRICS
+  Mean confidence:         0.9500
+  Mean definition length:  15.00 words
+  Mean time per entry:     9.52 s
+
+SOURCE DISTRIBUTION
+  PARSEME                     1 total |    1 generated |    0 review
+
+ENTRIES
+  LEX_04260    generated    confidence=0.95 time=9.52s sources=PARSEME form=ravana nel torbido

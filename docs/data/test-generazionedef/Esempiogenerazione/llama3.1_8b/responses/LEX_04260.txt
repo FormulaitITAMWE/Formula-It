@@ -1,0 +1,4 @@
+DEFINITION: Verbo che significa andare in cerca di qualcosa con cautela o astuzia.
+STATUS: generated
+CONFIDENCE: 0.80
+NOTES: nessuna

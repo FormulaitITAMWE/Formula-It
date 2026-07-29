@@ -1,0 +1,46 @@
+@prefix formulait: <https://w3id.org/formulait/resource/> .
+@prefix formulait-enr: <https://w3id.org/formulait/enrichment/> .
+@prefix formulait-ont: <https://w3id.org/formulait/ontology/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+formulait-ont:definitionConfidence a rdf:Property .
+
+formulait-ont:definitionNotes a rdf:Property .
+
+formulait-ont:definitionStatus a rdf:Property .
+
+formulait-ont:executionMode a rdf:Property .
+
+formulait-ont:modelName a rdf:Property .
+
+formulait-ont:needsReview a skos:Concept .
+
+formulait-ont:promptVersion a rdf:Property .
+
+formulait-ont:responseHash a rdf:Property .
+
+formulait-ont:seed a rdf:Property .
+
+formulait-ont:temperature a rdf:Property .
+
+formulait:LEX_04260_sense skos:definition "espressione verbale che indica un'azione compiuta in un ambiente confuso o sottile"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "8148d3c429846c7b6af48d3c23af2a92cf94d2d537a76e3361b84316296b70c3" .
+
+formulait-enr:definition-generation-qwen3_8b-test a prov:Activity ;
+    prov:endedAtTime "2026-07-29T11:33:55.378442+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-07-29T11:33:44.344885+00:00"^^xsd:dateTime ;
+    formulait-ont:executionMode "test" ;
+    formulait-ont:modelName "qwen3:8b" ;
+    formulait-ont:promptVersion "plain-definition-v3" ;
+    formulait-ont:seed 42 ;
+    formulait-ont:temperature 0.1 .
+
+formulait-ont:generatedDefinition a skos:Concept .
+

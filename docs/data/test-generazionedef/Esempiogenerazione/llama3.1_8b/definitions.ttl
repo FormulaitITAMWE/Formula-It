@@ -1,0 +1,46 @@
+@prefix formulait: <https://w3id.org/formulait/resource/> .
+@prefix formulait-enr: <https://w3id.org/formulait/enrichment/> .
+@prefix formulait-ont: <https://w3id.org/formulait/ontology/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+formulait-ont:definitionConfidence a rdf:Property .
+
+formulait-ont:definitionNotes a rdf:Property .
+
+formulait-ont:definitionStatus a rdf:Property .
+
+formulait-ont:executionMode a rdf:Property .
+
+formulait-ont:modelName a rdf:Property .
+
+formulait-ont:needsReview a skos:Concept .
+
+formulait-ont:promptVersion a rdf:Property .
+
+formulait-ont:responseHash a rdf:Property .
+
+formulait-ont:seed a rdf:Property .
+
+formulait-ont:temperature a rdf:Property .
+
+formulait:LEX_04260_sense skos:definition "Verbo che significa andare in cerca di qualcosa con cautela o astuzia."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-llama3.1_8b-test ;
+    formulait-ont:definitionConfidence 0.8 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "a4505db7dbc8b6526c98ccc6766d7c1263c00babe2da7833ee814c2471f2b9d8" .
+
+formulait-enr:definition-generation-llama3.1_8b-test a prov:Activity ;
+    prov:endedAtTime "2026-07-29T11:34:18.946048+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-07-29T11:34:06.404009+00:00"^^xsd:dateTime ;
+    formulait-ont:executionMode "test" ;
+    formulait-ont:modelName "llama3.1:8b" ;
+    formulait-ont:promptVersion "plain-definition-v3" ;
+    formulait-ont:seed 42 ;
+    formulait-ont:temperature 0.1 .
+
+formulait-ont:generatedDefinition a skos:Concept .
+

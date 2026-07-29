@@ -1,0 +1,46 @@
+@prefix formulait: <https://w3id.org/formulait/resource/> .
+@prefix formulait-enr: <https://w3id.org/formulait/enrichment/> .
+@prefix formulait-ont: <https://w3id.org/formulait/ontology/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+formulait-ont:definitionConfidence a rdf:Property .
+
+formulait-ont:definitionNotes a rdf:Property .
+
+formulait-ont:definitionStatus a rdf:Property .
+
+formulait-ont:executionMode a rdf:Property .
+
+formulait-ont:modelName a rdf:Property .
+
+formulait-ont:needsReview a skos:Concept .
+
+formulait-ont:promptVersion a rdf:Property .
+
+formulait-ont:responseHash a rdf:Property .
+
+formulait-ont:seed a rdf:Property .
+
+formulait-ont:temperature a rdf:Property .
+
+formulait:LEX_04260_sense skos:definition "Scavare o cercare di scoprire informazioni nascoste o compromettenti in situazioni ambigue o poco chiare."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione implica un'azione di ricerca mirata in un contesto opaco e potenzialmente problematico."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "d4b0aa3bff34278de6daa0e7a72db011e682a4066b5e0bcd8872214ade80010c" .
+
+formulait-enr:definition-generation-gemma3_12b-test a prov:Activity ;
+    prov:endedAtTime "2026-07-29T11:34:28.474124+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-07-29T11:34:18.954096+00:00"^^xsd:dateTime ;
+    formulait-ont:executionMode "test" ;
+    formulait-ont:modelName "gemma3:12b" ;
+    formulait-ont:promptVersion "plain-definition-v3" ;
+    formulait-ont:seed 42 ;
+    formulait-ont:temperature 0.1 .
+
+formulait-ont:generatedDefinition a skos:Concept .
+

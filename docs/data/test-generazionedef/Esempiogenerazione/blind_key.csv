@@ -1,0 +1,5 @@
+lex_id,candidate,model
+LEX_04260,A,llama3.1:8b
+LEX_04260,B,qwen3:8b
+LEX_04260,C,gemma3:12b
+LEX_04260,D,mistral:latest

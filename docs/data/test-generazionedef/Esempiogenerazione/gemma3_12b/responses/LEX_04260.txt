@@ -1,0 +1,4 @@
+DEFINITION: Scavare o cercare di scoprire informazioni nascoste o compromettenti in situazioni ambigue o poco chiare.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione implica un'azione di ricerca mirata in un contesto opaco e potenzialmente problematico.

@@ -1,0 +1,4 @@
+DEFINITION: Verbare "ravana" significa "parlare in modo velenoso o malevolo". In particolare, l'espressione "ravana nel torbido" può essere interpretata come "parlare in modo velenoso e malevolo in un ambiente confuso o turbolento".
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione fornita suggerisce che l'espressione "ravana nel torbido" sia usata per indicare una conversazione velenosa e malevola in un ambiente confuso o turbolento.

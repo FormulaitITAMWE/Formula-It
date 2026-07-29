@@ -1,0 +1,46 @@
+@prefix formulait: <https://w3id.org/formulait/resource/> .
+@prefix formulait-enr: <https://w3id.org/formulait/enrichment/> .
+@prefix formulait-ont: <https://w3id.org/formulait/ontology/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+formulait-ont:definitionConfidence a rdf:Property .
+
+formulait-ont:definitionNotes a rdf:Property .
+
+formulait-ont:definitionStatus a rdf:Property .
+
+formulait-ont:executionMode a rdf:Property .
+
+formulait-ont:modelName a rdf:Property .
+
+formulait-ont:needsReview a skos:Concept .
+
+formulait-ont:promptVersion a rdf:Property .
+
+formulait-ont:responseHash a rdf:Property .
+
+formulait-ont:seed a rdf:Property .
+
+formulait-ont:temperature a rdf:Property .
+
+formulait:LEX_04260_sense skos:definition "Verbare \"ravana\" significa \"parlare in modo velenoso o malevolo\". In particolare, l'espressione \"ravana nel torbido\" può essere interpretata come \"parlare in modo velenoso e malevolo in un ambiente confuso o turbolento\"."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione fornita suggerisce che l'espressione \"ravana nel torbido\" sia usata per indicare una conversazione velenosa e malevola in un ambiente confuso o turbolento."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "6ce2603fb553892e0b306d553fb02f373c3e1e74dd233cc90e9c7fd923bef4af" .
+
+formulait-enr:definition-generation-mistral_latest-test a prov:Activity ;
+    prov:endedAtTime "2026-07-29T11:34:06.314315+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-07-29T11:33:55.385530+00:00"^^xsd:dateTime ;
+    formulait-ont:executionMode "test" ;
+    formulait-ont:modelName "mistral:latest" ;
+    formulait-ont:promptVersion "plain-definition-v3" ;
+    formulait-ont:seed 42 ;
+    formulait-ont:temperature 0.1 .
+
+formulait-ont:generatedDefinition a skos:Concept .
+
