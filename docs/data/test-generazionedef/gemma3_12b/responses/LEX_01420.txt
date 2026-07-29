@@ -1,0 +1,4 @@
+DEFINITION: Iniziare, avviare un processo, un'azione o un progetto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è idiomatica e implica l'inizio formale o ufficiale di qualcosa.

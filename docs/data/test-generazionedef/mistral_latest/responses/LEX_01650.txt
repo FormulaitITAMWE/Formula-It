@@ -1,0 +1,4 @@
+DEFINITION: Un'espressione polirematica italiana che indica una condizione o un comportamento che si verifica di solito, senza essere necessariamente costante o universale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è composta dal prepositivo "di" e dal sostantivo comune "solito", che insieme implicano una condizione o un comportamento che si verifica di solito, ma non necessariamente in ogni circostanza.

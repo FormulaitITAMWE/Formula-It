@@ -1,0 +1,4 @@
+DEFINITION: Mantenere in piedi significa mantenere una cosa (come ad esempio le religioni) in uno stato di equilibrio o di funzionamento.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è attestata nel testo fornito, dove viene usata per descrivere il potere che tiene in piedi le religioni tra le masse.

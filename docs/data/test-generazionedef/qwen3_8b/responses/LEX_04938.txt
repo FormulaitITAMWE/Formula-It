@@ -1,0 +1,4 @@
+DEFINITION: mantenere una posizione o un comportamento specifico
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

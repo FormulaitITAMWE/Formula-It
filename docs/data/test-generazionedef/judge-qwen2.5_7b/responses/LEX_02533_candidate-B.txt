@@ -1,0 +1,6 @@
+SEMANTIC: 3
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: Definizione precisa e corretta. Attestazioni coerenti con la definizione. "Espressione polirematica" potrebbe essere più chiaro come "espressione idiomatica".

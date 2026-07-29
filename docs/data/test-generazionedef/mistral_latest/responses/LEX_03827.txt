@@ -1,0 +1,4 @@
+DEFINITION: Richiesta di favore, espressione polirematica composta da preposizione 'per' e sostantivo 'favore'.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

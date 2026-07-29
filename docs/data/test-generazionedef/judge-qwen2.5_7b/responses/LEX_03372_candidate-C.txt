@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 1
+SUPPORTED: 2
+OPERATIONAL: R
+REASON: La definizione manca di precisione e specifica erroneamente "transitivo". Le attestazioni mostrano un uso intransitivo.

@@ -1,0 +1,4 @@
+DEFINITION: In misura indica una quantità o un'entità che è significativamente minore rispetto ad una normale o aspettata.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione fornita mostra l'uso di "in misura" per indicare una quantità molto minore rispetto a quella aspettata, confermando il significato proposto.

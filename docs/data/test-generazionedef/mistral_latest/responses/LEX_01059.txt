@@ -1,0 +1,4 @@
+DEFINITION: Esclusione di interesse o indifferenza verso qualcosa specifico
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'espressione "chissene frega" è un esempio di MWE (Multi-Word Expression) che non ha una definizione precisa, ma viene usata per indicare l'indifferenza o l'esclusione di interesse verso qualcosa specifico. L'attestazione fornita mostra come l'espressione sia utilizzata in un contesto dove si esprime l'idea che le cose discusse sono più specifiche di quelle precedenti, ma non sono di particolare interesse per il locutore.

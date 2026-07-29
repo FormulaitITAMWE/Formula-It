@@ -1,0 +1,4 @@
+DEFINITION: esprimere la volontà di interrompere una situazione o un rapporto
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

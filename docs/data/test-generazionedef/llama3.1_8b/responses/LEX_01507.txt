@@ -1,0 +1,4 @@
+DEFINITION: Darsi alla fuga significa abbandonare un luogo o una situazione per evitare di essere scoperto o perseguitato.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

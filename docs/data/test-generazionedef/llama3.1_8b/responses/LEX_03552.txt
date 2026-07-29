@@ -1,0 +1,4 @@
+DEFINITION: Espressione idiomatica che indica una persona capace di esprimersi con franchezza e sincerità, senza timori o riserve.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

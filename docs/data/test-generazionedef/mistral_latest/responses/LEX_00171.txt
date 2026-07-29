@@ -1,0 +1,4 @@
+DEFINITION: Utilizzato per indicare il motivo o la ragione di qualcosa, in un senso informale e spesso ironico o sarcastico.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione "a titolo di" è utilizzata come preposizione seguita da un sostantivo (titolo) per indicare il motivo o la ragione di qualcosa, in un senso informale e spesso ironico o sarcastico. L'attestazione fornita mostra l'uso dell'espressione nella frase "ah poi così a titolo di curiosità", dove l'oratore utilizza l'espressione per indicare che sta raccontando una storia solo per intrattenimento e non ha alcun proposito preciso.

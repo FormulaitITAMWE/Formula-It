@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 1
+LEXICOGRAPHIC: 1
+SUPPORTED: 0
+OPERATIONAL: R
+REASON: Definizione troppo ampia e non precisa; attestazione limitata.

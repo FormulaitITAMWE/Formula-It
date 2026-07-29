@@ -1,0 +1,4 @@
+DEFINITION: Esprimere il desiderio che una discussione o un conflitto termini definitivamente.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

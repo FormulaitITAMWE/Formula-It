@@ -1,0 +1,4 @@
+DEFINITION: Esprimere risentimento o astio verso qualcuno per un torto subito, senza volerlo dimenticare o perdonare.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica la persistenza di un sentimento negativo.

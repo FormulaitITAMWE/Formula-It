@@ -1,0 +1,4 @@
+DEFINITION: Mantenersi in una posizione o stato specifico, solitamente per rispettare un'obbligazione o un dovere.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

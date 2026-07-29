@@ -1,0 +1,4 @@
+DEFINITION: Espressione con cui si introduce un caso concreto o un'illustrazione a scopo esplicativo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è formata dalla preposizione "ad" e dal sostantivo "esempio", e viene utilizzata per introdurre un'istanza specifica che chiarisce un concetto generale.

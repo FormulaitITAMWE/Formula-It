@@ -1,0 +1,4 @@
+DEFINITION: Dire basta significa esprimere che è sufficiente, abbastanza, oppure che si deve fermare qualcosa perché è giunto il momento di terminare.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: L'espressione polirematica "dire basta" implica una richiesta o un invito a fermarsi, oppure che ciò che si sta facendo è giunto al punto di essere abbastanza.

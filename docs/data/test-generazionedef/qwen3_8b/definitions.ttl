@@ -1,0 +1,913 @@
+@prefix formulait: <https://w3id.org/formulait/resource/> .
+@prefix formulait-enr: <https://w3id.org/formulait/enrichment/> .
+@prefix formulait-ont: <https://w3id.org/formulait/ontology/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+formulait-ont:definitionConfidence a rdf:Property .
+
+formulait-ont:definitionNotes a rdf:Property .
+
+formulait-ont:definitionStatus a rdf:Property .
+
+formulait-ont:executionMode a rdf:Property .
+
+formulait-ont:modelName a rdf:Property .
+
+formulait-ont:promptVersion a rdf:Property .
+
+formulait-ont:responseHash a rdf:Property .
+
+formulait-ont:seed a rdf:Property .
+
+formulait-ont:temperature a rdf:Property .
+
+formulait:LEX_00012_sense skos:definition "espressione che indica una scelta casuale o imprevista"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "d2bf33056f8064d8ba4b1e1e4e9b921f1da7ff48fa4f2b2b1f7ce6a70451aa4d" .
+
+formulait:LEX_00079_sense skos:definition "espressione che introduce una condizione negativa necessaria per l'evento successivo"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "a9fa8f67e74d058a3bfc0ec1ff6ebc0439eb24450c6bf38295d5c7b5540e6f55" .
+
+formulait:LEX_00096_sense skos:definition "espressione preposizionale introdotta da \"a\" seguita da \"parte\" per introdurre un'eccezione o una considerazione aggiuntiva"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "10b2f60874bbfc7199aa9c72b3aba669ef048c3d29de5116d323a2fa66345373" .
+
+formulait:LEX_00100_sense skos:definition "espressione che introduce una condizione necessaria per la validità di un fatto"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "7e7a663f0d7f71599f41256e2f41d17fe976a4b11d6b83c444e3f918cc999ea0" .
+
+formulait:LEX_00118_sense skos:definition "espressione preposizionale introdotta da \"a\" seguita da \"proposito\", usata per introdurre un argomento o una discussione"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "f1c9eec4d93ba06b95801eca9ad9af4d0bea846ec2d832ae625e9e19764736a5" .
+
+formulait:LEX_00158_sense skos:definition "espressione che indica un momento precedente ma non precisato nel tempo"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "63830249a735b57e5e5f200278a2d1553edb9f78f18aa83a9b1b987dc8757a77" .
+
+formulait:LEX_00171_sense skos:definition "espressione preposizionale usata per introdurre una motivazione o un motivo apparente"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "d51d697ba0c5f6869557651db9c549a5f9ac1161b64b919b004680ad33fb82b2" .
+
+formulait:LEX_00213_sense skos:definition "acquisire un'importanza notevole"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "c4e8962b7144fa9e483f4fbbfab2a8b712c5ad42d400c604efde57aa3ba1e4da" .
+
+formulait:LEX_00222_sense skos:definition "espressione introduttiva usata per dare un esempio specifico"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "d32abb23e6b4997dc4481882fbe02eb9019c787c45d833cda3b51939c7943a94" .
+
+formulait:LEX_00268_sense skos:definition "agire per vie legali significa procedere attraverso mezzi giuridici formali per ottenere un risultato."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "389147eb43f0b7b9a0e3e22bdc9f7929ccdb6a87b58f7d4953adfd6c333ec94c" .
+
+formulait:LEX_00294_sense skos:definition "espressione che indica una posizione o un valore esterno rispetto a un riferimento"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "81c1ebbc51da6f81759f736f86a5cd2324b6c981ef53d04fd44c23db03541003" .
+
+formulait:LEX_00326_sense skos:definition "espressione che indica un limite o un valore estremo"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "9bf87809c44de6e0ee9c0d78a53eee57568b5fafc7991de60983a6f3fbfa24f7" .
+
+formulait:LEX_00358_sense skos:definition "espressione che introduce una contrapposizione o un'ulteriore considerazione in un discorso"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "da6285733397a8a6ba6894299bf7d82e6fb6d91c028342f833e2052e79bd4444" .
+
+formulait:LEX_00388_sense skos:definition "espressione preposizionale che indica la collocazione di qualcosa all'interno di un contesto o un ambito"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "9ab3cdc4629f2d63a86c7a0d670ae29b6c8565bcec335614191cbc932176e795" .
+
+formulait:LEX_00448_sense skos:definition "procedere in una direzione o in un'azione specifica"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "dd480fbde3f5a0a91e2e847f01cb3b2139a8e82fcea9538c95490a9f71a1e594" .
+
+formulait:LEX_00525_sense skos:definition "aprire società è un'espressione che indica la creazione di un'azienda o di un'entità giuridica."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e1ffeaf34034b5057a74aa04e95940d3f4021690f3818042c4301fcc6486c4f0" .
+
+formulait:LEX_00547_sense skos:definition "raggiungere una fase successiva di una competizione o processo decisionale"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "06a88a090780fe5790a52c514edecb69f12e9b637d56074582d6d09d44959541" .
+
+formulait:LEX_00579_sense skos:definition "attribuire un valore a qualcosa in base a una caratteristica o un fenomeno"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "9d95b51378a653d94e6ea6953b0e5c5ae2045a936b626a03b82cb1288cd738a7" .
+
+formulait:LEX_00582_sense skos:definition "esprimere un rifiuto o un distacco da un'azione o un'attività"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "ac8cc1a13fa3602f3d0d694f5422509f95f045be165bedceffed841175509f15" .
+
+formulait:LEX_00624_sense skos:definition "esprimere la mancanza di opportunità o di circostanze favorevoli"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "f6ca82ef760bbde92defba88336f667fbd16c8f6890067bb3a270e0377429588" .
+
+formulait:LEX_00655_sense skos:definition "avere effetto significa causare un impatto o una conseguenza su qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "a4e30f80b44d5f2a7aa957e5034476f232b237bb74b3d28a1f16aad3f90a919b" .
+
+formulait:LEX_00702_sense skos:definition "esprimere l'intento o la finalità di un'azione o di un atto"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "f005916eb5d7933795befb669eb46e303bfc40898ac07dfad83201d41650a93a" .
+
+formulait:LEX_00706_sense skos:definition "esprimere timore o ansia di fronte a una situazione o evento"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "1d89bd3c040ad44d6f6bbca30c6721aae57d1947ff6c7bf17a11eb8d2538a613" .
+
+formulait:LEX_00926_sense skos:definition "cadere nelle mani di qualcuno significa essere presi o controllati da questa persona."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "3558cb8b7f699011b13a5a82eb8c751c5b74378a4b7c2bd51fb9c24809b7cfb2" .
+
+formulait:LEX_01038_sense skos:definition "chiamare in causa significa coinvolgere qualcuno in un contesto di discussione o decisione"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "02efe76f631684d49cc255a4d57a3d54d34a8b84dc0804cd53c7020908185c45" .
+
+formulait:LEX_01059_sense skos:definition "espressione informale che esprime disinteresse o indifferenza verso qualcosa"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "43d414591f79e4651dee4e7f36542f712bf752b7b6e76c1bbb332013190a43f7" .
+
+formulait:LEX_01107_sense skos:definition "periodo di tempo dedicato all'acquisizione di conoscenze in un ambito specifico"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "aba1fa144d27396a563b6549f9e66fb10739530e2f82d98f47d48e2f751c64cb" .
+
+formulait:LEX_01239_sense skos:definition "ottenere il diploma attraverso un processo formativo"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "2b089dc22952fcf4e31649d9b3ddd22ccafbb14eec95e913e7973100a455110a" .
+
+formulait:LEX_01273_sense skos:definition "muoversi rapidamente verso un punto di intervento o di soccorso"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "12814a98fe9905607c0d3ec0b0f339b13b26bc16caafb2ae7bd3ff8f1d80b1f3" .
+
+formulait:LEX_01280_sense skos:definition "corso di studi è un'unità didattica organizzata per l'apprendimento di una disciplina o di un insieme di discipline"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "7c7ac4770ee4cac7933d1be9b503ab26e0aef366d9de6d1759ce451301fd294f" .
+
+formulait:LEX_01297_sense skos:definition "corso di studio universitario"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "40d552fecffab58bcae3f7e97917d94142fd2e7fe8e94b4bebcd66371f808019" .
+
+formulait:LEX_01403_sense skos:definition "causare disagio o irritazione a qualcuno"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "cd4eab8a51cb183d930598669c1efbbe55a97c823cb9dd5b099bf3f0e0818f84" .
+
+formulait:LEX_01420_sense skos:definition "dare il via significa iniziare un processo o un'azione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "c1f698d048fe3c32c7da621031604be9c694e44c209ee1e2ade449f446439da8" .
+
+formulait:LEX_01499_sense skos:definition "esprimere un comportamento stravagante o irrazionale"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "976ba8cd65f9ffc6be99f330849b9584fed25cc624b7d300ff562baf61757619" .
+
+formulait:LEX_01507_sense skos:definition "Iniziare a fuggire in modo segreto o clandestino"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "31e33d1db482e683b000a67f8019fa008e83c3ff70565cefc8824a3a56ff8530" .
+
+formulait:LEX_01548_sense skos:definition "espressione usata per indicare un tipo di azione, comportamento o situazione"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e5b75bf208723a37f54784b772b9c0be0d9faa24a2647478a79ec6b898381efe" .
+
+formulait:LEX_01550_sense skos:definition "espressione che indica un grado elevato di completezza o veridicità"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "af2a2372688a303ec24758c3ba8837ac527693ba5faddf2c9411547e9d917f3b" .
+
+formulait:LEX_01592_sense skos:definition "espressione preposizionale indicante posizione reciproca di fronte a qualcosa"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "5a0594c719ffe793ebe4868f1cba02a8f1c09ee5baeecad134849f73ca217c52" .
+
+formulait:LEX_01593_sense skos:definition "espressione che indica la posizione di qualcosa o qualcuno in relazione a un soggetto"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "50529098b908688ae06cb82b0024f22c1ca2362e45d42fa18793993153bad65c" .
+
+formulait:LEX_01613_sense skos:definition "espressione preposizionale che introduce un'idea di ripetizione o di nuovo inizio"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "156815a956273359f62f61c83ee119b27d460e2a83f2cf7079e7c9daa57f9ddf" .
+
+formulait:LEX_01647_sense skos:definition "espressione preposizionale che esprime certezza o assenso"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "4be59783b4af9da5a87ec116dbb7104ec0528d7b6926f5532869a8034d0102d2" .
+
+formulait:LEX_01650_sense skos:definition "espressione che indica una frequenza abituale o una caratteristica tipica"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "aa270ced11803debf29f0c03d106c82f49ca45449f48a89406308a295e534175" .
+
+formulait:LEX_01667_sense skos:definition "espressione che indica un'azione ripetuta in modo casuale o irregolare"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "a685ccb61c59e97a5c360f43dd6afae85fc784f1cff9ae7705df2e0712b3a208" .
+
+formulait:LEX_01691_sense skos:definition "esprimere il desiderio di interrompere un'azione o un comportamento"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "17e8f452f91c961e53cdb3b052ff9b1c4727ccefd917f69572a58c7447de213c" .
+
+formulait:LEX_01746_sense skos:definition "espressione che introduce una conseguenza o un'azione successiva a una precedente"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "160ea951bc393692851b1d44ef9f98932252f262fcbaaf39cbe1fcb5e2445ed8" .
+
+formulait:LEX_01817_sense skos:definition "azione di stabilire un contatto con qualcuno"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "429c1d9917a34b9517ec7ddd26c13e9a0da9c114f782ade9c3f60f43383728db" .
+
+formulait:LEX_01843_sense skos:definition "esempi nel mondo fatti è un'espressione che indica esempi reali e concreti realizzati nel mondo reale."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "89b4e59225dffaf752b15e26196dce86a9566d187cfb262ee28e45df94b7a704" .
+
+formulait:LEX_01894_sense skos:definition "esprimere piena adesione a un'idea o a una posizione"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "b41e2ab80acd3c57dc5c7c1305a4596c72be89501897da4737bdfd5f59fafe56" .
+
+formulait:LEX_01898_sense skos:definition "espressione che indica un contributo o un supporto da parte di qualcuno o qualcosa"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "cf6bcec08c0bedd219d070bff047059a6b489ebc16b7cd181a90ab7c7658cf28" .
+
+formulait:LEX_01932_sense skos:definition "indicare che qualcosa è ancora disponibile o in uso"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "3e6027d96ac51c54d73bdfb6814e95a99d700ed0235d1d0ef8c7235be14838f9" .
+
+formulait:LEX_01995_sense skos:definition "esprimere una volontà di comportarsi in modo diretto e senza preoccupazioni"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "fcf33d7d86df0c99a9293815700c788da874be10b3e2a7e67bf04169afc225be" .
+
+formulait:LEX_02016_sense skos:definition "espressione che indica comprensione o chiarezza in un contesto"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.75 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "6b0c7a42aa419e5cbc11c0881df8e314473d83adb83ad53f5d5a328742be58d2" .
+
+formulait:LEX_02044_sense skos:definition "essere anche una vetrina significa presentarsi come un esempio visibile o un mezzo per mostrare qualcosa di significativo."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e4fa190b04da4e8231332daf5313af6fd6ad2b19be9d73d9bf3e9eabda04270c" .
+
+formulait:LEX_02108_sense skos:definition "esprimere un giudizio positivo su un'azione o un risultato"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "bce6af43f31720c0b3aac114f910660fd4c2e78605496d6e30547ffbc959662b" .
+
+formulait:LEX_02119_sense skos:definition "stare con qualcuno per alleggerire la sua solitudine o la sua sofferenza"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "010142277e0ca6e8ec9da8cc17be8264c9f3e8e22a343417244c4b8a0ae04a03" .
+
+formulait:LEX_02147_sense skos:definition "espressione che indica un'azione compiuta in modo improprio o incoerente"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "039a5854f24f511e114e13de2dc62e33b6312f5b2a1498a552761d05740f2671" .
+
+formulait:LEX_02150_sense skos:definition "esprimere difficoltà nel compiere un'azione o raggiungere un risultato"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "96da4990dbf8bcf0edf5ea02cb926f89a3ef6688cf0ff52ea84123e328ef0b91" .
+
+formulait:LEX_02155_sense skos:definition "agire come se non si fosse consapevoli di qualcosa, fingere di non conoscere o non accettare una realtà"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "2dc7c7e9448e57a65d5bcd1ece2481f946db657f9b96c6d1a0be642104624c26" .
+
+formulait:LEX_02160_sense skos:definition "esprimere dissenso o protesta contro un comportamento considerato inappropriato o improprio"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "20bad6ae8290ecc0acc01a53ba2110f3c62076891fbc336d80b90bd189dc947c" .
+
+formulait:LEX_02183_sense skos:definition "esprimere un'azione da compiere in relazione a un'interrogazione formale"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e19a251b35eeb60fa350537a9ca2d4431bbcbb0812b5987f21c5a8d0cb892257" .
+
+formulait:LEX_02227_sense skos:definition "azione di provocare con forza attraverso discorsi o comportamenti"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "d084a80af0c503dc62a72e866923f416b594631f3a9d1de67439bcb1fe4f85d9" .
+
+formulait:LEX_02259_sense skos:definition "compiere un'azione concreta o un movimento fisico"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e589d396e3184cd64174f9a16d32fef61977d6aba74b1678809a8f4c8ebb7237" .
+
+formulait:LEX_02280_sense skos:definition "riuscire a emergere o a ottenere spazio in un contesto competitivo"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "8322cae59f972ca21e8804c9dfb91720361665e363f5f27d921f212dca573770" .
+
+formulait:LEX_02306_sense skos:definition "interrompere con successo un progresso o una vittoria in atto"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "99e4e6a129798a881c014bcd95fbc04e01ded1db3519a95fe124d945578a63a0" .
+
+formulait:LEX_02310_sense skos:definition "esprimere disinteresse o distrazione da un evento o situazione"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "9c6577aadb051df67c12009256e4ef5efe83f0b4df2371d231b8cc8d93ccdfe4" .
+
+formulait:LEX_02396_sense skos:definition "espressione preposizionale introdotta da \"fra l'\" per indicare un'ulteriore osservazione o precisazione"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "ddb83c8fcc920ad3c6a7b0fb9a037f91a4935d16069fee8d0ee3ef539fca8481" .
+
+formulait:LEX_02483_sense skos:definition "espressione che indica un funzionamento limitato a un contesto specifico"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "2f654511cfcebb2b185d1549743cfa597bcec07b00766852eb96f9bec51fcedd" .
+
+formulait:LEX_02533_sense skos:definition "espressione per esprimere gratitudine verso una causa o un fattore che ha favorito un risultato"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "912aa642e6763f0e974045d77cad5c8c59d16e47a6c1d4fc354094308159db8e" .
+
+formulait:LEX_02535_sense skos:definition "espressione di gratitudine intensificata"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "5ea1f5260aede4a27290e179f78e1799b55a22abb7bddbac981c2801bce096cf" .
+
+formulait:LEX_02788_sense skos:definition "espressione preposizionale che indica un contesto o situazione in cui qualcosa si verifica"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "bb0370049f08cf7c66966b16709cac1d30a35b39a89a619c9964268031f46edc" .
+
+formulait:LEX_02792_sense skos:definition "espressione preposizionale che introduce un confronto di quantità o intensità"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "505023a879bd1fba12aa4a0c879782b39fa6b1ed349d82a8570775404408f6a0" .
+
+formulait:LEX_02818_sense skos:definition "espressione preposizionale che introduce una situazione concreta o un contesto reale"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "bb624dd59566313ff84d54bee719897e2394787011ffe09af37d4d901be8d379" .
+
+formulait:LEX_02883_sense skos:definition "espressione usata per indicare una traduzione o una descrizione in un certo ambito concettuale"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "49e61c6ed4e4d7660d0f5d3c5f0d2a51a5452ccca94ab5cd60152500c09b88dd" .
+
+formulait:LEX_03045_sense skos:definition "esprimere una richiesta di aiuto o intervento in una situazione di emergenza o crisi"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "91511a4759c2cf5b9d54dddaad4f7b047fc7255f28a7c5b94817c0ece4a57dee" .
+
+formulait:LEX_03118_sense skos:definition "espressione che indica l'evento di un oggetto che si muove in volo in modo rapido o insolito"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "44075cbf3db52f54fc034ed60993dff7493da92f925010278c2606a22e0da89d" .
+
+formulait:LEX_03148_sense skos:definition "espressione che indica un servizio economico e accessibile"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "d61198ed793da0e0d9e61a6322124369becec33751dfa62316b5670b99c50a7a" .
+
+formulait:LEX_03159_sense skos:definition "esprimere un sentimento di amore intenso e improvviso verso una persona o un'opera"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "38f7a46a3d096298eb42a894c38acc6bfc2e40d83f1c54d59e1780ac8ae301a0" .
+
+formulait:LEX_03178_sense skos:definition "espressione che indica un progressivo incremento o decremento nel tempo"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "1aa6f9fd3325cd4a7c2a9e7a4a94f0db4a64645a767118d82372ee628f2efad2" .
+
+formulait:LEX_03198_sense skos:definition "mantenere in piedi è un'espressione che indica sostenere o far rimanere in atto qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "2058f0b02a3ff166c88ec6579250a1b00be70dc5e8d5193c64112239bdac65fa" .
+
+formulait:LEX_03245_sense skos:definition "espressione che esprime sollievo o gratitudine per un evento positivo"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e2405c003fb64fa0d41db85f927847d6e10099f543ab54f764f6626ac17dffc2" .
+
+formulait:LEX_03310_sense skos:definition "esprimere dubbi o critiche su una posizione, un'idea o un fatto"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "57033a29940c41c671ef0b97ca43f890f8b0d10374f3a7a87163111f60a5da7b" .
+
+formulait:LEX_03323_sense skos:definition "mettere in pericolo significa esporre qualcosa a un rischio o a una minaccia."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "0d29a2eb805d5bf1c8a0172cf627bdcd1d0eb728571f37232b6b4ea11d2ec1c6" .
+
+formulait:LEX_03324_sense skos:definition "azione di istituire o organizzare qualcosa in modo formale o strutturato"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "d0897a1b9d2d0088551a48ba30bd38467b7b2f7d4ccf5205d8d9c217d347cecd" .
+
+formulait:LEX_03330_sense skos:definition "eseguire una rappresentazione teatrale o un'azione simile in un contesto specifico"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "4a4874d325f2d2b26507ecdd5d89617c0025ebcb1e081ee1a73838048ed1835a" .
+
+formulait:LEX_03361_sense skos:definition "esprimere la volontà di interrompere una situazione o un rapporto"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "6e3ac20a240c940ddb8d1a129a2b09c541deac88325b2e97739739c2a167fcb9" .
+
+formulait:LEX_03372_sense skos:definition "Esprimere un'emozione forte causata da qualcosa"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "7d71b23edc01fba9a92581636b3ee4b8dd54680070489522abc5cd377b09442d" .
+
+formulait:LEX_03387_sense skos:definition "esprimere la consapevolezza di un fatto o una situazione"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "b73a6d5a20f9e01b5eddfec7cacc3b7f294e327691bf35fd2bfd2278df806e34" .
+
+formulait:LEX_03479_sense skos:definition "espressione che introduce un periodo di tempo intercalato tra due eventi"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "abe68b0feb76cc44665772af5f4dd4fd6369bf6ff341721e35eb76d508d01dac" .
+
+formulait:LEX_03488_sense skos:definition "espressione che introduce una proporzione o un limite"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "b402d6942e7a2b0d7985869d7c8364f3d6e12d9aca957575d2a8806181ca7aeb" .
+
+formulait:LEX_03552_sense skos:definition "esprimere sincerità o apertura nel discutere temi sensibili"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "f8b3ca0ed0cd2b3674f6752494a9bb929350770ba46f8c0f64190fcd6d6e598e" .
+
+formulait:LEX_03621_sense skos:definition "espressione che indica incertezza o mancanza di criteri per prendere una decisione"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "8bd2d1aed2c391df6bf461b8ec235e7250d5fec1b85a32f3f11472cacec4aa6a" .
+
+formulait:LEX_03703_sense prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.65 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:needsReview ;
+    formulait-ont:responseHash "46129ed560e16ebffb24ea8ddd5e94cbd9959ea93f995e42f47a925507f7400d" .
+
+formulait:LEX_03816_sense skos:definition "espressione che indica un evento avvenuto in modo casuale o imprevisto"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "59588160aafecbee16941796a2dca3429463363cf4aaedd7947106fce3ad3e83" .
+
+formulait:LEX_03826_sense skos:definition "espressione preposizionale usata per introdurre un esempio specifico"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "6910c39a0fe4e9e7f8bb65aa23b48cf711a2bad2cb17ecf35f08abcc8d59e7e5" .
+
+formulait:LEX_03827_sense skos:definition "espressione preposizionale usata per richiedere gentilezza o cortesia"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "89e7b7704a76af4befdf38db1f2fb7e3f413a59503b23f2aef74474fd17cecb6" .
+
+formulait:LEX_03882_sense skos:definition "Perdere la testa significa reagire con eccessiva emozione o panico a una situazione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "2f15bf3ea1ea088e33dae43677ce1b28ae30563d4aa7dcceba6bd5e18184b078" .
+
+formulait:LEX_03885_sense skos:definition "esprimere frustrazione o impazienza estrema per una situazione difficile"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "b865e16142a2973faccc093227bbd755f3d316ed84bb99e8c9489cb36e8e7900" .
+
+formulait:LEX_03914_sense skos:definition "piano di sviluppo professionale di un individuo"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "9b29d423e9f09d6a0a213608731f187dd288df8faa01039b6aa931e644113b55" .
+
+formulait:LEX_03950_sense skos:definition "espressione che indica un fenomeno linguistico in cui un sostantivo ha un plurale senza singolare"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "9d5f202587fe9fca1fac8c2f299d0f605261c9e67e0c6258684393f67da69802" .
+
+formulait:LEX_04002_sense skos:definition "esprimere che un'azione o un fenomeno ha effetti positivi su qualcuno o qualcosa"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "f3e63e08913960f3f2229d5a6b94f2a0e9083439248b7dfb9aa0ab2f01605945" .
+
+formulait:LEX_04019_sense skos:definition "espressione che indica la mancanza di rancore"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "ebfe2e15a9fce84d0ac71fe8164ee2e9f19b46b69dbe468efddfb56a64998c46" .
+
+formulait:LEX_04041_sense skos:definition "espressione per indicare persone in difficoltà o vittime di situazioni sfortunate"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "7f5df014cd572c53eafd503014f3e7db32d815ed9047cf42ab0bb4c025215eeb" .
+
+formulait:LEX_04070_sense skos:definition "assumere una posizione o un ruolo in sostituzione di un altro"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "6f835e828943ab42216e7aa1fb59f04bf99ee297aabdbbd6b50e38914640cc8b" .
+
+formulait:LEX_04088_sense skos:definition "espressione che indica l'azione di iniziare un percorso o un'azione determinata"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "3679f74384f23dc39bf8214fad30e5f71eeda395486fa402ac6868513e47af0d" .
+
+formulait:LEX_04090_sense skos:definition "prende anche le origini è un'espressione verbale che indica un'origine o un'origine storica di un concetto o termine."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "acabed464e4ccddc196835817a3bf60b63785cc283f4786295fc923b3d9c5d27" .
+
+formulait:LEX_04092_sense skos:definition "indicare che un'origine è stata presa da un'azione o un evento"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "c72a3997fec26dca17d2751a09ce0dd6664329e9c9a485365a1139d41f8b6f8d" .
+
+formulait:LEX_04100_sense skos:definition "azionare deliberatamente un ritardo per evitare un impegno o una decisione"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "10faa3d2ae231f3cbeb1dded4dac59078e3dc44fc7fb9c08291fed4d315a0907" .
+
+formulait:LEX_04201_sense skos:definition "espressione che indica un'angolazione o un'ottica da cui si osserva o si valuta un fenomeno"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "b4b826ecfb063dd0c06811c21f84a6ef162b668636ace0f16db3beedca3ca84d" .
+
+formulait:LEX_04362_sense skos:definition "rifiutare se stessi"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "09ec875fbe3d96bd346bc012cd61a8d7c058e010ff2a37a66c1208bbab286f3a" .
+
+formulait:LEX_04408_sense skos:definition "aumento della temperatura media della superficie terrestre a livello globale"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "a711e3d99a3cfba449932caf79c6ec06dc0dd1959b4f1a90dfea65d4ab3d0cbf" .
+
+formulait:LEX_04649_sense skos:definition "espressione che serve a sottolineare l'importanza o la chiarezza di una dichiarazione o a precisare un'affermazione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "3e809261a8ba21d1888176af9c418af44cab5cf1d374a7761e0f132acefe01ad" .
+
+formulait:LEX_04764_sense skos:definition "stare bene è un'espressione che indica un'esperienza di tranquillità e soddisfazione personale."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "9bb09a707cf43e96cd120dfdd8791eb1e985257bb8b5f9b4dd4c23fa49757a7e" .
+
+formulait:LEX_04767_sense skos:definition "indicare una posizione anteriore rispetto a un punto di riferimento"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "10e31631a7e15a60f6faf6a99d1f2d3d446a35842fafed23db26e110692c4d11" .
+
+formulait:LEX_04769_sense skos:definition "stare dietro significa non riuscire a seguire o sostenere un impegno o una situazione difficile"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "0ea4f1e9218e0fe236dd72e52966fb787dfb12392b02ff4b8cf44eb95ad6ec1f" .
+
+formulait:LEX_04914_sense skos:definition "perdita di tempo"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "841510ba0cb747ec53c6548295d41faa54e7324278a4a2bf25e15548f12f369f" .
+
+formulait:LEX_04933_sense skos:definition "esprimere l'obbligo di tenere in considerazione un fatto o una considerazione"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e833a9ea831daa167e8e5e0b841d1f762cd1125729f120b2c56d284c678a3a7f" .
+
+formulait:LEX_04938_sense skos:definition "mantenere una posizione o un comportamento specifico"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "47c6b986d408168a5af17e4e68590f271dfdeb4baaa5c6b5534296ec565427fc" .
+
+formulait:LEX_04969_sense skos:definition "azione di rimuovere qualcosa o qualcuno da un posto o posizione"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "cf64269a72e233c077744ce78c9b6511d5ada8e9209478f5dca334dee7489345" .
+
+formulait:LEX_05089_sense skos:definition "espressione per indicare un breve momento di riflessione o pausa"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "122ba26b7e2a3e5f6753fae33970837a3d277ebc460921a62d55dd165bb14fa5" .
+
+formulait:LEX_05090_sense skos:definition "espressione per indicare un periodo di tempo considerevole"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "f5996c5d5171aa857f06f1d9c03ae0eb528713f26355441c210532e91e376735" .
+
+formulait:LEX_05097_sense skos:definition "espressione colloquiale per indicare un numero elevato di qualcosa"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "f7a09e16a5c409eede983745704f162b3449b9a43029b329ff1ec6a0622e2cce" .
+
+formulait:LEX_05184_sense skos:definition "espressione per indicare una caratteristica o istituzione riconosciuta o definita in modo chiaro e distintivo"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "c91e8b17e0e22b4b4920ef5b9aa182a5b50988a75371f21fe0ca8897bc83e9eb" .
+
+formulait:LEX_05194_sense skos:definition "esprimere l'azione di avvicinarsi a qualcosa o a qualcuno in modo progressivo"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "974a47546a45d8dfd3acf4df09eb15b992cc5b32aa9b1484684c058a46821bd3" .
+
+formulait:LEX_05234_sense skos:definition "espressione che esprime un forte desiderio di compiere un'azione"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "f1e9ae140a9a86b209db5f0b8ce061d287ee96584a541a8aceff7c75d75623c7" .
+
+formulait:LEX_05239_sense skos:definition "espressione che indica un'intenzione di parlare senza filtri o con sincerità"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-qwen3_8b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "462de353fe449029156854f340bcf41daebe664678718c9c0cbd5289d564f8cd" .
+
+formulait-ont:needsReview a skos:Concept .
+
+formulait-ont:generatedDefinition a skos:Concept .
+
+formulait-enr:definition-generation-qwen3_8b-test a prov:Activity ;
+    prov:endedAtTime "2026-07-29T07:48:10.323628+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-07-29T07:45:33.125472+00:00"^^xsd:dateTime ;
+    formulait-ont:executionMode "test" ;
+    formulait-ont:modelName "qwen3:8b" ;
+    formulait-ont:promptVersion "plain-definition-v3" ;
+    formulait-ont:seed 42 ;
+    formulait-ont:temperature 0.1 .
+

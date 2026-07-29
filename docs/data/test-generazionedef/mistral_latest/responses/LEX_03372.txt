@@ -1,0 +1,4 @@
+DEFINITION: Esprimere qualcosa che ha un forte impatto emotivo sulla persona.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

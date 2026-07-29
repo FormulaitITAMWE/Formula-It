@@ -1,0 +1,47 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: del genere
+POS: non specificata
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/mwe-annotation-ita/mwe-UNKNOWN
+FONTI: MWE_Annotation_ITA
+
+COMPONENTI:
+1. lemma=del; forma=del; POS=lexinfo:fusedPreposition
+2. lemma=genere; forma=genere; POS=lexinfo:noun
+
+ATTESTAZIONI:
+- [MWE_Annotation_ITA__BOD1003_832_MWE1] gli stessi tipi di termometri probabilmente hanno abbiamo trent' anni di dati e in trent' anni di dati ci stava benissimo un errore del genere anche se i numeri erano vi ripeto citati a memoria e sicuramente non non giusti
+- [MWE_Annotation_ITA__BOA3015_110_MWE1] ehm però ecco io adesso non potrei mai fare una cosa del genere non so come facevo avevo un' energia incredibile
+- [MWE_Annotation_ITA__BOA3015_31_MWE1] mam mi ricordo che mi avevi contattato per eh per scambiar c' è perché cercavi un inquilino una roba del genere
+- [MWE_Annotation_ITA__BOD1003_610_MWE2] quello che rimane è molto poco è un pochino il due per mille dai alla fine dei conti qualcosa del genere
+- [MWE_Annotation_ITA__BOA1010_215_MWE1] ci sono c' è sicuramente c' è tipo storia dell' educazione una cosa del genere al eh
+- [MWE_Annotation_ITA__BOA3015_121_MWE1] e stai facendo altre robe del genere
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

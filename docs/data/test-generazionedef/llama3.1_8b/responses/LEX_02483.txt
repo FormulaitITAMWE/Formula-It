@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica formata da gira (verbale) e sulle (preposizione fusa), che indica un movimento circolare su qualcosa.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: Nessuna

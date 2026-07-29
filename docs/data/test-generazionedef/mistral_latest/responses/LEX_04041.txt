@@ -1,0 +1,4 @@
+DEFINITION: Persone povere che sono considerate come Cristo, in senso figurato.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione "poveri cristi" è un metonimia dove le persone povere vengono paragonate a Cristo, simbolizzando la sofferenza e l'umiltà.

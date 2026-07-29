@@ -1,0 +1,4 @@
+DEFINITION: Insieme di lezioni e attività formative volte al conseguimento di un titolo accademico.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'attestazione suggerisce un contesto accademico, e i componenti indicano un percorso di studi universitario.

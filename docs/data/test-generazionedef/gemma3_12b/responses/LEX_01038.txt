@@ -1,0 +1,4 @@
+DEFINITION: Coinvolgere qualcuno in una discussione, un'azione o una questione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica l'atto di rendere partecipe una persona in una determinata situazione, spesso con implicazioni di responsabilità o coinvolgimento diretto.

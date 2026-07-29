@@ -1,0 +1,4 @@
+DEFINITION: Nel frattempo è un avverbio composto che indica il tempo trascorso tra due eventi o azioni separate, implicando che l'evento successivo non è ancora completato rispetto all'evento precedente.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

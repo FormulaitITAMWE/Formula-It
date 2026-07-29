@@ -1,0 +1,4 @@
+DEFINITION: essere anche una vetrina significa presentarsi come un esempio visibile o un mezzo per mostrare qualcosa di significativo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

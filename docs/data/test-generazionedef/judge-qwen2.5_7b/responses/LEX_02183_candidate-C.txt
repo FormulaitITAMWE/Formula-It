@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: Definizione e attestazioni sono chiare ma non precise.

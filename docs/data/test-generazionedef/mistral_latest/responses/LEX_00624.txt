@@ -1,0 +1,4 @@
+DEFINITION: Avere modo implica avere la possibilità di fare qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione fornita mostra l'uso del verbo "avere" con il significato di "avere la possibilità".

@@ -1,0 +1,4 @@
+DEFINITION: Il MWE "a suo tempo" indica un periodo di tempo imprecisato nel passato, in cui qualcosa è stato detto a qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione fornita mostra che il MWE può essere utilizzato per indicare un periodo di tempo imprecisato nel passato, in cui qualcosa è stato detto a qualcuno.

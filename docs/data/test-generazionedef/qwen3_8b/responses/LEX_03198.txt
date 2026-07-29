@@ -1,0 +1,4 @@
+DEFINITION: mantenere in piedi è un'espressione che indica sostenere o far rimanere in atto qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

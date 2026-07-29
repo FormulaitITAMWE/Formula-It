@@ -1,0 +1,4 @@
+DEFINITION: Sarò un rompicoglioni significa avere l'abitudine di rompere le cose con la forza o il comportamento irascibile e intransigente.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è composta da due parole, "essere" e "rompicoglioni", che insieme creano un verbo composto. Il significato deriva dalla combinazione di queste due parole, dove "rompicoglioni" descrive il comportamento irascibile o intransigente, mentre "essere" indica l'identità della persona che ha questo comportamento.

@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica formata da "di" e "nuovo", utilizzata per esprimere un concetto di ripetizione o rinnovamento.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: Nessuna

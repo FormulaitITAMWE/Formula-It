@@ -1,0 +1,4 @@
+DEFINITION: Arrabbiarsi, perdere il controllo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione mostra l'uso in riferimento a una reazione di rabbia o frustrazione.

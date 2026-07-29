@@ -1,0 +1,4 @@
+DEFINITION: esprimere timore o ansia di fronte a una situazione o evento
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

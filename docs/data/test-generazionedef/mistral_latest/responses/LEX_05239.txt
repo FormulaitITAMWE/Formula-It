@@ -1,0 +1,4 @@
+DEFINITION: Esprressione polirematica che esprime l'intenzione di rivelare tutto qualcosa, utilizzando la forma "vogliamo dirla tutta".
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è composta da tre componenti: "vogliamo" (volere), "dirla" (dire) e "tutta" (tutto). La forma "vogliamo dirla tutta" implica l'intenzione di rivelare completamente qualcosa, con un tono enfatico.

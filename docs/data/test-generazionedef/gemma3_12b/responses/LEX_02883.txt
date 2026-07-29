@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica una riformulazione o una traduzione di qualcosa in un linguaggio o una prospettiva specifica.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'espressione indica una trasposizione concettuale, come si evince dalle attestazioni che parlano di "tradotto in termini di".

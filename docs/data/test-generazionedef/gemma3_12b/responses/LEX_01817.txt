@@ -1,0 +1,4 @@
+DEFINITION: Stabilire una relazione o comunicazione con qualcuno o qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica l'avvio di una relazione, che può essere di tipo comunicativo o più ampio.

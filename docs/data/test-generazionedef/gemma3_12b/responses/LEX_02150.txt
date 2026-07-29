@@ -1,0 +1,4 @@
+DEFINITION: Affrontare difficoltà o sforzo considerevole per raggiungere un obiettivo o svolgere un'azione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica uno stato di difficoltà o uno sforzo notevole, come emerge dalle attestazioni che descrivono situazioni di pagamento difficoltosi, difficoltà a trovare lavoro o a segnare in ambito sportivo.

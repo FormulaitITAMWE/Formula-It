@@ -1,0 +1,4 @@
+DEFINITION: Entrare in contatto significa stabilire una comunicazione o un rapporto con qualcuno.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

@@ -1,0 +1,44 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: ferma la marcia trionfale
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-VID
+FONTI: PARSEME
+
+COMPONENTI:
+1. lemma=fermare; forma=ferma; POS=lexinfo:verb
+2. lemma=il; forma=la; POS=lexinfo:determiner
+3. lemma=marcia; forma=marcia; POS=lexinfo:noun
+4. lemma=trionfale; forma=trionfale; POS=lexinfo:adjective
+
+ATTESTAZIONI:
+- [6003431_10_MWE1] Il Milan ferma la marcia trionfale della Juventus, riaprendo un campionato che sembrava all'insegna dei colori bianconeri.
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

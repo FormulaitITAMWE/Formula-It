@@ -1,0 +1,4 @@
+DEFINITION: espressione preposizionale che introduce un confronto di quantità o intensità
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

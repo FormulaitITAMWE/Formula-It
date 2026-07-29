@@ -1,0 +1,4 @@
+DEFINITION: Prendere le origini significa prendere il punto di partenza, derivare da qualcosa, in particolare dal matematico persiano Muhammad ibn Mūsa 'l-Khwārizmī, che è considerato uno dei primi autori a fare riferimento esplicitamente a questo concetto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione si basa sull'attestazione fornita e sulla conoscenza linguistica interna.

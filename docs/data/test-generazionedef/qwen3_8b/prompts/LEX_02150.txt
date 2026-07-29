@@ -1,0 +1,47 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: fare fatica
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-LVC.FULL
+FONTI: CombiNet, MWE_Annotation_ITA, PARSEME
+
+COMPONENTI:
+1. lemma=fare; forma=fare; POS=lexinfo:verb
+2. lemma=fatica; forma=fatica; POS=lexinfo:noun
+
+ATTESTAZIONI:
+- [7000712_2_MWE1] Si farà fatica a trovare qualcosa da fare... io da quando sono stato licenziato dalla Aijnomoto mi sono destreggiato di qua e di là ma se non mi veniva in mente questo lavoro da gelataio sarei nella tua stessa situazione.
+- [7000888_13_MWE1] Secondo Nomisma, almeno una famiglia in locazione su due è in ginocchio per il pagamento.Mentre sul versante mutui a fare fatica è una su quattro.
+- [6002977_84_MWE1] Il Chievo torna a volare, non è il Chievo dei miracoli, fa fatica a segnare, ma è molto più attento in difesa.
+- [7000447_10_MWE1] Ma mia mamma che ha 57 farà molta più fatica a ricominciare, se il suo ristorante chiude.
+- [MWE_Annotation_ITA__TOD1005_1207_MWE1] facciamo fatica a capire a capirci
+- [MWE_Annotation_ITA__TOA1005_660_MWE1] se fa fatica con a trovare piano
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

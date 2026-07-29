@@ -1,0 +1,4 @@
+DEFINITION: Esprimere apprezzamento o approvazione verso un'azione o una decisione, oppure indicare che un'azione ha conseguenze positive.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un giudizio positivo su un'azione, spesso in contrasto con alternative percepite come peggiori.

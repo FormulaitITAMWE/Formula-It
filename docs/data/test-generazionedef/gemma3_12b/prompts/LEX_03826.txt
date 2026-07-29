@@ -1,0 +1,47 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: per esempio
+POS: non specificata
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/mwe-annotation-ita/mwe-UNKNOWN
+FONTI: MGLF, MWE_Annotation_ITA
+
+COMPONENTI:
+1. lemma=per; forma=per; POS=lexinfo:preposition
+2. lemma=esempio; forma=esempio; POS=lexinfo:noun
+
+ATTESTAZIONI:
+- [MWE_Annotation_ITA__TOC1005_158_MWE3] esatto invece un ordine generale di fare che di volta in volta avrà un contenuto il contenuto appropriato quello della corte suprema per esempio nel caso marbury contro madison
+- [MWE_Annotation_ITA__BOA3015_14_MWE1] sto sempre nei nei soliti posti per esempio qua a santa cristina perche vengo a studiare vengo a lezione qua c' è i m i miei corsi sono qui
+- [MWE_Annotation_ITA__BOA3015_13_MWE1] e e adesso dopo invece appunto due anni son sto molto di più in casa vivo la città in modo diverso per esempio giro molto di meno
+- [MWE_Annotation_ITA__BOD1003_851_MWE1] nessuno mi vieta di andare a confrontare due insiemi e per esempio che ne so di andare avedere se un insieme è uguale a un altro
+- [MWE_Annotation_ITA__BOD1003_439_MWE1] per esempio se prendete la seconda riga la seconda riga dice zero uno zero punto nella nella retta verticale
+- [MWE_Annotation_ITA__BOC1007_508_MWE1] quindi sono tutte le dimensioni di di per esempio la scrittura collaborativa attraverso i wiki
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

@@ -1,0 +1,7 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 1
+SUPPORTED: 2
+OPERATIONAL: R
+REASON:
+Semantica confusa. Attestazione corretta ma insufficiente. Definizione troppo vaga e imprecisa.

@@ -1,0 +1,4 @@
+DEFINITION: "Fare anche i piedi alle mosche" significa "accompagnare le donne in modo imbarazzante e inappropriato".
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: L'espressione è attestata nella frase "Inquanto al discorso ronde, non fare anche tu 'i piedi alle mosche'", dove viene usata per descrivere un comportamento imbarazzante e inappropriato nei confronti delle donne.

@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 1
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: Definizione accettabile ma non specifica. Attestazione limitata e contestuale.

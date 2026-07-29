@@ -1,0 +1,4 @@
+DEFINITION: Ottenere formalmente un diploma di studio.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica l'atto di raggiungere il traguardo per il conseguimento di un titolo di studio, come un diploma.

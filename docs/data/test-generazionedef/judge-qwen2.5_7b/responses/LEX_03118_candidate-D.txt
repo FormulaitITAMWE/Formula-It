@@ -1,0 +1,7 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 1
+SUPPORTED: 2
+OPERATIONAL: R
+REASON:
+La definizione è troppo ampia e non cattura il significato corretto del verbo. L'esempio mostra un uso transitivo, ma la definizione lo presenta come intransitivo. La forma grammaticale non è chiara.

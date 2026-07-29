@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 1
+SUPPORTED: 2
+OPERATIONAL: A
+REASON: La definizione è chiara ma limitata. L'attestazione conferma l'uso, anche se il termine "libratura" potrebbe essere più specifico.

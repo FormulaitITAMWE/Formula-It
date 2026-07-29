@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 1
+SUPPORTED: 3
+OPERATIONAL: R
+REASON: La definizione è troppo ampia e non specifica il significato preciso dell'espressione. L'attestazione è corretta ma la forma della definizione potrebbe essere migliorata per maggiore chiarezza.

@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica un limite o un valore estremo
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

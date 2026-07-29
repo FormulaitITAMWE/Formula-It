@@ -1,0 +1,4 @@
+DEFINITION: Formula aggettivale che indica un prodotto o servizio offerto a un prezzo inferiore rispetto alla media, spesso attraverso una riduzione dei costi operativi.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'analisi dei componenti suggerisce una composizione aggettivale, ma la POS non specificata rende la definizione leggermente ipotetica.

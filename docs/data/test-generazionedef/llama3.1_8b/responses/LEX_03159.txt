@@ -1,0 +1,4 @@
+DEFINITION: Verbo composto da un pronome riflessivo e il verbo innamorare, indicante l'atto di innamorarsi.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

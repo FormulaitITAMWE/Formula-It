@@ -1,0 +1,4 @@
+DEFINITION: Rimanere o mantenersi in una determinata posizione, condizione o relazione, spesso con l'intento di aderire a qualcosa o qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'analisi delle attestazioni mostra un'accezione di mantenimento o aderenza, sia fisica che figurata.

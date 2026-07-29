@@ -1,0 +1,4 @@
+DEFINITION: Avverbiale che indica completezza o totalità, spesso con sfumature di attenuazione o contestualizzazione.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'attestazione suggerisce un uso con funzione di mitigazione ("non è del tutto vero").

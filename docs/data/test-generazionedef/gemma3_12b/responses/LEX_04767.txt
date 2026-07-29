@@ -1,0 +1,4 @@
+DEFINITION: Si riferisce a una costruzione edilizia che si trova nella parte anteriore rispetto a un'altra.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione mostra l'uso in riferimento a una casa o costruzione.

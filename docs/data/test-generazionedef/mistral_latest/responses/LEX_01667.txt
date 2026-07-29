@@ -1,0 +1,4 @@
+DEFINITION: "di volta in volta" è un'espressione polirematica che indica una successione irregolare di eventi o situazioni, con implicazione di cambio e variabilità nel corso del tempo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione fornita mostra l'uso dell'espressione per indicare una successione irregolare di contenuti, come nel caso della corte suprema.

@@ -1,0 +1,4 @@
+DEFINITION: Espressione con cui si introduce un caso concreto o un'illustrazione a scopo esplicativo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'analisi delle attestazioni mostra un uso ricorrente per introdurre esempi concreti.

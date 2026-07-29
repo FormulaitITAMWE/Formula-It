@@ -1,0 +1,51 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: per esempio
+
+ATTESTAZIONI:
+- [MWE_Annotation_ITA__TOC1005_158_MWE3] esatto invece un ordine generale di fare che di volta in volta avrà un contenuto il contenuto appropriato quello della corte suprema per esempio nel caso marbury contro madison
+- [MWE_Annotation_ITA__BOA3015_14_MWE1] sto sempre nei nei soliti posti per esempio qua a santa cristina perche vengo a studiare vengo a lezione qua c' è i m i miei corsi sono qui
+- [MWE_Annotation_ITA__BOA3015_13_MWE1] e e adesso dopo invece appunto due anni son sto molto di più in casa vivo la città in modo diverso per esempio giro molto di meno
+- [MWE_Annotation_ITA__BOD1003_851_MWE1] nessuno mi vieta di andare a confrontare due insiemi e per esempio che ne so di andare avedere se un insieme è uguale a un altro
+- [MWE_Annotation_ITA__BOD1003_439_MWE1] per esempio se prendete la seconda riga la seconda riga dice zero uno zero punto nella nella retta verticale
+- [MWE_Annotation_ITA__BOC1007_508_MWE1] quindi sono tutte le dimensioni di di per esempio la scrittura collaborativa attraverso i wiki
+
+DEFINIZIONE:
+espressione preposizionale usata per introdurre un esempio specifico
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

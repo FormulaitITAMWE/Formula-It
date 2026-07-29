@@ -1,0 +1,4 @@
+DEFINITION: Esprimere forte disapprovazione o opposizione a qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

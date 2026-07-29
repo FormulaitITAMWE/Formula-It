@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica formata dal lemma "per" (preposizione) e "esempio" (sostantivo), utilizzata per indicare un caso specifico o una situazione concreta.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: Nessuna

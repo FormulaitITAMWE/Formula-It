@@ -1,0 +1,4 @@
+DEFINITION: aumento della temperatura media della superficie terrestre a livello globale
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

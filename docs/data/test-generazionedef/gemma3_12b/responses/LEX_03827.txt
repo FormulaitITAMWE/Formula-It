@@ -1,0 +1,4 @@
+DEFINITION: Formula di cortesia utilizzata per sollecitare un'azione o un servizio.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Deriva dall'unione della preposizione "per" e del sostantivo "favore".

@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 3
+OPERATIONAL: R
+REASON: Definizione confusa e imprecisa; attestazioni varie ma insufficienti per una definizione standard.

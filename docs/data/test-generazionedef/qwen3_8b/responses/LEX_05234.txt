@@ -1,0 +1,4 @@
+DEFINITION: espressione che esprime un forte desiderio di compiere un'azione
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

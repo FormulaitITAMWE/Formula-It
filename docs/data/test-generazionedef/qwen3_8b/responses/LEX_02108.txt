@@ -1,0 +1,4 @@
+DEFINITION: esprimere un giudizio positivo su un'azione o un risultato
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

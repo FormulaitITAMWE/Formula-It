@@ -1,0 +1,4 @@
+DEFINITION: Espressione verbale composta da andare e avanti, indicante il proseguimento di un'attività o processo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

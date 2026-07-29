@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica formata da per + caso, indicante un incontro casuale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

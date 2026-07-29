@@ -1,0 +1,45 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: stare dietro
+POS: non specificata
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/mwe-annotation-ita/mwe-UNKNOWN
+FONTI: MWE_Annotation_ITA
+
+COMPONENTI:
+1. lemma=stare; forma=stare; POS=non disponibile
+2. lemma=dietro; forma=dietro; POS=lexinfo:adverb
+
+ATTESTAZIONI:
+- [MWE_Annotation_ITA__BOA3015_140_MWE1] è molto faticoso perché oltre a l fatto che devi sempre stare dietro insomma a cercare finanziamenti posti in cui fare teatro persone con cui fare teatro
+- [MWE_Annotation_ITA__BOA3015_96_MWE3] che escono sempre sempre far festa così e questa cosa dopo un po' io non riesco a stare dietro non riesco a starci dietro
+- [MWE_Annotation_ITA__BOA3015_122_MWE1] eh no poi non ho più fatto una s cose così intense no perché cioè o non riesco a tenere a star dietro all' uiniversità
+- [MWE_Annotation_ITA__BOA3015_135_MWE1] è perché per come son fatta io non so se riesc riuscirei a starci a starci dietro cioè a una vita così
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

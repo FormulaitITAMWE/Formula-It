@@ -1,0 +1,4 @@
+DEFINITION: espressione colloquiale per indicare un numero elevato di qualcosa
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

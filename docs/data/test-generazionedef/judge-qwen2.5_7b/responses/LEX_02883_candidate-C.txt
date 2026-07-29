@@ -1,0 +1,6 @@
+SEMANTIC: 3
+ATTESTATION: 2
+LEXICOGRAPHIC: 3
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: La definizione è chiara e corretta, ma le attestazioni mostrano diversi usi che non sono perfettamente coerenti con la definizione.

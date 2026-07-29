@@ -1,0 +1,4 @@
+DEFINITION: Verbo transitivo che indica l'atto di sollevarsi in aria con facilità e leggerezza.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

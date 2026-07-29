@@ -1,0 +1,4 @@
+DEFINITION: Abbassare, far cadere o rimuovere qualcosa verso il basso.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione combina l'azione di "tirare" con la direzione "giù", indicando un movimento discendente.

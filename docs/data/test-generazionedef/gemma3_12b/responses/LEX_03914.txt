@@ -1,0 +1,4 @@
+DEFINITION: Progetto o percorso delineato per lo sviluppo professionale di un individuo all'interno di un'organizzazione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione si riferisce a una sequenza di obiettivi e azioni volte a progredire nella propria carriera.

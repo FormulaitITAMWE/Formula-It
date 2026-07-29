@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica un funzionamento limitato a un contesto specifico
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

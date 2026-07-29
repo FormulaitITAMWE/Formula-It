@@ -1,0 +1,4 @@
+DEFINITION: espressione che introduce una contrapposizione o un'ulteriore considerazione in un discorso
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

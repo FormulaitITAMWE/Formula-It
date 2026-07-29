@@ -1,0 +1,4 @@
+DEFINITION: esprimere una richiesta di aiuto o intervento in una situazione di emergenza o crisi
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

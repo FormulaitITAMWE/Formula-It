@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 1
+SUPPORTED: 2
+OPERATIONAL: R
+REASON: La definizione è troppo lunga e complessa. L'attestazione è corretta ma la forma della definizione potrebbe essere più concisa.

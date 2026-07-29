@@ -1,0 +1,7 @@
+SEMANTIC: 2
+ATTESTATION: 1
+LEXICOGRAPHIC: 1
+SUPPORTED: 3
+OPERATIONAL: R
+REASON:
+La definizione è troppo breve e non cattura completamente il significato. Le attestazioni mostrano un uso specifico, ma la definizione manca di precisione.

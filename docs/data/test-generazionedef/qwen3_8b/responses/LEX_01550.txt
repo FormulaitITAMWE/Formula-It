@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica un grado elevato di completezza o veridicità
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

@@ -1,0 +1,4 @@
+DEFINITION: espressione idiomatica che indica una quantità considerevole o un intervallo di tempo significativo.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

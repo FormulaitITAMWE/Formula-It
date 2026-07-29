@@ -1,0 +1,4 @@
+DEFINITION: espressione preposizionale che introduce un'idea di ripetizione o di nuovo inizio
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

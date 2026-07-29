@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica composta da "vero", "proprio" e la preposizione "e".
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

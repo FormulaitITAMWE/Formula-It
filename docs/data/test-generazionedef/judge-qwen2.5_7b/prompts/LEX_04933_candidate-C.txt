@@ -1,0 +1,51 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: tenere presente
+
+ATTESTAZIONI:
+- [MWE_Annotation_ITA__BOD1003_287_MWE1] tenete presente che il g il ricondurre qualsiasi esperimento o qualsiasi operazione di media che uno può fare indipendentemente dalla distribuzione di partenza
+- [6002731_7_MWE1] Bisogna tenere presente che prima della cerimonia erano stati esplosi dei colpi di mortaio sulla folla uccidendo almeno 16 persone.
+- [6003220_10_MWE1] Occorre comunque tenere presente, che le vittime sono tutte in paesi con organizzazioni sanitarie deficitarie.
+- [MWE_Annotation_ITA__BOD1003_829_MWE1] e quella è la grandezza che noi ci aspettiamo però tenete presente che
+- [MWE_Annotation_ITA__TOD1005_1202_MWE1] quindi questa idea tenetela presente
+- [MWE_Annotation_ITA__BOD1003_85_MWE1] allora tenete presente questo
+
+DEFINIZIONE:
+Esprimere un ricordo o una considerazione che deve essere tenuta a mente.
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

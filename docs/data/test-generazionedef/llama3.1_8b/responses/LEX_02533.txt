@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica formata da "grazie a", che esprime riconoscenza per un aiuto o una facilitazione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

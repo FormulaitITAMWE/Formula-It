@@ -1,0 +1,4 @@
+DEFINITION: L'avere effetto è l'azione di produrre un risultato o una conseguenza su qualcosa.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Espressione idiomatica che indica una breve pausa, un momento di sospensione o di riflessione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione si configura come un'entità lessicale fissa, con significato non totalmente desumibile dalla somma dei suoi componenti.

@@ -1,0 +1,4 @@
+DEFINITION: indicare una posizione anteriore rispetto a un punto di riferimento
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

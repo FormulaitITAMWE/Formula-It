@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica una posizione o un valore esterno rispetto a un riferimento
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

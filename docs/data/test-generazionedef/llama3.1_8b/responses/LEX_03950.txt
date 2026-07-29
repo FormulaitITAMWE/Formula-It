@@ -1,0 +1,4 @@
+DEFINITION: Espressione linguistica che designa un concetto astratto o una categoria senza riferimento a un singolo oggetto.
+STATUS: generated
+CONFIDENCE: 0.80
+NOTES: nessuna

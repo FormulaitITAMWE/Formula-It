@@ -1,0 +1,4 @@
+DEFINITION: Desiderio o intenzione di intraprendere un'azione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione mostra l'espressione in contesto di passione e azione.

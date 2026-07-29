@@ -1,0 +1,47 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: fare bene
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-VID
+FONTI: CombiNet, PARSEME
+
+COMPONENTI:
+1. lemma=fare; forma=fa; POS=lexinfo:verb
+2. lemma=bene; forma=bene; POS=lexinfo:adverb
+
+ATTESTAZIONI:
+- [7000399_7_MWE3] Commentare con assenso o dissenso le iniziative, dire "poteva essere fatto meglio", "sono stanco delle solite cose...". "quest'anno hanno fatto le cose fatte bene", "l'altro anno era meglio".
+- [7000580_40_MWE1] le altre domande per il momento non sò rispondere ma forse se ci sarà un nuovo inizio con o forse ci sarà la fine e ritorneremo nel nostro silenzio togliendoci da questo gioco diabolico che non fa affatto bene a una società che vuole cresce e tantomeno al futuro della città.
+- [7000693_3_MWE1] L'amministrazione comunale ha fatto bene a fare pressione sui tecnici dell'ATER e invito il sindaco a valutare le situazioni più gravi per le quali si può pensare di deliberare lo stanziamento di un fondo per mette a norma un ristretto gruppo di immobili da assegnare a queste persone.
+- [7000512_22_MWE1] Crediamo sia importante mettere delle regole alla civile e duratura convivenza, in modo da evitare la scarsa considerazione degli stranieri che già sta maturando in molti cittadini italiani e che non fa bene a nessuno soprattutto in un periodo di crisi, già a corto di abitazioni e di lavoro.
+- [7000820_4_MWE1] RONDINA – Questo modo, alquanto discutibile, con cui ha portato la questione il consigliere Spinello, non è corretta in quanto la scelta è di esclusivo compito del sindaco, e portarlo in Consiglio comunale è voler portare polemiche che non fanno bene a nessuno, ne alla maggioranza ne all'opposizione.
+- [7000485_5_MWE1] Non serve la bacchetta magica per fare bene il proprio lavoro, occorre capacità, caparbietà e competenza lo slogan della nostra lista.
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

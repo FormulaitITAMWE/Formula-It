@@ -1,0 +1,4 @@
+DEFINITION: Verbo trascorso che significa "abbassare, abbattere" un oggetto o una persona, con implicazione di violenza o forza.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione fornita mostra l'uso del verbo "tirar giu" per riferirsi all'abbassamento di un mezzo corso, con implicazione di violenza o forza.

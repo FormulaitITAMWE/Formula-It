@@ -1,0 +1,4 @@
+DEFINITION: Chiamare in causa significa richiamare qualcuno a testimoniare o a partecipare ad un processo giudiziario o ad una discussione pubblica.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

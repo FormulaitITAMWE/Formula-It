@@ -1,0 +1,4 @@
+DEFINITION: Deriva da un'espressione che indica l'assunzione o l'adozione di qualcosa, in questo caso, delle origini.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione mostra come l'espressione si riferisca all'origine di una parola o concetto.

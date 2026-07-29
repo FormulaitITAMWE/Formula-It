@@ -1,0 +1,4 @@
+DEFINITION: Verbo composto da "vi" (pronome) e "avvicinare" (verbare), indicante l'atto di avvicinarsi a qualcuno o qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

@@ -1,0 +1,4 @@
+DEFINITION: L'espressione "di sicuro" è un modo di esprimere una certa certezza o una probabilità elevata.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Attestato nella fonte MWE_Annotation_ITA, con il significato di "di certo".

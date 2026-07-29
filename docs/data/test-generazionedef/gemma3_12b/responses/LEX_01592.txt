@@ -1,0 +1,4 @@
+DEFINITION: locuzione prepositiva che indica una posizione opposta a un'altra, o una situazione che si presenta in contrasto con qualcosa.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: Deriva dalla combinazione della preposizione "di" e del sostantivo "fronte". L'unica attestazione disponibile fornisce un esempio di uso contestuale.

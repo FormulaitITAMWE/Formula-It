@@ -1,0 +1,4 @@
+DEFINITION: Un vero e proprio indica in italiano un proprietario effettivo o una persona che agisce come tale, spesso nel contesto del diritto inglese comune.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione è basata su attestazioni di uso frequente e coerenti nell'input fornito.

@@ -1,0 +1,4 @@
+DEFINITION: Verbo che indica la posizione di qualcosa che si trova in avanti rispetto a un soggetto o oggetto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

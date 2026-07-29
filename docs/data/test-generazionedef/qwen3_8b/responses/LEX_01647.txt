@@ -1,0 +1,4 @@
+DEFINITION: espressione preposizionale che esprime certezza o assenso
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

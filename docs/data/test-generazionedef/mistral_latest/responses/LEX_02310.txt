@@ -1,0 +1,4 @@
+DEFINITION: Adoperare la posizione di un gruppo di persone in modo che si trovino tutti accucciati a formare una cerchia chiusa, come se fossero fermi in crocchio.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: L'attestazione fornita mostra l'uso del termine "fermi in crocchio" per descrivere una situazione in cui un gruppo di persone si trova accucciati a formare una cerchia chiusa, come se fossero fermi in crocchio.

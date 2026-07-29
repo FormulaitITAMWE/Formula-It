@@ -1,0 +1,4 @@
+DEFINITION: Verbo polirematico che significa ottenere un posto di rilievo o una posizione di vantaggio in un contesto competitivo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

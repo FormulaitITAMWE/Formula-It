@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 1
+SUPPORTED: 2
+OPERATIONAL: A
+REASON: Definizione imprecisa e attestazione coerente.

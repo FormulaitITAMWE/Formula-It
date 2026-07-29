@@ -1,0 +1,6 @@
+SEMANTIC: 3
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: Definizione precisa e coerente con le attestazioni. "Mi rendo conto" esprime la consapevolezza di un fatto o situazione, ma la definizione potrebbe essere più chiara su come si manifesta questa consapevolezza.

@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica un limite superiore, una quantità o un'azione che può essere tollerata o permessa in una determinata situazione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'analisi delle attestazioni mostra un uso come limite temporale o quantitativo.

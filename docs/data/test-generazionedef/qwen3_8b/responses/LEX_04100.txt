@@ -1,0 +1,4 @@
+DEFINITION: azionare deliberatamente un ritardo per evitare un impegno o una decisione
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,4 @@
+DEFINITION: esprimere l'obbligo di tenere in considerazione un fatto o una considerazione
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

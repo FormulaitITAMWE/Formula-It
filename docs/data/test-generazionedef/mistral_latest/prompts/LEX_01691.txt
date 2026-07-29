@@ -1,0 +1,42 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: dire basta
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-VID
+FONTI: PARSEME
+
+COMPONENTI:
+1. lemma=dire; forma=dire; POS=lexinfo:verb
+2. lemma=bastare; forma=basta; POS=lexinfo:verb
+
+ATTESTAZIONI:
+- [7000512_19_MWE1] 8 – Stiamo, con maggiore celerità, trasformando il filmato della serata in formato divx per poterlo inserire al più presto nel nostro sito (www.adriaprogettocondiviso.it), dove ogni persona potrà sentire con i propri orecchi e vedere con i propri occhi quello che si è detto venerdì sera al ridotto del teatro, ed è ora di dire basta a strumentalizzazioni fatte solo per propaganda politica, per cercare di portare al proprio mulino voti di stranieri "fomentando discriminazione, odio razziale e xenofobia".
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

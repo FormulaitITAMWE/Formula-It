@@ -1,0 +1,4 @@
+DEFINITION: prende la strada significa intraprendere una determinata via, spesso in riferimento a un percorso o ad un'azione che si svolge lungo di essa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione fornita mostra l'uso del verbo "prendere" con il significato di intraprendere una strada, in questo caso probabilmente un percorso o un itinerario.

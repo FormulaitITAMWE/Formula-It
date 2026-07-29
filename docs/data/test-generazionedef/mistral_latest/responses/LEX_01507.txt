@@ -1,0 +1,4 @@
+DEFINITION: Dandosi alla fuga significa fuggire in modo che si perda la traccia, spesso con l'intento di nascondersi da qualcuno.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

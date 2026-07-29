@@ -1,0 +1,4 @@
+DEFINITION: Locuzione avverbiale che introduce un argomento o un tema discorsivo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Si basa sull'unica attestazione fornita e sulla composizione dei due elementi lessicali.

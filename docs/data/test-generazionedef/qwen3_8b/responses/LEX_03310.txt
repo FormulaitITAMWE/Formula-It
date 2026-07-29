@@ -1,0 +1,4 @@
+DEFINITION: esprimere dubbi o critiche su una posizione, un'idea o un fatto
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica una scelta casuale o imprevista
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

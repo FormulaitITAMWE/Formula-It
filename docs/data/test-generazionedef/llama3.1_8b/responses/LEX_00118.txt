@@ -1,0 +1,4 @@
+DEFINITION: Espressione usata per introdurre un argomento o una considerazione in relazione a qualcosa.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

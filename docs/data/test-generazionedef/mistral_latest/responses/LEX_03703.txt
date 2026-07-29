@@ -1,0 +1,4 @@
+DEFINITION: Spazio aperto, luogo pubblico senza mura che può essere utilizzato per varie attività.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: L'attestazione fornita indica che "open" è un aggettivo che si riferisce a uno spazio, quindi la definizione è basata su questa informazione.

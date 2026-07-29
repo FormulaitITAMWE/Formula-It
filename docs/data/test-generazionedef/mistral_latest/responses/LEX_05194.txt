@@ -1,0 +1,4 @@
+DEFINITION: Avvicinarsi a qualcosa o qualcuno, in questo contesto, significa essere arrivati a un blog.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione polirematica "vi siete avvicinati" è usata per indicare che gli autori del blog sono stati raggiunti o letti da qualcuno.

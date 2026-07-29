@@ -1,0 +1,4 @@
+DEFINITION: Espressione con cui si indica una particolare prospettiva o considerazione su un argomento.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'analisi delle attestazioni mostra un uso ricorrente per introdurre una specifica angolazione di analisi.

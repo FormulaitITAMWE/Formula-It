@@ -1,0 +1,4 @@
+DEFINITION: assumere una posizione o un ruolo in sostituzione di un altro
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

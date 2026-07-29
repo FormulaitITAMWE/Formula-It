@@ -1,0 +1,4 @@
+DEFINITION: espressione preposizionale che introduce una situazione concreta o un contesto reale
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

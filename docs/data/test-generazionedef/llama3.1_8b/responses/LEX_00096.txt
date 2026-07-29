@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica formata da "a" e "parte", utilizzata per indicare una distinzione o un'eccezione rispetto a qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

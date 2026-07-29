@@ -1,0 +1,4 @@
+DEFINITION: Sequenza strutturata e ordinata di attività formative, generalmente finalizzata all'acquisizione di competenze specifiche.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione si basa sull'associazione dei lemmi "ciclo" (sequenza) e "studio" (attività formativa) e sul ruolo connettivo di "di".

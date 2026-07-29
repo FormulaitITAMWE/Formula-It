@@ -1,0 +1,4 @@
+DEFINITION: Verbo che indica l'atto di sostituire qualcuno o qualcosa in un ruolo o posizione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

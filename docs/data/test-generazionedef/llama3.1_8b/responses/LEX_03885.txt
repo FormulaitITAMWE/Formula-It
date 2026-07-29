@@ -1,0 +1,4 @@
+DEFINITION: Esprimere forte indignazione o rabbia.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

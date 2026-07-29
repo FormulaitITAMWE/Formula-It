@@ -1,0 +1,45 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: si asterranno
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-IRV
+FONTI: PARSEME
+
+COMPONENTI:
+1. lemma=si; forma=si; POS=lexinfo:pronoun
+2. lemma=astenere; forma=asterranno; POS=lexinfo:verb
+
+ATTESTAZIONI:
+- [7000656_15_MWE1] Invece, più opportuno risulta esprimersi con il "NO" al 1° quesito (oppure astenersi) per così ingenerare quella contraddizione necessaria a spezzare alla casta quel suo solito comodo perverso gioco del volersi mantenere intransitiva!
+- [6000988_20_MWE1] Il Presidente del Consiglio Silvio Berlusconi ha invitato tutte le forze politiche ad astenersi dalle lotte elettorali in vista delle prossime elezioni del 4 Aprile.
+- [7000656_7_MWE1] I Popolari Liberali di Carlo Giovanardi si asterranno.
+- [7000392_5_MWE1] [1] Il comitato sui diritti dell'infanzia dell'UNICEF nelle "Osservazioni conclusive" rivolte all'Italia rileva: «Il Comitato esprime preoccupazione relativamente al fatto che, come indicato nel rapporto dello Stato parte, i bambini, soprattutto nelle scuole elementari, possano essere emarginati se si astengono dall'insegnamento religioso, incentrato essenzialmente sulla confessione cattolica.
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica che indica uno stato di benessere fisico o psicologico.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione mostra l'espressione come parte di un concetto più ampio di tranquillità e sicurezza.

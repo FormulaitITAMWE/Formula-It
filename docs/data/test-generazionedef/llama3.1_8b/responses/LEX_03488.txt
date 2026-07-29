@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica la quantità o il grado in cui qualcosa è presente o si verifica.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

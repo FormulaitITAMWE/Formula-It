@@ -1,0 +1,4 @@
+DEFINITION: attribuire un valore a qualcosa in base a una caratteristica o un fenomeno
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

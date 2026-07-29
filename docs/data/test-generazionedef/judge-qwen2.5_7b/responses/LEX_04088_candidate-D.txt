@@ -1,0 +1,6 @@
+SEMANTIC: 3
+ATTESTATION: 2
+LEXICOGRAPHIC: 3
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: Definizione chiara e coerente con l'esempio. Attestazione parziale, poiché non è un'espressione fissa ma una frase.

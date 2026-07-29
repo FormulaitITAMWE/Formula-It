@@ -1,0 +1,4 @@
+DEFINITION: Verbo che significa citare qualcuno in un contesto giuridico o formale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

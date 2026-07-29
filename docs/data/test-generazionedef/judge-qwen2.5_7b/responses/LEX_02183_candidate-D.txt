@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 1
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: R
+REASON: La definizione è chiara ma troppo ampia. L'esempio "fare la domanda" richiede una precisione maggiore per essere corretta semanticamente e attestata.

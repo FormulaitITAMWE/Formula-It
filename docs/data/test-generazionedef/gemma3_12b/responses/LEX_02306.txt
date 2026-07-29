@@ -1,0 +1,4 @@
+DEFINITION: Interrompere un periodo di successi o vittorie consecutive.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Si riferisce all'interruzione di una sequenza positiva, come nel caso della Juventus nel testo di esempio.

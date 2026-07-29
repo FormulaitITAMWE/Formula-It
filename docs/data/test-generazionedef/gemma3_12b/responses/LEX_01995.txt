@@ -1,0 +1,4 @@
+DEFINITION: Esprimere l'intenzione di essere fastidioso o critico, spesso in modo scherzoso o autoironico.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione suggerisce un'autovalutazione, non necessariamente negativa, del proprio comportamento.

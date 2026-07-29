@@ -1,0 +1,4 @@
+DEFINITION: Un attimo è un periodo di tempo brevissimo, utilizzato per esprimere una pausa temporanea o un momento breve.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

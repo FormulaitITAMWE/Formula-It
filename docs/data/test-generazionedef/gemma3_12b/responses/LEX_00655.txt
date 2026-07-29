@@ -1,0 +1,4 @@
+DEFINITION: Espressione con cui si indica la conseguenza o il risultato prodotto da un'azione, un fenomeno o una sostanza.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è formata da un verbo ausiliare ("avere") e un sostantivo ("effetto"), e si riferisce alla produzione di un risultato o conseguenza.

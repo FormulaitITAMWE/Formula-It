@@ -1,0 +1,7 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 1
+SUPPORTED: 2
+OPERATIONAL: R
+REASON:
+La definizione è troppo ampia e non cattura bene il significato specifico dell'esempio. La frase suggerisce un ritardo deliberato, mentre la definizione è più generica.

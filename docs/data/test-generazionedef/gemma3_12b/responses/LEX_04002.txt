@@ -1,0 +1,4 @@
+DEFINITION: Espressione idiomatica che indica la produzione o il conseguimento di vantaggi o risultati positivi.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è polirematica, con "portare" che assume una funzione causativa rispetto a "benefici".

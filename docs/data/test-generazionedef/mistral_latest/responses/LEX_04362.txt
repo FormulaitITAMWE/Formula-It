@@ -1,0 +1,4 @@
+DEFINITION: Rifiutarsi significa negare o respingere una richiesta, una proposta o un'offerta.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

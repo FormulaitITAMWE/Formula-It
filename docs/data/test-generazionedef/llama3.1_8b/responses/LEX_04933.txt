@@ -1,0 +1,4 @@
+DEFINITION: Esprimere un ricordo o una considerazione che deve essere tenuta a mente.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

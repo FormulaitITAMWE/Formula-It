@@ -1,0 +1,4 @@
+DEFINITION: Esclamazione che esprime disinteresse o indifferenza verso qualcosa o qualcuno.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'analisi dei componenti e dell'unica attestazione suggerisce un significato di disprezzo o mancanza di importanza.

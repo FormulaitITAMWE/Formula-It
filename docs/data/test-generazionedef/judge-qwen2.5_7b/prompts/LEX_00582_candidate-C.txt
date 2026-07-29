@@ -1,0 +1,49 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: si asterranno
+
+ATTESTAZIONI:
+- [7000656_15_MWE1] Invece, più opportuno risulta esprimersi con il "NO" al 1° quesito (oppure astenersi) per così ingenerare quella contraddizione necessaria a spezzare alla casta quel suo solito comodo perverso gioco del volersi mantenere intransitiva!
+- [6000988_20_MWE1] Il Presidente del Consiglio Silvio Berlusconi ha invitato tutte le forze politiche ad astenersi dalle lotte elettorali in vista delle prossime elezioni del 4 Aprile.
+- [7000656_7_MWE1] I Popolari Liberali di Carlo Giovanardi si asterranno.
+- [7000392_5_MWE1] [1] Il comitato sui diritti dell'infanzia dell'UNICEF nelle "Osservazioni conclusive" rivolte all'Italia rileva: «Il Comitato esprime preoccupazione relativamente al fatto che, come indicato nel rapporto dello Stato parte, i bambini, soprattutto nelle scuole elementari, possano essere emarginati se si astengono dall'insegnamento religioso, incentrato essenzialmente sulla confessione cattolica.
+
+DEFINIZIONE:
+Evitare di partecipare o intervenire in una determinata azione, decisione o competizione, spesso per motivi di imparzialità o etica.
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

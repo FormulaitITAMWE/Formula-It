@@ -1,0 +1,4 @@
+DEFINITION: Prendere coscienza di qualcosa, comprenderne la realtà o le implicazioni.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un processo di comprensione o realizzazione di una situazione o di un fatto.

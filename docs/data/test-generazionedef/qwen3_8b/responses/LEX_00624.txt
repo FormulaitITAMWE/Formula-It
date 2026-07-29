@@ -1,0 +1,4 @@
+DEFINITION: esprimere la mancanza di opportunità o di circostanze favorevoli
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

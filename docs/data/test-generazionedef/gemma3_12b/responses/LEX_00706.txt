@@ -1,0 +1,4 @@
+DEFINITION: Esprimere timore o apprensione nei confronti di qualcosa o qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è formata da un verbo ("avere") seguito da un sostantivo ("paura") e indica uno stato emotivo.

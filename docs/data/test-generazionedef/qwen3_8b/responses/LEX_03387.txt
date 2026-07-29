@@ -1,0 +1,4 @@
+DEFINITION: esprimere la consapevolezza di un fatto o una situazione
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

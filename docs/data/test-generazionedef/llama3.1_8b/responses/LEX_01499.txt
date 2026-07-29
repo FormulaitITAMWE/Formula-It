@@ -1,0 +1,4 @@
+DEFINITION: Esprimere un'opinione forte e decisa.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

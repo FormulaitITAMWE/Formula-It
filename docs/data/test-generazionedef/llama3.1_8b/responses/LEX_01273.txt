@@ -1,0 +1,4 @@
+DEFINITION: Correre in aiuto significa intervenire rapidamente per assistere qualcuno in difficoltà.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

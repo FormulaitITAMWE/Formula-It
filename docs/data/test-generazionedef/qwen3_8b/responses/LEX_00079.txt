@@ -1,0 +1,4 @@
+DEFINITION: espressione che introduce una condizione negativa necessaria per l'evento successivo
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

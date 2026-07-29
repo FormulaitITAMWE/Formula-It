@@ -1,0 +1,4 @@
+DEFINITION: Fingere di non vedere, sapere o considerare qualcosa, spesso per ignorare un problema o una realtà sgradita.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione implica un comportamento intenzionale di negazione o omissione.

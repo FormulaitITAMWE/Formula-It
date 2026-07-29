@@ -1,0 +1,4 @@
+DEFINITION: Conseguire il diploma significa ottenere il titolo di laureato dopo aver superato gli esami e completato i requisiti scolastici richiesti.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: nessuna

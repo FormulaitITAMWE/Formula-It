@@ -1,0 +1,4 @@
+DEFINITION: METTETE (FINE) - Chiudere definitivamente una discussione o qualcosa simile.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Attestazione presente nell'input.

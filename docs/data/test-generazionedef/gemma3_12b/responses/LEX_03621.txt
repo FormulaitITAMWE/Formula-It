@@ -1,0 +1,4 @@
+DEFINITION: Esprimere ignoranza o incertezza su come comportarsi in una situazione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione fa riferimento all'ignoranza di chi non conosce le regole o le strategie da adottare.

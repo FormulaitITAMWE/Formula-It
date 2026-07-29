@@ -1,0 +1,4 @@
+DEFINITION: Fenomeno climatico caratterizzato da un aumento della temperatura globale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Essere una vetrina significa rappresentare un luogo o un'occasione per mostrare o esporre qualcosa al pubblico.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione indica un contesto di presentazione pubblica, quindi la definizione si concentra su questo aspetto.

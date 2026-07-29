@@ -1,0 +1,4 @@
+DEFINITION: Esempi concreti e specifici di situazioni o oggetti che sono stati realizzati o verificatisi.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione si riferisce a casi reali, non a esempi teorici o ipotetici.

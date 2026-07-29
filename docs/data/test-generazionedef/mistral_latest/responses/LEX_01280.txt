@@ -1,0 +1,4 @@
+DEFINITION: Corso di studi è un insieme di attività didattiche che si svolgono in un determinato ambito accademico o professionale per acquisire conoscenza e competenze specifiche.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Mettere in piede significa costruire o creare qualcosa con l'aiuto di qualcuno.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

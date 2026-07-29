@@ -1,0 +1,4 @@
+DEFINITION: Di fronte a indica la posizione di qualcuno o qualcosa rispetto al locutore, in modo che possano essere visti l'uno dall'altro.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 1
+SUPPORTED: 2
+OPERATIONAL: R
+REASON: Semantica accettabile ma non standard. Attestazioni coerenti. Chiarezza limitata e non autonoma. Supportato da esempi ma non formalizzato.

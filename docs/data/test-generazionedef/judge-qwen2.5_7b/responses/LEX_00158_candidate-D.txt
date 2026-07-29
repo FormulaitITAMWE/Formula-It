@@ -1,0 +1,6 @@
+SEMANTIC: 3
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: Definizione precisa e coerente con l'esempio. "A suo tempo" indica un periodo impreciso nel passato, ma potrebbe essere più chiaro specificando che si riferisce a quando qualcosa è stato detto o fatto.

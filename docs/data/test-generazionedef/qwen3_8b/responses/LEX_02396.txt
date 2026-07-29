@@ -1,0 +1,4 @@
+DEFINITION: espressione preposizionale introdotta da "fra l'" per indicare un'ulteriore osservazione o precisazione
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

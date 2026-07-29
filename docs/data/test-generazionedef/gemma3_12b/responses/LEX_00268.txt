@@ -1,0 +1,4 @@
+DEFINITION: Intraprendere azioni legali, ricorrere a procedimenti giudiziari.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica l'avvio di una disputa legale.

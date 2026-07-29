@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica un termine che si presenta solo al plurale, senza una forma singolare corrispondente.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: Deriva dall'uso latino di "tantum" come avverbio, applicato a "pluralia" per specificare la forma grammaticale.

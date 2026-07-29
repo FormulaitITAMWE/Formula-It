@@ -1,0 +1,7 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: R
+REASON:
+La definizione è corretta ma troppo ampia. L'esempio "fare finta di bere lo spritz" non si adatta bene.

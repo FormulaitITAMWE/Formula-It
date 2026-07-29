@@ -1,0 +1,4 @@
+DEFINITION: Locuzione prepositiva che indica il contenimento o l'appartenenza a un ambito, spazio o gruppo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'analisi dei componenti e delle attestazioni conferma un significato di inclusione o appartenenza.

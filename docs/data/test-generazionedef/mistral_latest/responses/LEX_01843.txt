@@ -1,0 +1,4 @@
+DEFINITION: Verbo che indica l'atto di realizzare qualcosa con successo o efficacia, specialmente in un contesto ironico o metafisico; esempio: "scusate l'ironia ma vi sono esempi nel mondo fatti con più gusto".
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

@@ -1,0 +1,6 @@
+SEMANTIC: 3
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: Definizione precisa e coerente con le attestazioni. La forma "un sacco" è chiara ma potrebbe essere più autonoma.

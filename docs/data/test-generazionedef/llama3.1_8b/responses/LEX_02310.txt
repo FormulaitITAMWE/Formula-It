@@ -1,0 +1,4 @@
+DEFINITION: Esprimere un giudizio negativo su qualcuno che si comporta in modo superficiale e disinteressato.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

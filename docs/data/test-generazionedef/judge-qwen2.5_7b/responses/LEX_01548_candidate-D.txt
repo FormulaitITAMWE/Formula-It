@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 1
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: R
+REASON: Definizione imprecisa e attestazioni poco rilevanti. Richiede revisione per migliorare la chiarezza e l'autonomia.

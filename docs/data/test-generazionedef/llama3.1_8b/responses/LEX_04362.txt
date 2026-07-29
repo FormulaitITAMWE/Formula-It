@@ -1,0 +1,4 @@
+DEFINITION: Rifutarsi significa negare o rifiutare qualcosa, in particolare di dare informazioni personali.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

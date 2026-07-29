@@ -1,0 +1,4 @@
+DEFINITION: Espressione che introduce una motivazione o un ringraziamento per un'azione o circostanza.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione mostra l'uso per indicare una ragione per cui si è potuto fare qualcosa.

@@ -1,0 +1,49 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: dare fastidio
+
+ATTESTAZIONI:
+- [7000840_3_MWE1] Premesso che se uno è ateo, o meglio "agnostico" non credendo in Dio quel crocifisso non dovrebbe dargli nessun fastidio... visto che è appeso li come un comunissimo quadro o attaccapanni.
+- [7000490_21_MWE3] Per quanto criticato Panetto fa parlare di sè, dando numeri e dati, facendo forti provocazioni e dando qualche piccolo fastidio a quanti lo snobbano.
+- [7000456_13_MWE2] Mi rendo conto anche che poteva dare fastidio, tanto che avevo chiesto alla redazione di valutare se era il caso di pubblicarlo.
+- [MWE_Annotation_ITA__TOA3012_387_MWE1] e iniziano a dar fastidio a noi però capito quelle cose che ti rompono il cazzo e così
+
+DEFINIZIONE:
+Causare disagio o incomodo a qualcuno
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

@@ -1,0 +1,4 @@
+DEFINITION: esprimere l'intento o la finalità di un'azione o di un atto
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

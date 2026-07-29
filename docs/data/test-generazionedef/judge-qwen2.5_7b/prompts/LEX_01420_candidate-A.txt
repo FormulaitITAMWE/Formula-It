@@ -1,0 +1,50 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: dare il via
+
+ATTESTAZIONI:
+- [6001491_8_MWE1] A dare il via alla causa dovrà essere il cardinale vicario, Camillo Ruini, che ne investirà il tribunale, dal momento che le cause di beatificazione devono essere iniziate nella diocesi in cui è morta la persona in esame.
+- [MWE_Annotation_ITA__TOC1005_251_MWE2] o oppure no e in quasto caso thibaut ehm si ri si rivelò essere mosso da un profondo sentimento diciamo così patriottico ma si può dire che in realtà questo non era supportato da delle basi poli cioè diciamo da una struttura politica non eh non c' erano le basi appunto per dare il via ad una codificazione
+- [MWE_Annotation_ITA__TOC1005_29_MWE1] a tutela del sogge del eh mh del eh del fiducia cioè di colui che eh aveva mh dato il via al trust cioè del eh del trustier
+- [6004242_1_MWE1] Dato il via al sistema satellitare Galileo 2005.
+- [6003783_3_MWE1] Con questa riforma, il Parlamento ha dato il via libera alla modifica di una cinquantina di articoli della Costituzione Italiana e ha permesso, nonostante le spaccature all'interno della maggioranza, la realizzazione del progetto politico basato sul federalismo, voluto dalla Lega Nord, e sul "premierato forte", modificando profondamente le istituzioni repubblicane e l'equilibrio dei poteri.
+
+DEFINIZIONE:
+dare il via significa iniziare un processo o un'azione.
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

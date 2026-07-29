@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 1
+SUPPORTED: 2
+OPERATIONAL: R
+REASON: Definizione imprecisa e troppo generale; attestazioni mostrano un uso più specifico come "stare dietro" in contesti lavorativi o accademici.

@@ -1,0 +1,4 @@
+DEFINITION: esempi nel mondo fatti è un'espressione che indica esempi reali e concreti realizzati nel mondo reale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

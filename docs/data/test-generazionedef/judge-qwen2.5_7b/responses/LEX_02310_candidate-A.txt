@@ -1,0 +1,6 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 0
+OPERATIONAL: R
+REASON: Definizione troppo ampia e non corrispondente all'esempio; attestazione parziale.

@@ -1,0 +1,4 @@
+DEFINITION: Costituire una società, ovvero avviare un'attività commerciale con la creazione di una struttura societaria.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione indica l'atto di costituire una società come conseguenza di una gestione efficace.

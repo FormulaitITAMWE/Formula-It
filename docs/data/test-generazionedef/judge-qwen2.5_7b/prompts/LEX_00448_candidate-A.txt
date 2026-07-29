@@ -1,0 +1,51 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: andare avanti
+
+ATTESTAZIONI:
+- [7000831_44_MWE1] La scienza deve andare avanti, per assicurare condizioni di vita migliori, ma purtroppo queste sperimentazioni nascondono pagamenti in denaro, fatti a chi ne bisogno: quindi ci si approfitta della necessità.
+- [7000904_77_MWE1] L? ultima edizione di TERI News lo cita per aver detto all? Agenzia per la Protezione dell? Ambiente USA di andare avanti nella regolamentazione delle emissioni di CO2 degli Stati Uniti senza aspettare che il Congresso approvi un? apposita legge.
+- [6003450_17_MWE1] Per oggi i manifestanti hanno vinto una battaglia di una lotta che va avanti da una decina di anni, per difendere il territorio da un'opera considerata inutile dai cittadini, oltre che pericolosa e dannosa per l'immagine e l'economia dei paesi della valle.
+- [MWE_Annotation_ITA__BOD1003_909_MWE1] lì bisogna usare una tabella di diciamo le tabelle non comuni cioè le ca le tablle in cui si va avanti a cinque a sei sigma cioè si va son più lunghe le tabelle che usano lì
+- [7000471_1_MWE5] Quando la realtà ci mette alle strette, la nostra misura non è in grado di offrire il senso di cui abbiamo bisogno per andare avanti.
+- [7000710_19_MWE1] A proposito... ‘sto mese siamo andati avanti un sacco... vuoi vedere che non gli sono venute le sue cose e magari è incinta?
+
+DEFINIZIONE:
+procedere in una direzione o in un'azione specifica
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

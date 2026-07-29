@@ -1,0 +1,4 @@
+DEFINITION: Rappresentare teatralmente, organizzare una rappresentazione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione combina il verbo "mettere" con la preposizione "in" e il sostantivo "scena", indicando l'azione di portare in esistenza una rappresentazione teatrale.

@@ -1,0 +1,4 @@
+DEFINITION: Espressione idiomatica usata per indicare qualcuno che si comporta in modo ingiusto o prepotente.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: Nessuna

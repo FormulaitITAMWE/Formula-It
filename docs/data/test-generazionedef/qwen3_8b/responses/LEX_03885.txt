@@ -1,0 +1,4 @@
+DEFINITION: esprimere frustrazione o impazienza estrema per una situazione difficile
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

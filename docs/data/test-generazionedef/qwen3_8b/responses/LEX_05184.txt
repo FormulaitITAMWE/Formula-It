@@ -1,0 +1,4 @@
+DEFINITION: espressione per indicare una caratteristica o istituzione riconosciuta o definita in modo chiaro e distintivo
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

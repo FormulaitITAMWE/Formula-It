@@ -1,0 +1,4 @@
+DEFINITION: Assumere un valore significa accettare una determinata quantità o qualità in un contesto specifico.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

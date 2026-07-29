@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica formata da "ad" + "esempio", utilizzata per indicare un caso specifico o un esempio concreto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

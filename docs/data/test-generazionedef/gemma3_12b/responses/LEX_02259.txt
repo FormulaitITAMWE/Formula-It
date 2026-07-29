@@ -1,0 +1,4 @@
+DEFINITION: Avanzare, procedere con cautela o decisione.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'espressione indica un'azione di avanzamento, sia fisica che figurata, come si evince dal contesto delle attestazioni.

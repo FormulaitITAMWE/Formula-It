@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica formata da "di" e "fronte", indicante una posizione geografica di vicinanza.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

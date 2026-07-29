@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica formata da "del" (preposizione fusa) e "genere" (sostantivo), utilizzata per descrivere qualcosa di impreciso o generico.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

@@ -1,0 +1,4 @@
+DEFINITION: ciclo di studi
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: nessuna

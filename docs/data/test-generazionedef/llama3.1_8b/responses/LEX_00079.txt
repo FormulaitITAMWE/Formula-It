@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica che indica una condizione necessaria per qualcosa a meno che non si verifichi un'altra circostanza.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

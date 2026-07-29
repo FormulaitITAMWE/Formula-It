@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica che esprime una situazione di disappunto o di rassegnazione, talvolta ironica.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è composta dai due avverbi "meno" e "male", entrambi con valore espressivo negativo. Il primo ha un significato di "meno" o "in minore misura", mentre il secondo ha un significato di "peggiore" o "di cattiva qualità". L'uso insieme di questi due avverbi crea un effetto di enfasi e di rassegnazione, che può essere ironico in alcuni contesti.

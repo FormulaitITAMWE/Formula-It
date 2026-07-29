@@ -1,0 +1,4 @@
+DEFINITION: Verbo che significa prendere origine da qualcosa.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: nessuna

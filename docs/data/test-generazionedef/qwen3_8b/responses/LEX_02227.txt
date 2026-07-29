@@ -1,0 +1,4 @@
+DEFINITION: azione di provocare con forza attraverso discorsi o comportamenti
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

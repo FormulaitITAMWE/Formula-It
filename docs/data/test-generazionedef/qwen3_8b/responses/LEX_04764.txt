@@ -1,0 +1,4 @@
+DEFINITION: stare bene è un'espressione che indica un'esperienza di tranquillità e soddisfazione personale.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

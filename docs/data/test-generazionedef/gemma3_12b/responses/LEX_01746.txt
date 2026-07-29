@@ -1,0 +1,4 @@
+DEFINITION: Congiunzione avverbiale che indica una successione temporale, equivalente a "dopo ciò".
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'unica attestazione disponibile non permette di determinare ulteriori sfumature di significato.

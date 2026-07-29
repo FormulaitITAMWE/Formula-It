@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica un'intenzione di parlare senza filtri o con sincerità
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

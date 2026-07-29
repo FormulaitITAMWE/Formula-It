@@ -1,0 +1,4 @@
+DEFINITION: Provare un'impressione forte o suscitare attenzione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un'esperienza soggettiva di forte impressione, come emerge dalle attestazioni.

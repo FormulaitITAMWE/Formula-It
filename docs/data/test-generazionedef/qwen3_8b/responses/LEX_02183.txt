@@ -1,0 +1,4 @@
+DEFINITION: esprimere un'azione da compiere in relazione a un'interrogazione formale
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

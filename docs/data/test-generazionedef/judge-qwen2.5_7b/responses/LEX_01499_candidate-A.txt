@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: R
+REASON: La definizione è chiara ma limitata. L'attestazione è coerente e ricca di contesto, ma la forma non specifica completamente il significato.

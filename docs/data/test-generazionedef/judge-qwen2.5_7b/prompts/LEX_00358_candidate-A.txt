@@ -1,0 +1,49 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: al stesso tempo
+
+ATTESTAZIONI:
+- [MWE_Annotation_ITA__BOD2018_352_MWE1] e pesaro diciamo che è un po' la la cioè la sìùá il compromesso giusto perché ti offre tanto di più e allo stesso tempo è comunque una piccola città e in cui vivi bene e
+- [MWE_Annotation_ITA__BOA3015_115_MWE1] ma allo stesso tempo grazie ad alcune cose che non mi hanno convinto di questa scuola ho capito anche quello che non mi piace
+- [MWE_Annotation_ITA__BOD2018_282_MWE1] eh per dire però allo stesso tempo non abiterei a bologna forse per tutta la mia vita ma neanche in un centro piccolo come
+- [MWE_Annotation_ITA__BOD2018_350_MWE1] ma allo stesso tempo per il discorso che facevo prima non mi piacerebbe vivere a o in un piccolo paese
+
+DEFINIZIONE:
+Simultaneamente, in italiano, è un'espressione polirematica che indica la contemporaneità di due o più eventi, condizioni o stati.
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

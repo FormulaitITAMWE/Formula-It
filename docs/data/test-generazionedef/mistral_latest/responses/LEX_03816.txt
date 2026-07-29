@@ -1,0 +1,4 @@
+DEFINITION: Per caso indica una situazione che avviene casualmente e senza intenzione premeditata.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

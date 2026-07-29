@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica una frequenza abituale o una caratteristica tipica
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

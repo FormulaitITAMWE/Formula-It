@@ -1,0 +1,4 @@
+DEFINITION: Espressione con cui si indica la posizione di qualcuno o qualcosa direttamente visibile o accessibile a un parlante.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica una relazione spaziale di visibilità o prossimità.

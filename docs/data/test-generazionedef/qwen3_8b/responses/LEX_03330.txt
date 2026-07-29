@@ -1,0 +1,4 @@
+DEFINITION: eseguire una rappresentazione teatrale o un'azione simile in un contesto specifico
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

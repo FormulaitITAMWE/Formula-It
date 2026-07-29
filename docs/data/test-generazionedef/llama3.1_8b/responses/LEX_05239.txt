@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica che significa dire la verità su qualcosa in modo schietto e onesto.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

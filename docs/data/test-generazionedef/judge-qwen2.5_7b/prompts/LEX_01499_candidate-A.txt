@@ -1,0 +1,46 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: dare via
+
+ATTESTAZIONI:
+- [7000619_1_MWE5] Sono certa che se Alessandro legge questa mia, mi dirà che non dovevo e un poco si adombrerà come me, perché non gli va di mettersi signor panetto sul suo stesso piano, In parte ha ragione Alessandro, ma la mia anima plebea insorge e non riesce ad essere soft, io le dico dunque che lei sembra un tacchino da quanto è impettito e che lei ha molta conoscenza di uccelli visto che passa dal pavone al tacchino (lei appunto). in quanto a dar via di matto, lei ne sa qualcosa!!
+
+DEFINIZIONE:
+Dar via significa lasciare andare qualcosa o qualcuno senza controllo o senza più intervenire.
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

@@ -1,0 +1,6 @@
+SEMANTIC: 3
+ATTESTATION: 2
+LEXICOGRAPHIC: 3
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: Definizione precisa e coerente con le attestazioni, anche se l'esempio non è perfettamente adatto.

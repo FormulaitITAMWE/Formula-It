@@ -1,0 +1,4 @@
+DEFINITION: espressione per indicare un breve momento di riflessione o pausa
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica composta da "al" (preposizione) e "massimo" (sostantivo), utilizzata per indicare il limite massimo di qualcosa.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: Nessuna

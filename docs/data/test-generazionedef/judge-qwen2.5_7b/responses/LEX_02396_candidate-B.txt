@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 1
+SUPPORTED: 3
+OPERATIONAL: R
+REASON: Definizione imprecisa; "polirematico" non è un termine standard. Attestazione corretta ma limitata.

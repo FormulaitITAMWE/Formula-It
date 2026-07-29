@@ -1,0 +1,4 @@
+DEFINITION: espressione per indicare persone in difficoltà o vittime di situazioni sfortunate
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

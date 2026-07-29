@@ -1,0 +1,6 @@
+SEMANTIC: 3
+ATTESTATION: 3
+LEXICOGRAPHIC: 3
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: La definizione è chiara e corrisponde bene al significato dell'espressione "grazie a". Le attestazioni mostrano l'uso corretto nell'introduzione di una motivazione o ringraziamento.

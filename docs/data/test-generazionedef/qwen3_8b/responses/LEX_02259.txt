@@ -1,0 +1,4 @@
+DEFINITION: compiere un'azione concreta o un movimento fisico
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

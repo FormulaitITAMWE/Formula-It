@@ -1,0 +1,4 @@
+DEFINITION: espressione che introduce una conseguenza o un'azione successiva a una precedente
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

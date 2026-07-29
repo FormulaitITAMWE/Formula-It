@@ -1,0 +1,4 @@
+DEFINITION: stare dietro significa non riuscire a seguire o sostenere un impegno o una situazione difficile
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

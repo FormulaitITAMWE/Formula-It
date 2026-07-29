@@ -1,0 +1,4 @@
+DEFINITION: Posizione davanti a qualcosa o qualcuno.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Attestata in "e e lui mi ha detto ah sì sì è anche di fronte anche accanto a casa mia insomma abbiamo scoperto di vivere vicini" (MWE_Annotation_ITA__BOA3015_287_MWE1).

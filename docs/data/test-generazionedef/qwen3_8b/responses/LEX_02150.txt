@@ -1,0 +1,4 @@
+DEFINITION: esprimere difficoltà nel compiere un'azione o raggiungere un risultato
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

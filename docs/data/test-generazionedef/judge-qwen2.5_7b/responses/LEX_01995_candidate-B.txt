@@ -1,0 +1,6 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 0
+OPERATIONAL: R
+REASON: La definizione è troppo ampia e non cattura il significato specifico dell'espressione. L'attestazione presenta un uso contestuale, ma l'interpretazione della definizione è errata.

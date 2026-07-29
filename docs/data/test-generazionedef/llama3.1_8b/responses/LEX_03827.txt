@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica composta da per (preposizione) e favore (sostantivo), utilizzata per chiedere un favore.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: nessuna

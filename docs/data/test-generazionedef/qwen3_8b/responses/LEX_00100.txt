@@ -1,0 +1,4 @@
+DEFINITION: espressione che introduce una condizione necessaria per la validità di un fatto
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

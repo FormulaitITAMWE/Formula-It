@@ -1,0 +1,4 @@
+DEFINITION: Estrazione a caso di qualcosa senza un criterio preciso.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Attestazioni presenti in MWE_Annotation_ITA.

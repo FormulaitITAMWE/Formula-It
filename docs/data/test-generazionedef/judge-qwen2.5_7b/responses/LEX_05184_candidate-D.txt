@@ -1,0 +1,7 @@
+SEMANTIC: 2
+ATTESTATION: 1
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: R
+REASON:
+La definizione è troppo ampia e non cattura il significato specifico delle attestazioni.

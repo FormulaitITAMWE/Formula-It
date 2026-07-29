@@ -1,0 +1,4 @@
+DEFINITION: Si riferisce a qualcosa che continua a esistere e a essere utilizzato o disponibile.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione si basa sull'attestazione fornita e sul significato dei componenti lessicali.

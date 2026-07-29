@@ -1,0 +1,6 @@
+SEMANTIC: 3
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: La definizione è chiara e coerente con l'attestazione. "Mantenere in piedi" indica sostenere qualcosa anche se debole, ma la frase utilizza un'espressione metaforica che potrebbe essere più esplicita per migliorare la precisione lessicale.

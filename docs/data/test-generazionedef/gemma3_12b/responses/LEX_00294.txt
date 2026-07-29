@@ -1,0 +1,4 @@
+DEFINITION: locuzione avverbiale che indica una posizione o un valore che eccede i limiti stabiliti o previsti.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: la definizione si basa sull'analisi delle attestazioni fornite, che mostrano l'uso dell'espressione per indicare qualcosa che si trova al di là di un determinato ambito.

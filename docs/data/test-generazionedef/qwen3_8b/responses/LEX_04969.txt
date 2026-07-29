@@ -1,0 +1,4 @@
+DEFINITION: azione di rimuovere qualcosa o qualcuno da un posto o posizione
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

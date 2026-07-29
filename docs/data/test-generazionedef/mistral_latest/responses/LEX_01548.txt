@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica che indica una cosa generica, tipica, comune o simile a qualcosa già conosciuto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione può essere utilizzata per indicare una cosa in generale, senza specificarne il tipo esatto.

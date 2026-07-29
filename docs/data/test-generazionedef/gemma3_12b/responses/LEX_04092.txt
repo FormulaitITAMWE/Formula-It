@@ -1,0 +1,4 @@
+DEFINITION: Derivare, nascere da qualcosa o qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione mostra il verbo "prese origine" riferito alla nascita di una città da accampamenti preesistenti.

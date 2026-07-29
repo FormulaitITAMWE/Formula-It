@@ -1,0 +1,4 @@
+DEFINITION: Sequenza di lezioni e attività didattiche finalizzata all'acquisizione di conoscenze e competenze in una specifica disciplina.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione si basa sull'attestazione fornita e sul significato dei componenti lessicali.

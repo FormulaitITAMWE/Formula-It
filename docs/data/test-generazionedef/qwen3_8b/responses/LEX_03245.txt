@@ -1,0 +1,4 @@
+DEFINITION: espressione che esprime sollievo o gratitudine per un evento positivo
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

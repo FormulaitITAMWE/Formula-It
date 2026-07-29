@@ -1,0 +1,6 @@
+SEMANTIC: 3
+ATTESTATION: 0
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: R
+REASON: Definizione chiara ma attestazione non corretta.

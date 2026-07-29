@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 1
+SUPPORTED: 2
+OPERATIONAL: R
+REASON: La definizione è parziale e non cattura completamente il significato originale. L'esempio fornisce un contesto, ma la formula della definizione richiede correzione.

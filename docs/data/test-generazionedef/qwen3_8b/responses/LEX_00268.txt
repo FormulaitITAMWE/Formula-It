@@ -1,0 +1,4 @@
+DEFINITION: agire per vie legali significa procedere attraverso mezzi giuridici formali per ottenere un risultato.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

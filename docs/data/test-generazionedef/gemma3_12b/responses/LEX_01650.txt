@@ -1,0 +1,4 @@
+DEFINITION: Locuzione avverbiale che indica abitudine o frequenza con cui si compie un'azione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'analisi delle attestazioni mostra un uso ricorrente per indicare azioni abituali o frequenti.

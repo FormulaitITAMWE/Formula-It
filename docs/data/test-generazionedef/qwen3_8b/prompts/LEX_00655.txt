@@ -1,0 +1,47 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: avere effetto
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-LVC.FULL
+FONTI: CombiNet, PARSEME
+
+COMPONENTI:
+1. lemma=avere; forma=avrebbero; POS=lexinfo:auxiliary
+2. lemma=effetto; forma=effetti; POS=lexinfo:noun
+
+ATTESTAZIONI:
+- [7000831_9_MWE1] Intanto è stata effettuata una ricerca da uno studio americano dell'università dell'Alabama che ha scoperto che alcune sostanze naturali avrebbero effetti benefici sull'influenza: gli antiossidanti.
+- [7000530_41_MWE1] Tutto questo influisce e ha chiaramente un effetto sui costi dei prodotti finali, con il monocristallino che è generalmente un pò più caro a parità di potenza rispetto al policristallino.
+- [0000416_64_MWE1] L'argento ha un effetto germicida e "in vitro" uccide molti microorganismi senza praticamente causare danni a forme di vita più complesse.
+- [0000416_65_MWE1] Ippocrate scrisse che l'argento aveva effetti benefici e proprietà curative.
+- [7000540_4_MWE2] Mi fa un pò paura, invece, la selezione naturale di cui parla Panetto, perchè se fosse solo limitata ai mascalzoni ed agli imprenditori improvvisati, potrebbe essere benvenuta, ma se come sembra da questo primo trimestre, coinvolge anche le imprese micro e le imprese piccole del manifatturiero e dei servizi, l'effetto dòmino su tutto il nostro debole sistema produttivo può avere effetti molto pesanti.
+- [7000434_3_MWE1] Altra cosa, invece, è valutare tali emissioni nel "ciclo di vita" completo di carbone e gas, come si dovrebbe fare se il "problema" delle emissioni di CO2 fosse importante: visto peraltro che la CO2 – che ripeto "NON ha un effetto nocivo a livello locale" – finisce poi nella troposfera, dove in parte contribuisce al cosiddetto "effetto serra", unitamente ad altri gas tra cui lo stesso metano (CH4), il protossido di azoto (N2O), eccetera.
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

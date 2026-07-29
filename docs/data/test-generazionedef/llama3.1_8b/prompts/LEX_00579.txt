@@ -1,0 +1,43 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: assume un valore
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-LVC.FULL
+FONTI: PARSEME
+
+COMPONENTI:
+1. lemma=assumere; forma=assume; POS=lexinfo:verb
+2. lemma=un; forma=un; POS=lexinfo:determiner
+3. lemma=valore; forma=valore; POS=lexinfo:noun
+
+ATTESTAZIONI:
+- [0000373_64_MWE1] Anche l'affinità elettronica assume un valore che devia, in questo caso in maniera molto più marcata, dalla periodicità della proprietà, presentando addirittura un valore negativo.
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

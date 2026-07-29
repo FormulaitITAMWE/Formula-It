@@ -1,0 +1,47 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: avere paura
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-LVC.FULL
+FONTI: CombiNet, MWE_Annotation_ITA, PARSEME
+
+COMPONENTI:
+1. lemma=avere; forma=hanno; POS=lexinfo:verb
+2. lemma=paura; forma=paura; POS=lexinfo:noun
+
+ATTESTAZIONI:
+- [7000512_38_MWE1] Noi non abbiamo paura delle loro intimidazioni, si stanno arrampicando sugli specchi, proponendosi come discriminatori di un confronto politico serio e vero basato sul comune rispetto degli avversari.
+- [7000512_12_MWE3] Tutti i fatti che stanno accadendo stanno facendo solamente del male a quegli stranieri regolari comunitari e non che vogliono invece integrarsi e vivere da cittadini italiani senza avere la paura di essere un domani cacciati dal nostro paese per colpa di una minoranza che non ha altro scopo che creare "brivido, terrore e raccapriccio".
+- [7000548_5_MWE1] il fatto è che ad adria la gente, perfino i giovani, io no, hanno paura di possibili ripercussioni e mio padre non parte rassegnato, è solo che anche come dice lui i giochi sono fatti e spinello è il nuovo sindaco, Mio Padre spera nella gente, negli anziani che sono stufi di questi vecchi politici, sopratutto spera sui giovani e nel buon senso di tutti.
+- [MWE_Annotation_ITA__BOD2018_95_MWE1] io ho preso il patentino e non ho mai preso il motorino perché avevo paura
+- [7000680_20_MWE2] E... ma guarda in faccia chi ami, diglielo e non AVERE PAURA DELL'AMORE.
+- [7000474_59_MWE1] leggere ed informarsi: questo ha sempre fatto paura al potere.
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

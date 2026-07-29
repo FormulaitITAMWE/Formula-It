@@ -1,0 +1,51 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: mi rendo conto
+
+ATTESTAZIONI:
+- [7000456_29_MWE1] Perché nel mio lavoro di tutti i giorni mi rendo conto che la natura (piante, insetti) sta cambiando, e le persone, tutti, non una minoranza, devono poter capire quali sono i problemi, per cercare e trovare rimedi efficaci.
+- [7000458_71_MWE1] Come Cristiano, mi rendo conto che il problema è delicato, per noi che crediamo forse si può accettare che il dogma venga imposto, ma per persone che non credono, noi pretendiamo di imporre delle regole sul concetto di vita che altri non hanno.
+- [7000438_13_MWE1] Essere contro il nucleare era il primo comandamento di un ambientalista, ma mi sono reso conto che l'energia atomica è meglio dei cambiamenti climatici».
+- [7000456_13_MWE1] Mi rendo conto anche che poteva dare fastidio, tanto che avevo chiesto alla redazione di valutare se era il caso di pubblicarlo.
+- [7000820_27_MWE1] Faccio presto in quanto mi rendo conto che i consigli costano.
+- [7000447_7_MWE1] Io mi rendo conto solo di una cosa.
+
+DEFINIZIONE:
+Esprimere consapevolezza di qualcosa attraverso l'esperienza personale.
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

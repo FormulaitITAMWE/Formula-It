@@ -1,0 +1,47 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: cadere nelle mani
+
+ATTESTAZIONI:
+- [0000386_87_MWE1] Ancona partecipò ai Moti del 1830-1831: l '8 febbraio 1831 due rivoltosi rimasero uccisi e molti altri feriti, mentre la città cadde definitivamente in mano agli austriaci il 29 marzo dello stesso anno.
+- [0000386_266_MWE1] Durante il saccheggio Archimede venne ucciso, e i suoi discepoli, addolorati per la morte del loro grande maestro, cercarono almeno di non far cadere nelle mani dei nemici le sue geniali invenzioni.
+
+DEFINIZIONE:
+Essere catturati o conquistati da qualcuno, spesso in un contesto di conflitto o pericolo.
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

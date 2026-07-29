@@ -1,0 +1,6 @@
+SEMANTIC: 3
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: La definizione è chiara e precisa. L'attestazione presenta un errore grammaticale ("a a" invece di "a titolo di").

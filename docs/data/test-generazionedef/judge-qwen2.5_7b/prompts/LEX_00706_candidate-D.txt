@@ -1,0 +1,51 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: avere paura
+
+ATTESTAZIONI:
+- [7000512_38_MWE1] Noi non abbiamo paura delle loro intimidazioni, si stanno arrampicando sugli specchi, proponendosi come discriminatori di un confronto politico serio e vero basato sul comune rispetto degli avversari.
+- [7000512_12_MWE3] Tutti i fatti che stanno accadendo stanno facendo solamente del male a quegli stranieri regolari comunitari e non che vogliono invece integrarsi e vivere da cittadini italiani senza avere la paura di essere un domani cacciati dal nostro paese per colpa di una minoranza che non ha altro scopo che creare "brivido, terrore e raccapriccio".
+- [7000548_5_MWE1] il fatto è che ad adria la gente, perfino i giovani, io no, hanno paura di possibili ripercussioni e mio padre non parte rassegnato, è solo che anche come dice lui i giochi sono fatti e spinello è il nuovo sindaco, Mio Padre spera nella gente, negli anziani che sono stufi di questi vecchi politici, sopratutto spera sui giovani e nel buon senso di tutti.
+- [MWE_Annotation_ITA__BOD2018_95_MWE1] io ho preso il patentino e non ho mai preso il motorino perché avevo paura
+- [7000680_20_MWE2] E... ma guarda in faccia chi ami, diglielo e non AVERE PAURA DELL'AMORE.
+- [7000474_59_MWE1] leggere ed informarsi: questo ha sempre fatto paura al potere.
+
+DEFINIZIONE:
+Avere paura significa avere timore o preoccupazione verso qualcosa o qualcuno.
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

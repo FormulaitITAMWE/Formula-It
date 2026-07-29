@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica un contributo o un supporto da parte di qualcuno o qualcosa
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

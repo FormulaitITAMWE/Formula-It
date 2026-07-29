@@ -1,0 +1,4 @@
+DEFINITION: Essere chiaro fino a qui significa che tutto è comprensibile e chiare fino ad un certo punto.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

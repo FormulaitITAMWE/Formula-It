@@ -1,0 +1,49 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: di solito
+
+ATTESTAZIONI:
+- [MWE_Annotation_ITA__BOD1003_669_MWE1] più piccoli o più grandi rispetto a un certo valore di solito è quello che interessa
+- [MWE_Annotation_ITA__TOA1005_503_MWE1] adesso non si trova più da anni è un libro veramente un bel libro io di solito
+- [MWE_Annotation_ITA__TOD1005_511_MWE1] di solito non viene scritto lei ha detto parlata lei dice di solito
+- [MWE_Annotation_ITA__TOD1005_510_MWE1] di solito non viene scritto
+
+DEFINIZIONE:
+espressione che indica una frequenza abituale o una caratteristica tipica
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

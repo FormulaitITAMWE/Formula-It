@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 1
+SUPPORTED: 2
+OPERATIONAL: R
+REASON: La definizione è troppo astratta e non cattura bene il significato originale. L'uso del termine "accucciati" è inappropriato.

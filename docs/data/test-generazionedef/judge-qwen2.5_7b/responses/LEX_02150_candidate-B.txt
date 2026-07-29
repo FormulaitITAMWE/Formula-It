@@ -1,0 +1,6 @@
+SEMANTIC: 3
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: La definizione è chiara e corretta semantica e attestata. "Fare fatica" si riferisce a sforzarsi per compiere attività difficili, come suggerito dalle attestazioni.

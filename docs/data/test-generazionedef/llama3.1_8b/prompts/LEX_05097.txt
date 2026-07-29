@@ -1,0 +1,47 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: un sacco
+POS: non specificata
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/mwe-annotation-ita/mwe-UNKNOWN
+FONTI: MWE_Annotation_ITA
+
+COMPONENTI:
+1. lemma=un; forma=un; POS=lexinfo:article
+2. lemma=sacco; forma=sacco; POS=lexinfo:noun
+
+ATTESTAZIONI:
+- [MWE_Annotation_ITA__BOD2018_280_MWE1] è molto più mh familiare cioè comunque ci stanno un sacco de famiglie cioè a bologna non ci stanno cioè in via zamboni non ce l' ho mai vista una famiglia
+- [MWE_Annotation_ITA__BOD2018_171_MWE1] era strano che non avessi nessuno con cui parlà prima di cioè proprio mi faceva un sacco strano
+- [MWE_Annotation_ITA__BOD2018_408_MWE1] sì ancona pure a me me l' hanno un sacco sc a parte io mh cioè non c' era lingue
+- [MWE_Annotation_ITA__BOD2018_170_MWE1] cioè ho sentito un sacco la differenza anzi i primi giorni
+- [MWE_Annotation_ITA__BOD2018_169_MWE1] e anche a me m' ha fatto un sacco la differenza
+- [MWE_Annotation_ITA__TOA3012_205_MWE1] bella vero mh madò un sacco
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

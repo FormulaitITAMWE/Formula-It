@@ -1,0 +1,4 @@
+DEFINITION: Congiunzione avverbiale che indica simultaneità di due azioni o stati.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'analisi dei contesti mostra un uso ricorrente per esprimere due eventi che accadono contemporaneamente.

@@ -1,0 +1,4 @@
+DEFINITION: esprimere un rifiuto o un distacco da un'azione o un'attività
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

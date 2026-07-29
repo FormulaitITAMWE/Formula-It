@@ -1,0 +1,4 @@
+DEFINITION: Verbo transitivo che esprime la capacità di essere colpito da qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

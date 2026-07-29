@@ -1,0 +1,4 @@
+DEFINITION: Piano carriera è un termine che indica il percorso di sviluppo professionale di una persona all'interno di un'organizzazione.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

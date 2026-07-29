@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica l'esporre qualcosa o qualcuno a una situazione di rischio o di danno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'analisi dei componenti e dell'attestazione permette di ricostruire il significato di "mettere in pericolo" come esporre a rischio.

@@ -1,0 +1,4 @@
+DEFINITION: espressione preposizionale introdotta da "a" seguita da "parte" per introdurre un'eccezione o una considerazione aggiuntiva
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

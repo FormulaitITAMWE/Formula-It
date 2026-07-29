@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica utilità o possibilità di fornire assistenza.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione si presenta come complemento di vantaggio, indicando un beneficio o una funzione utile.

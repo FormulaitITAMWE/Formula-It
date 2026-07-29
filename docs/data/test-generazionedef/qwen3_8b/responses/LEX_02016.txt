@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica comprensione o chiarezza in un contesto
+STATUS: generated
+CONFIDENCE: 0.75
+NOTES: nessuna

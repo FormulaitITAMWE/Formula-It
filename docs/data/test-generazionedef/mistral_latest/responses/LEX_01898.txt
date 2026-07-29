@@ -1,0 +1,4 @@
+DEFINITION: Essere di aiuto significa fornire assistenza o supporto in qualche modo.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Fare la domanda significa presentare una richiesta di informazioni o chiarimenti su qualcosa.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

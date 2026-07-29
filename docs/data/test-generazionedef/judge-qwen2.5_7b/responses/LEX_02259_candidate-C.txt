@@ -1,0 +1,7 @@
+SEMANTIC: 2
+ATTESTATION: 1
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: R
+REASON:
+Semantica parziale corretta, ma l'azione è specifica. Attestazioni limitate e poco coerenti. Chiarezza media, migliorare definizione. Utilizzabile con revisione per precisione.

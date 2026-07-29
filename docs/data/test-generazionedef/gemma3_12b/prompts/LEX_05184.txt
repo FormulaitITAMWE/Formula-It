@@ -1,0 +1,48 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: vera e propria
+POS: non specificata
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/mwe-annotation-ita/mwe-UNKNOWN
+FONTI: MWE_Annotation_ITA
+
+COMPONENTI:
+1. lemma=vero; forma=vera; POS=lexinfo:adjective
+2. lemma=e; forma=e; POS=non disponibile
+3. lemma=proprio; forma=propria; POS=non disponibile
+
+ATTESTAZIONI:
+- [MWE_Annotation_ITA__TOC1005_21_MWE1] una tutela vera e propria diciamo che eh ehm al agli occhi del eh del common law il trustee sarebbe stato semplicemente un vero e proprio proprietario di conseguenza si sviluppa
+- [MWE_Annotation_ITA__TOC1005_17_MWE1] questo soggetto si deve comportare secondo appunto si deve comportare come trustee ovvero non come vero e proprio proprietario bensì come eh un curatore di questi beni
+- [MWE_Annotation_ITA__TOC1005_27_MWE1] quindi svolgesse l l cioè si comportasse come se fosse il vero e proprio proprietario e di conseguenza il common law non riusciva a trovare un rimedio vero e proprio
+- [MWE_Annotation_ITA__TOC1005_18_MWE1] eh questo s si sviluppa quindi questo istituto il problema è che il eh common law non prevedeva una vera e propria ehm diciamo così
+- [MWE_Annotation_ITA__BOD2018_87_MWE2] infatti anch' io sto un po' fuori dal centro cioè io abito in questa frazione e anche solo per arrivare nel paese vero e proprio
+- [MWE_Annotation_ITA__BOC1007_190_MWE1] infatti soprattutto in questo caso in cui non si richiede una vera e propria partecipazione
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

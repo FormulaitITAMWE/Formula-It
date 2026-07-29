@@ -1,0 +1,4 @@
+DEFINITION: piano di sviluppo professionale di un individuo
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

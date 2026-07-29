@@ -1,0 +1,4 @@
+DEFINITION: Persona che esprime apertamente le proprie opinioni anche se sgradevoli.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

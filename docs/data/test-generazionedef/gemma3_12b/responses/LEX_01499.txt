@@ -1,0 +1,4 @@
+DEFINITION: Abbandonare frettolosamente o in modo sbrigativo, spesso con implicazioni di disinteresse o superficialità.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'attestazione suggerisce un senso di rapidità e mancanza di cura nell'azione di "dare via".

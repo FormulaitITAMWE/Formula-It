@@ -1,0 +1,4 @@
+DEFINITION: Proseguire, continuare un'azione, un processo o un percorso, spesso implicando superamento di ostacoli o difficoltà.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica una prosecuzione nel tempo o nello spazio, con sfumature di progresso o perseveranza.

@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 1
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: R
+REASON: La definizione è chiara ma non precisa il contesto informale e ironico. L'attestazione manca di spazi tra le parole, rendendola lessicograficamente imprecisa.

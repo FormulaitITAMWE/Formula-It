@@ -1,0 +1,4 @@
+DEFINITION: espressione per esprimere gratitudine verso una causa o un fattore che ha favorito un risultato
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

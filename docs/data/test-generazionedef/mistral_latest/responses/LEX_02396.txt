@@ -1,0 +1,4 @@
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'espressione "fra l' altro" è una locuzione polirematica che indica un elemento aggiuntivo nella lista di motivazioni o argomenti che si stanno elencando.
+DEFINITION: "Fra l' altro" significa "inoltre", "in aggiunta".

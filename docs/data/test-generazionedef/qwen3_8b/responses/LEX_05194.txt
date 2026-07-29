@@ -1,0 +1,4 @@
+DEFINITION: esprimere l'azione di avvicinarsi a qualcosa o a qualcuno in modo progressivo
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

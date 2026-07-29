@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica un fenomeno linguistico in cui un sostantivo ha un plurale senza singolare
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

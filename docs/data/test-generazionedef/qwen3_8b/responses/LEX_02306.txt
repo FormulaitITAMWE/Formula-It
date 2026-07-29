@@ -1,0 +1,4 @@
+DEFINITION: interrompere con successo un progresso o una vittoria in atto
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

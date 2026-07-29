@@ -1,0 +1,4 @@
+DEFINITION: Avverbiale che indica la realtà concreta, l'applicazione effettiva di qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Deriva dall'unione della preposizione "in" e del sostantivo "pratica".

@@ -1,0 +1,914 @@
+@prefix formulait: <https://w3id.org/formulait/resource/> .
+@prefix formulait-enr: <https://w3id.org/formulait/enrichment/> .
+@prefix formulait-ont: <https://w3id.org/formulait/ontology/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+formulait-ont:definitionConfidence a rdf:Property .
+
+formulait-ont:definitionNotes a rdf:Property .
+
+formulait-ont:definitionStatus a rdf:Property .
+
+formulait-ont:executionMode a rdf:Property .
+
+formulait-ont:modelName a rdf:Property .
+
+formulait-ont:needsReview a skos:Concept .
+
+formulait-ont:promptVersion a rdf:Property .
+
+formulait-ont:responseHash a rdf:Property .
+
+formulait-ont:seed a rdf:Property .
+
+formulait-ont:temperature a rdf:Property .
+
+formulait:LEX_00012_sense skos:definition "Modo indiscriminato, senza un criterio preciso o una ragione specifica."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica un'azione o un evento che avviene senza una selezione o un ordine predefinito."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "ab47755b74106db5f52fce38dd562fc5a76f776c3ce506c82d1d6a8917cc0922" .
+
+formulait:LEX_00079_sense skos:definition "Congiunzione avversativa che introduce una condizione che, se non verificata, rende improbabile o impossibile un'azione o un evento."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione introduce un'eccezione a una situazione generale."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e3b1030ec4c6ac697f246f82ab1bbb53078094fe40ad748eb715fb3ceb3bdaef" .
+
+formulait:LEX_00096_sense skos:definition "Locuzione avverbiale che introduce un elemento da escludere da una considerazione o valutazione generale."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione introduce un'eccezione o una limitazione rispetto a quanto detto precedentemente."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e2537138601f81eae6349087bb8cfb412e41cb5465b93123a02d0b3d814f2c79" .
+
+formulait:LEX_00100_sense skos:definition "Formula che introduce una condizione necessaria affinché un'azione o un evento si verifichi."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "La definizione si basa sull'attestazione fornita e sulla comprensione del significato dei componenti lessicali."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "418d9e019b53ab88e2e504d79471b410d55498f9eb00b47b5c6b381c799ff596" .
+
+formulait:LEX_00118_sense skos:definition "Locuzione avverbiale che introduce un argomento o un tema discorsivo."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Si basa sull'unica attestazione fornita e sulla composizione dei due elementi lessicali."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "da7d7461630b6c6c5e0b60f3df55592b6f21d29c3f282662f147bca2ed5dc5d5" .
+
+formulait:LEX_00158_sense skos:definition "Espressione con cui ci si riferisce a un momento passato, spesso non specificato, in cui qualcosa è accaduto o è stato detto."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione mostra l'uso in riferimento a un'azione comunicativa passata."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "6cae85ad991ffe960deadd6bb345a23bedd80738e4050ef711ebb48ffa5bcb96" .
+
+formulait:LEX_00171_sense skos:definition "Espressione con cui si introduce qualcosa come esempio o come motivo di interesse."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'attestazione suggerisce un uso introduttivo e non necessariamente formale."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "a456a3c5a6df106a93c68b8f9bae019f620622725aab0bc4d91460ab1453b97e" .
+
+formulait:LEX_00213_sense skos:definition "Assumere rilevanza o valore significativo."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione descrive un processo di attribuzione di importanza a qualcosa."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "cc87b9e60b5e4305d2ad36e0e4fff5e03aa1fb2695174e61a716dcedaafa126a" .
+
+formulait:LEX_00222_sense skos:definition "Espressione con cui si introduce un caso concreto o un'illustrazione a scopo esplicativo."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è formata dalla preposizione \"ad\" e dal sostantivo \"esempio\", e viene utilizzata per introdurre un'istanza specifica che chiarisce un concetto generale."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "8977cf995e208307769fbbc28e9c327e296f910562c4ee6e15dd64e1dbb0e39a" .
+
+formulait:LEX_00268_sense skos:definition "Intraprendere azioni legali, ricorrere a procedimenti giudiziari."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica l'avvio di una disputa legale."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "5b49aa01cb4fdd46cf9d1588d3981f4e89e258c96db6925b3d0a53aa7c0e4d3b" .
+
+formulait:LEX_00294_sense skos:definition "locuzione avverbiale che indica una posizione o un valore che eccede i limiti stabiliti o previsti."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "la definizione si basa sull'analisi delle attestazioni fornite, che mostrano l'uso dell'espressione per indicare qualcosa che si trova al di là di un determinato ambito."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "287281325832cf153413f25353b3942f7055efcedb7b7904e2777ebb9f7989ff" .
+
+formulait:LEX_00326_sense skos:definition "Espressione che indica un limite superiore, una quantità o un'azione che può essere tollerata o permessa in una determinata situazione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'analisi delle attestazioni mostra un uso come limite temporale o quantitativo."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e8bd82fa98e4528ba0081c1dd84c3c11346cf8c8c4fd546c672ed0715751656a" .
+
+formulait:LEX_00358_sense skos:definition "Congiunzione avverbiale che indica simultaneità di due azioni o stati."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'analisi dei contesti mostra un uso ricorrente per esprimere due eventi che accadono contemporaneamente."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "66f05427e09bddf0d87b8b54e34159a6e747581c90162afe1c537fa471d64a35" .
+
+formulait:LEX_00388_sense skos:definition "Locuzione prepositiva che indica il contenimento o l'appartenenza a un ambito, spazio o gruppo."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'analisi dei componenti e delle attestazioni conferma un significato di inclusione o appartenenza."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "549605f146f8aed0eae81ed650d52a57442fcfa428ba7c6bb1daac8d56bb3ada" .
+
+formulait:LEX_00448_sense skos:definition "Proseguire, continuare un'azione, un processo o un percorso, spesso implicando superamento di ostacoli o difficoltà."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica una prosecuzione nel tempo o nello spazio, con sfumature di progresso o perseveranza."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "cd7b683e20171e83c0568efd00517544293c27349494a77499d2cc5062c03e8a" .
+
+formulait:LEX_00525_sense skos:definition "Costituire una società, ovvero avviare un'attività commerciale con la creazione di una struttura societaria."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione indica l'atto di costituire una società come conseguenza di una gestione efficace."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "b4bfa5330277c74408ab62fe68fb59973c8a677ddf114f62813cde6370248efd" .
+
+formulait:LEX_00547_sense skos:definition "Raggiungere la fase finale di un'elezione, in cui si vota tra i due candidati più votati."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione si riferisce specificamente a una situazione elettorale."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "6b518c3db75142e9d772afa7e11ee1d28dbb9f29efc1216b8c91a7f3bc0bdc06" .
+
+formulait:LEX_00579_sense skos:definition "Assumere un valore significa attribuire o acquisire una quantità o un grado specifico."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Deriva dall'uso del verbo \"assumere\" nel senso di \"prendere\" o \"ricevere\" in combinazione con il sostantivo \"valore\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "dc905b9d9951fb3fba9e7fa7b840cf94105dcc48cfebeb2a38b32df778856744" .
+
+formulait:LEX_00582_sense skos:definition "Evitare di partecipare o intervenire in una determinata azione, decisione o competizione, spesso per motivi di imparzialità o etica."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è formata da un pronome riflessivo e un verbo; le attestazioni mostrano un uso in contesti formali e istituzionali."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "9231db7dafab3f5ca3e112d45b4c1ad72be5fa407c2b00a8ae50f967fbd31b20" .
+
+formulait:LEX_00624_sense skos:definition "Avere modo indica la possibilità o l'opportunità di fare qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Deriva dalla combinazione di \"avere\" e \"modo\", con un significato che va oltre la semplice presenza di un modo."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "7be5f75becb7ab0989361f85b0daddd56bb08e397187babefdfc7100387fec53" .
+
+formulait:LEX_00655_sense skos:definition "Espressione con cui si indica la conseguenza o il risultato prodotto da un'azione, un fenomeno o una sostanza."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è formata da un verbo ausiliare (\"avere\") e un sostantivo (\"effetto\"), e si riferisce alla produzione di un risultato o conseguenza."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "f9ada0af7c26123d57cb51f8c1e9c1f48dfff7ff244a2bab3d77eacd8255a601" .
+
+formulait:LEX_00702_sense skos:definition "Persegue un determinato scopo o fine."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Deriva dalla combinazione dell'ausiliare \"avere\" e del sostantivo \"obiettivo\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "048cdb3904024c819c19a07f65c41dc1bb09e58e92f3610f987c782d889e0450" .
+
+formulait:LEX_00706_sense skos:definition "Esprimere timore o apprensione nei confronti di qualcosa o qualcuno."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è formata da un verbo (\"avere\") seguito da un sostantivo (\"paura\") e indica uno stato emotivo."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "144e850ce5b5518a14d80e87353c8c9f627548c81795b66c9b030c85adcf6c62" .
+
+formulait:LEX_00926_sense skos:definition "Essere catturati o conquistati da qualcuno, spesso in un contesto di conflitto o pericolo."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica il passaggio del controllo o del possesso di qualcosa o qualcuno a un'entità avversaria."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "90a3d3304dfbd85168c67c03e19ada4ec195fe26944c33443adefa695e6a256e" .
+
+formulait:LEX_01038_sense skos:definition "Coinvolgere qualcuno in una discussione, un'azione o una questione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica l'atto di rendere partecipe una persona in una determinata situazione, spesso con implicazioni di responsabilità o coinvolgimento diretto."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "aaf07a9a2de75204186130de448842fc370e7847b7e863e0b2efe216b3b52dc4" .
+
+formulait:LEX_01059_sense skos:definition "Esclamazione che esprime disinteresse o indifferenza verso qualcosa o qualcuno."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'analisi dei componenti e dell'unica attestazione suggerisce un significato di disprezzo o mancanza di importanza."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "9ad3f2381fb998cc7483ed7b873414e931915ed001c946e40c0cc7e05bf6c239" .
+
+formulait:LEX_01107_sense skos:definition "Sequenza strutturata e ordinata di attività formative, generalmente finalizzata all'acquisizione di competenze specifiche."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "La definizione si basa sull'associazione dei lemmi \"ciclo\" (sequenza) e \"studio\" (attività formativa) e sul ruolo connettivo di \"di\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "2e6d2bbfe83eb0883605b1d0ec99297ec7ea7dddd076426ff79641826e48d216" .
+
+formulait:LEX_01239_sense skos:definition "Ottenere formalmente un diploma di studio."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica l'atto di raggiungere il traguardo per il conseguimento di un titolo di studio, come un diploma."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "3feee7a78124272303a7fc702058d2fc6a7530e1643ad1ec2fc79771c7f1417e" .
+
+formulait:LEX_01273_sense skos:definition "Recarsi velocemente per soccorrere qualcuno."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione combina il verbo \"correre\" nel participio passato con la preposizione \"in\" e il sostantivo \"aiuto\", indicando un movimento rapido verso una persona bisognosa."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "d910364da13d70adb2f9f461a4df2376221d4f33479160617836ba77f7f65904" .
+
+formulait:LEX_01280_sense skos:definition "Sequenza di lezioni e attività didattiche finalizzata all'acquisizione di conoscenze e competenze in una specifica disciplina."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "La definizione si basa sull'attestazione fornita e sul significato dei componenti lessicali."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "f0488f6e8c3d642dc025a49062b62a5719caca32c5574dda5e0996b5e99e2a09" .
+
+formulait:LEX_01297_sense skos:definition "Insieme di lezioni e attività formative volte al conseguimento di un titolo accademico."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'attestazione suggerisce un contesto accademico, e i componenti indicano un percorso di studi universitario."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "00d36e7c5eb81f720f844d7c2c7daa7769614e304b4668233afbdfe270d2ae67" .
+
+formulait:LEX_01403_sense skos:definition "Causare una sensazione sgradevole o disturbo."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è idiomatica e indica un'azione che provoca irritazione o disagio."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "4bafb00c423ec6246820cff1720eb1dd86f2b2b7b1fc0df5ed1b6f890e424c55" .
+
+formulait:LEX_01420_sense skos:definition "Iniziare, avviare un processo, un'azione o un progetto."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è idiomatica e implica l'inizio formale o ufficiale di qualcosa."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "686091894f596ad5602a8c92d3ec650666dd8711033b5c97c6dced75c93b48aa" .
+
+formulait:LEX_01499_sense skos:definition "Abbandonare frettolosamente o in modo sbrigativo, spesso con implicazioni di disinteresse o superficialità."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'attestazione suggerisce un senso di rapidità e mancanza di cura nell'azione di \"dare via\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "acdc5fcc30d91484b3edaeb68aca9a7e826e6ff853b5709a5dd11a5ff20029d7" .
+
+formulait:LEX_01507_sense skos:definition "Agendo con l'intento di sottrarsi a qualcosa o qualcuno, allontanandosi rapidamente."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "La definizione si basa sull'attestazione fornita e sul significato dei componenti lessicali."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "7f223f3f6d43b1b92ffe45011c0fee3b1f316b9c0142a1939163943154f0633c" .
+
+formulait:LEX_01548_sense skos:definition "Espressione idiomatica che indica una situazione, cosa o evento simile a qualcosa di già noto o descritto, spesso con un senso di approssimazione o vaghezza."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'analisi delle attestazioni mostra un uso variabile, ma ricorrente, per indicare \"una cosa simile a...\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "ac1bed7e3dd7a7e2e10b026d219d3baff266a12b55d6048fa79a5bb8a5aaae51" .
+
+formulait:LEX_01550_sense skos:definition "Avverbiale che indica completezza o totalità, spesso con sfumature di attenuazione o contestualizzazione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'attestazione suggerisce un uso con funzione di mitigazione (\"non è del tutto vero\")."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "26f35af808759780823a7528349d124543ed1aaa24929669ba4470ac0a725404" .
+
+formulait:LEX_01592_sense skos:definition "locuzione prepositiva che indica una posizione opposta a un'altra, o una situazione che si presenta in contrasto con qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "Deriva dalla combinazione della preposizione \"di\" e del sostantivo \"fronte\". L'unica attestazione disponibile fornisce un esempio di uso contestuale."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "40ea0b7ce5f70fa5e94eca7a48d217f640ad0cbbc758664a1ef4e84e04cc14d5" .
+
+formulait:LEX_01593_sense skos:definition "Espressione con cui si indica la posizione di qualcuno o qualcosa direttamente visibile o accessibile a un parlante."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica una relazione spaziale di visibilità o prossimità."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "458ae980b26d1bc38d7ae9590c179d60810e0bdb2e2b57a86bcad2b2dd169619" .
+
+formulait:LEX_01613_sense skos:definition "Avverbiale derivante dalla combinazione della preposizione \"di\" e dell'aggettivo \"nuovo\", che indica un'azione o uno stato che si ripete o si verifica nuovamente."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'unica attestazione disponibile suggerisce un uso limitato come avverbiale, in opposizione a un'interpretazione aggettivale."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "c89f7d9137326a1333079a6b130575b24924b4fffd8f3264a5f7e85c829e86e0" .
+
+formulait:LEX_01647_sense skos:definition "Avverbio che rafforza un'affermazione, equivalente a \"certamente\" o \"certo\"."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione fornita è insufficiente per una definizione più precisa, ma permette di identificare la funzione rafforzativa."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "9a69f05bab46cf341f8febc4fdc704d2c7e6e4e2e01b30560d1ada020c6ec3db" .
+
+formulait:LEX_01650_sense skos:definition "Locuzione avverbiale che indica abitudine o frequenza con cui si compie un'azione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'analisi delle attestazioni mostra un uso ricorrente per indicare azioni abituali o frequenti."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "f660519ac8374efbe5f04b9e0127a39d8ee59cd3364cc19a9d274623a14d1dab" .
+
+formulait:LEX_01667_sense skos:definition "Espressione con cui si indica che qualcosa avviene o si verifica in occasioni specifiche e non regolari."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione mostra l'uso per indicare un'azione che si ripete in momenti diversi e non secondo una sequenza fissa."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "83db76e4315f31bc5d514ac9b8c972fe29c7ee10b7c550cf8fdf4900e811f609" .
+
+formulait:LEX_01691_sense skos:definition "Esprimere la volontà di interrompere, cessare o opporsi a qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione combina il verbo \"dire\" con \"basta\" per indicare un atto di interruzione o rifiuto."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "fd2287b8e0b197f724fdf5e940a2da30c0bb8d213074fc16afe4128b258eb4e1" .
+
+formulait:LEX_01746_sense skos:definition "Congiunzione avverbiale che indica una successione temporale, equivalente a \"dopo ciò\"."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'unica attestazione disponibile non permette di determinare ulteriori sfumature di significato."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "0c7d0a95d03622518ff985f252ddc34bc138961406c633abe20001fbb4c6679c" .
+
+formulait:LEX_01817_sense skos:definition "Stabilire una relazione o comunicazione con qualcuno o qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica l'avvio di una relazione, che può essere di tipo comunicativo o più ampio."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "c06dc4a05acfaefadd4ccbf047a3b566bd391bad1b26e74fbaf19c9e368fe255" .
+
+formulait:LEX_01843_sense skos:definition "Esempi concreti e specifici di situazioni o oggetti che sono stati realizzati o verificatisi."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione si riferisce a casi reali, non a esempi teorici o ipotetici."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "b8184225000cbea26b4339f5299aacca9336bdd952e43fee71ae79e20d3bbb92" .
+
+formulait:LEX_01894_sense skos:definition "Espressione idiomatica che indica piena e convinta approvazione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'analisi dei componenti e dell'attestazione suggerisce un significato figurato di assenso totale."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "62e46d010486a6be2953ba3af22b6aa2cb8a59a13c5bc95a8340241fa2028769" .
+
+formulait:LEX_01898_sense skos:definition "Espressione che indica utilità o possibilità di fornire assistenza."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione si presenta come complemento di vantaggio, indicando un beneficio o una funzione utile."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "8cf61dc3592d8e958ee96023203695344e09dc6f6184ba194934d7d406fdd741" .
+
+formulait:LEX_01932_sense skos:definition "Si riferisce a qualcosa che continua a esistere e a essere utilizzato o disponibile."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "La definizione si basa sull'attestazione fornita e sul significato dei componenti lessicali."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "cceece41d7d754c0470a94a3d2d217bacfd8c9c9feb628fd1f9698538aab32b1" .
+
+formulait:LEX_01995_sense skos:definition "Esprimere l'intenzione di essere fastidioso o critico, spesso in modo scherzoso o autoironico."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione suggerisce un'autovalutazione, non necessariamente negativa, del proprio comportamento."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "2cbfd4651521ec8529bf50a869d640c2a676c7b8d4b18ddeff629038b04cd110" .
+
+formulait:LEX_02016_sense skos:definition "Espressione idiomatica che indica la completa comprensione o assenza di dubbi su una questione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione fornita suggerisce un senso di chiarezza e comprensione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "9a8a1cfc5eced114dd4b700e53a33b19d6f87a26608d8fa55f827a4e32415a4b" .
+
+formulait:LEX_02044_sense skos:definition "Essere una vetrina significa rappresentare un luogo o un'occasione per mostrare o esporre qualcosa al pubblico."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione indica un contesto di presentazione pubblica, quindi la definizione si concentra su questo aspetto."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "a27d07128a4f79f3e45008c43bfeddbd518cc2279621954e6fa8583bb3c360c6" .
+
+formulait:LEX_02108_sense skos:definition "Esprimere apprezzamento o approvazione verso un'azione o una decisione, oppure indicare che un'azione ha conseguenze positive."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica un giudizio positivo su un'azione, spesso in contrasto con alternative percepite come peggiori."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "f7cbb422d98436c1ad8f52f27eb6560a214e6fa8b9f44bc46c924bbf54537e41" .
+
+formulait:LEX_02119_sense skos:definition "frequentare qualcuno per alleviare la solitudine o per passare del tempo insieme."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica un'azione di vicinanza e supporto sociale."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "7addc91e735b1c71ec973e4e35c32cfb201f8bbf8f970a8724d58dbf61c9c8fc" .
+
+formulait:LEX_02147_sense skos:definition "Commettere un errore, in particolare un errore formale o procedurale."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'espressione si riferisce all'azione di \"fare\" qualcosa che si rivela essere un \"errore\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "53bb980df09aaee62b3bcf97435dc349695e0e8bd0df22fe91bebe2dc49acedf" .
+
+formulait:LEX_02150_sense skos:definition "Affrontare difficoltà o sforzo considerevole per raggiungere un obiettivo o svolgere un'azione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica uno stato di difficoltà o uno sforzo notevole, come emerge dalle attestazioni che descrivono situazioni di pagamento difficoltosi, difficoltà a trovare lavoro o a segnare in ambito sportivo."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "1933e5a55f5758df7817f19f2abdd04c98c24601cd9e8ca9172781521403657a" .
+
+formulait:LEX_02155_sense skos:definition "Fingere di non vedere, sapere o considerare qualcosa, spesso per ignorare un problema o una realtà sgradita."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione implica un comportamento intenzionale di negazione o omissione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "12e0922f9a1d47c5531040e9033ff61219a3c0d5a2c39e8f4d1de286b0fa0ef9" .
+
+formulait:LEX_02160_sense skos:definition "Esprimere disapprovazione o rifiuto di partecipare a qualcosa, spesso in modo irriverente o provocatorio."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'espressione implica un rifiuto di seguire un'azione o un'idea, con una connotazione di sfida o disinteresse."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "c237e7baadccdd587fcb92846b2496e34159e7855583fbebc7090304c429063d" .
+
+formulait:LEX_02183_sense skos:definition "Esprimere il desiderio o la necessità di ottenere informazioni o un'autorizzazione, tramite un'azione verbale."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione si riferisce all'atto di porre una richiesta formale o informale."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "15341b6e3bfce2f62b1fc679ce982928f5a869edf7ae461600d446c45d75d109" .
+
+formulait:LEX_02227_sense skos:definition "Agire intenzionalmente per suscitare reazioni o polemiche attraverso provocazioni intense."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "La definizione si basa sull'attestazione e sulla combinazione dei lemmi \"fare\" e \"provocazioni\", interpretando l'avverbio \"forti\" come intensificatore."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "6e4d7077e6cb8fc4be6c8ebf16e477966b93dde9af8d62293055f01ca0a95995" .
+
+formulait:LEX_02259_sense skos:definition "Avanzare, procedere con cautela o decisione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'espressione indica un'azione di avanzamento, sia fisica che figurata, come si evince dal contesto delle attestazioni."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "30e341873b9c3f82e240a8cd57532fd87d6266e63ef30bf452bcd77bba543e14" .
+
+formulait:LEX_02280_sense skos:definition "Affermarsi progressivamente, guadagnare spazio e visibilità."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'espressione descrive un processo di acquisizione di importanza o riconoscimento."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e7c4dad2c2d5a2e2c22d16cb3e7fbe9fc8dd01c2c9132a02b8e252311d11fa95" .
+
+formulait:LEX_02306_sense skos:definition "Interrompere un periodo di successi o vittorie consecutive."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Si riferisce all'interruzione di una sequenza positiva, come nel caso della Juventus nel testo di esempio."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "8a567d9ad35959e2422748f1142bada55077539028dbea8c820e5a3c14b08aa8" .
+
+formulait:LEX_02310_sense skos:definition "Si riferisce a persone che rimangono unite in un cerchio, spesso in modo statico o isolato."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'espressione descrive una situazione di persone raggruppate in cerchio, con connotazione negativa di chiusura o immobilismo."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "6e33b85f226ef9464a83fdaf06530b6f89dcee1f7c11550260429b315c5a6707" .
+
+formulait:LEX_02396_sense skos:definition "Formula idiomatica che introduce un elemento aggiuntivo o una spiegazione ulteriore, spesso per attenuare o giustificare una precedente affermazione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'attestazione mostra l'uso per introdurre un'informazione che modifica o integra quanto detto in precedenza."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "3a6170615208fd9a7953b055d807db26d3c8f190433591469461644d9082fc15" .
+
+formulait:LEX_02483_sense skos:definition "Si riferisce all'azione di funzionare o essere compatibile con determinati sistemi operativi o dispositivi."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'attestazione indica che l'espressione descrive la compatibilità di un software con diversi sistemi operativi."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "9cbaa915185447da298b7ce18f7e575356caf77aa35314a7e06a599c796acc9c" .
+
+formulait:LEX_02533_sense skos:definition "Espressione che introduce una motivazione o un ringraziamento per un'azione o circostanza."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione mostra l'uso per indicare una ragione per cui si è potuto fare qualcosa."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "918b079f2381257f036c10f36818223bac269012f1a3d6419a3c3937f4a26b3b" .
+
+formulait:LEX_02535_sense skos:definition "Formula di ringraziamento enfatica, equivalente a \"molte grazie\"."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'aggettivo \"mille\" intensifica il significato dell'avverbio \"grazie\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "8a1e5318fd2979357d29b247bf074ba3a3879b7d22924c520eb6fdd9248fc23d" .
+
+formulait:LEX_02788_sense skos:definition "Locuzione prepositiva che indica una posizione intermedia o una situazione di coinvolgimento."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "La definizione si basa sull'unica attestazione fornita e sulla combinazione dei componenti lessicali."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "b7ed2a01565a8b116c9da51d37461acad54cbe3f210f7db1d48abf820104eeec" .
+
+formulait:LEX_02792_sense skos:definition "Avverbiale che indica un grado o una quantità limitata."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'attestazione mostra l'uso in un contesto di comparazione, suggerendo un'idea di quantità ridotta."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "9cad2b3a690b454499e0f8eb1577b4c97d6d8bf4ab9b3baef37e2d320c2cceba" .
+
+formulait:LEX_02818_sense skos:definition "Avverbiale che indica la realtà concreta, l'applicazione effettiva di qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Deriva dall'unione della preposizione \"in\" e del sostantivo \"pratica\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "c5f40d587d9e6eb9563831e310cb470936a2e7bfc5a6f8e0860070dec0243edd" .
+
+formulait:LEX_02883_sense skos:definition "Espressione che indica una riformulazione o una traduzione di qualcosa in un linguaggio o una prospettiva specifica."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'espressione indica una trasposizione concettuale, come si evince dalle attestazioni che parlano di \"tradotto in termini di\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "810de60a102a3dfd553f6f1602675d0e0cd7927690627ef34f327bf1381dda0b" .
+
+formulait:LEX_03045_sense skos:definition "Rivolgersi pubblicamente a qualcuno, chiedendo aiuto o sostegno."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Deriva dalla combinazione del verbo \"lanciare\" (nel senso di comunicare) e del sostantivo \"appello\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "a979cb6c3221ebd845d636d0bf8d0352a9811fcdffdbd0adddd6cda2a467f252" .
+
+formulait:LEX_03118_sense skos:definition "(pronom. riflessivo + verb) Sottoporsi a un movimento di libratura, sollevarsi in aria con un moto leggero e controllato."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione descrive un'azione di libratura compiuta da un soggetto che si riferisce a sé stesso."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "52ff724fadd9e7ce5b3a66a648cfd33db120fa26b64d1f6ba5685f1d0e78cedf" .
+
+formulait:LEX_03148_sense skos:definition "Formula aggettivale che indica un prodotto o servizio offerto a un prezzo inferiore rispetto alla media, spesso attraverso una riduzione dei costi operativi."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'analisi dei componenti suggerisce una composizione aggettivale, ma la POS non specificata rende la definizione leggermente ipotetica."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "5d246f5add373a3d8c4ff4408ca11750d3568777d99a59914f53fc7c1f2b0846" .
+
+formulait:LEX_03159_sense skos:definition "Forma verbale in prima persona singolare dell'imperfetto indicativo del verbo innamorare, preceduta dalla particella pronominale m'."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Descrizione basata sulla scomposizione morfologica e sintattica fornita."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "2efdb4d49aa318d7b1ee63c5f4065d7153577a3da105b4806735b5130a85521e" .
+
+formulait:LEX_03178_sense skos:definition "Avverbiale composto da due occorrenze del termine \"man\", seguito da \"mano\", che indica un processo graduale, progressivo o sequenziale."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'attestazione mostra l'uso ripetuto dell'espressione, suggerendo un significato di gradualità."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "0e06f9164b263b84a9537381c95caf3c3122917f07d1c3e58f975817a17851df" .
+
+formulait:LEX_03198_sense skos:definition "Sostenere o giustificare qualcosa con argomentazioni deboli o artificiose, al fine di preservarne la validità o l'esistenza."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'attestazione mostra un uso figurato riferito a \"religioni\" e \"libri sacri\", implicando un'azione di sostegno forzata e non basata su fondamenta solide."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "de564c23a4af9a6448eb16946c16f598bc0e7bfb72f7525b74672f8b9db80c66" .
+
+formulait:LEX_03245_sense skos:definition "Esclamazione che esprime sollievo o contentezza per una situazione sfavorevole che non si è verificata o che è stata attenuata."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione combina l'avverbio \"meno\" con l'avverbio \"male\", suggerendo una diminuzione di qualcosa di negativo."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "4d15ab9c848e1886b42a8e1fa84c8129cad83fb3de5d1165dd6f507a7d5631df" .
+
+formulait:LEX_03310_sense skos:definition "Sottoporre a esame critico, contestando o valutando la validità di un'affermazione, una teoria o una situazione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica un'azione di valutazione critica, implicando una potenziale contestazione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "0e18eaabd5701cc5089dfc37cf2f7bd25c49633ada2fba53e2e9fa6014ae97b6" .
+
+formulait:LEX_03323_sense skos:definition "Espressione che indica l'esporre qualcosa o qualcuno a una situazione di rischio o di danno."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'analisi dei componenti e dell'attestazione permette di ricostruire il significato di \"mettere in pericolo\" come esporre a rischio."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "d45653aaec0c48eea5dffde61b75d0ba4d80ff162ff790c0c09311e2cd2ff3ea" .
+
+formulait:LEX_03324_sense skos:definition "Avviare, realizzare un'iniziativa o un progetto."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione mostra l'uso in riferimento all'avvio di un'azione congiunta."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "effdc3a42627dc920347746c1cf45f42e30b066c11b40b1eb1a2090d0ddafa6a" .
+
+formulait:LEX_03330_sense skos:definition "Rappresentare teatralmente, organizzare una rappresentazione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione combina il verbo \"mettere\" con la preposizione \"in\" e il sostantivo \"scena\", indicando l'azione di portare in esistenza una rappresentazione teatrale."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "8821bfb9806d96034ad86f9c1ea60b2f525a0dfedaceddc8ada16702cb37a5cc" .
+
+formulait:LEX_03361_sense skos:definition "Concludere, terminare qualcosa, in particolare una discussione o un litigio."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione mostra l'uso in riferimento a \"discussioni personali\", suggerendo una connotazione di risoluzione di conflitti."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "a74b72d70e65f796432673b44fbf1582ef57f602151a42dd10149172b25c2118" .
+
+formulait:LEX_03372_sense skos:definition "Provare un'impressione forte o suscitare attenzione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica un'esperienza soggettiva di forte impressione, come emerge dalle attestazioni."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "d91531f8d7017a8686e58f0cc2963e8d78f4b229d8ebdb27c299c740dbb635d0" .
+
+formulait:LEX_03387_sense skos:definition "Prendere coscienza di qualcosa, comprenderne la realtà o le implicazioni."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica un processo di comprensione o realizzazione di una situazione o di un fatto."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "ba26a9dd4bd55be20a03c2831cd0871d63a42859bc57525b2a26b10518cf7f6c" .
+
+formulait:LEX_03479_sense skos:definition "Congiunzione avverbiale che indica un'azione o un periodo di tempo che si svolge parallelamente a un'altra azione o periodo di tempo."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'analisi dei contesti mostra un significato di simultaneità o di svolgimento parallelo."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "176846dd04397123cc5ef9cef253acf75bd4ee87757e09b6e6d268a2fb196143" .
+
+formulait:LEX_03488_sense skos:definition "Formula introdotta per esprimere una condizione o una proporzionalità."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'attestazione suggerisce un rapporto di dipendenza tra due elementi."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "5ea7fa8919f1b60f659d1124a8672b78aaed4a404163948349e44380f5490380" .
+
+formulait:LEX_03552_sense skos:definition "Esprimersi in modo diretto, schietto e senza mezzi termini, senza attenuazioni o censure."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione si riferisce alla mancanza di reticenze nell'esprimersi, metaforicamente paragonata all'assenza di peli sulla lingua."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "290d61d3177c1fd73678b478c82b628234d3b5fd771b1615e20c4cd8792a482c" .
+
+formulait:LEX_03621_sense skos:definition "Esprimere ignoranza o incertezza su come comportarsi in una situazione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione fa riferimento all'ignoranza di chi non conosce le regole o le strategie da adottare."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "040865a2e23b28356527c7f9f4ece12a4ee44d0d169c646e287ed8094b32e737" .
+
+formulait:LEX_03703_sense skos:definition "Area di lavoro caratterizzata da una disposizione ampia e aperta, senza pareti divisorie."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'attestazione suggerisce un contesto di ambienti lavorativi. La POS del secondo componente è incerta, ma \"space\" in questo contesto assume valore di nome."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "a2e3bc49ee166578782cdbed2586e7c1228d74be0d0ac323147314b62f2d3765" .
+
+formulait:LEX_03816_sense skos:definition "Avverbiale che indica un evento o una circostanza fortuita, non pianificata o intenzionale."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica un evento che si verifica in modo inatteso, spesso con una connotazione di sorpresa o casualità."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "cf7408c1e4655524be9e9797959301e4f79b1f356a431c48578ac6a6cdff0766" .
+
+formulait:LEX_03826_sense skos:definition "Espressione con cui si introduce un caso concreto o un'illustrazione a scopo esplicativo."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'analisi delle attestazioni mostra un uso ricorrente per introdurre esempi concreti."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "2b1ab5fdf8af045bc957856d54ec21a035877687228bfe7759066cf127b92afe" .
+
+formulait:LEX_03827_sense skos:definition "Formula di cortesia utilizzata per sollecitare un'azione o un servizio."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Deriva dall'unione della preposizione \"per\" e del sostantivo \"favore\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "23aa4c977a9d70e2acada05219b0936c6a84651420cfa8165dff7c42db6a4e39" .
+
+formulait:LEX_03882_sense skos:definition "Arrendersi a un impulso irrazionale o emotivo, reagendo in modo eccessivo o sproporzionato."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica una perdita di controllo emotivo, come evidenziato nell'attestazione fornita."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "5b1b60d510ea99eec22ccd3ba7a38f171b04587d538880c47121b2144e7e23a1" .
+
+formulait:LEX_03885_sense skos:definition "Arrabbiarsi, perdere il controllo."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione mostra l'uso in riferimento a una reazione di rabbia o frustrazione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "13cfd3594ccfa697f9114369182e6c1c2dca3506e85fbec6d944aec0bdb924aa" .
+
+formulait:LEX_03914_sense skos:definition "Progetto o percorso delineato per lo sviluppo professionale di un individuo all'interno di un'organizzazione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione si riferisce a una sequenza di obiettivi e azioni volte a progredire nella propria carriera."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "382dd0f19240080d345c2c6f3ef96c847ab9093a14b2df8707a7900c7a20009d" .
+
+formulait:LEX_03950_sense skos:definition "Espressione che indica un termine che si presenta solo al plurale, senza una forma singolare corrispondente."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "Deriva dall'uso latino di \"tantum\" come avverbio, applicato a \"pluralia\" per specificare la forma grammaticale."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "3d1eea3d994767a5acd297cc7100d3968b048257567704af121187fe83c7d917" .
+
+formulait:LEX_04002_sense skos:definition "Espressione idiomatica che indica la produzione o il conseguimento di vantaggi o risultati positivi."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è polirematica, con \"portare\" che assume una funzione causativa rispetto a \"benefici\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "a60052cd8f6a606f7426fae81cd04e497997fffc64de35a9f15342f2300f3357" .
+
+formulait:LEX_04019_sense skos:definition "Esprimere risentimento o astio verso qualcuno per un torto subito, senza volerlo dimenticare o perdonare."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica la persistenza di un sentimento negativo."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "781ea46545bc7e8544f49358202bc89d017b481349cbb91ff488094832a0d2f9" .
+
+formulait:LEX_04041_sense skos:definition "Termine dispregiativo con cui si indica una persona considerata umile, sfortunata o ingenua."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'espressione combina l'aggettivo \"povero\" con il nome \"Cristo\", suggerendo un'identificazione ironica o derisoria con una figura di umiltà e sofferenza."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "fac52fd081e81f72e5ba2d34608446e7d01f352b2c54135d2ca26a18dbd20dde" .
+
+formulait:LEX_04070_sense skos:definition "Sostituire qualcuno o qualcosa in una posizione o funzione precedentemente occupata."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica un'azione di sostituzione, come si evince dalle attestazioni fornite."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "c39f5e8131c0d7061c0134c05fcafb981ec87766975c374b3588eb78b7246ec8" .
+
+formulait:LEX_04088_sense skos:definition "In un contesto didattico, indica l'adozione di un percorso o metodo di insegnamento suggerito o imposto dagli studenti."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "Il contesto dell'unica attestazione suggerisce un significato specifico legato all'istruzione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "85ba492d857b76ad6ebef3f2efd964107a8d82c83c0923329dfdf84e64f49d80" .
+
+formulait:LEX_04090_sense skos:definition "Deriva da un'espressione che indica l'assunzione o l'adozione di qualcosa, in questo caso, delle origini."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione mostra come l'espressione si riferisca all'origine di una parola o concetto."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "3cf83a741cebe3bc5742338661e7626f19b9ecf081bd2ebcb4fb6fbe1ee3beaa" .
+
+formulait:LEX_04092_sense skos:definition "Derivare, nascere da qualcosa o qualcuno."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione mostra il verbo \"prese origine\" riferito alla nascita di una città da accampamenti preesistenti."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "65f13df9970b47a281d05e242ec65eb4a286eaa583359d5849c8e571b7005b76" .
+
+formulait:LEX_04100_sense skos:definition "Ritardare o procrastinare un'azione, guadagnando tempo."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione mostra l'uso in riferimento a un rinvio di incontri."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "0940da7ef3ac87ef60e83e72d1bd20b52d2f1b89903bc836c6e69c13d5a8cb14" .
+
+formulait:LEX_04201_sense skos:definition "Espressione con cui si indica una particolare prospettiva o considerazione su un argomento."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'analisi delle attestazioni mostra un uso ricorrente per introdurre una specifica angolazione di analisi."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "5f882dab9fe2066ac0a9acce57d26e5900d8146ebce31d12aff3f19fcfb0e661" .
+
+formulait:LEX_04362_sense skos:definition "Rifiutarsi di fornire informazioni o di collaborare, opporsi attivamente."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Deriva dall'uso del verbo \"rifutarsi\" nel contesto specifico di un rifiuto a comunicare dati personali."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "fba80e33fc9cb3ca8cd0d603c46203cc5d0ecbd4bed28ad373461f56fe526437" .
+
+formulait:LEX_04408_sense skos:definition "Aumento della temperatura media del pianeta, osservato negli ultimi decenni."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Deriva dalla combinazione di \"riscaldamento\" (aumento di temperatura) e \"globale\" (che interessa l'intero pianeta)."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "38bde12f641163be68c911d4cbb1ed82baa04e254b2a670cecc2085b4a6a011f" .
+
+formulait:LEX_04649_sense skos:definition "Espressione con cui si intende sottolineare con forza e precisione un concetto o un'affermazione, per evitare malintesi o interpretazioni errate."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'analisi dei componenti e dell'attestazione evidenzia la funzione di enfasi e precisazione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "c189874e20e45b1129b4f0986a2b0eed82a68f1222085e1d4da7d78552336456" .
+
+formulait:LEX_04764_sense skos:definition "Espressione polirematica che indica uno stato di benessere fisico o psicologico."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione mostra l'espressione come parte di un concetto più ampio di tranquillità e sicurezza."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "68447e7dddc4c545c645e32b8b4e9617da27ffbc67e59914948459279e68f116" .
+
+formulait:LEX_04767_sense skos:definition "Si riferisce a una costruzione edilizia che si trova nella parte anteriore rispetto a un'altra."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione mostra l'uso in riferimento a una casa o costruzione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "525f9b26f1a79f94b90d2682c928c72b7cf393a908cf832071ca44461c60e8ab" .
+
+formulait:LEX_04769_sense skos:definition "Seguire o controllare con attenzione e impegno, spesso con difficoltà o affanno."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'espressione indica un'azione di monitoraggio o gestione che risulta impegnativa per il soggetto."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "4ff864308107155d3c13460450a302a745c6edb0198e27ee7496cfe452e57170" .
+
+formulait:LEX_04914_sense skos:definition "Periodo di tempo impiegato in attività improduttive o inutili."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Deriva dalla combinazione di \"tempo\" (sostantivo) e \"perso\" (participio passato del verbo \"perdere\")."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "b3fbf67062f6d54b6e26e6568d71a5420d7abbce8c07a100610857ba36407870" .
+
+formulait:LEX_04933_sense skos:definition "Ricordare, non dimenticare; considerare qualcosa come importante o rilevante."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica un'esortazione a non dimenticare un'informazione o un aspetto specifico."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "8f86a3dd586835fab15f830fd4a90679f93431dee01cf4fb36b113bfd971aef8" .
+
+formulait:LEX_04938_sense skos:definition "Rimanere o mantenersi in una determinata posizione, condizione o relazione, spesso con l'intento di aderire a qualcosa o qualcuno."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'analisi delle attestazioni mostra un'accezione di mantenimento o aderenza, sia fisica che figurata."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "770a6bebbd857e546c291a88c8f167c9572ff4d062cc16877cc1f1662c6dfc5a" .
+
+formulait:LEX_04969_sense skos:definition "Abbassare, far cadere o rimuovere qualcosa verso il basso."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione combina l'azione di \"tirare\" con la direzione \"giù\", indicando un movimento discendente."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "581505fc50e3c4f480ad22f3de5230bf2961b98ea5c6405a5d6f997bb1b213f1" .
+
+formulait:LEX_05089_sense skos:definition "Espressione idiomatica che indica una breve pausa, un momento di sospensione o di riflessione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione si configura come un'entità lessicale fissa, con significato non totalmente desumibile dalla somma dei suoi componenti."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "07233b7f7e73dd44e149df33fe692ac66d07f287000c87fa19197e89c2039acc" .
+
+formulait:LEX_05090_sense skos:definition "Quantità considerevole, ancora da raggiungere o da completare."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'attestazione indica una quantità non definita, ma significativa, rimanente."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "6ece6c4133974991ad8eee327af73dc8692f26dd4b60b0c7812e665996307812" .
+
+formulait:LEX_05097_sense skos:definition "Espressione rafforzativa che indica una quantità considerevole o un grado elevato."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione \"un sacco\" funge da avverbio o rafforzativo, modificando aggettivi o verbi."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "d2bfce25b7cb0309e345104be23448a3de4c2aba2a88b5454b904bc890561d9b" .
+
+formulait:LEX_05184_sense skos:definition "Espressione che enfatizza l'autenticità, la completezza o la piena titolarità di qualcosa, spesso in contrapposizione a una forma attenuata o parziale."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione si usa per sottolineare un aspetto specifico, come la proprietà o un tipo di tutela."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "4bb5b34644b2c1231a40fa095858c8937bb12d0620af381d7edb6c3dc6b3b682" .
+
+formulait:LEX_05194_sense skos:definition "Avvicinarsi, in riferimento a persone, significa rendersi più prossimo fisicamente o concettualmente."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Deriva dall'unione del pronome \"vi\" con il verbo \"avvicinare\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "54513adc10b7c12630950f5a4a49b068ecb059a5c45217e63585d461f40e91b1" .
+
+formulait:LEX_05234_sense skos:definition "Desiderio o intenzione di intraprendere un'azione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione mostra l'espressione in contesto di passione e azione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "7866c365ed44631871bf23f936fdbab3a6e2d355b186516599ac9a979e7c2ba5" .
+
+formulait:LEX_05239_sense skos:definition "Espressione idiomatica che indica la volontà di esprimere un'opinione completa e sincera, senza omissioni o riserve."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'attestazione suggerisce un contesto informale e colloquiale."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "d4daa0beba3b254a00aaeec94f2192ee6db5b6b976ccff9b3fa3d64e9eae87a8" .
+
+formulait-enr:definition-generation-gemma3_12b-test a prov:Activity ;
+    prov:endedAtTime "2026-07-29T08:01:57.394974+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-07-29T07:55:01.201533+00:00"^^xsd:dateTime ;
+    formulait-ont:executionMode "test" ;
+    formulait-ont:modelName "gemma3:12b" ;
+    formulait-ont:promptVersion "plain-definition-v3" ;
+    formulait-ont:seed 42 ;
+    formulait-ont:temperature 0.1 .
+
+formulait-ont:generatedDefinition a skos:Concept .
+

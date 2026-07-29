@@ -1,0 +1,4 @@
+DEFINITION: Mettere in scena significa rappresentare una storia o un evento teatrale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

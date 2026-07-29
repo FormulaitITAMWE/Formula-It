@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 1
+SUPPORTED: 2
+OPERATIONAL: R
+REASON: La definizione è chiara ma troppo breve. L'uso di "verbo" non si adatta al testo esempio, che presenta un aggettivo.

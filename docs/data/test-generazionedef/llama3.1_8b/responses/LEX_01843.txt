@@ -1,0 +1,4 @@
+DEFINITION: Esprimere un giudizio critico su qualcosa di fatto nel mondo.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

@@ -1,0 +1,4 @@
+DEFINITION: espressione preposizionale usata per introdurre un esempio specifico
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

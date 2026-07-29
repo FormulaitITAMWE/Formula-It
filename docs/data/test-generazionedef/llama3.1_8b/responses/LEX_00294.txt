@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica che indica una situazione o un elemento che si trova al di là dei limiti o della norma.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

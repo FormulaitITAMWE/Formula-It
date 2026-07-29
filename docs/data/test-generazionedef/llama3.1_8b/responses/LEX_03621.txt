@@ -1,0 +1,4 @@
+DEFINITION: Espressione idiomatica che indica incapacità di capire la situazione o le intenzioni altrui.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

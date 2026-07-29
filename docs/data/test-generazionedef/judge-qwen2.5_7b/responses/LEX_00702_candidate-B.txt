@@ -1,0 +1,7 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 1
+SUPPORTED: 2
+OPERATIONAL: R
+REASON:
+Semantica non precisa. Attestazione corretta ma definizione troppo ampia e vaga.

@@ -1,0 +1,4 @@
+DEFINITION: Fare compagnia significa essere presente e socievole con qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

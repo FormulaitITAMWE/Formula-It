@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica che indica una situazione di comprensione totale e chiarezza.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

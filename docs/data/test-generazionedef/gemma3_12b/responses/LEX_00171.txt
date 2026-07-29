@@ -1,0 +1,4 @@
+DEFINITION: Espressione con cui si introduce qualcosa come esempio o come motivo di interesse.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'attestazione suggerisce un uso introduttivo e non necessariamente formale.

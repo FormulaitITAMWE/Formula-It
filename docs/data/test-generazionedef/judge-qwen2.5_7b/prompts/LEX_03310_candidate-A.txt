@@ -1,0 +1,50 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: mettere in discussione
+
+ATTESTAZIONI:
+- [6001600_5_MWE1] Il segretario dei Popolari-Udeur, Clemente Mastella, afferma che "la leadership di Prodi non è mai stata messa in discussione" e non vede il problema.
+- [0000016_122_MWE1] La tesi è ancora oggi generalmente condivisa, sebbene nuove ricerche nel settore dell'ipercomputazione sembrino volte a metterla in discussione.
+- [7000503_19_MWE1] Mettere in discussione perciò, non significa dare a priori un giudizio negativo sulla situazione esistente e nemmeno affermare la necessità assoluta di cambiamento per il cambiamento, significa invece andare oltre l '"ordinaria manutenzione" delle politiche culturali per aggiornarle ed adeguarle.
+- [6003019_9_MWE1] Il rapporto da Helicobacter e ulcera fu quindi messo in discussione, fino agli studi di popolazione, e tutto fu chiarito.
+- [7000512_36_MWE2] Stiamo proponendo quei valori che nessuno ha il coraggio di proporre ovvero la sicurezza degli abitanti di adria messa in discussione dalla presenza di stranieri che arrivano da ogni dove, stiamo proponendo di fare qualcosa per la città. quello che non è mai stato fatto negli ultimi 20 anni con la direzione proprio di quel partito democratico ex DS, ex Ulivo, ex PCI che non ha saputo presentarsi con le giuste ricette di salvaguardia del territorio e della sua popolazione.
+
+DEFINIZIONE:
+Sottoporre a esame critico, contestando o valutando la validità di un'affermazione, una teoria o una situazione.
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

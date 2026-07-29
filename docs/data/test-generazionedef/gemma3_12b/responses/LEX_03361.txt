@@ -1,0 +1,4 @@
+DEFINITION: Concludere, terminare qualcosa, in particolare una discussione o un litigio.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione mostra l'uso in riferimento a "discussioni personali", suggerendo una connotazione di risoluzione di conflitti.

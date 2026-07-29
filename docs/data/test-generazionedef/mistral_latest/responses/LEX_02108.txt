@@ -1,0 +1,4 @@
+DEFINITION: Fare bene significa eseguire un'azione con successo o in modo ottimale.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

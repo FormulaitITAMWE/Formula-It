@@ -1,0 +1,43 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: sono assolutamente d'asccordo
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-LVC.FULL
+FONTI: PARSEME
+
+COMPONENTI:
+1. lemma=essere; forma=sono; POS=lexinfo:verb
+2. lemma=d'; forma=d'; POS=lexinfo:adposition
+3. lemma=asccordo; forma=asccordo; POS=lexinfo:noun
+
+ATTESTAZIONI:
+- [7000543_13_MWE1] E, altra cosa, please, sono assolutamente d'asccordo con la signora Cinzia (ah le donne, se sono in gamba lo sono davvero!!), questo giovanilismo a tutti i costi non è utile a nessuno, neppure ai giovani!!! è una etichetta rassicurante per chi la utilizza, rassicurante cioè di essere bravo, attento, propositivo.Dire "largo ai giovani" è rassicurante in tal senso, ma la cosa si ferma qui, perché questi giovani che si sentono in diritto di "allargarsi" spesso si allargano malamente, fermi in crocchio per "le stazioni" di Adria col bicchieretto in mano, si disinteressano totalmente di quanto succ
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

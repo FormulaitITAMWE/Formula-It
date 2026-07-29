@@ -1,0 +1,4 @@
+DEFINITION: Prese origine significa derivare da qualcosa, in particolare riferito alla nascita di una città o di un insediamento militare a seguito della stabilizzazione di un accampamento.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

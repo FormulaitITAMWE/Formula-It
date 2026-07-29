@@ -1,0 +1,4 @@
+DEFINITION: Un bel po' è un modo di esprimere che ci sono ancora qualche tempo o distanza prima che qualcosa avvenga o finisca.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione non ha una forma verbale ben definita, quindi la sua posizione grammaticale non è specificata.

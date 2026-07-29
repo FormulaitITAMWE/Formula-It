@@ -1,0 +1,47 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: andare avanti
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-VPC.FULL
+FONTI: CombiNet, MWE_Annotation_ITA, PARSEME
+
+COMPONENTI:
+1. lemma=andare; forma=andare; POS=lexinfo:verb
+2. lemma=avanti; forma=avanti; POS=lexinfo:adverb
+
+ATTESTAZIONI:
+- [7000831_44_MWE1] La scienza deve andare avanti, per assicurare condizioni di vita migliori, ma purtroppo queste sperimentazioni nascondono pagamenti in denaro, fatti a chi ne bisogno: quindi ci si approfitta della necessità.
+- [7000904_77_MWE1] L? ultima edizione di TERI News lo cita per aver detto all? Agenzia per la Protezione dell? Ambiente USA di andare avanti nella regolamentazione delle emissioni di CO2 degli Stati Uniti senza aspettare che il Congresso approvi un? apposita legge.
+- [6003450_17_MWE1] Per oggi i manifestanti hanno vinto una battaglia di una lotta che va avanti da una decina di anni, per difendere il territorio da un'opera considerata inutile dai cittadini, oltre che pericolosa e dannosa per l'immagine e l'economia dei paesi della valle.
+- [MWE_Annotation_ITA__BOD1003_909_MWE1] lì bisogna usare una tabella di diciamo le tabelle non comuni cioè le ca le tablle in cui si va avanti a cinque a sei sigma cioè si va son più lunghe le tabelle che usano lì
+- [7000471_1_MWE5] Quando la realtà ci mette alle strette, la nostra misura non è in grado di offrire il senso di cui abbiamo bisogno per andare avanti.
+- [7000710_19_MWE1] A proposito... ‘sto mese siamo andati avanti un sacco... vuoi vedere che non gli sono venute le sue cose e magari è incinta?
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

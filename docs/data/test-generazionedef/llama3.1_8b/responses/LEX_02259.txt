@@ -1,0 +1,4 @@
+DEFINITION: Fare un passo significa intraprendere un'azione significativa o importante.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

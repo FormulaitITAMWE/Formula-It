@@ -1,0 +1,4 @@
+DEFINITION: espressione che serve a sottolineare l'importanza o la chiarezza di una dichiarazione o a precisare un'affermazione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

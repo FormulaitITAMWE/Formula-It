@@ -1,0 +1,4 @@
+DEFINITION: Assumere rilevanza o valore significativo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione descrive un processo di attribuzione di importanza a qualcosa.

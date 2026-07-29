@@ -1,0 +1,4 @@
+DEFINITION: Mettere in pericolo significa mettere a rischio di essere danneggiati o distrutti, come le isole Maldive e Venezia che potrebbero essere colpite da un aumento del livello delle acque dovuto al surriscaldamento terrestre.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

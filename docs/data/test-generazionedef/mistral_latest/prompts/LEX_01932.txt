@@ -1,0 +1,43 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: è ancora in circolazione
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-LVC.FULL
+FONTI: PARSEME
+
+COMPONENTI:
+1. lemma=essere; forma=è; POS=lexinfo:verb
+2. lemma=in; forma=in; POS=lexinfo:adposition
+3. lemma=circolazione; forma=circolazione; POS=lexinfo:noun
+
+ATTESTAZIONI:
+- [0000417_15_MWE1] Il legname CCA è ancora in circolazione e in uso in molti paesi, ed è stato usato in modo massiccio durante la prima metà del XX secolo per strutture portanti e rivestimenti esterni di edifici in legno, dove c'era il pericolo di marcescenza o di attacchi di insetti.
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

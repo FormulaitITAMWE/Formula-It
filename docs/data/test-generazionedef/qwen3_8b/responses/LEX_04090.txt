@@ -1,0 +1,4 @@
+DEFINITION: prende anche le origini è un'espressione verbale che indica un'origine o un'origine storica di un concetto o termine.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 1
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: Definizione imprecisa; operazione non chiara. Attestazione coerente e utilizzabile senza modifiche.

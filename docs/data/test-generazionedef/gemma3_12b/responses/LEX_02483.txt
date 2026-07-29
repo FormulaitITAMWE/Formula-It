@@ -1,0 +1,4 @@
+DEFINITION: Si riferisce all'azione di funzionare o essere compatibile con determinati sistemi operativi o dispositivi.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'attestazione indica che l'espressione descrive la compatibilità di un software con diversi sistemi operativi.

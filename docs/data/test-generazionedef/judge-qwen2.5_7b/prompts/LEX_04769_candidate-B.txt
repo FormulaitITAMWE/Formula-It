@@ -1,0 +1,49 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: stare dietro
+
+ATTESTAZIONI:
+- [MWE_Annotation_ITA__BOA3015_140_MWE1] è molto faticoso perché oltre a l fatto che devi sempre stare dietro insomma a cercare finanziamenti posti in cui fare teatro persone con cui fare teatro
+- [MWE_Annotation_ITA__BOA3015_96_MWE3] che escono sempre sempre far festa così e questa cosa dopo un po' io non riesco a stare dietro non riesco a starci dietro
+- [MWE_Annotation_ITA__BOA3015_122_MWE1] eh no poi non ho più fatto una s cose così intense no perché cioè o non riesco a tenere a star dietro all' uiniversità
+- [MWE_Annotation_ITA__BOA3015_135_MWE1] è perché per come son fatta io non so se riesc riuscirei a starci a starci dietro cioè a una vita così
+
+DEFINIZIONE:
+Espressione polirematica che indica la necessità di seguire qualcuno o qualcosa con attenzione e costanza.
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

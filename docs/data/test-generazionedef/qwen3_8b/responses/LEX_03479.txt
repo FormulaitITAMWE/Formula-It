@@ -1,0 +1,4 @@
+DEFINITION: espressione che introduce un periodo di tempo intercalato tra due eventi
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

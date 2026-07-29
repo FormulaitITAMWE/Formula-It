@@ -1,0 +1,4 @@
+DEFINITION: indicare che un'origine è stata presa da un'azione o un evento
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

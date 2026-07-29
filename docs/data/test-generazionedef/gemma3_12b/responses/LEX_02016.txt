@@ -1,0 +1,4 @@
+DEFINITION: Espressione idiomatica che indica la completa comprensione o assenza di dubbi su una questione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione fornita suggerisce un senso di chiarezza e comprensione.

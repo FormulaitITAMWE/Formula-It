@@ -1,0 +1,4 @@
+DEFINITION: Espressione con cui si indica che qualcosa avviene o si verifica in occasioni specifiche e non regolari.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione mostra l'uso per indicare un'azione che si ripete in momenti diversi e non secondo una sequenza fissa.

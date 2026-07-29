@@ -1,0 +1,4 @@
+DEFINITION: Ciclo di studi è un insieme di attività didattiche organizzate in una sequenza temporale per imparare un determinato argomento.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

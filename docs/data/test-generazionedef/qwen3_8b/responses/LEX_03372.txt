@@ -1,0 +1,4 @@
+DEFINITION: Esprimere un'emozione forte causata da qualcosa
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

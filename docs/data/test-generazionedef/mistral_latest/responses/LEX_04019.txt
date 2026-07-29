@@ -1,0 +1,4 @@
+DEFINITION: Portiamo rancore indica portare una rancida o tenace rabbia verso qualcuno o qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è implicita nella frase fornita, ma non ci sono attestazioni esplicitamente che la definiscono in modo autonomo e breve.

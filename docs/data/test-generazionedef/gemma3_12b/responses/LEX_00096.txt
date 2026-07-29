@@ -1,0 +1,4 @@
+DEFINITION: Locuzione avverbiale che introduce un elemento da escludere da una considerazione o valutazione generale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione introduce un'eccezione o una limitazione rispetto a quanto detto precedentemente.

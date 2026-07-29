@@ -1,0 +1,4 @@
+DEFINITION: Essere catturati o conquistati da qualcuno, spesso in un contesto di conflitto o pericolo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica il passaggio del controllo o del possesso di qualcosa o qualcuno a un'entità avversaria.

@@ -1,0 +1,44 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: mi colpisce
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-IRV
+FONTI: PARSEME
+
+COMPONENTI:
+1. lemma=mi; forma=mi; POS=lexinfo:pronoun
+2. lemma=colpire; forma=colpisce; POS=lexinfo:verb
+
+ATTESTAZIONI:
+- [7000420_51_MWE1] Io non scrivo molto, scrivo quello che mi colpisce e cerco di riportarlo sulla scia delle emozioni che ho provato io.
+- [7000458_4_MWE1] " Mi colpisce la gravità spaventosa che consegniamo alle generazioni future nella frattura dell'idea dell'umano.
+- [7000408_16_MWE1] Da ultimo mi ha colpito Renato Soru, del PD, presidente della Sardegna, che si è dimesso il 25 novembre scorso, perché esponenti del suo stesso partito (sottolineo, per non essere frainteso, che è un problema di persone, non di partiti) hanno votato contro la legge urbanistica da lui presentata, che ha come obiettivo di limitare la devastazione selvaggia delle coste della Sardegna.
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

@@ -1,0 +1,4 @@
+DEFINITION: (pronom. riflessivo + verb) Sottoporsi a un movimento di libratura, sollevarsi in aria con un moto leggero e controllato.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione descrive un'azione di libratura compiuta da un soggetto che si riferisce a sé stesso.

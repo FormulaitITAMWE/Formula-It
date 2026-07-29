@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica formata da "in" e "misura", utilizzata per indicare un grado o una quantità.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: Nessuna

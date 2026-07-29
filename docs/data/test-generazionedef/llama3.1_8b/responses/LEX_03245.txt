@@ -1,0 +1,4 @@
+DEFINITION: Espressione di sollievo per una situazione meno negativa del previsto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

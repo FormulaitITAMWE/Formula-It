@@ -1,0 +1,4 @@
+DEFINITION: Il verbo "m'innamoravo" indica un passato di innamorarsi con riferimento a sé stesso (reflexivo).
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

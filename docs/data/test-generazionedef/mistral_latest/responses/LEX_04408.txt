@@ -1,0 +1,4 @@
+DEFINITION: Il riscaldamento globale indica un aumento generale e duraturo della temperatura sulla Terra, che si verifica a livello planetario.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Corso di studi è un insieme organico di materie insegnate in un determinato periodo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

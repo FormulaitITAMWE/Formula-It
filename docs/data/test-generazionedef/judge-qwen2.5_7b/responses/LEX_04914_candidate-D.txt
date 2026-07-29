@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: La definizione è chiara ma potrebbe essere più precisa. L'attestazione è coerente con la definizione.

@@ -1,0 +1,4 @@
+DEFINITION: espressione polirematica formata da "del" e "tutto", indicante un grado di verità o realizzazione parziale.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

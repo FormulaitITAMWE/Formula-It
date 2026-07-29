@@ -1,0 +1,4 @@
+DEFINITION: In un contesto didattico, indica l'adozione di un percorso o metodo di insegnamento suggerito o imposto dagli studenti.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: Il contesto dell'unica attestazione suggerisce un significato specifico legato all'istruzione.

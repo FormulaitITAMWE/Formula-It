@@ -1,0 +1,4 @@
+DEFINITION: Avverbio che rafforza un'affermazione, equivalente a "certamente" o "certo".
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione fornita è insufficiente per una definizione più precisa, ma permette di identificare la funzione rafforzativa.

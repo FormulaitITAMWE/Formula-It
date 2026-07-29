@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica formata da tre componenti: "punto", "di" e "vista", che indica una prospettiva o un punto di osservazione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

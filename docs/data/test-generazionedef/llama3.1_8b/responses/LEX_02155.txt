@@ -1,0 +1,4 @@
+DEFINITION: Fare finta significa comportarsi come se qualcosa fosse vera o esistesse quando in realtà non è così.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

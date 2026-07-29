@@ -1,0 +1,4 @@
+DEFINITION: procedere in una direzione o in un'azione specifica
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

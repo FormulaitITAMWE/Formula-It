@@ -1,0 +1,4 @@
+DEFINITION: esprimere un comportamento stravagante o irrazionale
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

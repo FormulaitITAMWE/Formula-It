@@ -1,0 +1,4 @@
+DEFINITION: Espressione che enfatizza l'autenticità, la completezza o la piena titolarità di qualcosa, spesso in contrapposizione a una forma attenuata o parziale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione si usa per sottolineare un aspetto specifico, come la proprietà o un tipo di tutela.

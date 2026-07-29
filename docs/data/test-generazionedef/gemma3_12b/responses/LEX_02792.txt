@@ -1,0 +1,4 @@
+DEFINITION: Avverbiale che indica un grado o una quantità limitata.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'attestazione mostra l'uso in un contesto di comparazione, suggerendo un'idea di quantità ridotta.

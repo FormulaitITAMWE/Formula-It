@@ -1,0 +1,6 @@
+SEMANTIC: 3
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: La definizione è chiara e corretta semantica e attestazione. L'uso di "è un'espressione" rende la frase un po' confusa.

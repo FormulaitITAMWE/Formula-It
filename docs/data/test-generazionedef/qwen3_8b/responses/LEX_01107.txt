@@ -1,0 +1,4 @@
+DEFINITION: periodo di tempo dedicato all'acquisizione di conoscenze in un ambito specifico
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Termine dispregiativo con cui si indica una persona considerata umile, sfortunata o ingenua.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'espressione combina l'aggettivo "povero" con il nome "Cristo", suggerendo un'identificazione ironica o derisoria con una figura di umiltà e sofferenza.

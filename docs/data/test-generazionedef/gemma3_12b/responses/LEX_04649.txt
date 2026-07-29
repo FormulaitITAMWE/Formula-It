@@ -1,0 +1,4 @@
+DEFINITION: Espressione con cui si intende sottolineare con forza e precisione un concetto o un'affermazione, per evitare malintesi o interpretazioni errate.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'analisi dei componenti e dell'attestazione evidenzia la funzione di enfasi e precisazione.

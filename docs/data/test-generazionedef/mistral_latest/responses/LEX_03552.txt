@@ -1,0 +1,4 @@
+DEFINITION: Non avere peli sulla lingua significa esprimersi senza timore di dire ciò che si pensa, con una certa chiarezza e coerenza.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è attestata in due frasi diverse, dove il verbo "avere" indica l'avere la capacità di esprimersi senza timore o con chiarezza e coerenza. Il termine "peli sulla lingua" è un metonimia per indicare una timidezza o una reticenza nell'esprimere le proprie opinioni.

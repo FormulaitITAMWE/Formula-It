@@ -1,0 +1,50 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: a meno che
+
+ATTESTAZIONI:
+- [MWE_Annotation_ITA__BOD2018_285_MWE2] vabbé al di là non offre niente non mh cioè comunque continuano a lavorarci le persone che ci hanno lavorato da una vita ma per i giovani non c' è possibilità lavorativa a meno che non ti accontenti comunque di lavorare al bar
+- [MWE_Annotation_ITA__BOD2018_70_MWE2] quindi appena ti sposti un po' dal centro a meno che non sia proprio la zona residenziale nuova eh entri molto nella campagna e dove abito io appunto è un aggregato di
+- [MWE_Annotation_ITA__BOD2018_287_MWE1] però è è difficile insomma io da ingegnere a meno che non vado a lavorare in uno studio di ingegneria
+- [MWE_Annotation_ITA__BOA1010_230_MWE2] allora nella regola del learning agreement a meno che non l' abbiano cambiata di recente
+- [MWE_Annotation_ITA__TOD1005_619_MWE1] a meno che non si considerano i dialetti arabi
+
+DEFINIZIONE:
+Espressione polirematica che indica una condizione necessaria per qualcosa a meno che non si verifichi un'altra circostanza.
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

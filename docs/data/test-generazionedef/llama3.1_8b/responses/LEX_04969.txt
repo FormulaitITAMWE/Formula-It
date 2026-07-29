@@ -1,0 +1,4 @@
+DEFINITION: Verbo transitivo che significa trascinare qualcosa verso il basso.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

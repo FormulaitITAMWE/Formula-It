@@ -1,0 +1,48 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: porta i suoi benefici
+
+ATTESTAZIONI:
+- [0000259_44_MWE1] La divisione del lavoro porta i suoi benefici in termini produttivi anche quando induce la differenziazione fra mestieri e professioni.
+- [7000903_4_MWE1] Semmai, "parassiti" appunto dovrebbero essere considerati coloro i quali continuano ad alimentare tale mistificazione e sostanziale confusione, perchè il risultato di tale azione può portare benefici solo a costoro (cioè chi lucra e si arricchisce con la promozione di tali inefficaci e costosissimi strumenti), illudendo anche che questo potrebbe portare a sviluppo ed occupazione.
+- [7000699_8_MWE1] Francamente credo che ogni elemento che possa portare benefici a chi soffre sia positivo (dall'aborto chirurgico siamo passati all'aborto farmacologico con conseguenti vantaggi fisici per la donna ed economici per la struttura sanitaria in quanto la somministrazione viene attuata in Day Hospital senza ricovero) e se una donna crede in Dio attua, prima e dopo, tutte le scelte che questa sua fede impone.
+
+DEFINIZIONE:
+Espressione idiomatica che indica la produzione o il conseguimento di vantaggi o risultati positivi.
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

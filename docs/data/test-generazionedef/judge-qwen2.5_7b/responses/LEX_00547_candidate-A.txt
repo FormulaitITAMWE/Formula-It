@@ -1,0 +1,6 @@
+SEMANTIC: 3
+ATTESTATION: 2
+LEXICOGRAPHIC: 3
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: La definizione è chiara e corretta. L'attestazione presenta alcuni problemi di coerenza ma il termine viene comunque utilizzato nel senso giusto.

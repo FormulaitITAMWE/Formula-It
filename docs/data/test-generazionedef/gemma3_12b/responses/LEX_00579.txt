@@ -1,0 +1,4 @@
+DEFINITION: Assumere un valore significa attribuire o acquisire una quantità o un grado specifico.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Deriva dall'uso del verbo "assumere" nel senso di "prendere" o "ricevere" in combinazione con il sostantivo "valore".

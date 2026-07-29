@@ -1,0 +1,4 @@
+DEFINITION: Apre una società aziendale.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

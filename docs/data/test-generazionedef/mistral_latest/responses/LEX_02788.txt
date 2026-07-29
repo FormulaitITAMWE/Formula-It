@@ -1,0 +1,4 @@
+DEFINITION: Preposizione che indica una posizione centrale o intermedia tra due punti, come in esempio "in mezzo a".
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Sostituire qualcuno o qualcosa in una posizione o funzione precedentemente occupata.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un'azione di sostituzione, come si evince dalle attestazioni fornite.

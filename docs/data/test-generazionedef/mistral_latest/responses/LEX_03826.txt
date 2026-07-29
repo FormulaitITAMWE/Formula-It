@@ -1,0 +1,7 @@
+POS: preposition
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/mwe-annotation-ita/mwe-UNKNOWN
+FONTI: MWE_Annotation_ITA
+DEFINITION: Indica un esempio o una situazione specifica, utilizzata per illustrare una regola generale o un concetto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione "per esempio" è usata per dare un esempio o per spiegare qualcosa in modo più chiaro, utilizzando una situazione specifica come riferimento.

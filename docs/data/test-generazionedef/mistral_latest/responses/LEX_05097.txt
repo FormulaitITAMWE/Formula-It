@@ -1,0 +1,4 @@
+DEFINITION: Un sacco indica una quantità considerevole di qualcosa, spesso in senso dispregiativo per indicare un'eccessiva presenza o un'insostenibile situazione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è polirematica e non ha una definizione precisa, ma si riferisce a una quantità considerevole di qualcosa. Il suo uso spesso è dispregiativo o ironico.

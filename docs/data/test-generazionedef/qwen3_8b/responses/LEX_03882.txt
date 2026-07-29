@@ -1,0 +1,4 @@
+DEFINITION: Perdere la testa significa reagire con eccessiva emozione o panico a una situazione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

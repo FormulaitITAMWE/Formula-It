@@ -1,0 +1,4 @@
+DEFINITION: Verbo che significa organizzare o creare qualcosa di nuovo.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

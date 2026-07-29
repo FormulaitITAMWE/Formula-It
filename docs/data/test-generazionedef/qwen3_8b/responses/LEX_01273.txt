@@ -1,0 +1,4 @@
+DEFINITION: muoversi rapidamente verso un punto di intervento o di soccorso
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

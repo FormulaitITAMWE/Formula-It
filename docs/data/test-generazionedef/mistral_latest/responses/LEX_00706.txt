@@ -1,0 +1,4 @@
+DEFINITION: Avere paura significa avere timore o preoccupazione verso qualcosa o qualcuno.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

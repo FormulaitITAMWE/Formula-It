@@ -1,0 +1,4 @@
+DEFINITION: chiamare in causa significa coinvolgere qualcuno in un contesto di discussione o decisione
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

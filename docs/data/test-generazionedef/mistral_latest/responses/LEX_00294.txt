@@ -1,0 +1,4 @@
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: Due attestazioni indicano l'uso di "al di fuori" come espressione polirematica per indicare una posizione o situazione che si trova al di là dei limiti normali, oltre a qualcosa di comune o previsto.
+DEFINITION: Espressione polirematica che indica una posizione o situazione che si trova al di là dei limiti normali, oltre a qualcosa di comune o previsto.

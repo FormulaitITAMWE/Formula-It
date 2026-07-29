@@ -1,0 +1,4 @@
+DEFINITION: Verbale che esprime l'idea di mantenere una posizione o un atteggiamento.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

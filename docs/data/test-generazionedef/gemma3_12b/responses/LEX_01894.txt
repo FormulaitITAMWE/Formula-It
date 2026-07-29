@@ -1,0 +1,4 @@
+DEFINITION: Espressione idiomatica che indica piena e convinta approvazione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'analisi dei componenti e dell'attestazione suggerisce un significato figurato di assenso totale.

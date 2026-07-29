@@ -1,0 +1,4 @@
+DEFINITION: essere ancora in circolazione significa che qualcosa è ancora utilizzato o presente nel mercato.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

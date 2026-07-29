@@ -1,0 +1,4 @@
+DEFINITION: Espressione idiomatica che indica la volontà di esprimere un'opinione completa e sincera, senza omissioni o riserve.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'attestazione suggerisce un contesto informale e colloquiale.

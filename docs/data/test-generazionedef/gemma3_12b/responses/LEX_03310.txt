@@ -1,0 +1,4 @@
+DEFINITION: Sottoporre a esame critico, contestando o valutando la validità di un'affermazione, una teoria o una situazione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un'azione di valutazione critica, implicando una potenziale contestazione.

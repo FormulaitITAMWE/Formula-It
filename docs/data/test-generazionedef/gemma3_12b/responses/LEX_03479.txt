@@ -1,0 +1,4 @@
+DEFINITION: Congiunzione avverbiale che indica un'azione o un periodo di tempo che si svolge parallelamente a un'altra azione o periodo di tempo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'analisi dei contesti mostra un significato di simultaneità o di svolgimento parallelo.

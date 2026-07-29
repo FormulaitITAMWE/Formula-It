@@ -1,0 +1,47 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: ad esempio
+POS: non specificata
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/mwe-annotation-ita/mwe-UNKNOWN
+FONTI: MGLF, MWE_Annotation_ITA
+
+COMPONENTI:
+1. lemma=ad; forma=ad; POS=lexinfo:preposition
+2. lemma=esempio; forma=esempio; POS=lexinfo:noun
+
+ATTESTAZIONI:
+- [MWE_Annotation_ITA__TOC1005_34_MWE1] lasciare al trustee eh determinati beni eh per evi ad esempio per evitare che li dovesse gestire direttamente il figlio primogenito magari poco eh abile nella gestione ma comunque voleva garantire che il patrimonio si perpetrasse all' interno della sua dinastia
+- [MWE_Annotation_ITA__TOC1005_103_MWE1] gli impone di co anche nel caso in cui ad esempio il eh mh si faceva anche riferimento al caso in cui questo questo s trustee vendesse il bene
+- [MWE_Annotation_ITA__TOC1005_222_MWE1] ah perché eh mh io mi ricordo ah un riferimento al romanticismo storiografico per cui ad esempio il eh il common law e ci ehm gli storici inglesi sottolineavano nettamente la profonda divisione tra quella che è il common law e il civil law eh proprio eh partendo dalla storia cioè ritendendo che gli ven gli eventi storici
+- [MWE_Annotation_ITA__TOC1005_33_MWE1] eh però ad esempio il eh il problema che si poneva era nel caso in cui ad esempio un soggetto decidesse di
+- [MWE_Annotation_ITA__BOC1007_158_MWE1] eh un test ad esempio eh di ascolto che vuole verificare la capacità di comprensione orale di un allievo
+- [MWE_Annotation_ITA__BOC1007_432_MWE1] con ad esempio eh le proiezioni video alla televisione oppure le cassette di registrazione
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

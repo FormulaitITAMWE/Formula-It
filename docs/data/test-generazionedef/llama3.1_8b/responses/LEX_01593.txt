@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica che indica la posizione di qualcosa rispetto a un soggetto, indicando una relazione spaziale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

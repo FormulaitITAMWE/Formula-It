@@ -1,0 +1,4 @@
+DEFINITION: Lanciare un appello significa invocare pubblicamente qualcuno per fare qualcosa, solitamente in una situazione di emergenza o di grave necessità.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

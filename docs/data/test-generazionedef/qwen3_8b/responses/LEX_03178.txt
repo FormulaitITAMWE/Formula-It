@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica un progressivo incremento o decremento nel tempo
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

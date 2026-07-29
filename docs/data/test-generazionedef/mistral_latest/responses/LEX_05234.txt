@@ -1,0 +1,4 @@
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'espressione "voglia di fare" è un esempio di MWE (Multi-word Expression) che indica una passione o desiderio di fare qualcosa.
+DEFINITION: Passione o desiderio di fare qualcosa.

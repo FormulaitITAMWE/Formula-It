@@ -1,0 +1,4 @@
+DEFINITION: Locuzione prepositiva che indica una posizione intermedia o una situazione di coinvolgimento.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione si basa sull'unica attestazione fornita e sulla combinazione dei componenti lessicali.

@@ -1,0 +1,6 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 3
+OPERATIONAL: R
+REASON: Definizione imprecisa e l'uso è limitato alle attestazioni fornite.

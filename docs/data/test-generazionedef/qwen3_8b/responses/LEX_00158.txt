@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica un momento precedente ma non precisato nel tempo
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 1
+SUPPORTED: 2
+OPERATIONAL: R
+REASON: La definizione è troppo ampia e non cattura l'idea di movimento rapido o insolito. L'attestazione è coerente ma presenta un errore grammaticale (manca il verbo).

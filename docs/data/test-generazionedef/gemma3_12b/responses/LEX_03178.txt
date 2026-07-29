@@ -1,0 +1,4 @@
+DEFINITION: Avverbiale composto da due occorrenze del termine "man", seguito da "mano", che indica un processo graduale, progressivo o sequenziale.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'attestazione mostra l'uso ripetuto dell'espressione, suggerendo un significato di gradualità.

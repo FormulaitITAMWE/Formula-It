@@ -1,0 +1,4 @@
+DEFINITION: Essere d'asccordo significa essere in accordo, concordare su qualcosa, avere lo stesso opinione o punto di vista.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: L'espressione è attestata nell'esempio fornito e si riferisce alla concordanza su un argomento specifico (il giovanilismo a tutti i costi).

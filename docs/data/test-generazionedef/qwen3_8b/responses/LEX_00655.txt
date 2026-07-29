@@ -1,0 +1,4 @@
+DEFINITION: avere effetto significa causare un impatto o una conseguenza su qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

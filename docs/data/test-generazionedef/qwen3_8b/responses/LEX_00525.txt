@@ -1,0 +1,4 @@
+DEFINITION: aprire società è un'espressione che indica la creazione di un'azienda o di un'entità giuridica.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

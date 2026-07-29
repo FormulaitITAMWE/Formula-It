@@ -1,0 +1,4 @@
+DEFINITION: espressione preposizionale introdotta da "a" seguita da "proposito", usata per introdurre un argomento o una discussione
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

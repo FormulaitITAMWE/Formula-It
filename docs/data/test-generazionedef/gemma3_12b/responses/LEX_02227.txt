@@ -1,0 +1,4 @@
+DEFINITION: Agire intenzionalmente per suscitare reazioni o polemiche attraverso provocazioni intense.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione si basa sull'attestazione e sulla combinazione dei lemmi "fare" e "provocazioni", interpretando l'avverbio "forti" come intensificatore.

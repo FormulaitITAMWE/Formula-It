@@ -1,0 +1,4 @@
+DEFINITION: Fare in modo soddisfacente o efficace.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

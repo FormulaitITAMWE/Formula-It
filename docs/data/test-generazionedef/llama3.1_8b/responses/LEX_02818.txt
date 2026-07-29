@@ -1,0 +1,4 @@
+DEFINITION: Espressione idiomatica che indica la realtà effettiva o l'aspetto pratico di una situazione.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

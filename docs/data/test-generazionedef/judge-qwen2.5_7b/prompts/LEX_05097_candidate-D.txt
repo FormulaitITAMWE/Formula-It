@@ -1,0 +1,51 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: un sacco
+
+ATTESTAZIONI:
+- [MWE_Annotation_ITA__BOD2018_280_MWE1] è molto più mh familiare cioè comunque ci stanno un sacco de famiglie cioè a bologna non ci stanno cioè in via zamboni non ce l' ho mai vista una famiglia
+- [MWE_Annotation_ITA__BOD2018_171_MWE1] era strano che non avessi nessuno con cui parlà prima di cioè proprio mi faceva un sacco strano
+- [MWE_Annotation_ITA__BOD2018_408_MWE1] sì ancona pure a me me l' hanno un sacco sc a parte io mh cioè non c' era lingue
+- [MWE_Annotation_ITA__BOD2018_170_MWE1] cioè ho sentito un sacco la differenza anzi i primi giorni
+- [MWE_Annotation_ITA__BOD2018_169_MWE1] e anche a me m' ha fatto un sacco la differenza
+- [MWE_Annotation_ITA__TOA3012_205_MWE1] bella vero mh madò un sacco
+
+DEFINIZIONE:
+Espressione idiomatica che indica una grande quantità di qualcosa.
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

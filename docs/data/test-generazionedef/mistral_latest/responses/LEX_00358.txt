@@ -1,0 +1,4 @@
+DEFINITION: Simultaneamente, in italiano, è un'espressione polirematica che indica la contemporaneità di due o più eventi, condizioni o stati.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è composta da "al" (preposizione fusa), "stesso" (aggettivo) e "tempo" (nome comune). Le attestazioni fornite mostrano che l'espressione può essere utilizzata per indicare contemporaneità di eventi positivi o negativi, o per esprimere una situazione in cui due cose sono vere allo stesso tempo.

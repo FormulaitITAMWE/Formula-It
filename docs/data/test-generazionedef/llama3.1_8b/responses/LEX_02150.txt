@@ -1,0 +1,4 @@
+DEFINITION: Fare fatica significa incontrare difficoltà o sforzi per raggiungere un obiettivo o compiere una cosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

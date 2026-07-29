@@ -1,0 +1,4 @@
+DEFINITION: Avere obiettivo significa avere come scopo o finalità una determinata azione o risultato.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: L'esempio fornito mostra l'uso del verbo "avere" con il significato di "presentare un obiettivo".

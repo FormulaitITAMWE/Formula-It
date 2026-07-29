@@ -1,0 +1,4 @@
+DEFINITION: L'espressione "al massimo" è una locuzione polirematica che indica un limite superiore, il più alto possibile, ma senza implicare un valore preciso.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione non ha un significato preciso e può essere utilizzata in modo flessibile a seconda del contesto.

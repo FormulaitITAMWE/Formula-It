@@ -1,0 +1,4 @@
+DEFINITION: Esprimere il desiderio o la necessità di ottenere informazioni o un'autorizzazione, tramite un'azione verbale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione si riferisce all'atto di porre una richiesta formale o informale.

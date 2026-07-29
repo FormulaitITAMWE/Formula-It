@@ -1,0 +1,51 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: fare bene
+
+ATTESTAZIONI:
+- [7000399_7_MWE3] Commentare con assenso o dissenso le iniziative, dire "poteva essere fatto meglio", "sono stanco delle solite cose...". "quest'anno hanno fatto le cose fatte bene", "l'altro anno era meglio".
+- [7000580_40_MWE1] le altre domande per il momento non sò rispondere ma forse se ci sarà un nuovo inizio con o forse ci sarà la fine e ritorneremo nel nostro silenzio togliendoci da questo gioco diabolico che non fa affatto bene a una società che vuole cresce e tantomeno al futuro della città.
+- [7000693_3_MWE1] L'amministrazione comunale ha fatto bene a fare pressione sui tecnici dell'ATER e invito il sindaco a valutare le situazioni più gravi per le quali si può pensare di deliberare lo stanziamento di un fondo per mette a norma un ristretto gruppo di immobili da assegnare a queste persone.
+- [7000512_22_MWE1] Crediamo sia importante mettere delle regole alla civile e duratura convivenza, in modo da evitare la scarsa considerazione degli stranieri che già sta maturando in molti cittadini italiani e che non fa bene a nessuno soprattutto in un periodo di crisi, già a corto di abitazioni e di lavoro.
+- [7000820_4_MWE1] RONDINA – Questo modo, alquanto discutibile, con cui ha portato la questione il consigliere Spinello, non è corretta in quanto la scelta è di esclusivo compito del sindaco, e portarlo in Consiglio comunale è voler portare polemiche che non fanno bene a nessuno, ne alla maggioranza ne all'opposizione.
+- [7000485_5_MWE1] Non serve la bacchetta magica per fare bene il proprio lavoro, occorre capacità, caparbietà e competenza lo slogan della nostra lista.
+
+DEFINIZIONE:
+Fare in modo soddisfacente o efficace.
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

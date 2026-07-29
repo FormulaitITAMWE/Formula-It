@@ -1,0 +1,4 @@
+DEFINITION: "a meno che" è una espressione polirematica italiana che indica una condizione necessaria per evitare un determinato stato o evento.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione implica che, se la condizione non si verifica, il risultato sarà negativo o non desiderabile.

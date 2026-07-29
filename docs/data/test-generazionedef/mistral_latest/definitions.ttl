@@ -1,0 +1,914 @@
+@prefix formulait: <https://w3id.org/formulait/resource/> .
+@prefix formulait-enr: <https://w3id.org/formulait/enrichment/> .
+@prefix formulait-ont: <https://w3id.org/formulait/ontology/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+formulait-ont:definitionConfidence a rdf:Property .
+
+formulait-ont:definitionNotes a rdf:Property .
+
+formulait-ont:definitionStatus a rdf:Property .
+
+formulait-ont:executionMode a rdf:Property .
+
+formulait-ont:modelName a rdf:Property .
+
+formulait-ont:needsReview a skos:Concept .
+
+formulait-ont:promptVersion a rdf:Property .
+
+formulait-ont:responseHash a rdf:Property .
+
+formulait-ont:seed a rdf:Property .
+
+formulait-ont:temperature a rdf:Property .
+
+formulait:LEX_00012_sense skos:definition "Estrazione a caso di qualcosa senza un criterio preciso."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Attestazioni presenti in MWE_Annotation_ITA."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "b8c9541d79b1118de16b4a3e81e480d3257095e2063c685337ad4a75b61e3842" .
+
+formulait:LEX_00079_sense skos:definition "\"a meno che\" è una espressione polirematica italiana che indica una condizione necessaria per evitare un determinato stato o evento."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione implica che, se la condizione non si verifica, il risultato sarà negativo o non desiderabile."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "7075ec763e2ab76370fe10356dc4bbc9e4956defafb46b629e1bbbe142e20359" .
+
+formulait:LEX_00096_sense skos:definition "Una espressione polirematica in cui la preposizione \"a parte\" indica una separazione o un'esclusione di qualcosa dal discorso principale, mentre il sostantivo \"parte\" si riferisce a un aspetto specifico del discorso."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "91b275549201cb0a0c49a1bf1e3c82149693303e69b15b34f1731ff2bc5f8e1c" .
+
+formulait:LEX_00100_sense skos:definition "A patto che è una locuzione polirematica italiana che indica una condizione implicita per l'accettazione di un'offerta o di un accordo."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e38e3b01b0bc143df0e6a194e81d1b6addc5e29d37bf87535023ca823363fc87" .
+
+formulait:LEX_00118_sense skos:definition "Preposizione che indica riferimento a un proposito generale."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Attestata nella frase \"a proposito\" con significato di \"riguardo al proposito\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "008b40d53efa07fa35eb991a25fd157ec99275d4bd8c518121fbee01dd0496c1" .
+
+formulait:LEX_00158_sense skos:definition "Il MWE \"a suo tempo\" indica un periodo di tempo imprecisato nel passato, in cui qualcosa è stato detto a qualcuno."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione fornita mostra che il MWE può essere utilizzato per indicare un periodo di tempo imprecisato nel passato, in cui qualcosa è stato detto a qualcuno."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e28c92e8c3bb5f725b25a9cfb46c9643b64ab57495c10cd87790b0201ef8e893" .
+
+formulait:LEX_00171_sense skos:definition "Utilizzato per indicare il motivo o la ragione di qualcosa, in un senso informale e spesso ironico o sarcastico."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione \"a titolo di\" è utilizzata come preposizione seguita da un sostantivo (titolo) per indicare il motivo o la ragione di qualcosa, in un senso informale e spesso ironico o sarcastico. L'attestazione fornita mostra l'uso dell'espressione nella frase \"ah poi così a titolo di curiosità\", dove l'oratore utilizza l'espressione per indicare che sta raccontando una storia solo per intrattenimento e non ha alcun proposito preciso."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e7afeb15c1bb4d70b04fc978bcfc680a52e8d6459b102184d4be10127860e36f" .
+
+formulait:LEX_00213_sense skos:definition "L'acquisito ha acquisito notevole importanza indica che la cosa o il concetto è ormai riconosciuta come importante e versatile nella comunità scientifica."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "f520122822dcac7386c887692c5077b588197a0319769f2df58f5cb56915c8f4" .
+
+formulait:LEX_00222_sense skos:definition "Utilizzare 'ad esempio' per indicare un caso ipotetico o un esempio specifico."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "fcf5a9b01957e393687f8bc314b793beae210002bb4b7d77ba3e7573f4ce4026" .
+
+formulait:LEX_00268_sense skos:definition "Agire per vie legali è l'atto di intraprendere azioni giuridiche in modo regolare e conforme alle leggi, per risolvere un problema o ottenere una determinata decisione legale."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "94432bce5212ddb245388ecab140bea3b77643ce5b997d030c66b228f91a6e7b" .
+
+formulait:LEX_00294_sense skos:definition "Espressione polirematica che indica una posizione o situazione che si trova al di là dei limiti normali, oltre a qualcosa di comune o previsto."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "Due attestazioni indicano l'uso di \"al di fuori\" come espressione polirematica per indicare una posizione o situazione che si trova al di là dei limiti normali, oltre a qualcosa di comune o previsto. DEFINITION: Espressione polirematica che indica una posizione o situazione che si trova al di là dei limiti normali, oltre a qualcosa di comune o previsto."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "02893a3f9f4ae20c48904224787c2cf9468cc8ab82421b9be6ee292ea9927729" .
+
+formulait:LEX_00326_sense skos:definition "L'espressione \"al massimo\" è una locuzione polirematica che indica un limite superiore, il più alto possibile, ma senza implicare un valore preciso."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione non ha un significato preciso e può essere utilizzata in modo flessibile a seconda del contesto."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "561e96fa92504d170a3f769cb0f926130ab7a2e864da6c1a99930ccc0dac9849" .
+
+formulait:LEX_00358_sense skos:definition "Simultaneamente, in italiano, è un'espressione polirematica che indica la contemporaneità di due o più eventi, condizioni o stati."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è composta da \"al\" (preposizione fusa), \"stesso\" (aggettivo) e \"tempo\" (nome comune). Le attestazioni fornite mostrano che l'espressione può essere utilizzata per indicare contemporaneità di eventi positivi o negativi, o per esprimere una situazione in cui due cose sono vere allo stesso tempo."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e960787eac102321388b269032d36fad57213dfde89cf25a8dff3acde77466c8" .
+
+formulait:LEX_00388_sense skos:definition "Espressione polirematica che indica la presenza di qualcosa all'interno di un determinato luogo o contesto, utilizzando il preposizione fusa \"all'\" e il sostantivo \"interno\" con la preposizione \"di\". Esempi: - Il allievo è stato sottoposto a quel test e evitare di inserirlo magari all' interno di una classe dove il livello (MWE_Annotation_ITA__BOC1007_88_MWE1) - La probabilità all' interno di questo sia uno (MWE_Annotation_ITA__BOD1003_185_MWE1)"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "Definizione basata su attestazioni multiple e conoscenza linguistica interna. DEFINITION: Espressione polirematica che indica la presenza di qualcosa all'interno di un determinato luogo o contesto, utilizzando il preposizione fusa \"all'\" e il sostantivo \"interno\" con la preposizione \"di\". Esempi: - Il allievo è stato sottoposto a quel test e evitare di inserirlo magari all' interno di una classe dove il livello (MWE_Annotation_ITA__BOC1007_88_MWE1) - La probabilità all' interno di questo sia uno (MWE_Annotation_ITA__BOD1003_185_MWE1)"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "006e65f58b0a7ba102c36d8ceb157787e5387af0aa606fe66b8b80ad1a209600" .
+
+formulait:LEX_00448_sense skos:definition "Andare avanti è un verbo composto che indica l'azione di procedere o avanzare in avanti, spesso con implicazioni di progresso o sviluppo continuato."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "1ed5d876fafdc32aee1cbbc1b8b44a33402409be9f2a46ab331c8230ac6df7cb" .
+
+formulait:LEX_00525_sense skos:definition "Apre una società aziendale."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e86454b9ee0583ed00f638280e5905852181316df142e0f370b638cb66b8188b" .
+
+formulait:LEX_00547_sense skos:definition "Arrivare al balottaggio significa raggiungere la fase finale di una competizione elettorale o sportiva, in cui due concorrenti si sfidano per determinare il vincitore."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "fb1beb27aba5232b9bd5ed822b6dfd444b26a043a2068ee5094487acc5783a5b" .
+
+formulait:LEX_00579_sense skos:definition "Assumere un valore significa accettare una determinata quantità o qualità in un contesto specifico."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "a18b4ed9e6ab055218e18a49a2d07c1144accf9a24157b21a7f5af700facfebf" .
+
+formulait:LEX_00582_sense skos:definition "Astenersi significa rinunciare a votare o a partecipare ad una determinata azione politica."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "6c020c80e844d839024454256fac323a4c5424ab35e36667493567cecf6e21b7" .
+
+formulait:LEX_00624_sense skos:definition "Avere modo implica avere la possibilità di fare qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione fornita mostra l'uso del verbo \"avere\" con il significato di \"avere la possibilità\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "9b9f78b9568166bd5579b1ba5f262038a0e31de808957624f4ac85be66e14d98" .
+
+formulait:LEX_00655_sense skos:definition "L'avere effetto è l'azione di produrre un risultato o una conseguenza su qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e89c4385dd80509cd3ddb05c3528ebbfb500a7edf2c07c23e9a0d999d9093dab" .
+
+formulait:LEX_00702_sense skos:definition "Avere obiettivo significa avere come scopo o finalità una determinata azione o risultato."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "L'esempio fornito mostra l'uso del verbo \"avere\" con il significato di \"presentare un obiettivo\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "545f7d83fd09c98c15637fd83724c29bd0f28679f688fddfdee344b33618bfdf" .
+
+formulait:LEX_00706_sense skos:definition "Avere paura significa avere timore o preoccupazione verso qualcosa o qualcuno."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "98ba32838ec9ce871cba8531aace282579e73740fd0c0c78093b70c33ddf2e06" .
+
+formulait:LEX_00926_sense skos:definition "\"Cadere nelle mani\" significa essere preso o catturato da qualcuno, in particolare dopo una resistenza opposta."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "1a7abbfe65f9624f668063265f656d0b1189a7f24fab4da9d6c4bafb60f91626" .
+
+formulait:LEX_01038_sense skos:definition "Chiamare in causa significa richiamare qualcuno a testimoniare o a partecipare ad un processo giudiziario o ad una discussione pubblica."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e23cbe065bc7772c26bd93d981e2e306605d948854651cd540f852c8825fb39e" .
+
+formulait:LEX_01059_sense skos:definition "Esclusione di interesse o indifferenza verso qualcosa specifico"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'espressione \"chissene frega\" è un esempio di MWE (Multi-Word Expression) che non ha una definizione precisa, ma viene usata per indicare l'indifferenza o l'esclusione di interesse verso qualcosa specifico. L'attestazione fornita mostra come l'espressione sia utilizzata in un contesto dove si esprime l'idea che le cose discusse sono più specifiche di quelle precedenti, ma non sono di particolare interesse per il locutore."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "3b72f713b4b211bc4a048600948adbd158fcd3853281c250919c40741d8ccef1" .
+
+formulait:LEX_01107_sense skos:definition "Ciclo di studi è un insieme di attività didattiche organizzate in una sequenza temporale per imparare un determinato argomento."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "643a83c019b7265da4921394e380b1319ff1c6556a5bd166c3529c948e84b479" .
+
+formulait:LEX_01239_sense skos:definition "Conseguire il diploma significa ottenere il titolo di laureato dopo aver superato gli esami e completato i requisiti scolastici richiesti."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "5d23cb06964f74ebec4828c5082e644303080d944c3ff84f17c43ce6e7675c32" .
+
+formulait:LEX_01273_sense skos:definition "Correre in aiuto significa andare a soccorrere qualcuno in difficoltà."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "70f3f3ffa29ac1db859243319393b845845d18780af8911522b8597a3970e0d4" .
+
+formulait:LEX_01280_sense skos:definition "Corso di studi è un insieme di attività didattiche che si svolgono in un determinato ambito accademico o professionale per acquisire conoscenza e competenze specifiche."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "8f9890e41fbe385bd669d97a7eef9ce00191ab7a3d6ba0ebd996eeaef45065fa" .
+
+formulait:LEX_01297_sense skos:definition "Cours di laurea è un titolo accademico che indica il livello superiore di studio universitario in Italia."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "25fb56b23ea54ce189c72c74ee0ee1874cd7eb25566f56809f5546be8f727f1e" .
+
+formulait:LEX_01403_sense skos:definition "Causare disagio o incomodo a qualcuno"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Attestazioni mostrano che \"dare fastidio\" è un verbo transitivo che significa causare disagio o incomodo a qualcuno."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "50217cde06d19e1d2eaa38a140411d60bfb551a14b9e02ee568aca20b8c962e0" .
+
+formulait:LEX_01420_sense skos:definition "Iniziare un progetto, una azione o un processo."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "989ec8f7050b758c25d4c84cadda59d6819ae2c26c342eec65859e397abc952b" .
+
+formulait:LEX_01499_sense skos:definition "Dar via significa lasciare andare qualcosa o qualcuno senza controllo o senza più intervenire."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "L'espressione è attestata nell'esempio fornito, dove viene usata per indicare che una persona agisce in modo impulsivo e irrazionale."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "03765ab7952c478579b5d54d479ac330b1a7c85221a13e72676206ab11f99e3e" .
+
+formulait:LEX_01507_sense skos:definition "Dandosi alla fuga significa fuggire in modo che si perda la traccia, spesso con l'intento di nascondersi da qualcuno."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "5490d8ef41385a5545a765ba8494220a871bb0d9edbce0b18861b0fbe2444fc6" .
+
+formulait:LEX_01548_sense skos:definition "Espressione polirematica che indica una cosa generica, tipica, comune o simile a qualcosa già conosciuto."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione può essere utilizzata per indicare una cosa in generale, senza specificarne il tipo esatto."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "2a3d63a6b5a18d0ca271c7d69b34160a460cc62678b768f5cc95788edd110270" .
+
+formulait:LEX_01550_sense skos:definition "L'espressione \"del tutto\" è una locuzione polirematica che indica un concetto di totale, completo o integrale."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "La definizione è basata sull'attestazione fornita e sulla conoscenza linguistica interna. L'espressione \"del tutto\" non ha una forma specifica poiché è una locuzione fusa, composta da due parole separate solo dal punto e dalla virgola."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "ebfe618d94c967d90978d020a46b6904aa3d75965748721aa8fd31bad0f84d31" .
+
+formulait:LEX_01592_sense skos:definition "Posizione davanti a qualcosa o qualcuno."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Attestata in \"e e lui mi ha detto ah sì sì è anche di fronte anche accanto a casa mia insomma abbiamo scoperto di vivere vicini\" (MWE_Annotation_ITA__BOA3015_287_MWE1)."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "b8b859983d6cc0afff6840193bf5e9239c591d12847b441bc20971fd33dbb4ab" .
+
+formulait:LEX_01593_sense skos:definition "Di fronte a indica la posizione di qualcuno o qualcosa rispetto al locutore, in modo che possano essere visti l'uno dall'altro."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "a7b3e69fc7cb4c8e98ccf009e59ebe709455561bc703a1596dcf06c7dbf2f70d" .
+
+formulait:LEX_01613_sense skos:definition "Adoperare di nuovo significa ripetere qualcosa dopo averlo fatto già una volta."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "L'attestazione fornita mostra che \"di nuovo\" è un esempio di uso del MWE, dove \"di\" indica la preposizione e \"nuovo\" l'aggettivo."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "77e79d1ff7f76b27d10505dfe983eb9005baaa87312c42f96c23a7d04fa83465" .
+
+formulait:LEX_01647_sense skos:definition "L'espressione \"di sicuro\" è un modo di esprimere una certa certezza o una probabilità elevata."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Attestato nella fonte MWE_Annotation_ITA, con il significato di \"di certo\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "f0af0231724e2a04320a0fcc1edee201128e703a45047e0929225c941e8ab0ab" .
+
+formulait:LEX_01650_sense skos:definition "Un'espressione polirematica italiana che indica una condizione o un comportamento che si verifica di solito, senza essere necessariamente costante o universale."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è composta dal prepositivo \"di\" e dal sostantivo comune \"solito\", che insieme implicano una condizione o un comportamento che si verifica di solito, ma non necessariamente in ogni circostanza."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e5e4ec43d7340e686e9565daa55d747b7052a51791065d45993e09980c9f8ab6" .
+
+formulait:LEX_01667_sense skos:definition "\"di volta in volta\" è un'espressione polirematica che indica una successione irregolare di eventi o situazioni, con implicazione di cambio e variabilità nel corso del tempo."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione fornita mostra l'uso dell'espressione per indicare una successione irregolare di contenuti, come nel caso della corte suprema."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "f528d6652dfab1069288e8f128da8958a73b0c57fa383ea2238943ae84cf6564" .
+
+formulait:LEX_01691_sense skos:definition "Dire basta significa esprimere che è sufficiente, abbastanza, oppure che si deve fermare qualcosa perché è giunto il momento di terminare."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "L'espressione polirematica \"dire basta\" implica una richiesta o un invito a fermarsi, oppure che ciò che si sta facendo è giunto al punto di essere abbastanza."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "f460d7c9bb1d7db34f75a9ee6acca38f91a2fe2ef9e3d24ea1aa1f5d1fa97c4a" .
+
+formulait:LEX_01746_sense skos:definition "Espressione polirematica che indica il tempo successivo a un evento precedente."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione \"dopo di che\" è una forma contratta di \"dopo che\", utilizzata per indicare il tempo successivo a un evento precedente."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "bc27e23b13deb4da78e69156782921e149b00d905bdb86c2d5311d8c7eea56f3" .
+
+formulait:LEX_01817_sense skos:definition "Entrare in contatto significa stabilire una comunicazione o un rapporto con qualcuno."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "62cc2ea436a1a04b4023fa3cbfa88b9099f8feab4ef2e4457feb393e6e0224f1" .
+
+formulait:LEX_01843_sense skos:definition "Verbo che indica l'atto di realizzare qualcosa con successo o efficacia, specialmente in un contesto ironico o metafisico; esempio: \"scusate l'ironia ma vi sono esempi nel mondo fatti con più gusto\"."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "abfb891823d0f869709cf9adcc5303cdd6bbd34b63d085fd71ea1679bb399d5f" .
+
+formulait:LEX_01894_sense skos:definition "Essere d'asccordo significa essere in accordo, concordare su qualcosa, avere lo stesso opinione o punto di vista."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "L'espressione è attestata nell'esempio fornito e si riferisce alla concordanza su un argomento specifico (il giovanilismo a tutti i costi)."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e2837f8f0d2b3fa709bf660ef2c5997be68cb3c784fdbb89dd6c098ec389acfc" .
+
+formulait:LEX_01898_sense skos:definition "Essere di aiuto significa fornire assistenza o supporto in qualche modo."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "cef752b536408c5513b5d80d7e538488fbf41948c970049a7c6a86ac25a21a66" .
+
+formulait:LEX_01932_sense skos:definition "Essere in circolazione significa continuare a essere utilizzato o distribuito in un determinato contesto, come nel caso del legname CCA che è ancora in uso in molti paesi."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "2a3b654a13494ffa2900fc96ed95a1be62a79d2f6db7048ee8bd907e83ad48e2" .
+
+formulait:LEX_01995_sense skos:definition "Sarò un rompicoglioni significa avere l'abitudine di rompere le cose con la forza o il comportamento irascibile e intransigente."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è composta da due parole, \"essere\" e \"rompicoglioni\", che insieme creano un verbo composto. Il significato deriva dalla combinazione di queste due parole, dove \"rompicoglioni\" descrive il comportamento irascibile o intransigente, mentre \"essere\" indica l'identità della persona che ha questo comportamento."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "c6fba802e236909634c4b9ced4ec486b0138beb750de84d6e8ccb04ffa243aad" .
+
+formulait:LEX_02016_sense skos:definition "Essere chiaro fino a qui significa che tutto è comprensibile e chiare fino ad un certo punto."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "d6e9b5e856c3307e7ef235adbe52465961a6b873b6a08260eeb89526b0b53164" .
+
+formulait:LEX_02044_sense skos:definition "Essere anche una vetrina significa presentarsi come una finestra attraverso cui qualcosa può essere mostrato o promosso, in questo caso riferendosi alla Scuola che si impegna attivamente nel promuovere la formazione umana e culturale dei suoi studenti."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "aa5e3f047c134a2299c8c627f5fc52120d60ea4e1edf6c5cdbf78a41009d3da6" .
+
+formulait:LEX_02108_sense skos:definition "Fare bene significa eseguire un'azione con successo o in modo ottimale."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "bf5a570cb3105d82f822e8293903ef279d99a3686a11956bb02f5aa4c8d68be7" .
+
+formulait:LEX_02119_sense skos:definition "Accompany someone socially or emotionally."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "efcc653960a099957445e38e875617aff41f091dcc2b4eee5e7d657561fecc21" .
+
+formulait:LEX_02147_sense skos:definition "Fare un errore significa commettere un'azione sbagliata o un'omissione in qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "0b2bda3422463ef9d2fa175f1ef7e638eeec8e875e563742009c57e9e492e150" .
+
+formulait:LEX_02150_sense skos:definition "Fare fatica significa sforzarsi per compiere un'attività difficile o impegnativa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "00d7312d71c1e7dc4b318fed3ef242f7dda0521815b3b30053709c3b78b87952" .
+
+formulait:LEX_02155_sense skos:definition "Fare finta è un verbo che indica l'azione di fingere di credere, sapere o fare qualcosa che in realtà non si fa o non si sa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "0b88ecce7fe717d199e9e2280800c7db0f785ae68d6ff2006b02a19d9e97503e" .
+
+formulait:LEX_02160_sense skos:definition "\"Fare anche i piedi alle mosche\" significa \"accompagnare le donne in modo imbarazzante e inappropriato\"."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "L'espressione è attestata nella frase \"Inquanto al discorso ronde, non fare anche tu 'i piedi alle mosche'\", dove viene usata per descrivere un comportamento imbarazzante e inappropriato nei confronti delle donne."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "a50e468d03e255638bcdd8c23554955cee428728fffebe5fe1fab4b3112ab2ef" .
+
+formulait:LEX_02183_sense skos:definition "Fare la domanda significa chiedere una domanda a qualcuno."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "5157147ac22d992c42c2fb5025afae978edab943f19226d4021da0e7260f3057" .
+
+formulait:LEX_02227_sense skos:definition "Verbo che indica l'atto di provocare con forza e determinazione, spesso in un contesto polemico o controversiale."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "81c510cc2ebc8fb81fbcf7f2e4a0368153b52636856e66f355cf68779ed3c006" .
+
+formulait:LEX_02259_sense skos:definition "Passare un passo significa avanzare in qualcosa con un'azione determinata e decisiva."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "398e232f4f516dd52d87e61c1f35084b9deb42ea316e178e23e8e6cb10696f11" .
+
+formulait:LEX_02280_sense skos:definition "Si si fa largo significa affermarsi con successo e prendere il controllo di una situazione, spesso in un ambiente competitivo."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "20b484f6e2b37b5f202dc703d5e6cd6ff35e712eea0a9c5e4a2ee80ad5d56267" .
+
+formulait:LEX_02306_sense skos:definition "Ferma la marcia trionfale significa fermare l'avanzata vittoriosa di qualcosa/qualcuno."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "4f68ab658ece864192290f93305f6714e144ce76372c1dc827fc1e0ab52357f4" .
+
+formulait:LEX_02310_sense skos:definition "Adoperare la posizione di un gruppo di persone in modo che si trovino tutti accucciati a formare una cerchia chiusa, come se fossero fermi in crocchio."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "L'attestazione fornita mostra l'uso del termine \"fermi in crocchio\" per descrivere una situazione in cui un gruppo di persone si trova accucciati a formare una cerchia chiusa, come se fossero fermi in crocchio."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "08be9136b8dfad4c82996af9361dd7df11ab768a6be06c5cb1ccc95428520e9b" .
+
+formulait:LEX_02396_sense skos:definition "\"Fra l' altro\" significa \"inoltre\", \"in aggiunta\"."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'espressione \"fra l' altro\" è una locuzione polirematica che indica un elemento aggiuntivo nella lista di motivazioni o argomenti che si stanno elencando. DEFINITION: \"Fra l' altro\" significa \"inoltre\", \"in aggiunta\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "18bea1d8a0e71239c38eab470fbc2d337ec2825f88f6abf74569ca268fa1ebf3" .
+
+formulait:LEX_02483_sense skos:definition "L'espressione \"gira sulle\" è un esempio di locuzione idiomatica italiana che significa \"funziona su\", \"è compatibile con\"."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione fornita mostra l'uso della locuzione in riferimento alla compatibilità di un software (\"gira sulle macchine windows\") con determinati tipi di macchine."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "9d159b89ca953ff42ef1cdae836b22a0ee2b533a0a544c4ae8addb753b6ab63e" .
+
+formulait:LEX_02533_sense skos:definition "L'espressione \"grazie a\" è un avverbio preposizionale che indica la causa di qualcosa, esprimendo gratitudine per l'azione o la cosa che ha portato alla realizzazione di qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "6c48152b214f4feb1ecec4737ee49a9d2a8ccb3ea9773407f8201172444e997c" .
+
+formulait:LEX_02535_sense skos:definition "Espressione polirematica di ringraziamento forte, composta da due elementi: grazie (espressione di ringraziamento) e mille (di intensificazione)."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "de4858c8264b713c2c844eda64584fe9f82880dc0d6594b3280287a93b67e062" .
+
+formulait:LEX_02788_sense skos:definition "Preposizione che indica una posizione centrale o intermedia tra due punti, come in esempio \"in mezzo a\"."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "ed913daea897d507d5913aa1121a6b1d3a417c75683121fd8ba089d6d1d75fd7" .
+
+formulait:LEX_02792_sense skos:definition "In misura indica una quantità o un'entità che è significativamente minore rispetto ad una normale o aspettata."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione fornita mostra l'uso di \"in misura\" per indicare una quantità molto minore rispetto a quella aspettata, confermando il significato proposto."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "fec26510811890991b144829886385c737abb6bd79c4ab4e8b19a3cb5862f380" .
+
+formulait:LEX_02818_sense skos:definition "Utilizzo di una preposizione per indicare la pratica o l'applicazione concreta di qualcosa"@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "c795b2a1e69f188eb4425204fa87e0468be08f38b55256231f463fcee50d7f7b" .
+
+formulait:LEX_02883_sense skos:definition "\"in termini di\" è una locuzione preposizionale italiana che indica l'espressione di un concetto in termini di un altro, attraverso un paragone o una rappresentazione analoga."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "ae396d77e3ae3c812533df4e69b8f4bf742317d0b148385ee2f4a8e5c737a0d6" .
+
+formulait:LEX_03045_sense skos:definition "Lanciare un appello significa invocare pubblicamente qualcuno per fare qualcosa, solitamente in una situazione di emergenza o di grave necessità."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "56e234e39ad77578a6e504b7884fd4fbb597ef2ba3d9c14f9d18e15ac1dca873" .
+
+formulait:LEX_03118_sense skos:definition "Si era librato indica un atto di volare in maniera libera e senza controllo diretto, come un oggetto non identificato."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione fornita suggerisce che si era librato è usato per descrivere il volo di un oggetto non identificato, come un disco volante."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "9d094f89851fb005596c5a88c1106dcf28f77b8ad528ae3d0595bf5992ee67f8" .
+
+formulait:LEX_03148_sense skos:definition "\"Low cost\" è un termine che indica una compagnia aerea o di trasporto pubblico che offre servizi a prezzi bassi."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "6878248be630576455035e12b4935e4922b909fcab7a41744d0e6f3a1a7d5b8d" .
+
+formulait:LEX_03159_sense skos:definition "Il verbo \"m'innamoravo\" indica un passato di innamorarsi con riferimento a sé stesso (reflexivo)."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "7b90c15c5a1af4c528f426e345dbf95b8e489c61d572dcabcb123d02f9c071f0" .
+
+formulait:LEX_03178_sense skos:definition "Espressione idiomatica italiana che significa \"lentamente, gradualmente\"."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è composta dai due nomi \"mano\" e \"man\", con il significato di \"gradatamente\" o \"lentamente\". La forma \"man mano\" è usata per indicare che qualcosa avviene lentamente, gradualmente."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "9656c3a3bbc870b1bbca8a305e0f11cc8e6b5db9d72822c54301d43229c393fa" .
+
+formulait:LEX_03198_sense skos:definition "Mantenere in piedi significa mantenere una cosa (come ad esempio le religioni) in uno stato di equilibrio o di funzionamento."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è attestata nel testo fornito, dove viene usata per descrivere il potere che tiene in piedi le religioni tra le masse."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "d98e0052b1fb66c4dbe76174358b1c94ea0523260275ae09185225053546250a" .
+
+formulait:LEX_03245_sense skos:definition "Espressione polirematica che esprime una situazione di disappunto o di rassegnazione, talvolta ironica."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è composta dai due avverbi \"meno\" e \"male\", entrambi con valore espressivo negativo. Il primo ha un significato di \"meno\" o \"in minore misura\", mentre il secondo ha un significato di \"peggiore\" o \"di cattiva qualità\". L'uso insieme di questi due avverbi crea un effetto di enfasi e di rassegnazione, che può essere ironico in alcuni contesti."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "cc4b6368bd006938960248ef06b9d4028fa8e7b59f8f039ca64afdb5dbf47d12" .
+
+formulait:LEX_03310_sense skos:definition "Mettere in discussione significa mettere a dibattito una determinata situazione, idea o proposizione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "c42499e0c4a981eb5e1488ff6280f5b783daf34c37de5b3c3e8c0c2cd5dd3f19" .
+
+formulait:LEX_03323_sense skos:definition "Mettere in pericolo significa mettere a rischio di essere danneggiati o distrutti, come le isole Maldive e Venezia che potrebbero essere colpite da un aumento del livello delle acque dovuto al surriscaldamento terrestre."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "d7b34e6f2bc6352a6c604fceadda6161d23cbc71de51cd3befb9be391fdbff18" .
+
+formulait:LEX_03324_sense skos:definition "Mettere in piede significa costruire o creare qualcosa con l'aiuto di qualcuno."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "dd47b637ac01efee2e6b80199c0c74fe0621772f4261535608dc82f96e2f5f6b" .
+
+formulait:LEX_03330_sense skos:definition "Mettere in scena significa rappresentare una sceneggiatura o un'opera teatrale, spesso in un ambiente scolastico o comunitario."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "462a9246477711e8c1d923438264499b573e10aae014ac1ceaddda2ec48841c0" .
+
+formulait:LEX_03361_sense skos:definition "METTETE (FINE) - Chiudere definitivamente una discussione o qualcosa simile."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Attestazione presente nell'input."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "7c6848eaf965aabc11a31d331c1c9e48f0390a652972f9f7e6e36a9e1a92d5c8" .
+
+formulait:LEX_03372_sense skos:definition "Esprimere qualcosa che ha un forte impatto emotivo sulla persona."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "77dd901aad360e1ad02d1df72f81cf751b9d74360a18eefda3d6b0c2bc396e6c" .
+
+formulait:LEX_03387_sense skos:definition "Renders oneself aware or conscious of something."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "L'espressione \"mi rendo conto\" è un verbo pronominale composto che significa rendersi consapevole o aperto alla conoscenza di qualcosa. Il senso deriva dalla combinazione dei verbi \"rendere\" e \"conto\", che indicano l'atto di rendere coscienzia o consapevolezza, e il pronomine personale \"mi\". L'espressione è attestata in diversi contesti, come nel discorso di un ambientalista sulla necessità di prendere decisioni informate sulle questioni ambientali ([7000456_29_MWE1]), nella riflessione di una persona sui problemi del dogma religioso ([7000458_71_MWE1]), e nel riconoscimento di un ambientalista sulle implicazioni dell'energia nucleare ([70"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "45446e3367e406358271737fbacf0a760e788c7bad9b35d7486fda26903b5600" .
+
+formulait:LEX_03479_sense skos:definition "Nel frattempo è un avverbio composto che indica il tempo trascorso tra due eventi o azioni separate, implicando che l'evento successivo non è ancora completato rispetto all'evento precedente."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "ae1d9764bee076eb326cda35ee6a72c8f105a5534891cb2272dcd284c2e821b8" .
+
+formulait:LEX_03488_sense skos:definition "\"nella misura in cui\" è una locuzione polirematica che indica la quantità o l'estensione di qualcosa, espressa in termini relativi alla sua utilità o importanza."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'esempio fornito mostra che la locuzione può essere usata per indicare una quantità relativa alla sua utilità, ma non è necessariamente limitata a questo significato."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "d760fabb74c0393284dd0e8c76090998ac10512fffb09a2a8acc4f42008b4d67" .
+
+formulait:LEX_03552_sense skos:definition "Non avere peli sulla lingua significa esprimersi senza timore di dire ciò che si pensa, con una certa chiarezza e coerenza."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è attestata in due frasi diverse, dove il verbo \"avere\" indica l'avere la capacità di esprimersi senza timore o con chiarezza e coerenza. Il termine \"peli sulla lingua\" è un metonimia per indicare una timidezza o una reticenza nell'esprimere le proprie opinioni."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "2ac9be4477b2834a1f22e32bf621890aa84b04f80f98b199b2aa2f8ffdc4a4b5" .
+
+formulait:LEX_03621_sense skos:definition "Non sa che pesci prendere significa non essere in grado di determinare quali pesci catturare."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "L'espressione è composta da un verbo ausiliare (non) e dal verbo principale (sapere), con l'ausilio del congiunzione subordinante (che) per indicare una condizione, e dei nomi (pesce, prendere) che costituiscono il complemento oggetto della frase."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "4d5c55b655687be4bab0681eb0417642f2943f36499513e8bc87e1ecd7974dd5" .
+
+formulait:LEX_03703_sense skos:definition "Spazio aperto, luogo pubblico senza mura che può essere utilizzato per varie attività."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "L'attestazione fornita indica che \"open\" è un aggettivo che si riferisce a uno spazio, quindi la definizione è basata su questa informazione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "d88e5217a62270ffdc1c10fd30f15851176f1f71d6bf00310eed60c0b8400b55" .
+
+formulait:LEX_03816_sense skos:definition "Per caso indica una situazione che avviene casualmente e senza intenzione premeditata."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "58fa99461d82d5258fe2b11dcb85743ddf6e1302020817ee825f5771f2a44ffa" .
+
+formulait:LEX_03826_sense skos:definition "Indica un esempio o una situazione specifica, utilizzata per illustrare una regola generale o un concetto."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione \"per esempio\" è usata per dare un esempio o per spiegare qualcosa in modo più chiaro, utilizzando una situazione specifica come riferimento."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "c0f80f063a7a5d42eca0ff8d5897ea3b087d92b77d49cc829a01611262fd1f7d" .
+
+formulait:LEX_03827_sense skos:definition "Richiesta di favore, espressione polirematica composta da preposizione 'per' e sostantivo 'favore'."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "799cd5e28e9afd6558baeb5ea365e2454671ffb42edc0c0f364f1770f411bb2e" .
+
+formulait:LEX_03882_sense skos:definition "Perdere la testa significa perdere il controllo mentale o ragionevolezza in una situazione particolarmente stressante o imbarazzante."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "785606d4bde45029f5f01081b3e1018bfe829d4f4259f8a3178f1cc52f57405c" .
+
+formulait:LEX_03885_sense skos:definition "Perdere le staffe significa perdere la calma o il controllo di sé in una situazione stressante o imbarazzante."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "11edfee5632473bf37618be0cad38fc20012b38e718c57f78a01337ef5bc815f" .
+
+formulait:LEX_03914_sense skos:definition "Piano carriera è un termine che indica il percorso di sviluppo professionale di una persona all'interno di un'organizzazione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "127368115627b8803ffcb01cf3bc1e8ad249759fbe143e420a1beff0bf30774d" .
+
+formulait:LEX_03950_sense skos:definition "Pluralia tantum è un tipo di parola italiana che esiste solo al plurale e non ha forma singolare."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "565c030298e0bcb5b975be3ba8efa26065a9104f055250a34a4b84a4672d2049" .
+
+formulait:LEX_04002_sense skos:definition "Portare i suoi benefici significa portare avanti conseguenze positve o vantaggi per qualcuno o qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "8bbaad1a3d2b02893ba9232419eb4c70d404cc9d3698307e50df848741c1cadb" .
+
+formulait:LEX_04019_sense skos:definition "Portiamo rancore indica portare una rancida o tenace rabbia verso qualcuno o qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è implicita nella frase fornita, ma non ci sono attestazioni esplicitamente che la definiscono in modo autonomo e breve."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "fbe239862ac4eac9f0549db01e3624a81d0127efa58f635b94d630dbd52804d3" .
+
+formulait:LEX_04041_sense skos:definition "Persone povere che sono considerate come Cristo, in senso figurato."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione \"poveri cristi\" è un metonimia dove le persone povere vengono paragonate a Cristo, simbolizzando la sofferenza e l'umiltà."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "aa88c17c7a912e5dd906707521808042296778ebfc8b4b889916f32687a1e016" .
+
+formulait:LEX_04070_sense skos:definition "prendere il posto significa assumere un ruolo o una posizione che era occupata da qualcuno altro."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "4c1a4608828b69c46a84dad9d4a38c2d5844a94dcefcb0f23d8e1e13374ad48c" .
+
+formulait:LEX_04088_sense skos:definition "prende la strada significa intraprendere una determinata via, spesso in riferimento a un percorso o ad un'azione che si svolge lungo di essa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione fornita mostra l'uso del verbo \"prendere\" con il significato di intraprendere una strada, in questo caso probabilmente un percorso o un itinerario."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "8d9be73acd67507d1b4e8072dc349f7887531cdf2e4eb625423aa54e83ab38ed" .
+
+formulait:LEX_04090_sense skos:definition "Prendere le origini significa prendere il punto di partenza, derivare da qualcosa, in particolare dal matematico persiano Muhammad ibn Mūsa 'l-Khwārizmī, che è considerato uno dei primi autori a fare riferimento esplicitamente a questo concetto."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "La definizione si basa sull'attestazione fornita e sulla conoscenza linguistica interna."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "760256fb70ee5bc3d903da01c8c5511e81ce3065742533197ba68047137a4fd2" .
+
+formulait:LEX_04092_sense skos:definition "Prese origine significa derivare da qualcosa, in particolare riferito alla nascita di una città o di un insediamento militare a seguito della stabilizzazione di un accampamento."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "f5251e1fdc9876089d3dcca6a15f808b6e38c3cf2a95be954491c935f62781e6" .
+
+formulait:LEX_04100_sense skos:definition "Acquistare o prendere qualcosa in mano, a volte con l'intenzione di ritardare una decisione o un evento."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'esempio fornito mostra il verbo \"prendere\" utilizzato per riferirsi a un atto di ritardo, implicando che la persona prende tempo prima di agire o decidere."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "c3c4eefb28595ba60c9bcaf265ff5bd6b298f8351855fe2f7e00bd54f0713291" .
+
+formulait:LEX_04201_sense skos:definition "Dal punto di vista, è un'espressione polirematica che indica una prospettiva o un'interpretazione specifica di qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione può essere utilizzata per indicare diverse prospettive, come morfologica, linguistica, comunicativa, temporale o geografica."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "466cb6a7e9c64108e15ad9e0640e701e5e4c2a299eaa9a624248f09c8bff38af" .
+
+formulait:LEX_04362_sense skos:definition "Rifiutarsi significa negare o respingere una richiesta, una proposta o un'offerta."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "10365359b60f484a71eaef2a18a2d1860cbd7aa9aea00fdd0c6e743644a8a82d" .
+
+formulait:LEX_04408_sense skos:definition "Il riscaldamento globale indica un aumento generale e duraturo della temperatura sulla Terra, che si verifica a livello planetario."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "527d4d179d1a74feb6bf21165777e4b614fc79c041e71822d2163a4f05a8a5f8" .
+
+formulait:LEX_04649_sense skos:definition "Sia ben chiaro significa essere molto chiaro e comprensibile, spesso utilizzato per enfatizzare la chiarezza di una dichiarazione o un'affermazione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è attestata nella frase \"Sia ben chiaro, parlo di cose più serie aldilà dell'impatto emotivo che la foto di un animale morto può scatenare in coscienze che si definiscono ambientaliste.\""@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "0e3af56e37382f616273557a0c94d5315e83c75955392691ee72cff6d6e37581" .
+
+formulait:LEX_04764_sense skos:definition "Rimanere in buona salute, in pace e tranquillità."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione \"stare bene\" implica un senso di benessere generale, sia fisico che mentale."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e7ad6caabba9f9dacaa67c153bd4cc4f8e3eddba03f7530c8705f302fb593a9f" .
+
+formulait:LEX_04767_sense skos:definition "Sta davanti significa essere presente di fronte a qualcosa o qualcuno."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "L'espressione è attestata nel testo fornito, dove \"sta davanti\" si riferisce alla casa e ai rustici che sono presenti di fronte al terreno acquistato."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "6f0fe85f41d8066cfc6167f0ecb48dfea99df4d532a836f026e1258137e5cc49" .
+
+formulait:LEX_04769_sense skos:definition "Rimanere in posizione posteriore a qualcosa o qualcuno, seguire o supportare di nascosto."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione \"stare dietro\" è attestata in diverse frasi che mostrano un significato simile a quello di rimanere in posizione posteriore o seguire di nascosto qualcosa o qualcuno."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "3e92d644c83808fe46514162d43899ac56438f11b2dd1dd54ba6997df34a3f33" .
+
+formulait:LEX_04914_sense skos:definition "Il tempo perso è un nesso tra perdere e tempo, che indica il tempo impiegato in attività inutili o superflue durante la produzione a causa della divisione del lavoro."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "d40cfdc05691cf060b7a6af7beb25decafec803b9a0912d109f6a35314c078ae" .
+
+formulait:LEX_04933_sense skos:definition "Ricordare attentamente qualcosa, mantenendo in mente una determinata informazione o idea."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "La definizione è basata sulle attestazioni fornite che mostrano l'uso di \"tenere presente\" per indicare la conservazione di un'informazione in mente."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "8b1a23a9baec4ce3821c978d06436346f4a1056089bee299387079ad833658a1" .
+
+formulait:LEX_04938_sense skos:definition "Mantenersi in una posizione o stato specifico, solitamente per rispettare un'obbligazione o un dovere."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "09417562f305a55ba15bdb6529b25c9c610d37cb08416a427e8d2e3b9ed22696" .
+
+formulait:LEX_04969_sense skos:definition "Verbo trascorso che significa \"abbassare, abbattere\" un oggetto o una persona, con implicazione di violenza o forza."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'attestazione fornita mostra l'uso del verbo \"tirar giu\" per riferirsi all'abbassamento di un mezzo corso, con implicazione di violenza o forza."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "5c2650539726172fc199e518c085d0a4a5738b4762cc8394c082b6e0e55c9384" .
+
+formulait:LEX_05089_sense skos:definition "Un attimo è un periodo di tempo brevissimo, utilizzato per esprimere una pausa temporanea o un momento breve."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Nessuna"@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "ff88e820f09a10ba6356c55e956c1effea8346069048a5226fde81ec6e8f1eba" .
+
+formulait:LEX_05090_sense skos:definition "Un bel po' è un modo di esprimere che ci sono ancora qualche tempo o distanza prima che qualcosa avvenga o finisca."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione non ha una forma verbale ben definita, quindi la sua posizione grammaticale non è specificata."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "cf2fb42c627530ccaaec7fa631ca08f7ff2308212426f68b860de0a5199f4fd9" .
+
+formulait:LEX_05097_sense skos:definition "Un sacco indica una quantità considerevole di qualcosa, spesso in senso dispregiativo per indicare un'eccessiva presenza o un'insostenibile situazione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è polirematica e non ha una definizione precisa, ma si riferisce a una quantità considerevole di qualcosa. Il suo uso spesso è dispregiativo o ironico."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e3ec83c0de621c74ff688e8cb586331d1c173f29e2afd2140a958a29006323a3" .
+
+formulait:LEX_05184_sense skos:definition "Un vero e proprio indica in italiano un proprietario effettivo o una persona che agisce come tale, spesso nel contesto del diritto inglese comune."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "La definizione è basata su attestazioni di uso frequente e coerenti nell'input fornito."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e9887b304d32dccdeca02981c886af37620c3a700db76b526da2b57094751d01" .
+
+formulait:LEX_05194_sense skos:definition "Avvicinarsi a qualcosa o qualcuno, in questo contesto, significa essere arrivati a un blog."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione polirematica \"vi siete avvicinati\" è usata per indicare che gli autori del blog sono stati raggiunti o letti da qualcuno."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "f119c3d02c4b514f3ea74c5d2f1bc872ee0abb137eb8f28fcea3c6009cc4cfbc" .
+
+formulait:LEX_05234_sense skos:definition "Passione o desiderio di fare qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'espressione \"voglia di fare\" è un esempio di MWE (Multi-word Expression) che indica una passione o desiderio di fare qualcosa. DEFINITION: Passione o desiderio di fare qualcosa."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "9def7cd089dd6b8e8e938a8a00fce0f3e6330a8b76c338c998e30c444797702c" .
+
+formulait:LEX_05239_sense skos:definition "Esprressione polirematica che esprime l'intenzione di rivelare tutto qualcosa, utilizzando la forma \"vogliamo dirla tutta\"."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-mistral_latest-test ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è composta da tre componenti: \"vogliamo\" (volere), \"dirla\" (dire) e \"tutta\" (tutto). La forma \"vogliamo dirla tutta\" implica l'intenzione di rivelare completamente qualcosa, con un tono enfatico."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "7c298b18a0e4afd497dd9cdf542f4a5ca9763feb48aced1b09c7e6acb522cb71" .
+
+formulait-enr:definition-generation-mistral_latest-test a prov:Activity ;
+    prov:endedAtTime "2026-07-29T07:52:14.163743+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-07-29T07:48:10.350860+00:00"^^xsd:dateTime ;
+    formulait-ont:executionMode "test" ;
+    formulait-ont:modelName "mistral:latest" ;
+    formulait-ont:promptVersion "plain-definition-v3" ;
+    formulait-ont:seed 42 ;
+    formulait-ont:temperature 0.1 .
+
+formulait-ont:generatedDefinition a skos:Concept .
+

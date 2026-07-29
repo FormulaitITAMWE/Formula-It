@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 1
+LEXICOGRAPHIC: 1
+SUPPORTED: 0
+OPERATIONAL: R
+REASON: Definizione imprecisa e attestazione insufficiente. La definizione manca di specificità e la citazione non conferma l'uso dell'espressione "sono assolutamente d'asccordo".

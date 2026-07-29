@@ -1,0 +1,4 @@
+DEFINITION: Aumento della temperatura media del pianeta, osservato negli ultimi decenni.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Deriva dalla combinazione di "riscaldamento" (aumento di temperatura) e "globale" (che interessa l'intero pianeta).

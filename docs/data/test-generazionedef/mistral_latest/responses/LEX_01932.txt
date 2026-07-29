@@ -1,0 +1,4 @@
+DEFINITION: Essere in circolazione significa continuare a essere utilizzato o distribuito in un determinato contesto, come nel caso del legname CCA che è ancora in uso in molti paesi.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

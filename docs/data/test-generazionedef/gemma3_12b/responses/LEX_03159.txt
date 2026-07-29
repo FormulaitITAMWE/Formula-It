@@ -1,0 +1,4 @@
+DEFINITION: Forma verbale in prima persona singolare dell'imperfetto indicativo del verbo innamorare, preceduta dalla particella pronominale m'.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Descrizione basata sulla scomposizione morfologica e sintattica fornita.

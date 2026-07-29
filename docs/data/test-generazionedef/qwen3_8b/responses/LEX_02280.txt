@@ -1,0 +1,4 @@
+DEFINITION: riuscire a emergere o a ottenere spazio in un contesto competitivo
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

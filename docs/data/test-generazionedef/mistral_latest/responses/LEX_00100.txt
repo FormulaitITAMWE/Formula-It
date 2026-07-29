@@ -1,0 +1,4 @@
+DEFINITION: A patto che è una locuzione polirematica italiana che indica una condizione implicita per l'accettazione di un'offerta o di un accordo.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

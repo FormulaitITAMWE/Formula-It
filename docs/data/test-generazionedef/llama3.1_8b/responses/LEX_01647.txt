@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica formata da "di" e "sicuro", utilizzata per esprimere assoluta certezza.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: Nessuna

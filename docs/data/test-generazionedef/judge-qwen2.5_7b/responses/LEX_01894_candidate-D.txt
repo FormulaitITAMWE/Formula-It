@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 1
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: R
+REASON: La definizione è corretta ma non precisa il concetto di "assolutamente". L'attestazione contiene errori ortografici e la definizione potrebbe essere più chiara.

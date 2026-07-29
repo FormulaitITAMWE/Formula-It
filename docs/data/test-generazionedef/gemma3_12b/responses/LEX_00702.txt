@@ -1,0 +1,4 @@
+DEFINITION: Persegue un determinato scopo o fine.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Deriva dalla combinazione dell'ausiliare "avere" e del sostantivo "obiettivo".

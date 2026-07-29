@@ -1,0 +1,4 @@
+DEFINITION: Sostenere o giustificare qualcosa con argomentazioni deboli o artificiose, al fine di preservarne la validità o l'esistenza.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'attestazione mostra un uso figurato riferito a "religioni" e "libri sacri", implicando un'azione di sostegno forzata e non basata su fondamenta solide.

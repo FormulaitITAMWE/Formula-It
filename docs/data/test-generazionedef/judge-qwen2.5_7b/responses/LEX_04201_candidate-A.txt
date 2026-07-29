@@ -1,0 +1,6 @@
+SEMANTIC: 3
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: Definizione chiara e coerente con le attestazioni. "Punto di vista" indica un'angolazione o ottica per l'osservazione, come mostrato nelle frasi esempio.

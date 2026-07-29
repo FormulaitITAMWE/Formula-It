@@ -1,0 +1,4 @@
+DEFINITION: Portare rancore significa provare un sentimento di risentimento o astio verso qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

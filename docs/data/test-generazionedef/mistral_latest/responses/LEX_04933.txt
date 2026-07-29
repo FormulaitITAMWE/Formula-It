@@ -1,0 +1,4 @@
+DEFINITION: Ricordare attentamente qualcosa, mantenendo in mente una determinata informazione o idea.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione è basata sulle attestazioni fornite che mostrano l'uso di "tenere presente" per indicare la conservazione di un'informazione in mente.

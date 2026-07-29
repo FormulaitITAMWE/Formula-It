@@ -1,0 +1,4 @@
+DEFINITION: Un'espressione polirematica formata da un articolo maschile singolare e il sostantivo attimo.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

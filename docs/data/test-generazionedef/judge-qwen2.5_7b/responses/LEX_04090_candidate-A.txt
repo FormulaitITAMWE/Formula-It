@@ -1,0 +1,6 @@
+SEMANTIC: 1
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 1
+OPERATIONAL: N
+REASON: La definizione è troppo ampia e non corrisponde alla specifica origine storica.

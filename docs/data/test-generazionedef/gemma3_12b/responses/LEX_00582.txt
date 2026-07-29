@@ -1,0 +1,4 @@
+DEFINITION: Evitare di partecipare o intervenire in una determinata azione, decisione o competizione, spesso per motivi di imparzialità o etica.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è formata da un pronome riflessivo e un verbo; le attestazioni mostrano un uso in contesti formali e istituzionali.

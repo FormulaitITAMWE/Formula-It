@@ -1,0 +1,4 @@
+DEFINITION: prendere il posto significa assumere un ruolo o una posizione che era occupata da qualcuno altro.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

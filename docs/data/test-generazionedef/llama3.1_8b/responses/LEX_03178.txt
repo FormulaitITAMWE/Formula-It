@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica che indica una progressione graduale nel tempo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

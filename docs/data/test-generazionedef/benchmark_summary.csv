@@ -1,0 +1,5 @@
+model,mode,entries_processed,generated,needs_review,errors,mean_confidence,mean_definition_words,mean_seconds_per_entry,total_seconds
+qwen3:8b,test,125,124,1,0,0.9196,10.59,1.26,157.2
+mistral:latest,test,125,125,0,0,0.9716,17.14,1.95,243.81
+llama3.1:8b,test,125,125,0,0,0.9336,11.93,1.33,166.96
+gemma3:12b,test,125,125,0,0,0.9276,12.7,3.33,416.19

@@ -1,0 +1,4 @@
+DEFINITION: Esprimere timore o apprensione per qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

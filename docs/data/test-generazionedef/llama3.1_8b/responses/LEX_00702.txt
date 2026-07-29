@@ -1,0 +1,4 @@
+DEFINITION: Verbo ausiliare "avere" con il compagno "obiettivo", che indica l'intento di limitare la devastazione delle coste della Sardegna.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: Nessuna

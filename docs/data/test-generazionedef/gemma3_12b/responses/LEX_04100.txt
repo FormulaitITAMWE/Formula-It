@@ -1,0 +1,4 @@
+DEFINITION: Ritardare o procrastinare un'azione, guadagnando tempo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione mostra l'uso in riferimento a un rinvio di incontri.

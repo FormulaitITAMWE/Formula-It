@@ -1,0 +1,4 @@
+DEFINITION: Prendere la strada significa intraprendere un percorso o una direzione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

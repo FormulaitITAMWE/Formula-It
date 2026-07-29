@@ -1,0 +1,4 @@
+DEFINITION: Espressione usata per introdurre un argomento secondario o una considerazione marginale.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

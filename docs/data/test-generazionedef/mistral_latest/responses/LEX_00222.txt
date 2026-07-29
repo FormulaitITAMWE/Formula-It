@@ -1,0 +1,4 @@
+DEFINITION: Utilizzare 'ad esempio' per indicare un caso ipotetico o un esempio specifico.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

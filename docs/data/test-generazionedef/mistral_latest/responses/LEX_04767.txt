@@ -1,0 +1,4 @@
+DEFINITION: Sta davanti significa essere presente di fronte a qualcosa o qualcuno.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: L'espressione è attestata nel testo fornito, dove "sta davanti" si riferisce alla casa e ai rustici che sono presenti di fronte al terreno acquistato.

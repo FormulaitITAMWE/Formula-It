@@ -1,0 +1,51 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: avere effetto
+
+ATTESTAZIONI:
+- [7000831_9_MWE1] Intanto è stata effettuata una ricerca da uno studio americano dell'università dell'Alabama che ha scoperto che alcune sostanze naturali avrebbero effetti benefici sull'influenza: gli antiossidanti.
+- [7000530_41_MWE1] Tutto questo influisce e ha chiaramente un effetto sui costi dei prodotti finali, con il monocristallino che è generalmente un pò più caro a parità di potenza rispetto al policristallino.
+- [0000416_64_MWE1] L'argento ha un effetto germicida e "in vitro" uccide molti microorganismi senza praticamente causare danni a forme di vita più complesse.
+- [0000416_65_MWE1] Ippocrate scrisse che l'argento aveva effetti benefici e proprietà curative.
+- [7000540_4_MWE2] Mi fa un pò paura, invece, la selezione naturale di cui parla Panetto, perchè se fosse solo limitata ai mascalzoni ed agli imprenditori improvvisati, potrebbe essere benvenuta, ma se come sembra da questo primo trimestre, coinvolge anche le imprese micro e le imprese piccole del manifatturiero e dei servizi, l'effetto dòmino su tutto il nostro debole sistema produttivo può avere effetti molto pesanti.
+- [7000434_3_MWE1] Altra cosa, invece, è valutare tali emissioni nel "ciclo di vita" completo di carbone e gas, come si dovrebbe fare se il "problema" delle emissioni di CO2 fosse importante: visto peraltro che la CO2 – che ripeto "NON ha un effetto nocivo a livello locale" – finisce poi nella troposfera, dove in parte contribuisce al cosiddetto "effetto serra", unitamente ad altri gas tra cui lo stesso metano (CH4), il protossido di azoto (N2O), eccetera.
+
+DEFINIZIONE:
+avere un effetto (positivo o negativo) su qualcosa o qualcuno.
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

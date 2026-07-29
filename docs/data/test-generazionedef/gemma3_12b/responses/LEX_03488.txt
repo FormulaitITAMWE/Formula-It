@@ -1,0 +1,4 @@
+DEFINITION: Formula introdotta per esprimere una condizione o una proporzionalità.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'attestazione suggerisce un rapporto di dipendenza tra due elementi.

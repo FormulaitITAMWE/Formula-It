@@ -1,0 +1,4 @@
+DEFINITION: esprimere il desiderio di interrompere un'azione o un comportamento
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

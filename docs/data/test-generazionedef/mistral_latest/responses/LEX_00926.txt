@@ -1,0 +1,4 @@
+DEFINITION: "Cadere nelle mani" significa essere preso o catturato da qualcuno, in particolare dopo una resistenza opposta.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Causare disagio o incomodo a qualcuno
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Attestazioni mostrano che "dare fastidio" è un verbo transitivo che significa causare disagio o incomodo a qualcuno.

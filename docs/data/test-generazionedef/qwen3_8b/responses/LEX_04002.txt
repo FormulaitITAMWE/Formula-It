@@ -1,0 +1,4 @@
+DEFINITION: esprimere che un'azione o un fenomeno ha effetti positivi su qualcuno o qualcosa
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

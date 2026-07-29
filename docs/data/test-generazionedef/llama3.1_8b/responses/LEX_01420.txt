@@ -1,0 +1,4 @@
+DEFINITION: Esprimere il consenso per iniziare un'attività o un progetto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

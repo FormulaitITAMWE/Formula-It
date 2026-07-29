@@ -1,0 +1,4 @@
+DEFINITION: Acquistare o prendere qualcosa in mano, a volte con l'intenzione di ritardare una decisione o un evento.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'esempio fornito mostra il verbo "prendere" utilizzato per riferirsi a un atto di ritardo, implicando che la persona prende tempo prima di agire o decidere.

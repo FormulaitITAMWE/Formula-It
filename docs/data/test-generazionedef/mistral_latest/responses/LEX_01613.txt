@@ -1,0 +1,4 @@
+DEFINITION: Adoperare di nuovo significa ripetere qualcosa dopo averlo fatto già una volta.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: L'attestazione fornita mostra che "di nuovo" è un esempio di uso del MWE, dove "di" indica la preposizione e "nuovo" l'aggettivo.

@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica formata da "in", "termini" e "di", utilizzata per esprimere un concetto o una misura in base a un altro elemento.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

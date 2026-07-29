@@ -1,0 +1,4 @@
+DEFINITION: mettere in pericolo significa esporre qualcosa a un rischio o a una minaccia.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

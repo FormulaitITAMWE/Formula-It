@@ -1,0 +1,4 @@
+DEFINITION: esprimere un sentimento di amore intenso e improvviso verso una persona o un'opera
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

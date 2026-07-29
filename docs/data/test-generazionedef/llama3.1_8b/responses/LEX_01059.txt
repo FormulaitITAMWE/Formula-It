@@ -1,0 +1,4 @@
+DEFINITION: Espressione colloquiale per indicare disinteresse o indifferenza verso qualcosa.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

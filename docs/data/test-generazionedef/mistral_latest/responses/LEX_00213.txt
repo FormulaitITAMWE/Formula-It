@@ -1,0 +1,4 @@
+DEFINITION: L'acquisito ha acquisito notevole importanza indica che la cosa o il concetto è ormai riconosciuta come importante e versatile nella comunità scientifica.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

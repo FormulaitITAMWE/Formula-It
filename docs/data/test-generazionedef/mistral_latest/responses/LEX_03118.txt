@@ -1,0 +1,4 @@
+DEFINITION: Si era librato indica un atto di volare in maniera libera e senza controllo diretto, come un oggetto non identificato.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione fornita suggerisce che si era librato è usato per descrivere il volo di un oggetto non identificato, come un disco volante.

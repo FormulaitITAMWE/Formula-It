@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: La definizione è parziale e potrebbe essere più chiara. L'espressione "in pratica" introduce spesso un'osservazione o una conclusione basata su esperienze reali, non solo situazioni concrete.

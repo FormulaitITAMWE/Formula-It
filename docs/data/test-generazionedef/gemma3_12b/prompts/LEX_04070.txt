@@ -1,0 +1,46 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: prendere il posto
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-VID
+FONTI: CombiNet, PARSEME
+
+COMPONENTI:
+1. lemma=prendere; forma=preso; POS=lexinfo:verb
+2. lemma=il; forma=il; POS=lexinfo:determiner
+3. lemma=posto; forma=posto; POS=lexinfo:noun
+
+ATTESTAZIONI:
+- [7000533_9_MWE3] Spero che a sinistra ci sia coesione ma anche apertura, che al centro si dimettano i vecchi e lascino il posto ai nuovi, che a destra i veri politici prendano il posto dei ciarlatani.
+- [7000413_22_MWE1] Ora negli Stati Uniti, ma anche in Canada, il crystal sta prendendo il posto dell'ecstasy nelle discoteche e viene usato spesso anche dalle ragazzine che vogliono dimagrire.
+- [0000270_105_MWE1] Una volta abbandonata questa carica, egli prese il posto di senatore a vita e gli fu garantita l'immunità parlamentare.
+- [7000458_40_MWE1] La verità è che l'umanitario ha preso il posto dell'umano.
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

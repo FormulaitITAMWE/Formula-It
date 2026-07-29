@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 1
+SUPPORTED: 2
+OPERATIONAL: R
+REASON: La definizione è chiara ma troppo ampia. L'esempio "stare dietro" suggerisce un senso più specifico di seguire o controllare con attenzione, spesso con difficoltà.

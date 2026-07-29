@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica che indica la necessità di seguire qualcuno o qualcosa con attenzione e costanza.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

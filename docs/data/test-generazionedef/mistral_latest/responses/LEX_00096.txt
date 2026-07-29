@@ -1,0 +1,4 @@
+DEFINITION: Una espressione polirematica in cui la preposizione "a parte" indica una separazione o un'esclusione di qualcosa dal discorso principale, mentre il sostantivo "parte" si riferisce a un aspetto specifico del discorso.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

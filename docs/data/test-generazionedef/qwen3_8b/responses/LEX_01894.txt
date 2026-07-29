@@ -1,0 +1,4 @@
+DEFINITION: esprimere piena adesione a un'idea o a una posizione
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

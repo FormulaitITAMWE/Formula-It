@@ -1,0 +1,4 @@
+DEFINITION: Recarsi velocemente per soccorrere qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione combina il verbo "correre" nel participio passato con la preposizione "in" e il sostantivo "aiuto", indicando un movimento rapido verso una persona bisognosa.

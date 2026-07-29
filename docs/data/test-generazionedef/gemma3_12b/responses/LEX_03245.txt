@@ -1,0 +1,4 @@
+DEFINITION: Esclamazione che esprime sollievo o contentezza per una situazione sfavorevole che non si è verificata o che è stata attenuata.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione combina l'avverbio "meno" con l'avverbio "male", suggerendo una diminuzione di qualcosa di negativo.

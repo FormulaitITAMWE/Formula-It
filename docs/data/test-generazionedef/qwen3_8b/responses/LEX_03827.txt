@@ -1,0 +1,4 @@
+DEFINITION: espressione preposizionale usata per richiedere gentilezza o cortesia
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

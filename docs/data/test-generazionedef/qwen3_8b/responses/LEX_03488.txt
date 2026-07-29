@@ -1,0 +1,4 @@
+DEFINITION: espressione che introduce una proporzione o un limite
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

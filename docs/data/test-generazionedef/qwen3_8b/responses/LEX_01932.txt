@@ -1,0 +1,4 @@
+DEFINITION: indicare che qualcosa è ancora disponibile o in uso
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

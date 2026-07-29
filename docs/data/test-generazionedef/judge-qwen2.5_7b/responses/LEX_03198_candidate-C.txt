@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 1
+OPERATIONAL: R
+REASON: La definizione è troppo ampia e non cattura il senso specifico dell'esempio. Richiede revisione per essere più precisa.

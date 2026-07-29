@@ -1,0 +1,4 @@
+DEFINITION: espressione per indicare un periodo di tempo considerevole
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

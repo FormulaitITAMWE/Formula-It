@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica di ringraziamento forte, composta da due elementi: grazie (espressione di ringraziamento) e mille (di intensificazione).
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

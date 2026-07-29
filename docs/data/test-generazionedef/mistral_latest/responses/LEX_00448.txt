@@ -1,0 +1,4 @@
+DEFINITION: Andare avanti è un verbo composto che indica l'azione di procedere o avanzare in avanti, spesso con implicazioni di progresso o sviluppo continuato.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

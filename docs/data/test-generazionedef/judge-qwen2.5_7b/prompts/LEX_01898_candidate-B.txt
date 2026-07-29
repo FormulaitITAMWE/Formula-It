@@ -1,0 +1,48 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: sia di aiuto
+
+ATTESTAZIONI:
+- [6001159_7_MWE1] Jimmy Wales, amministratore delegato di Wikimedia Foundation, ha detto che questa generosa donazione sarà di particolare aiuto per l'attiva e crescente comunità di utenti di Wikipedia in quella parte del mondo.
+- [7000721_8_MWE1] Ogni famiglia riuscirà a determinare quanto il nonno sia di aiuto in base alla necessità; gli incarichi che generalmente un nonno è chiamato a svolgere dipendono dalla permanenza o meno nel nucleo familiare.
+- [7000593_2_MWE1] Certo se vogliamo fare anche la rotonda su località Amolara, un sottopasso su strada Molinteran e le rampe di accesso nemmeno la "manna dal cielo" ci potrà essere di aiuto.
+
+DEFINIZIONE:
+Essere di aiuto significa fornire sostegno o assistenza a qualcuno in una situazione difficile.
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

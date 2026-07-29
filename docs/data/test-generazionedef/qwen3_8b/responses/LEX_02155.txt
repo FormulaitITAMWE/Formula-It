@@ -1,0 +1,4 @@
+DEFINITION: agire come se non si fosse consapevoli di qualcosa, fingere di non conoscere o non accettare una realtà
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

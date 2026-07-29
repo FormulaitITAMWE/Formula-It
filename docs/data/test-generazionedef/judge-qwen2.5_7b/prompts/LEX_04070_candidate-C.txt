@@ -1,0 +1,49 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: prendere il posto
+
+ATTESTAZIONI:
+- [7000533_9_MWE3] Spero che a sinistra ci sia coesione ma anche apertura, che al centro si dimettano i vecchi e lascino il posto ai nuovi, che a destra i veri politici prendano il posto dei ciarlatani.
+- [7000413_22_MWE1] Ora negli Stati Uniti, ma anche in Canada, il crystal sta prendendo il posto dell'ecstasy nelle discoteche e viene usato spesso anche dalle ragazzine che vogliono dimagrire.
+- [0000270_105_MWE1] Una volta abbandonata questa carica, egli prese il posto di senatore a vita e gli fu garantita l'immunità parlamentare.
+- [7000458_40_MWE1] La verità è che l'umanitario ha preso il posto dell'umano.
+
+DEFINIZIONE:
+Sostituire qualcuno o qualcosa in una posizione o funzione precedentemente occupata.
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

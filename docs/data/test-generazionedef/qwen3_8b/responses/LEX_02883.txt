@@ -1,0 +1,4 @@
+DEFINITION: espressione usata per indicare una traduzione o una descrizione in un certo ambito concettuale
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

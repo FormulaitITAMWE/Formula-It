@@ -1,0 +1,4 @@
+DEFINITION: Espressione idiomatica italiana che significa "lentamente, gradualmente".
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è composta dai due nomi "mano" e "man", con il significato di "gradatamente" o "lentamente". La forma "man mano" è usata per indicare che qualcosa avviene lentamente, gradualmente.

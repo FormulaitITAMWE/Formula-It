@@ -1,0 +1,6 @@
+SEMANTIC: 3
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: La definizione è chiara e corretta semanticamente. Le attestazioni mostrano diversi contesti utilizzo, ma la forma "fare fatica" richiede una leggera precisazione per essere perfettamente comprensibile.

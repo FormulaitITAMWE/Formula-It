@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica che indica una condizione necessaria per qualcosa a partire da un patto.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

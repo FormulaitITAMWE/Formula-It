@@ -1,0 +1,4 @@
+DEFINITION: Avverbiale derivante dalla combinazione della preposizione "di" e dell'aggettivo "nuovo", che indica un'azione o uno stato che si ripete o si verifica nuovamente.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'unica attestazione disponibile suggerisce un uso limitato come avverbiale, in opposizione a un'interpretazione aggettivale.

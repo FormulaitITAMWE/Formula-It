@@ -1,0 +1,4 @@
+DEFINITION: Esprimere un effetto positivo.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: Nessuna

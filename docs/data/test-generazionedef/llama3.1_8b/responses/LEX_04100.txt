@@ -1,0 +1,4 @@
+DEFINITION: Esprimere la necessità di attendere ulteriormente.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

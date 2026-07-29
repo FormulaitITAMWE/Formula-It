@@ -1,0 +1,4 @@
+DEFINITION: L'espressione "grazie a" è un avverbio preposizionale che indica la causa di qualcosa, esprimendo gratitudine per l'azione o la cosa che ha portato alla realizzazione di qualcosa.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

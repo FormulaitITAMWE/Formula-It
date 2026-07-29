@@ -1,0 +1,4 @@
+DEFINITION: Fare la domanda significa chiedere una domanda a qualcuno.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

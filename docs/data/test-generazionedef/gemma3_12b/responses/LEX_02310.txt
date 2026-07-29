@@ -1,0 +1,4 @@
+DEFINITION: Si riferisce a persone che rimangono unite in un cerchio, spesso in modo statico o isolato.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'espressione descrive una situazione di persone raggruppate in cerchio, con connotazione negativa di chiusura o immobilismo.

@@ -1,0 +1,51 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: ad esempio
+
+ATTESTAZIONI:
+- [MWE_Annotation_ITA__TOC1005_34_MWE1] lasciare al trustee eh determinati beni eh per evi ad esempio per evitare che li dovesse gestire direttamente il figlio primogenito magari poco eh abile nella gestione ma comunque voleva garantire che il patrimonio si perpetrasse all' interno della sua dinastia
+- [MWE_Annotation_ITA__TOC1005_103_MWE1] gli impone di co anche nel caso in cui ad esempio il eh mh si faceva anche riferimento al caso in cui questo questo s trustee vendesse il bene
+- [MWE_Annotation_ITA__TOC1005_222_MWE1] ah perché eh mh io mi ricordo ah un riferimento al romanticismo storiografico per cui ad esempio il eh il common law e ci ehm gli storici inglesi sottolineavano nettamente la profonda divisione tra quella che è il common law e il civil law eh proprio eh partendo dalla storia cioè ritendendo che gli ven gli eventi storici
+- [MWE_Annotation_ITA__TOC1005_33_MWE1] eh però ad esempio il eh il problema che si poneva era nel caso in cui ad esempio un soggetto decidesse di
+- [MWE_Annotation_ITA__BOC1007_158_MWE1] eh un test ad esempio eh di ascolto che vuole verificare la capacità di comprensione orale di un allievo
+- [MWE_Annotation_ITA__BOC1007_432_MWE1] con ad esempio eh le proiezioni video alla televisione oppure le cassette di registrazione
+
+DEFINIZIONE:
+espressione introduttiva usata per dare un esempio specifico
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

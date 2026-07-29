@@ -1,0 +1,7 @@
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: Definizione basata su attestazioni multiple e conoscenza linguistica interna.
+DEFINITION: Espressione polirematica che indica la presenza di qualcosa all'interno di un determinato luogo o contesto, utilizzando il preposizione fusa "all'" e il sostantivo "interno" con la preposizione "di".
+Esempi:
+- Il allievo è stato sottoposto a quel test e evitare di inserirlo magari all' interno di una classe dove il livello (MWE_Annotation_ITA__BOC1007_88_MWE1)
+- La probabilità all' interno di questo sia uno (MWE_Annotation_ITA__BOD1003_185_MWE1)

@@ -1,0 +1,4 @@
+DEFINITION: Utilizzo di una preposizione per indicare la pratica o l'applicazione concreta di qualcosa
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

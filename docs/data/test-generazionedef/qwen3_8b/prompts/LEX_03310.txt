@@ -1,0 +1,47 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: mettere in discussione
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-LVC.CAUSE
+FONTI: CombiNet, PARSEME
+
+COMPONENTI:
+1. lemma=mettere; forma=messa; POS=lexinfo:verb
+2. lemma=in; forma=in; POS=lexinfo:adposition
+3. lemma=discussione; forma=discussione; POS=lexinfo:noun
+
+ATTESTAZIONI:
+- [6001600_5_MWE1] Il segretario dei Popolari-Udeur, Clemente Mastella, afferma che "la leadership di Prodi non è mai stata messa in discussione" e non vede il problema.
+- [0000016_122_MWE1] La tesi è ancora oggi generalmente condivisa, sebbene nuove ricerche nel settore dell'ipercomputazione sembrino volte a metterla in discussione.
+- [7000503_19_MWE1] Mettere in discussione perciò, non significa dare a priori un giudizio negativo sulla situazione esistente e nemmeno affermare la necessità assoluta di cambiamento per il cambiamento, significa invece andare oltre l '"ordinaria manutenzione" delle politiche culturali per aggiornarle ed adeguarle.
+- [6003019_9_MWE1] Il rapporto da Helicobacter e ulcera fu quindi messo in discussione, fino agli studi di popolazione, e tutto fu chiarito.
+- [7000512_36_MWE2] Stiamo proponendo quei valori che nessuno ha il coraggio di proporre ovvero la sicurezza degli abitanti di adria messa in discussione dalla presenza di stranieri che arrivano da ogni dove, stiamo proponendo di fare qualcosa per la città. quello che non è mai stato fatto negli ultimi 20 anni con la direzione proprio di quel partito democratico ex DS, ex Ulivo, ex PCI che non ha saputo presentarsi con le giuste ricette di salvaguardia del territorio e della sua popolazione.
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica un'azione ripetuta in modo casuale o irregolare
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

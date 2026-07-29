@@ -1,0 +1,4 @@
+DEFINITION: Fare anche tu "i piedi alle mosche" significa fare qualcosa che è considerata inutile o fastidiosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

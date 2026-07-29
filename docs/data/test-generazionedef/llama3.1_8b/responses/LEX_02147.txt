@@ -1,0 +1,4 @@
+DEFINITION: Fatto un errore significa commettere un errore.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

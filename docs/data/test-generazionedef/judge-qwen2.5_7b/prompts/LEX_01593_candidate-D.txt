@@ -1,0 +1,49 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: di fronte a
+
+ATTESTAZIONI:
+- [MWE_Annotation_ITA__TOC1005_152_MWE2] in invece quindi questo è un ordine lei ha ragione però è un ordine dal contenuto predeterminato ordino che venga fatto comparire di fronte a me un soggetto privato della libertà perché io possa verificare
+- [MWE_Annotation_ITA__TOA1005_178_MWE1] pertanto siamo di fronte a questa cosa qua india
+- [MWE_Annotation_ITA__BOA3015_286_MWE1] gli faccio oddio ma è di è di fronte a casa mia
+- [MWE_Annotation_ITA__TOA3012_126_MWE1] vai siediti lì di fronte a me
+
+DEFINIZIONE:
+Di fronte a indica la posizione di qualcuno o qualcosa rispetto al locutore, in modo che possano essere visti l'uno dall'altro.
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

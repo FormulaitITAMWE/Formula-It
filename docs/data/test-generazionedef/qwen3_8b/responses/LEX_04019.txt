@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica la mancanza di rancore
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

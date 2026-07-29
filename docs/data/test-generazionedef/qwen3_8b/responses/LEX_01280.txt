@@ -1,0 +1,4 @@
+DEFINITION: corso di studi è un'unità didattica organizzata per l'apprendimento di una disciplina o di un insieme di discipline
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,4 @@
+DEFINITION: stare con qualcuno per alleggerire la sua solitudine o la sua sofferenza
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

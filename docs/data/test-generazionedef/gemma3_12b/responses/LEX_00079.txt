@@ -1,0 +1,4 @@
+DEFINITION: Congiunzione avversativa che introduce una condizione che, se non verificata, rende improbabile o impossibile un'azione o un evento.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione introduce un'eccezione a una situazione generale.

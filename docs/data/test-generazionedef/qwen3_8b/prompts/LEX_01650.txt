@@ -1,0 +1,45 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: di solito
+POS: non specificata
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/combinet/mwe-MWE
+FONTI: CombiNet, MGLF, MWE_Annotation_ITA
+
+COMPONENTI:
+1. lemma=di; forma=di; POS=lexinfo:preposition
+2. lemma=solito; forma=solito; POS=lexinfo:commonNoun
+
+ATTESTAZIONI:
+- [MWE_Annotation_ITA__BOD1003_669_MWE1] più piccoli o più grandi rispetto a un certo valore di solito è quello che interessa
+- [MWE_Annotation_ITA__TOA1005_503_MWE1] adesso non si trova più da anni è un libro veramente un bel libro io di solito
+- [MWE_Annotation_ITA__TOD1005_511_MWE1] di solito non viene scritto lei ha detto parlata lei dice di solito
+- [MWE_Annotation_ITA__TOD1005_510_MWE1] di solito non viene scritto
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

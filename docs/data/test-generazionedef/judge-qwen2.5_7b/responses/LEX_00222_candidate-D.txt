@@ -1,0 +1,6 @@
+SEMANTIC: 3
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: Definizione precisa e corretta, ben supportata dalle attestazioni. La forma lessicografica potrebbe essere più chiara.

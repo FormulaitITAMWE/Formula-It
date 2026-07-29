@@ -1,0 +1,4 @@
+DEFINITION: Espressione rafforzativa che indica una quantità considerevole o un grado elevato.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione "un sacco" funge da avverbio o rafforzativo, modificando aggettivi o verbi.

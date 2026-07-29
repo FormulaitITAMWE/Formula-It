@@ -1,0 +1,4 @@
+DEFINITION: Rimanere in buona salute, in pace e tranquillità.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione "stare bene" implica un senso di benessere generale, sia fisico che mentale.

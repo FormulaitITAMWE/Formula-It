@@ -1,0 +1,7 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 3
+OPERATIONAL: R
+REASON:
+Definizione troppo ampia e imprecisa. Non c'è coerenza con le attestazioni che indicano un'azione specifica (compilare un modulo, iscriversi).

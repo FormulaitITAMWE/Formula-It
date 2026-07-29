@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica la posizione di qualcosa o qualcuno in relazione a un soggetto
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

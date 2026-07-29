@@ -1,0 +1,4 @@
+DEFINITION: Rimanere in posizione posteriore a qualcosa o qualcuno, seguire o supportare di nascosto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione "stare dietro" è attestata in diverse frasi che mostrano un significato simile a quello di rimanere in posizione posteriore o seguire di nascosto qualcosa o qualcuno.

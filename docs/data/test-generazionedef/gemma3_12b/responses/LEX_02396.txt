@@ -1,0 +1,4 @@
+DEFINITION: Formula idiomatica che introduce un elemento aggiuntivo o una spiegazione ulteriore, spesso per attenuare o giustificare una precedente affermazione.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'attestazione mostra l'uso per introdurre un'informazione che modifica o integra quanto detto in precedenza.

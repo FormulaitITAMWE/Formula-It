@@ -1,0 +1,6 @@
+SEMANTIC: 3
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: La definizione è chiara e corretta semantica e attestazione. "Rifutarsi" si riferisce a negare o rifiutare qualcosa, come evidenziato nell'esempio. Tuttavia, la definizione potrebbe essere più precisa specificando che riguarda l'atto di negare o rifiutare esplicitamente.

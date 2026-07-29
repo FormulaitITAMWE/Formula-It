@@ -1,0 +1,4 @@
+DEFINITION: Quantità considerevole, ancora da raggiungere o da completare.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'attestazione indica una quantità non definita, ma significativa, rimanente.

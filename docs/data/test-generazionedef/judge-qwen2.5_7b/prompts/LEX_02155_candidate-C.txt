@@ -1,0 +1,51 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: fare finta
+
+ATTESTAZIONI:
+- [7000434_5_MWE1] La differenza – illogica, ma prevista dalle regole vigenti – è che le emissioni "post-combustione" siano conteggiate – e demonizzate -, mentre le altre rilevanti emissioni "pre-combustione" si fa finta, addirittura, che non esistano.
+- [7000567_32_MWE1] In tutto ciò c'era qualche sapore di cavalleria. (fare finta di aver discusso la problematica con altri e riportare le loro considerazioni)... "Mi dicono" che ancora, anche se rari ci siano (il verbo essere in questi casi trasformarlo sempre in verbo "dare".
+- [7000681_30_MWE1] la fantasia (te lo immagini tutti ammucchiati per il corso con il bicchiere vuoto a fare finta di bere lo spritz?)?
+- [7000434_4_MWE1] Quindi, serve a ben poco preoccuparci delle emissioni dalla combustione del carbone, se poi facciamo finta di non sapere quali e quante emissioni della stessa molecola CO2 (oltre a quelle dirette di metano) sono rilasciate in atmosfera nelle fasi di estrazione dei vari combustibili (e del gas naturale in particolare) nei Paesi di provenienza.
+- [7000711_9_MWE1] Mah... comunque io so solo che d'estate anche se il petrolio è a 70 dollari il gasolio non cala neanche di un centesimo anzi... cresce e se anche il dollaro è sopra l '1,40 con l'euro fanno finta che non conta... ma se il dollaro scende sotto, crescono subito i prezzi perché dicono che il petrolio si paga in dollari... ‘sti ladroni de 'petrolieri.
+- [7000667_1_MWE1] Carbone perchè... ma che ne sto a parlarne con lei tanto è inutile... Non capisce nemmeno (o forse fa finta di non capire) che era impossibile convertire la centrale di Polesine Camerini a gas in quanto il RIGASSIFICATORE è di EDISON principale concorrente di ENEL nella produzione e distribuzione di energia elettrica e l'altro, quello nei tubi, è di ENI altro concorrente di ENEL.
+
+DEFINIZIONE:
+Fare finta è un verbo che indica l'azione di fingere di credere, sapere o fare qualcosa che in realtà non si fa o non si sa.
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

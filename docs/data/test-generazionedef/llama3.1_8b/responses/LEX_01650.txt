@@ -1,0 +1,4 @@
+DEFINITION: Espressione idiomatica che indica un comportamento abituale o una regola generale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

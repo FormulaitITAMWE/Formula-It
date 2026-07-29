@@ -1,0 +1,4 @@
+DEFINITION: Preposizione che indica riferimento a un proposito generale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Attestata nella frase "a proposito" con significato di "riguardo al proposito".

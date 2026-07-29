@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica una ripetizione di un evento o di un ordine generale con contenuti diversi.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

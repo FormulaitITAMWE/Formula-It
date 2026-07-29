@@ -1,0 +1,4 @@
+DEFINITION: Rivolgersi pubblicamente a qualcuno, chiedendo aiuto o sostegno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Deriva dalla combinazione del verbo "lanciare" (nel senso di comunicare) e del sostantivo "appello".

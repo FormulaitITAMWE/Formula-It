@@ -1,0 +1,4 @@
+DEFINITION: Formula che introduce una condizione necessaria affinché un'azione o un evento si verifichi.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione si basa sull'attestazione fornita e sulla comprensione del significato dei componenti lessicali.

@@ -1,0 +1,4 @@
+DEFINITION: Esprimere totale accordo con qualcuno o qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

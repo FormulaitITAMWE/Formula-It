@@ -1,0 +1,6 @@
+SEMANTIC: 3
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: La definizione è chiara ma limitata; la LEXICOGRAPHIC potrebbe essere migliorata con una formulazione più precisa.

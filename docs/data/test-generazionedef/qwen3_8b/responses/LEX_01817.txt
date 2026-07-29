@@ -1,0 +1,4 @@
+DEFINITION: azione di stabilire un contatto con qualcuno
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

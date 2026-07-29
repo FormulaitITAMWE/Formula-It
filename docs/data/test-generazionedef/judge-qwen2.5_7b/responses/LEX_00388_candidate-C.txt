@@ -1,0 +1,6 @@
+SEMANTIC: 3
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: Definizione chiara e coerente con le attestazioni. "All' interno di" indica la posizione all'interno di un contesto, ma la forma non è perfettamente autonoma.

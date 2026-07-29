@@ -1,0 +1,4 @@
+DEFINITION: Causare una sensazione sgradevole o disturbo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è idiomatica e indica un'azione che provoca irritazione o disagio.

@@ -1,0 +1,4 @@
+DEFINITION: Piano di carriera è un piano organizzato per lo sviluppo professionale di una persona.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

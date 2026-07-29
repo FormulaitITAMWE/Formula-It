@@ -1,0 +1,51 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: del genere
+
+ATTESTAZIONI:
+- [MWE_Annotation_ITA__BOD1003_832_MWE1] gli stessi tipi di termometri probabilmente hanno abbiamo trent' anni di dati e in trent' anni di dati ci stava benissimo un errore del genere anche se i numeri erano vi ripeto citati a memoria e sicuramente non non giusti
+- [MWE_Annotation_ITA__BOA3015_110_MWE1] ehm però ecco io adesso non potrei mai fare una cosa del genere non so come facevo avevo un' energia incredibile
+- [MWE_Annotation_ITA__BOA3015_31_MWE1] mam mi ricordo che mi avevi contattato per eh per scambiar c' è perché cercavi un inquilino una roba del genere
+- [MWE_Annotation_ITA__BOD1003_610_MWE2] quello che rimane è molto poco è un pochino il due per mille dai alla fine dei conti qualcosa del genere
+- [MWE_Annotation_ITA__BOA1010_215_MWE1] ci sono c' è sicuramente c' è tipo storia dell' educazione una cosa del genere al eh
+- [MWE_Annotation_ITA__BOA3015_121_MWE1] e stai facendo altre robe del genere
+
+DEFINIZIONE:
+Espressione polirematica formata da "del" (preposizione fusa) e "genere" (sostantivo), utilizzata per descrivere qualcosa di impreciso o generico.
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

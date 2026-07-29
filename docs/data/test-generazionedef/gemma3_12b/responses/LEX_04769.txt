@@ -1,0 +1,4 @@
+DEFINITION: Seguire o controllare con attenzione e impegno, spesso con difficoltà o affanno.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'espressione indica un'azione di monitoraggio o gestione che risulta impegnativa per il soggetto.

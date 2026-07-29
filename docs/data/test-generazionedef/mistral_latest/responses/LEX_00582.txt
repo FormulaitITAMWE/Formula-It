@@ -1,0 +1,4 @@
+DEFINITION: Astenersi significa rinunciare a votare o a partecipare ad una determinata azione politica.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Espressione con cui ci si riferisce a un momento passato, spesso non specificato, in cui qualcosa è accaduto o è stato detto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione mostra l'uso in riferimento a un'azione comunicativa passata.

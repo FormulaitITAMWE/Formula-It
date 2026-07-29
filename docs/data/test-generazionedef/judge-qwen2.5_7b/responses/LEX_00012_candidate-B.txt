@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 3
+OPERATIONAL: R
+REASON: Definizione chiara ma troppo breve; attestazioni varie e informali.

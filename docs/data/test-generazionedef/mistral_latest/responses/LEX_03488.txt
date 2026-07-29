@@ -1,0 +1,4 @@
+DEFINITION: "nella misura in cui" è una locuzione polirematica che indica la quantità o l'estensione di qualcosa, espressa in termini relativi alla sua utilità o importanza.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'esempio fornito mostra che la locuzione può essere usata per indicare una quantità relativa alla sua utilità, ma non è necessariamente limitata a questo significato.

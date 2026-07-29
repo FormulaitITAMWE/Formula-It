@@ -1,0 +1,4 @@
+DEFINITION: L'espressione "gira sulle" è un esempio di locuzione idiomatica italiana che significa "funziona su", "è compatibile con".
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione fornita mostra l'uso della locuzione in riferimento alla compatibilità di un software ("gira sulle macchine windows") con determinati tipi di macchine.

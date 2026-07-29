@@ -1,0 +1,46 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente.
+
+Valuta una sola definizione rispetto alla forma e alle attestazioni fornite.
+
+Assegna un intero da 0 a 3 a:
+SEMANTIC: correttezza semantica.
+ATTESTATION: coerenza con le attestazioni.
+LEXICOGRAPHIC: chiarezza, autonomia e precisione.
+SUPPORTED: assenza di informazioni non supportate.
+
+Per OPERATIONAL usa:
+A = utilizzabile senza modifiche;
+R = utilizzabile dopo revisione;
+N = non utilizzabile.
+
+Non confrontare altre candidate.
+Non citare fonti esterne.
+Rispondi soltanto nei sei campi richiesti.
+
+USER PROMPT
+===========
+FORMA: non sa che pesci prendere
+
+ATTESTAZIONI:
+- [7000907_13_MWE1] 20 nik?... non dica baggianate... non faccia accuse... siccome non sa che pesci prendere se la piglia col primo che passa..... LE RIPETO COME IERI IO SO chi SONO... e COMUNQUE NON MI INTERESSA AVERE CREDITO DA LEI tanto chi legge il blog l'ha capio da un pezzo che quelli CONTRO siete VOI... CONTRO chi esprime critiche... CONTRO... chi osa CONTRADDIRVI... CONTRO chi pensa che Adria abbia fatto una figuraccia in questi giorni... anche un vostro redattore (almeno così è stato scritto dal Sig. Damiani se non erro e non ho letto smentite...)... risultava iscritto in un gruppo Facebook contro un "ce
+
+DEFINIZIONE:
+Non sa che pesci prendere significa non essere in grado di determinare quali pesci catturare.
+
+Compila esattamente questi sei campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+OPERATIONAL:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- OPERATIONAL deve contenere una sola lettera: A, R oppure N.
+- REASON deve contenere una motivazione breve, massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica incertezza o mancanza di criteri per prendere una decisione
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

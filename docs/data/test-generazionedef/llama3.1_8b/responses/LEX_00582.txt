@@ -1,0 +1,4 @@
+DEFINITION: Verbo che significa astenersi da un'attività o da una partecipazione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

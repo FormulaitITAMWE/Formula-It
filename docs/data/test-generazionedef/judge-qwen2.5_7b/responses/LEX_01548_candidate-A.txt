@@ -1,0 +1,6 @@
+SEMANTIC: 2
+ATTESTATION: 1
+LEXICOGRAPHIC: 1
+SUPPORTED: 2
+OPERATIONAL: R
+REASON: Definizione vaga e attestazioni poco rilevanti. Richiede revisione per migliorare la chiarezza e l'accuratezza semantica.

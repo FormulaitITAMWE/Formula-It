@@ -1,0 +1,4 @@
+DEFINITION: esprimere dissenso o protesta contro un comportamento considerato inappropriato o improprio
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

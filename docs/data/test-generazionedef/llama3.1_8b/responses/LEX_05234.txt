@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica formata da "voglia", preposizione "di" e verbo "fare", indicante un forte desiderio di intraprendere un'azione.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

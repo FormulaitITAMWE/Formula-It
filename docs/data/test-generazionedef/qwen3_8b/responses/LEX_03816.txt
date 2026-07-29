@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica un evento avvenuto in modo casuale o imprevisto
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

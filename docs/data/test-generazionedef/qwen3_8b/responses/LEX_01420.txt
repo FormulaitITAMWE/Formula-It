@@ -1,0 +1,4 @@
+DEFINITION: dare il via significa iniziare un processo o un'azione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

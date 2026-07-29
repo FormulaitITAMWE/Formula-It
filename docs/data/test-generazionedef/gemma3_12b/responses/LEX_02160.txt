@@ -1,0 +1,4 @@
+DEFINITION: Esprimere disapprovazione o rifiuto di partecipare a qualcosa, spesso in modo irriverente o provocatorio.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'espressione implica un rifiuto di seguire un'azione o un'idea, con una connotazione di sfida o disinteresse.

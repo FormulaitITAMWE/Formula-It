@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica un'angolazione o un'ottica da cui si osserva o si valuta un fenomeno
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

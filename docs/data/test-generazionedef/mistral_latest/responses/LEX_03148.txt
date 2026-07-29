@@ -1,0 +1,4 @@
+DEFINITION: "Low cost" è un termine che indica una compagnia aerea o di trasporto pubblico che offre servizi a prezzi bassi.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Avvicinarsi, in riferimento a persone, significa rendersi più prossimo fisicamente o concettualmente.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Deriva dall'unione del pronome "vi" con il verbo "avvicinare".

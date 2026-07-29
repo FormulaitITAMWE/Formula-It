@@ -1,0 +1,4 @@
+DEFINITION: Passare un passo significa avanzare in qualcosa con un'azione determinata e decisiva.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

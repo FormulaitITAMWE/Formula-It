@@ -1,0 +1,4 @@
+DEFINITION: frequentare qualcuno per alleviare la solitudine o per passare del tempo insieme.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un'azione di vicinanza e supporto sociale.

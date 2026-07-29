@@ -1,0 +1,4 @@
+DEFINITION: Significare perdere la calma o il controllo emotivo.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: Nessuna

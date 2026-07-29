@@ -1,0 +1,4 @@
+DEFINITION: esprimere sincerità o apertura nel discutere temi sensibili
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

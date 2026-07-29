@@ -1,0 +1,4 @@
+DEFINITION: Esprimere un'identità o una funzione che rappresenta anche un'esposizione o un'insegna.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: Nessuna

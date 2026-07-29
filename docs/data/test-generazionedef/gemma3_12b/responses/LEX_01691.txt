@@ -1,0 +1,4 @@
+DEFINITION: Esprimere la volontà di interrompere, cessare o opporsi a qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione combina il verbo "dire" con "basta" per indicare un atto di interruzione o rifiuto.

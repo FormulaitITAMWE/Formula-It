@@ -1,0 +1,6 @@
+SEMANTIC: 3
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+OPERATIONAL: A
+REASON: La definizione è chiara ma non precisa il concetto di "avere effetto". L'esempio "l'avere effetto" è un po' vago e potrebbe essere migliorato.

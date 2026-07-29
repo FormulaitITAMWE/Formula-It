@@ -1,0 +1,4 @@
+DEFINITION: Avverbiale che indica un evento o una circostanza fortuita, non pianificata o intenzionale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un evento che si verifica in modo inatteso, spesso con una connotazione di sorpresa o casualità.

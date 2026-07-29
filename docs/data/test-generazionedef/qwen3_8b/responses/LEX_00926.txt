@@ -1,0 +1,4 @@
+DEFINITION: cadere nelle mani di qualcuno significa essere presi o controllati da questa persona.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

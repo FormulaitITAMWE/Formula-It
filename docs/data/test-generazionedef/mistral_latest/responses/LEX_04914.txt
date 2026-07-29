@@ -1,0 +1,4 @@
+DEFINITION: Il tempo perso è un nesso tra perdere e tempo, che indica il tempo impiegato in attività inutili o superflue durante la produzione a causa della divisione del lavoro.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

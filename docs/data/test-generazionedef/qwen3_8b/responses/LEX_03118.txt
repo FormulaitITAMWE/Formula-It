@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica l'evento di un oggetto che si muove in volo in modo rapido o insolito
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

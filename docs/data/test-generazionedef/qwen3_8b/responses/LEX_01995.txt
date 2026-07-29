@@ -1,0 +1,4 @@
+DEFINITION: esprimere una volontà di comportarsi in modo diretto e senza preoccupazioni
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

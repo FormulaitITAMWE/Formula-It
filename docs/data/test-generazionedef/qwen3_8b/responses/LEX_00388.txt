@@ -1,0 +1,4 @@
+DEFINITION: espressione preposizionale che indica la collocazione di qualcosa all'interno di un contesto o un ambito
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna
