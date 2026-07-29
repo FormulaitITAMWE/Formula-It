@@ -1,0 +1,208 @@
+PARSEME-IT + BIO — Report di merge MWE
+=======================================================
+
+FONTI DI INPUT
+  CombiNet                    1682
+  ICW                         1328
+  MGLF                        1082
+  MWE_Annotation_ITA          1048
+  PARSEME                     4210
+
+  Totale record              9350
+
+DEDUPLICAZIONE
+  Duplicati UID                 0
+  Fusioni lessicali          1363
+  Voci lessicali finali      5300
+
+CORPUS MERGED — per corpus_source
+  PARSEME                     4210
+  CombiNet                    1682
+  ICW                         1328
+  MGLF                        1082
+  MWE_Annotation_ITA          1048
+
+CORPUS MERGED — per mwe_type
+  UNKNOWN                     2376
+  MWE                         1682
+  VID                         1484
+  IRV                         1144
+  LVC.full                     734
+  nn                           636
+  IAV                          497
+  adv                          195
+  LVC.cause                    174
+  prep                         106
+  VPC.full                     105
+  adj                           55
+  conj                          42
+  LS.ICV                        37
+  MVC                           33
+  _                             32
+  nn_p                           8
+  int                            7
+  VPC.semi                       2
+  prep_a                         1
+
+LESSICO — distribuzione attestazioni per voce
+    1 attestazioni:   3937 voci
+    2 attestazioni:    796 voci
+    3 attestazioni:    243 voci
+    4 attestazioni:     79 voci
+    5 attestazioni:     61 voci
+    6 attestazioni:     44 voci
+    7 attestazioni:     23 voci
+    8 attestazioni:     31 voci
+    9 attestazioni:     16 voci
+   10 attestazioni:     10 voci
+   11 attestazioni:      6 voci
+   12 attestazioni:      8 voci
+   13 attestazioni:      6 voci
+   14 attestazioni:      6 voci
+   15 attestazioni:      5 voci
+   16 attestazioni:      2 voci
+   17 attestazioni:      1 voci
+   18 attestazioni:      1 voci
+   19 attestazioni:      1 voci
+   20 attestazioni:      2 voci
+   22 attestazioni:      1 voci
+   23 attestazioni:      2 voci
+   24 attestazioni:      1 voci
+   25 attestazioni:      2 voci
+   29 attestazioni:      1 voci
+   30 attestazioni:      1 voci
+   33 attestazioni:      1 voci
+   35 attestazioni:      1 voci
+   38 attestazioni:      1 voci
+   45 attestazioni:      1 voci
+   46 attestazioni:      1 voci
+   51 attestazioni:      1 voci
+   57 attestazioni:      1 voci
+   58 attestazioni:      2 voci
+   59 attestazioni:      2 voci
+   83 attestazioni:      1 voci
+   96 attestazioni:      1 voci
+  110 attestazioni:      1 voci
+
+
+FUSIONI LESSICALI — numero di fonti
+  1 fonti : 691
+  2 fonti : 636
+  3 fonti : 36
+
+Voci attestate in >1 fonte: 672
+(prime 10)
+  LEX_00012  UNKNOWN          a caso                               fonti: MGLF, MWE_Annotation_ITA
+  LEX_00013  MWE              a causa di                           fonti: CombiNet, MGLF
+  LEX_00031  MWE              a disposizione di                    fonti: CombiNet, MGLF
+  LEX_00034  adj              a divinis                            fonti: ICW, MGLF
+  LEX_00041  MWE              a favore di                          fonti: CombiNet, MGLF
+  LEX_00045  MWE              a fianco di                          fonti: CombiNet, MGLF
+  LEX_00052  MWE              a fronte di                          fonti: CombiNet, MGLF
+  LEX_00063  adj              a latere                             fonti: ICW, MGLF
+  LEX_00079  UNKNOWN          a meno che                           fonti: MGLF, MWE_Annotation_ITA
+  LEX_00096  UNKNOWN          a parte                              fonti: ICW, MWE_Annotation_ITA
+
+Voci monofonte : 4628
+Voci multifonte: 672
+Percentuale multifonte: 12.68%
+
+' <unknown> sega
+    fonti : MWE_Annotation_ITA
+    tipi  : UNKNOWN
+
+a caso
+    fonti : MGLF, MWE_Annotation_ITA
+    tipi  : UNKNOWN, adv
+
+a causa di
+    fonti : CombiNet, MGLF
+    tipi  : MWE, prep
+
+a cuore leggero
+    fonti : MWE_Annotation_ITA
+    tipi  : UNKNOWN
+
+a disposizione di
+    fonti : CombiNet, MGLF
+    tipi  : MWE, prep
+
+a divinis
+    fonti : ICW, MGLF
+    tipi  : UNKNOWN, adj
+
+a favore di
+    fonti : CombiNet, MGLF
+    tipi  : MWE, prep
+
+a fianco di
+    fonti : CombiNet, MGLF
+    tipi  : MWE, prep
+
+a fronte di
+    fonti : CombiNet, MGLF
+    tipi  : MWE, prep
+
+a latere
+    fonti : ICW, MGLF
+    tipi  : UNKNOWN, adj
+
+a livello di
+    fonti : MWE_Annotation_ITA
+    tipi  : UNKNOWN
+
+a memoria
+    fonti : MWE_Annotation_ITA
+    tipi  : UNKNOWN
+
+a meno che
+    fonti : MGLF, MWE_Annotation_ITA
+    tipi  : UNKNOWN, conj
+
+a parte
+    fonti : ICW, MWE_Annotation_ITA
+    tipi  : UNKNOWN
+
+a patto che
+    fonti : MGLF, MWE_Annotation_ITA
+    tipi  : UNKNOWN, conj
+
+a piede
+    fonti : MWE_Annotation_ITA
+    tipi  : UNKNOWN
+
+a portata di mano
+    fonti : CombiNet, MGLF
+    tipi  : MWE, adv
+
+a posteriori
+    fonti : ICW, MGLF
+    tipi  : UNKNOWN, adv
+
+a priori
+    fonti : ICW, MGLF
+    tipi  : UNKNOWN, adv
+
+a proposito
+    fonti : MGLF, MWE_Annotation_ITA
+    tipi  : UNKNOWN, adv
+
+DISTRIBUZIONE PER COMBINAZIONE ESATTA DI FONTI
+
+  PARSEME                                                             1612  ( 30.42%)
+  CombiNet                                                            1455  ( 27.45%)
+  ICW                                                                  684  ( 12.91%)
+  MGLF                                                                 584  ( 11.02%)
+  ICW + MGLF                                                           438  (  8.26%)
+  MWE_Annotation_ITA                                                   293  (  5.53%)
+  CombiNet + PARSEME                                                    98  (  1.85%)
+  CombiNet + MWE_Annotation_ITA                                         33  (  0.62%)
+  CombiNet + MGLF                                                       22  (  0.42%)
+  MGLF + MWE_Annotation_ITA                                             19  (  0.36%)
+  CombiNet + MWE_Annotation_ITA + PARSEME                               17  (  0.32%)
+  MWE_Annotation_ITA + PARSEME                                          15  (  0.28%)
+  CombiNet + ICW + MGLF                                                 12  (  0.23%)
+  CombiNet + ICW                                                         8  (  0.15%)
+  CombiNet + MGLF + MWE_Annotation_ITA                                   6  (  0.11%)
+  ICW + MWE_Annotation_ITA                                               3  (  0.06%)
+  ICW + MGLF + MWE_Annotation_ITA                                        1  (  0.02%)

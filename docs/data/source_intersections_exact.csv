@@ -1,0 +1,18 @@
+source_combination,source_count,lexical_entries,percentage_of_lexicon
+PARSEME,1,1612,30.42
+CombiNet,1,1455,27.45
+ICW,1,684,12.91
+MGLF,1,584,11.02
+ICW + MGLF,2,438,8.26
+MWE_Annotation_ITA,1,293,5.53
+CombiNet + PARSEME,2,98,1.85
+CombiNet + MWE_Annotation_ITA,2,33,0.62
+CombiNet + MGLF,2,22,0.42
+MGLF + MWE_Annotation_ITA,2,19,0.36
+CombiNet + MWE_Annotation_ITA + PARSEME,3,17,0.32
+MWE_Annotation_ITA + PARSEME,2,15,0.28
+CombiNet + ICW + MGLF,3,12,0.23
+CombiNet + ICW,2,8,0.15
+CombiNet + MGLF + MWE_Annotation_ITA,3,6,0.11
+ICW + MWE_Annotation_ITA,2,3,0.06
+ICW + MGLF + MWE_Annotation_ITA,3,1,0.02

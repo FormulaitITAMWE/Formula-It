@@ -1,0 +1,683 @@
+@prefix combinet: <https://w3id.org/formulait/ontology/scheme/combinet/> .
+@prefix decomp: <http://www.w3.org/ns/lemon/decomp#> .
+@prefix formulait-ont: <https://w3id.org/formulait/ontology/> .
+@prefix icw: <https://w3id.org/formulait/ontology/scheme/icw/> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix mglf: <https://w3id.org/formulait/ontology/scheme/mglf/> .
+@prefix mweita: <https://w3id.org/formulait/ontology/scheme/mwe-annotation-ita/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix parseme: <https://w3id.org/formulait/ontology/scheme/parseme/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix ud: <https://w3id.org/formulait/ontology/scheme/ud/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+formulait-ont:associationMeasure a rdf:Property ;
+    rdfs:label "association measure"@en ;
+    rdfs:range formulait-ont:AssociationMeasure .
+
+formulait-ont:componentOccurrence a rdf:Property ;
+    rdfs:label "component occurrence"@en ;
+    rdfs:range formulait-ont:ComponentOccurrence .
+
+formulait-ont:componentPosition a rdf:Property ;
+    rdfs:label "component position"@en ;
+    rdfs:range xsd:positiveInteger .
+
+formulait-ont:dependencyHeadToken a rdf:Property ;
+    rdfs:label "dependency head token"@en ;
+    rdfs:range xsd:integer .
+
+formulait-ont:dependencyRelation a rdf:Property ;
+    rdfs:label "dependency relation"@en ;
+    rdfs:range skos:Concept .
+
+formulait-ont:formSequence a rdf:Property ;
+    rdfs:label "form sequence"@en ;
+    rdfs:range rdfs:Literal .
+
+formulait-ont:isContinuous a rdf:Property ;
+    rdfs:label "is continuous"@en ;
+    rdfs:range xsd:boolean .
+
+formulait-ont:lemma a rdf:Property ;
+    rdfs:label "lemma"@en ;
+    rdfs:range rdfs:Literal .
+
+formulait-ont:lemmaSequence a rdf:Property ;
+    rdfs:label "lemma sequence"@en ;
+    rdfs:range rdfs:Literal .
+
+formulait-ont:logLikelihood a skos:Concept ;
+    skos:prefLabel "log-likelihood"@en .
+
+formulait-ont:measure a rdf:Property ;
+    rdfs:label "measure type"@en ;
+    rdfs:range skos:Concept .
+
+formulait-ont:mweType a rdf:Property ;
+    rdfs:label "multiword-expression type"@en ;
+    rdfs:range skos:Concept .
+
+formulait-ont:mweUid a rdf:Property ;
+    rdfs:label "MWE identifier"@en ;
+    rdfs:range rdfs:Literal .
+
+formulait-ont:originalFeatures a rdf:Property ;
+    rdfs:label "original morphological features"@en ;
+    rdfs:range rdfs:Literal .
+
+formulait-ont:originalMisc a rdf:Property ;
+    rdfs:label "original miscellaneous annotation"@en ;
+    rdfs:range rdfs:Literal .
+
+formulait-ont:realizesComponent a rdf:Property ;
+    rdfs:label "realizes component"@en ;
+    rdfs:range decomp:Component .
+
+formulait-ont:reconstructedSurfaceForm a rdf:Property ;
+    rdfs:label "reconstructed surface form"@en ;
+    rdfs:range rdfs:Literal .
+
+combinet:A a skos:Concept ;
+    skos:exactMatch lexinfo:adjective ;
+    skos:inScheme combinet:scheme ;
+    skos:notation "A" .
+
+combinet:ADJ a skos:Concept ;
+    skos:inScheme combinet:scheme ;
+    skos:notation "ADJ" .
+
+combinet:AP a skos:Concept ;
+    skos:exactMatch lexinfo:possessiveAdjective ;
+    skos:inScheme combinet:scheme ;
+    skos:notation "AP" .
+
+combinet:B a skos:Concept ;
+    skos:exactMatch lexinfo:adverb ;
+    skos:inScheme combinet:scheme ;
+    skos:notation "B" .
+
+combinet:BN a skos:Concept ;
+    skos:exactMatch lexinfo:negativeAdverb ;
+    skos:inScheme combinet:scheme ;
+    skos:notation "BN" .
+
+combinet:CC a skos:Concept ;
+    skos:exactMatch lexinfo:coordinatingConjunction ;
+    skos:inScheme combinet:scheme ;
+    skos:notation "CC" .
+
+combinet:COMMON a skos:Concept ;
+    skos:inScheme combinet:scheme ;
+    skos:notation "COMMON" .
+
+combinet:CS a skos:Concept ;
+    skos:exactMatch lexinfo:subordinatingConjunction ;
+    skos:inScheme combinet:scheme ;
+    skos:notation "CS" .
+
+combinet:DI a skos:Concept ;
+    skos:exactMatch lexinfo:indefiniteDeterminer ;
+    skos:inScheme combinet:scheme ;
+    skos:notation "DI" .
+
+combinet:E a skos:Concept ;
+    skos:exactMatch lexinfo:preposition ;
+    skos:inScheme combinet:scheme ;
+    skos:notation "E" .
+
+combinet:EA a skos:Concept ;
+    skos:exactMatch lexinfo:fusedPreposition ;
+    skos:inScheme combinet:scheme ;
+    skos:notation "EA" .
+
+combinet:N a skos:Concept ;
+    skos:exactMatch lexinfo:cardinalNumeral ;
+    skos:inScheme combinet:scheme ;
+    skos:notation "N" .
+
+combinet:NO a skos:Concept ;
+    skos:exactMatch lexinfo:ordinalAdjective ;
+    skos:inScheme combinet:scheme ;
+    skos:notation "NO" .
+
+combinet:NOUN a skos:Concept ;
+    skos:inScheme combinet:scheme ;
+    skos:notation "NOUN" .
+
+combinet:QUALIF a skos:Concept ;
+    skos:inScheme combinet:scheme ;
+    skos:notation "QUALIF" .
+
+combinet:RD a skos:Concept ;
+    skos:exactMatch lexinfo:definiteArticle ;
+    skos:inScheme combinet:scheme ;
+    skos:notation "RD" .
+
+combinet:RI a skos:Concept ;
+    skos:exactMatch lexinfo:indefiniteArticle ;
+    skos:inScheme combinet:scheme ;
+    skos:notation "RI" .
+
+combinet:S a skos:Concept ;
+    skos:exactMatch lexinfo:commonNoun ;
+    skos:inScheme combinet:scheme ;
+    skos:notation "S" .
+
+combinet:V a skos:Concept ;
+    skos:exactMatch lexinfo:verb ;
+    skos:inScheme combinet:scheme ;
+    skos:notation "V" .
+
+combinet:mwe-MWE a skos:Concept ;
+    skos:inScheme combinet:mwe-type-scheme ;
+    skos:notation "MWE" .
+
+icw:mwe-UNKNOWN a skos:Concept ;
+    skos:inScheme icw:mwe-type-scheme ;
+    skos:notation "UNKNOWN" .
+
+mglf:mwe-ADJ a skos:Concept ;
+    skos:inScheme mglf:mwe-type-scheme ;
+    skos:notation "ADJ" .
+
+mglf:mwe-ADV a skos:Concept ;
+    skos:inScheme mglf:mwe-type-scheme ;
+    skos:notation "ADV" .
+
+mglf:mwe-CONJ a skos:Concept ;
+    skos:inScheme mglf:mwe-type-scheme ;
+    skos:notation "CONJ" .
+
+mglf:mwe-INT a skos:Concept ;
+    skos:inScheme mglf:mwe-type-scheme ;
+    skos:notation "INT" .
+
+mglf:mwe-NN a skos:Concept ;
+    skos:inScheme mglf:mwe-type-scheme ;
+    skos:notation "NN" .
+
+mglf:mwe-NN_P a skos:Concept ;
+    skos:inScheme mglf:mwe-type-scheme ;
+    skos:notation "NN_P" .
+
+mglf:mwe-PREP a skos:Concept ;
+    skos:inScheme mglf:mwe-type-scheme ;
+    skos:notation "PREP" .
+
+mglf:mwe-PREP_A a skos:Concept ;
+    skos:inScheme mglf:mwe-type-scheme ;
+    skos:notation "PREP_A" .
+
+mweita:ADJ a skos:Concept ;
+    skos:exactMatch lexinfo:adjective ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "ADJ" .
+
+mweita:ADV a skos:Concept ;
+    skos:exactMatch lexinfo:adverb ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "ADV" .
+
+mweita:ART a skos:Concept ;
+    skos:exactMatch lexinfo:article ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "ART" .
+
+mweita:ARTPRE a skos:Concept ;
+    skos:exactMatch lexinfo:fusedPreposition ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "ARTPRE" .
+
+mweita:AUX-fin a skos:Concept ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "AUX:fin" .
+
+mweita:AUX-ppast a skos:Concept ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "AUX:ppast" .
+
+mweita:CHE a skos:Concept ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "CHE" .
+
+mweita:CLI a skos:Concept ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "CLI" .
+
+mweita:CON a skos:Concept ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "CON" .
+
+mweita:DET-indef a skos:Concept ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "DET:indef" .
+
+mweita:DET-num a skos:Concept ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "DET:num" .
+
+mweita:DET-poss a skos:Concept ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "DET:poss" .
+
+mweita:NEG a skos:Concept ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "NEG" .
+
+mweita:NOCAT a skos:Concept ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "NOCAT" .
+
+mweita:NOUN a skos:Concept ;
+    skos:exactMatch lexinfo:noun ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "NOUN" .
+
+mweita:PRE a skos:Concept ;
+    skos:exactMatch lexinfo:preposition ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "PRE" .
+
+mweita:PRO-indef a skos:Concept ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "PRO:indef" .
+
+mweita:PRO-pers a skos:Concept ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "PRO:pers" .
+
+mweita:PRO-poss a skos:Concept ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "PRO:poss" .
+
+mweita:PUN a skos:Concept ;
+    skos:exactMatch lexinfo:punctuation ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "PUN" .
+
+mweita:VER-fin a skos:Concept ;
+    skos:exactMatch lexinfo:verb ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "VER:fin" .
+
+mweita:VER-fin-cli a skos:Concept ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "VER:fin:cli" .
+
+mweita:VER-geru a skos:Concept ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "VER:geru" .
+
+mweita:VER-infi a skos:Concept ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "VER:infi" .
+
+mweita:VER-infi-cli a skos:Concept ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "VER:infi:cli" .
+
+mweita:VER-ppast a skos:Concept ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "VER:ppast" .
+
+mweita:VER2-fin a skos:Concept ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "VER2:fin" .
+
+mweita:VER2-infi a skos:Concept ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "VER2:infi" .
+
+mweita:VER2-infi-cli a skos:Concept ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "VER2:infi:cli" .
+
+mweita:VER2-ppre a skos:Concept ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "VER2:ppre" .
+
+mweita:WH a skos:Concept ;
+    skos:inScheme mweita:scheme ;
+    skos:notation "WH" .
+
+mweita:mwe-UNKNOWN a skos:Concept ;
+    skos:inScheme mweita:mwe-type-scheme ;
+    skos:notation "UNKNOWN" .
+
+parseme:ADJ a skos:Concept ;
+    skos:exactMatch lexinfo:adjective ;
+    skos:inScheme parseme:scheme ;
+    skos:notation "ADJ" .
+
+parseme:ADP a skos:Concept ;
+    skos:exactMatch lexinfo:adposition ;
+    skos:inScheme parseme:scheme ;
+    skos:notation "ADP" .
+
+parseme:ADV a skos:Concept ;
+    skos:exactMatch lexinfo:adverb ;
+    skos:inScheme parseme:scheme ;
+    skos:notation "ADV" .
+
+parseme:AUX a skos:Concept ;
+    skos:exactMatch lexinfo:auxiliary ;
+    skos:inScheme parseme:scheme ;
+    skos:notation "AUX" .
+
+parseme:CCONJ a skos:Concept ;
+    skos:exactMatch lexinfo:coordinatingConjunction ;
+    skos:inScheme parseme:scheme ;
+    skos:notation "CCONJ" .
+
+parseme:DET a skos:Concept ;
+    skos:exactMatch lexinfo:determiner ;
+    skos:inScheme parseme:scheme ;
+    skos:notation "DET" .
+
+parseme:INTJ a skos:Concept ;
+    skos:exactMatch lexinfo:interjection ;
+    skos:inScheme parseme:scheme ;
+    skos:notation "INTJ" .
+
+parseme:NOUN a skos:Concept ;
+    skos:exactMatch lexinfo:noun ;
+    skos:inScheme parseme:scheme ;
+    skos:notation "NOUN" .
+
+parseme:NUM a skos:Concept ;
+    skos:exactMatch lexinfo:numeral ;
+    skos:inScheme parseme:scheme ;
+    skos:notation "NUM" .
+
+parseme:PRON a skos:Concept ;
+    skos:exactMatch lexinfo:pronoun ;
+    skos:inScheme parseme:scheme ;
+    skos:notation "PRON" .
+
+parseme:PROPN a skos:Concept ;
+    skos:exactMatch lexinfo:properNoun ;
+    skos:inScheme parseme:scheme ;
+    skos:notation "PROPN" .
+
+parseme:SCONJ a skos:Concept ;
+    skos:exactMatch lexinfo:subordinatingConjunction ;
+    skos:inScheme parseme:scheme ;
+    skos:notation "SCONJ" .
+
+parseme:VERB a skos:Concept ;
+    skos:exactMatch lexinfo:verb ;
+    skos:inScheme parseme:scheme ;
+    skos:notation "VERB" .
+
+parseme:mwe-IAV a skos:Concept ;
+    skos:inScheme parseme:mwe-type-scheme ;
+    skos:notation "IAV" .
+
+parseme:mwe-IRV a skos:Concept ;
+    skos:inScheme parseme:mwe-type-scheme ;
+    skos:notation "IRV" .
+
+parseme:mwe-LS.ICV a skos:Concept ;
+    skos:inScheme parseme:mwe-type-scheme ;
+    skos:notation "LS.ICV" .
+
+parseme:mwe-LVC.CAUSE a skos:Concept ;
+    skos:inScheme parseme:mwe-type-scheme ;
+    skos:notation "LVC.CAUSE" .
+
+parseme:mwe-LVC.FULL a skos:Concept ;
+    skos:inScheme parseme:mwe-type-scheme ;
+    skos:notation "LVC.FULL" .
+
+parseme:mwe-MVC a skos:Concept ;
+    skos:inScheme parseme:mwe-type-scheme ;
+    skos:notation "MVC" .
+
+parseme:mwe-VID a skos:Concept ;
+    skos:inScheme parseme:mwe-type-scheme ;
+    skos:notation "VID" .
+
+parseme:mwe-VPC.FULL a skos:Concept ;
+    skos:inScheme parseme:mwe-type-scheme ;
+    skos:notation "VPC.FULL" .
+
+parseme:mwe-VPC.SEMI a skos:Concept ;
+    skos:inScheme parseme:mwe-type-scheme ;
+    skos:notation "VPC.SEMI" .
+
+ud:deprel-acl a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "acl" .
+
+ud:deprel-acl-relcl a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "acl:relcl" .
+
+ud:deprel-advcl a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "advcl" .
+
+ud:deprel-advmod a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "advmod" .
+
+ud:deprel-amod a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "amod" .
+
+ud:deprel-aux a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "aux" .
+
+ud:deprel-case a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "case" .
+
+ud:deprel-cc a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "cc" .
+
+ud:deprel-ccomp a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "ccomp" .
+
+ud:deprel-conj a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "conj" .
+
+ud:deprel-dep a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "dep" .
+
+ud:deprel-det a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "det" .
+
+ud:deprel-expl a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "expl" .
+
+ud:deprel-flat a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "flat" .
+
+ud:deprel-iobj a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "iobj" .
+
+ud:deprel-mark a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "mark" .
+
+ud:deprel-nmod a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "nmod" .
+
+ud:deprel-nsubj a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "nsubj" .
+
+ud:deprel-nsubj-pass a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "nsubj:pass" .
+
+ud:deprel-nummod a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "nummod" .
+
+ud:deprel-obj a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "obj" .
+
+ud:deprel-parataxis a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "parataxis" .
+
+ud:deprel-punct a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "punct" .
+
+ud:deprel-root a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "root" .
+
+ud:deprel-xcomp a skos:Concept ;
+    skos:inScheme ud:dependency-relation-scheme ;
+    skos:notation "xcomp" .
+
+ud:feature-Definite-Def a skos:Concept ;
+    skos:inScheme ud:feature-value-scheme ;
+    skos:notation "Definite=Def" .
+
+ud:feature-Definite-Ind a skos:Concept ;
+    skos:inScheme ud:feature-value-scheme ;
+    skos:notation "Definite=Ind" .
+
+ud:feature-Foreign-Yes a skos:Concept ;
+    skos:inScheme ud:feature-value-scheme ;
+    skos:notation "Foreign=Yes" .
+
+ud:feature-NumType-Ord a skos:Concept ;
+    skos:inScheme ud:feature-value-scheme ;
+    skos:notation "NumType=Ord" .
+
+ud:feature-Poss-Yes a skos:Concept ;
+    skos:inScheme ud:feature-value-scheme ;
+    skos:notation "Poss=Yes" .
+
+ud:feature-PronType-Art a skos:Concept ;
+    skos:inScheme ud:feature-value-scheme ;
+    skos:notation "PronType=Art" .
+
+ud:feature-PronType-Clit a skos:Concept ;
+    skos:inScheme ud:feature-value-scheme ;
+    skos:notation "PronType=Clit" .
+
+ud:feature-PronType-Dem a skos:Concept ;
+    skos:inScheme ud:feature-value-scheme ;
+    skos:notation "PronType=Dem" .
+
+ud:feature-PronType-Ind a skos:Concept ;
+    skos:inScheme ud:feature-value-scheme ;
+    skos:notation "PronType=Ind" .
+
+ud:feature-PronType-Neg a skos:Concept ;
+    skos:inScheme ud:feature-value-scheme ;
+    skos:notation "PronType=Neg" .
+
+ud:feature-PronType-Prs a skos:Concept ;
+    skos:inScheme ud:feature-value-scheme ;
+    skos:notation "PronType=Prs" .
+
+ud:feature-PronType-Rel a skos:Concept ;
+    skos:inScheme ud:feature-value-scheme ;
+    skos:notation "PronType=Rel" .
+
+ud:feature-Tense-Imp a skos:Concept ;
+    skos:inScheme ud:feature-value-scheme ;
+    skos:notation "Tense=Imp" .
+
+formulait-ont:sentenceId a rdf:Property ;
+    rdfs:label "sentence identifier"@en ;
+    rdfs:range rdfs:Literal .
+
+formulait-ont:sourceFeature a rdf:Property ;
+    rdfs:label "source morphological feature"@en ;
+    rdfs:range skos:Concept .
+
+formulait-ont:sourceFile a rdf:Property ;
+    rdfs:label "source file"@en ;
+    rdfs:range rdfs:Literal .
+
+formulait-ont:sourceLemmaSequence a rdf:Property ;
+    rdfs:label "source lemma sequence"@en ;
+    rdfs:range rdfs:Literal .
+
+formulait-ont:sourcePos a rdf:Property ;
+    rdfs:label "source part-of-speech tag"@en ;
+    rdfs:range skos:Concept .
+
+formulait-ont:sourcePosPattern a rdf:Property ;
+    rdfs:label "source POS pattern"@en ;
+    rdfs:range rdfs:Literal .
+
+formulait-ont:sourceSurfaceForm a rdf:Property ;
+    rdfs:label "source surface form"@en ;
+    rdfs:range rdfs:Literal .
+
+formulait-ont:sourceTokenPosition a rdf:Property ;
+    rdfs:label "source token position"@en ;
+    rdfs:range xsd:positiveInteger .
+
+formulait-ont:spaceAfter a rdf:Property ;
+    rdfs:label "space after token"@en ;
+    rdfs:range xsd:boolean .
+
+formulait-ont:surfaceForm a rdf:Property ;
+    rdfs:label "surface form"@en ;
+    rdfs:range rdfs:Literal .
+
+formulait-ont:tokenPosition a rdf:Property ;
+    rdfs:label "token position"@en ;
+    rdfs:range xsd:positiveInteger .
+
+formulait-ont:tokenSpanEnd a rdf:Property ;
+    rdfs:label "token span end"@en ;
+    rdfs:range xsd:positiveInteger .
+
+formulait-ont:tokenSpanStart a rdf:Property ;
+    rdfs:label "token span start"@en ;
+    rdfs:range xsd:positiveInteger .
+
+formulait-ont:xposTag a rdf:Property ;
+    rdfs:label "source XPOS tag"@en ;
+    rdfs:range rdfs:Literal .
+
+formulait-ont:AssociationMeasure a owl:Class .
+
+formulait-ont:ComponentOccurrence a owl:Class ;
+    rdfs:label "component occurrence"@en .
+
+combinet:mwe-type-scheme a skos:ConceptScheme .
+
+icw:mwe-type-scheme a skos:ConceptScheme .
+
+mweita:mwe-type-scheme a skos:ConceptScheme .
+
+mglf:mwe-type-scheme a skos:ConceptScheme .
+
+parseme:mwe-type-scheme a skos:ConceptScheme .
+
+parseme:scheme a skos:ConceptScheme .
+
+ud:feature-value-scheme a skos:ConceptScheme .
+
+combinet:scheme a skos:ConceptScheme .
+
+ud:dependency-relation-scheme a skos:ConceptScheme .
+
+mweita:scheme a skos:ConceptScheme .
+
