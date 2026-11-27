@@ -1,0 +1,79 @@
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+PREFIX frac: <http://www.w3.org/ns/lemon/frac#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX fo: <https://w3id.org/formulait/ontology/>
+PREFIX lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#>
+
+SELECT
+  ?entry
+  ?entryLabel
+  ?attestation
+  ?sourceLabel
+  ?sourceSurface
+  ?lemmaSequence
+  ?sourcePosPattern
+  ?componentPosition
+  ?componentForm
+  ?componentLemma
+  ?sourcePosTag
+  ?xpos
+  ?features
+  ?dependencyRelation
+WHERE {
+  ?entry a ontolex:LexicalEntry ;
+         rdfs:label ?entryLabel ;
+         frac:attestation ?attestation .
+
+  ?attestation a frac:Attestation ;
+               frac:observedIn ?document .
+
+  ?document dcterms:isPartOf ?source .
+  ?source rdfs:label ?sourceLabel .
+
+  OPTIONAL {
+    ?attestation fo:sourceSurfaceForm ?sourceSurface .
+  }
+
+  OPTIONAL {
+    ?attestation fo:lemmaSequence ?lemmaSequence .
+  }
+
+  OPTIONAL {
+    ?attestation fo:sourcePosPattern ?sourcePosPattern .
+  }
+
+  OPTIONAL {
+    ?attestation fo:componentOccurrence ?occurrence .
+
+    ?occurrence fo:componentPosition ?componentPosition .
+
+    OPTIONAL {
+      ?occurrence fo:surfaceForm ?componentForm .
+    }
+
+    OPTIONAL {
+      ?occurrence fo:lemma ?componentLemma .
+    }
+
+    OPTIONAL {
+      ?occurrence fo:sourcePos ?sourcePos .
+      ?sourcePos skos:notation ?sourcePosTag .
+    }
+
+    OPTIONAL {
+      ?occurrence fo:xposTag ?xpos .
+    }
+
+    OPTIONAL {
+      ?occurrence fo:originalFeatures ?features .
+    }
+
+    OPTIONAL {
+      ?occurrence fo:dependencyRelation ?dependencyRelation .
+    }
+  }
+}
+ORDER BY ?entryLabel ?sourceLabel ?attestation ?componentPosition
+LIMIT 500
