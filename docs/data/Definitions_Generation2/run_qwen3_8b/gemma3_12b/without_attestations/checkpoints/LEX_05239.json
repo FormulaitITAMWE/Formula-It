@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05239",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Esprimere ogni dettaglio, senza omissioni o riserve.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'espressione implica una comunicazione completa e onesta.",
+    "response_hash": "b00372ee50a8d4b0f2add960bae00c4363e2565b280c5fd6d10aa94817818eb1"
+  },
+  "elapsed": 59.83110533800209,
+  "error": ""
+}

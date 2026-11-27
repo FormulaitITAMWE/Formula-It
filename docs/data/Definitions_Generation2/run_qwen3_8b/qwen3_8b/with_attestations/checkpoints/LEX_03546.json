@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03546",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che esprime mancanza di conoscenza o informazione su un argomento",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "2146a2e7b6e490426578a6231efaf6f04439f0781d1b7c8314c2f1725acc116c"
+  },
+  "elapsed": 1.303574589001073,
+  "error": ""
+}

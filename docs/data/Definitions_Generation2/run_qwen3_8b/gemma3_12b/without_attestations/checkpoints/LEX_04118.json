@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04118",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Formalmente comunicato l'intenzione di lasciare un incarico o una posizione.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Espressione polirematica che indica l'atto di rassegnare le dimissioni.",
+    "response_hash": "ff6ad8933ba2e005d7eb908d677e5b5b1714cffc9b5126d062ff58479ec7d6e1"
+  },
+  "elapsed": 4.982042084004206,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03079",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "lasciare un intervallo vuoto",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "827f2e85812275dadef966fce51c691c62b3c32144482030f24f18fa0a3f214b"
+  },
+  "elapsed": 0.6631630429983488,
+  "error": ""
+}

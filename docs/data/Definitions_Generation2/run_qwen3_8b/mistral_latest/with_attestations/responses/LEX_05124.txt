@@ -1,0 +1,4 @@
+DEFINITION: Verbo che indica uscire in modo poco preciso o impreciso, con un'azione che non ha un risultato desiderato o che non raggiunge il bersaglio.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'espressione "esce di poco" implica un'azione che non ha un risultato desiderato o che non raggiunge il bersaglio, come nel caso dell'esempio fornito.

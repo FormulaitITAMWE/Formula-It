@@ -1,0 +1,28 @@
+{
+  "source_model": "gemma3:12b",
+  "source_condition": "without_attestations",
+  "definition_hash": "a18930bb67f834b7",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_01659",
+    "canonical_form": "di chi si trattava",
+    "candidate": "A",
+    "definition": "Modo in cui una persona veniva considerata o trattata.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 3,
+    "total_score_0_12": 10,
+    "operational_A_R_N": "A",
+    "reason": "La definizione è parziale e non cattura completamente il significato dell'espressione, che si riferisce alla considerazione o al trattamento di una persona o di un oggetto, piuttosto che a un modo di considerare o trattare qualcosa.",
+    "source_model": "gemma3:12b",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 2.0393,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_01659_candidate-A.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_01659_candidate-A.txt",
+    "error": ""
+  }
+}

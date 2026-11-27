@@ -1,0 +1,4 @@
+DEFINITION: Arriva perfino a esprime l'arrivo a un punto estremo, oltre al normale limite di aspettative o di possibilità.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

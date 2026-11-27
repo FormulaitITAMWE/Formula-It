@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04228",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Azione di raccogliere firme su un documento.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Deriva dalla combinazione di \"raccolta\" (atto di raccogliere) e \"firma\" (sottoscrizione). L'attestazione conferma il significato di azione collettiva.",
+    "response_hash": "c5bbb6875880ba57fde696ec46d630d10d4d76aae23b2aefbef28e624d6e553e"
+  },
+  "elapsed": 9.126549758999317,
+  "error": ""
+}

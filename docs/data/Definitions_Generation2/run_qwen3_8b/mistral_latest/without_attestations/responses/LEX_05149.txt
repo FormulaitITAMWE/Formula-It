@@ -1,0 +1,4 @@
+DEFINITION: Vedere ci chiaro significa chiarire o rendere chiara una situazione o una cosa a qualcuno.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

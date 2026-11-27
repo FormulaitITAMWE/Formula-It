@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03461",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione verbale che esprime orgoglio o soddisfazione per un'azione compiuta",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "dea99bb0eddd840cfdbb72005583ca5450cd1b7ea70b5a9b45bada97d4712190"
+  },
+  "elapsed": 1.066118358001404,
+  "error": ""
+}

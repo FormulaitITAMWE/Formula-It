@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01236",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Ottenere ufficialmente un titolo, riconoscimento o posizione di rilievo.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione polirematica descrive l'atto di acquisire un titolo formale.",
+    "response_hash": "6cbe0d70d3985901750fd474bba63b3b2ec9f5e06309e1f24a191fe01255e5dc"
+  },
+  "elapsed": 77.12386321999657,
+  "error": ""
+}

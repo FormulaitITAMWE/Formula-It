@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione è sostanzialmente corretta ma non specifica che "avere luogo" indica l'occasione o il momento in cui qualcosa si verifica o si svolge in senso spaziale o temporale.

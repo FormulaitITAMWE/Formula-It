@@ -1,0 +1,5 @@
+SEMANTIC: 0
+ATTESTATION: 0
+LEXICOGRAPHIC: 0
+SUPPORTED: 0
+REASON: La definizione è errata e circolare, poiché "si lancia a rete" non si riferisce a afferrare o catturare qualcuno, ma a segnare un gol in un gioco sportivo.

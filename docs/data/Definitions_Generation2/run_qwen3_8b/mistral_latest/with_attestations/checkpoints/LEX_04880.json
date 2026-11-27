@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04880",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Tagli le gambe è un'espressione polirematica che significa \"chiudere o limitare le uscite di un luogo, ad esempio di una città o di un centro abitato.\"",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è attestata nel testo \"MWE_Annotation_ITA__BOD2018_315_MWE1\". Il significato è dedotto dalla frase \"non c' è più via d' uscita\" che segue l'espressione.",
+    "response_hash": "1e30e74599b74bd08a2becd8511f6d0f7f65858b4d718b33a252f9d23158bfb1"
+  },
+  "elapsed": 43.5817051289996,
+  "error": ""
+}

@@ -1,0 +1,28 @@
+{
+  "source_model": "gemma3:12b",
+  "source_condition": "with_attestations",
+  "definition_hash": "7fa6ab126a181560",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_02034",
+    "canonical_form": "è una chimera",
+    "candidate": "C",
+    "definition": "espressione figurata che indica qualcosa di irraggiungibile, un'illusione.",
+    "semantic_0_3": 3,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 3,
+    "supported_0_3": 3,
+    "total_score_0_12": 12,
+    "operational_A_R_N": "A",
+    "reason": "Nessun difetto rilevabile.",
+    "source_model": "gemma3:12b",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 0.8,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_02034_candidate-C.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_02034_candidate-C.txt",
+    "error": ""
+  }
+}

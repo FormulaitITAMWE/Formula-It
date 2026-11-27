@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02534",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "L'espressione \"grazie ad\" è un'espressione polirematica che indica la causa o la fonte di qualcosa, come ad esempio ringraziare qualcuno per qualcosa che ha fatto.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna. L'espressione è attestata nell'input fornito.",
+    "response_hash": "6587c3020539dc97cc6bf61c7593f2e584b61f6936dec5a806477c13f36333cb"
+  },
+  "elapsed": 1.9737398869983735,
+  "error": ""
+}

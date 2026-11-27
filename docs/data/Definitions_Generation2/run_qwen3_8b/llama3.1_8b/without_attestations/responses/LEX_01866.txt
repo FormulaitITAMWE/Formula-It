@@ -1,0 +1,4 @@
+DEFINITION: Stare senza conoscenza o informazione su qualcosa.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

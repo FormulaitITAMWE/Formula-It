@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03460",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Subire esperienze molto variegate, spesso spiacevoli o difficili.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'espressione implica una sequenza di eventi negativi, paragonati a una gamma di colori diversi.",
+    "response_hash": "d08aa23cc04ac1ede29904e4d44c17537f1c99b17f6c4ec549fee02b65c3c348"
+  },
+  "elapsed": 78.4995015720051,
+  "error": ""
+}

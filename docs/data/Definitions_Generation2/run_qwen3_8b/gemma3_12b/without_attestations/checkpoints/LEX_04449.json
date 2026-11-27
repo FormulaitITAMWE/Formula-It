@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04449",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Espressione volgare e offensiva che indica forte fastidio o irritazione causata da qualcosa o qualcuno.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'analisi dei componenti e la conoscenza della lingua suggeriscono un significato di forte disappunto.",
+    "response_hash": "e5f2bc812ac30a5fef99e6330d84cad0cb2d135b3dc01cfc9301cd8d0d0ca6f4"
+  },
+  "elapsed": 5.356736786998226,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: espressione che introduce una limitazione a una caratteristica o a una descrizione
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

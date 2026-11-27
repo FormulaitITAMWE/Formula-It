@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01402",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "dare fama a qualcuno significa attribuire a una persona o a un gruppo una notorietà o riconoscimento internazionale.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "3384b4c5712b9b14a0bd502741241baff859bd466d06c61516f129779b774776"
+  },
+  "elapsed": 1.5919300570021733,
+  "error": ""
+}

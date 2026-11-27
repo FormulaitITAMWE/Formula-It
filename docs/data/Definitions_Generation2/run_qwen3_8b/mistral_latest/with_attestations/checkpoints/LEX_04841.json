@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04841",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Subirà una penalità significa subire una sanzione, in questo caso una penalità, come conseguenza di un'infrazione regolamentare.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna.",
+    "response_hash": "93d9459f805a602e569e5c33e7960c7e13f1bb8e29e08f539b2f4bda76693dbb"
+  },
+  "elapsed": 1.3978200909987208,
+  "error": ""
+}

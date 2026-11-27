@@ -1,0 +1,4 @@
+DEFINITION: Arriva perfino a significa arrivare fino a un punto o stato estremo, anche se ciò richiede sforzi o impegni particolari.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

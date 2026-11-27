@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04123",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Venire a trovarsi in un luogo o in una situazione, spesso in modo spontaneo o inatteso.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è formata da un verbo e un pronome riflessivo, con un significato che va oltre la semplice presentazione formale.",
+    "response_hash": "d457b8b0a782c0c645391779421affd7e254e46b5dcebc7443f1969906a19708"
+  },
+  "elapsed": 6.02219517800404,
+  "error": ""
+}

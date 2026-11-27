@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05124",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Indica che qualcosa, ad esempio un pallone, supera di poco un limite o un obiettivo prefissato.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'attestazione mostra l'uso in riferimento a un pallonetto che mancava il bersaglio per un soffio.",
+    "response_hash": "f3f5c6510c9535204d8874f526db2223a3cd1edcb4fcebd112ade80f47bd42a3"
+  },
+  "elapsed": 90.20666976299981,
+  "error": ""
+}

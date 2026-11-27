@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02789",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Espressione idiomatica che indica una posizione centrale o intermedia.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La fusione preposizionale e l'ordine degli elementi suggeriscono un'espressione fissa.",
+    "response_hash": "ef48243b50fa32cc1e6cc23076c81dad3605619f7a371d8ddc2e1461f9d3618b"
+  },
+  "elapsed": 4.774227480003901,
+  "error": ""
+}

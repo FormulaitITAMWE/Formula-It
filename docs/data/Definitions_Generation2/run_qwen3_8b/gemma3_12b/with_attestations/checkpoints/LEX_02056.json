@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02056",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Impedire che si verifichi una situazione che possa causare disonore o imbarazzo.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione si riferisce all'azione di prevenire un evento che potrebbe portare a una condizione di vergogna.",
+    "response_hash": "2945e228db1ab3f4fa966e223b4e00060b56a4a34174db89dcfda9ad801106e2"
+  },
+  "elapsed": 6.935980422000284,
+  "error": ""
+}

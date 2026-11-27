@@ -1,0 +1,4 @@
+DEFINITION: Formula di ringraziamento enfatico, equivalente a "molte grazie".
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'aggettivo "mille" intensifica l'avverbio "grazie".

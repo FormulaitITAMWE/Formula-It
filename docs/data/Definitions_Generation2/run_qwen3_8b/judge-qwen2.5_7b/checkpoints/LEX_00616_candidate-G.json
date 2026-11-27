@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "with_attestations",
+  "definition_hash": "e89e7d65498c9e82",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_00616",
+    "canonical_form": "ha al suo attivo",
+    "candidate": "G",
+    "definition": "Avere al suo attivo significa avere esperienza o attività in qualcosa, come dimostrato dai casi \"Luca Zaia\" e \"Horst Rippert\".",
+    "semantic_0_3": 3,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 3,
+    "supported_0_3": 3,
+    "total_score_0_12": 12,
+    "operational_A_R_N": "A",
+    "reason": "La definizione è chiara e autonoma, non contiene difetti rilevabili.",
+    "source_model": "mistral:latest",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.0442,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_00616_candidate-G.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_00616_candidate-G.txt",
+    "error": ""
+  }
+}

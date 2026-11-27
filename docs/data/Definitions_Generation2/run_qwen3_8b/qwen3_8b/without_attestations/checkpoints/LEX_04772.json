@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04772",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "Stare in una posizione ristretta o limitata",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "4344283dd255b0bbb6fe08e6cb43fb875f712eea8b0002b091b91bf8a9ea357c"
+  },
+  "elapsed": 0.8331214149984589,
+  "error": ""
+}

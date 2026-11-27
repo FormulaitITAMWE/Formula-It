@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "with_attestations",
+  "definition_hash": "f587a1a7de6ddb2d",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_01746",
+    "canonical_form": "dopo di che",
+    "candidate": "E",
+    "definition": "Espressione polirematica che indica il tempo successivo a un evento o azione precedente.",
+    "semantic_0_3": 3,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 3,
+    "supported_0_3": 3,
+    "total_score_0_12": 12,
+    "operational_A_R_N": "A",
+    "reason": "Definizione corretta e coerente con le attestazioni, senza aggiunte non supportate.",
+    "source_model": "mistral:latest",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.0219,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_01746_candidate-E.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_01746_candidate-E.txt",
+    "error": ""
+  }
+}

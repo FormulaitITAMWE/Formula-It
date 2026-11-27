@@ -1,0 +1,4 @@
+DEFINITION: Esprimere rammarico o pentimento per un'azione compiuta, spesso accompagnato da una richiesta di perdono.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione combina il verbo "chiedere" con "scusare", indicando una richiesta di perdono.

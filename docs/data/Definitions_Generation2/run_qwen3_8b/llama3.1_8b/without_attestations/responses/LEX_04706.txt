@@ -1,0 +1,4 @@
+DEFINITION: Verbo che indica l'atto di sottoporre qualcosa o qualcuno a qualcosa o qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

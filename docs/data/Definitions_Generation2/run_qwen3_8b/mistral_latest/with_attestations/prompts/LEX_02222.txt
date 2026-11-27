@@ -1,0 +1,47 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: fare politica
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-LVC.FULL
+FONTI: CombiNet, PARSEME
+
+COMPONENTI:
+1. lemma=fare; forma=far; POS=lexinfo:verb
+2. lemma=politica; forma=politica; POS=lexinfo:noun
+
+ATTESTAZIONI:
+- [7000511_33_MWE1] Eccola al di fuori di Adria ho due mani che continuamente tirano la mia misera giacca ma io non intendevo, e mai l'ho inteso fare Politica.
+- [7000511_41_MWE1] Ma veramente credi che questo loro modo di fare politica sia futuro?
+- [7000580_20_MWE2] Una parte del nostro gruppo si tiene stretta, inconsolabilmente, questa bella esperienza qualcuno e amareggiata.Un 'altra parte prova, "rancore" per tutti e tutto quello che è accaduto, altri si rassegnano e delegano il loro potere a me che ho sempre voluto, non la carena, ma tentare di cambiare questo modo di fare politica che non ascolta più i veri bisogni della gente.
+- [7000706_24_MWE2] Non ho voluto strumentalizzare nessuno, ma siccome anch'io non ho peli sulla lingua, ho detto quello che pensavo e Panetto dovrebbe imparare a far politica, quella rivolta verso la gente, verso i problemi della città, invece ancora una volta brancola nel buio con progetti marziani e con idee sullo sviluppo di Adria che hanno la fantasia di Walt Disney: impraticabili e fuorvianti.
+- [7000543_15_MWE3] (per dargli le notizie, perchè da quando ha compreso che con il suo modo di scrivere... sono io che seguo il blog per suo conto riportando il suo pensiero) perchè mio padre abbia voluto affrontare questa avventura; si, lui che non ha mai amato la vita pubblica, che ha avuto sempre un diniego per la politica rifiutando ben più remunerati incarichi offerti da politici che nemmeno vi immaginate ad adria e il sig Ferrarese lo sa, si lui che... che ha sempre rinnegato in tutti questi anni il cambiamento attraverso la politica, si lui che io vorrei aver più a casa con noi, si lui che diceva che i po
+- [7000580_13_MWE3] Non è stato facile farsi anticipatori di un nuovo modo di fare politica, una politica che puntasse al rinnovamento non solo economico, ambientale, sociale ma anche un cambiamento delle coscienze, la cultura come mezzo di trasformazione, volevamo che i libri avrebbero cercato il singolo individuo per aiutarlo a riconoscersi... perché la nostra comunità così come ci viene rappresentata, in particolar modo dai futuri candidati sindaci, è una rappresentazione che porta inevitabilmente al collasso liquido delle relazioni proprio perché non rappresenta neanche lontanamente i veri bisogni di Adria in
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

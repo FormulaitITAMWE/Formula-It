@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01746",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Espressione polirematica che indica il tempo successivo a un evento o azione precedente.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione \"dopo di che\" è una forma contratta di \"dopo che\", che indica il tempo successivo a un evento o azione precedente.",
+    "response_hash": "360b06ec3d4ef7b0e3d3b83f586c7374144dff6bd61ab6f10c492b3ff9b53aa9"
+  },
+  "elapsed": 1.696873652999784,
+  "error": ""
+}

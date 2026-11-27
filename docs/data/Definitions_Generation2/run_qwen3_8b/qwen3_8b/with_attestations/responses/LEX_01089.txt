@@ -1,0 +1,4 @@
+DEFINITION: esprimere l'atto di impegnarsi in un'attività o in un progetto condiviso
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

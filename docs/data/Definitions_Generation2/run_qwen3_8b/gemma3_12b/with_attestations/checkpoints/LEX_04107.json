@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04107",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Assumere la responsabilità di fornire assistenza e sostegno a qualcuno o qualcosa, provvedendo ai suoi bisogni.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica un'azione di assistenza e responsabilità, come emerge dalle attestazioni che parlano di assistenza infermieristica e cura di aiuole.",
+    "response_hash": "2d60fce7742d0bee8782676addd97f9820798c84b127939e1c1157b1e0148706"
+  },
+  "elapsed": 107.82351966400165,
+  "error": ""
+}

@@ -1,0 +1,51 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente e severo.
+
+Valuti UNA sola definizione di un'espressione polirematica italiana, confrontandola con la forma e con le attestazioni fornite. Non confrontare altre candidate e non citare fonti esterne.
+
+Assegna un intero da 0 a 3 a ciascun criterio, secondo questa scala.
+
+SEMANTIC (correttezza semantica)
+0 = errata; 1 = parzialmente corretta; 2 = sostanzialmente corretta; 3 = corretta.
+
+ATTESTATION (coerenza con le attestazioni)
+0 = contraddice i contesti; 1 = aderenza debole; 2 = coerente; 3 = pienamente coerente con tutti i contesti.
+
+LEXICOGRAPHIC (qualità lessicografica)
+0 = inutilizzabile; 1 = debole; 2 = adeguata; 3 = chiara, autonoma e non circolare.
+Una definizione circolare, che spiega l'espressione ripetendone la parola principale o il lemma (per esempio «mangiare» definito come «azione di mangiare»), riceve al massimo 1.
+
+SUPPORTED (assenza di informazioni non supportate)
+0 = aggiunte gravi; 1 = aggiunte problematiche; 2 = aggiunte minime; 3 = nessuna informazione non supportata dalle attestazioni.
+
+Usa tutta la scala. Il punteggio 3 è riservato a definizioni senza difetti rilevabili: nel dubbio assegna 2. Non dare lo stesso punteggio a tutti i criteri per inerzia.
+
+Rispondi soltanto nei cinque campi richiesti.
+
+USER PROMPT
+===========
+FORMA: conquistato il TITOLO
+
+ATTESTAZIONI:
+- [6002976_4_MWE2] La McLaren si è confermata la vettura più veloce della griglia, riuscendo per la prima volta nella stagione a realizzare una "doppietta", ma ad Alonso bastava un podio per conquistare il titolo, e così è stato.
+- [7000662_4_MWE1] Altro meritatissimo oro nell'assolo over 16 in classe A per Giulia Mazzucato, che ha conquistato il TITOLO ITALIANO mettendosi in testa ai 33 competitori della categoria.
+- [6002969_13_MWE1] Tom Boonen ha conquistato oggi, domenica 25 settembre 2005, il titolo di campione del mondo di ciclismo.
+- [6002879_4_MWE1] Gli azzurri hanno battuto per 3-2 la squada della Russia, conquistando il loro 6° titolo europeo.
+
+DEFINIZIONE:
+Verbo che indica l'aver ottenuto un titolo.
+
+Compila esattamente questi cinque campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- REASON deve indicare il difetto principale (oppure "nessun difetto"), massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

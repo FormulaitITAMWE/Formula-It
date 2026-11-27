@@ -1,0 +1,4 @@
+DEFINITION: Esprimere qualcosa comunicandolo in modo che soddisfi una richiesta o un'aspettativa.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: Combinazione di "dire" e "soddisfatto" indica un'espressione che porta a una condizione di soddisfazione.

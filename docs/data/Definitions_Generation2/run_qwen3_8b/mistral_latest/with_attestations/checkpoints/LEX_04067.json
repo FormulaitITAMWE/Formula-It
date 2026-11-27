@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04067",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Prendere il nome\" è un verbo che indica l'azione di attribuire un nome a qualcosa, spesso in riferimento a un luogo o a un oggetto che prende il nome da un altro elemento esistente.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "64361cee1dee6f12942c2e5c84efecce485d45d787166953f14ad7b01cedeb62"
+  },
+  "elapsed": 1.9659961190009199,
+  "error": ""
+}

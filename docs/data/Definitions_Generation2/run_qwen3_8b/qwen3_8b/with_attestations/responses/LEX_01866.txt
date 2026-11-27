@@ -1,0 +1,4 @@
+DEFINITION: essere a conoscenza di qualcosa in modo limitato o non informato
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

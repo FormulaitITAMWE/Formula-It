@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04179",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "causare danni a persone o cose",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "02de4684d04563903005a9d4f14b65ebd214ecb05bbde7fda785745430976443"
+  },
+  "elapsed": 1.19278845000008,
+  "error": ""
+}

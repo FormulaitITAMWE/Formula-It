@@ -1,0 +1,4 @@
+DEFINITION: Sottoporsi a una valutazione o verifica accademica.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'espressione si riferisce all'atto di sostenere prove di valutazione, come esami scolastici o universitari.

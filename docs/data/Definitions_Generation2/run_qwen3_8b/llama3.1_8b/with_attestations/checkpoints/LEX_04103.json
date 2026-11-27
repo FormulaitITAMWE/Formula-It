@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04103",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Dare origine o inizio a qualcosa, far sorgere o nascere.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "6234ab07ecc13f339bd8e229375d2565c71e72f085ecff84b4bd9df90a03ca49"
+  },
+  "elapsed": 1.125008736999007,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: Due attestazioni mostrano l'uso di "al di fuori" come espressione polirematica per indicare qualcosa che è oltre un determinato limite o confine.
+DEFINITION: Espressione polirematica che indica qualcosa che è oltre un determinato limite o confine.

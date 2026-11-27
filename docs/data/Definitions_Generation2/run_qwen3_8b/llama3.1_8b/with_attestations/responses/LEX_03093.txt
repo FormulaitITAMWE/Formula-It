@@ -1,0 +1,4 @@
+DEFINITION: Persona laureata che è stata vincitrice di un concorso o di un evento.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

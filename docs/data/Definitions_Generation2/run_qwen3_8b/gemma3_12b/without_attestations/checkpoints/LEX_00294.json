@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00294",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "In una posizione o condizione che non rientra in un determinato ambito o limite.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione si basa sull'analisi dei componenti lessicali e sulla loro combinazione.",
+    "response_hash": "443b2fe0126e929a64821912d177a9bd278b67a07a569b7732738905398f42ab"
+  },
+  "elapsed": 4.75858285400318,
+  "error": ""
+}

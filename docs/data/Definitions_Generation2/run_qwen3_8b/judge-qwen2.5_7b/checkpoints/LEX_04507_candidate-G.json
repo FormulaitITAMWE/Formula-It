@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "with_attestations",
+  "definition_hash": "500506a0d2239c39",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04507",
+    "canonical_form": "si scatena",
+    "candidate": "G",
+    "definition": "Verbo trascorrente che indica un atto di reagire o di perdere il controllo, come in \"Trezeguet si scatena\".",
+    "semantic_0_3": 2,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 3,
+    "total_score_0_12": 10,
+    "operational_A_R_N": "A",
+    "reason": "La definizione è sostanzialmente corretta ma manca di specificità. L'attestazione è coerente e supporta la definizione.",
+    "source_model": "mistral:latest",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.3168,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04507_candidate-G.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04507_candidate-G.txt",
+    "error": ""
+  }
+}

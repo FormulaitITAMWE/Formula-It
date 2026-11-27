@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è generale e non cattura completamente l'idea di "tagliare le gambe", che implica un'azione più drastica e immediata.

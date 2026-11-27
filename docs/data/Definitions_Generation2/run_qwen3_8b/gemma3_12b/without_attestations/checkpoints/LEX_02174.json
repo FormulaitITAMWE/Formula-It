@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02174",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Aver concluso un periodo di lavoro o di attività.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica la conclusione di un'azione o di un'attività, implicando un'idea di completamento.",
+    "response_hash": "1b13988fea572a1ff0bb4674afaaaea0ceb30a0655dc2c157e2521c0f9066c54"
+  },
+  "elapsed": 6.440824668999994,
+  "error": ""
+}

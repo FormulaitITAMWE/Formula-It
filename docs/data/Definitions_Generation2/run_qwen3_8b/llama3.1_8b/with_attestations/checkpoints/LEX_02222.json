@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02222",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Fare politica significa intraprendere azioni o comportamenti finalizzati a influenzare o cambiare la politica o la gestione di un'istituzione o di un territorio.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "a92834135801a4d13b875ab1f4851eb750f4e91b6dc0a777fd673fa18435ee8e"
+  },
+  "elapsed": 121.41909387099804,
+  "error": ""
+}

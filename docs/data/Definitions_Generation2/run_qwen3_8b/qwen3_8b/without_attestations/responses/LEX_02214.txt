@@ -1,0 +1,4 @@
+DEFINITION: espressione verbale in cui due verbi si combinano per indicare un'azione che segue o sostituisce un'altra
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

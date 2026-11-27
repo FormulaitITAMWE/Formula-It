@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00536",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione riflessiva che indica un'azione ipotetica o desiderata",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "3cb9f741fb77fbe6c315291e3ffd633c8af757631300025ec9409d96e47ffedb"
+  },
+  "elapsed": 1.0878498040001432,
+  "error": ""
+}

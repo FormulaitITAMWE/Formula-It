@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02789",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione che indica una posizione centrale o intermedia in un contesto spaziale o concettuale.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "aa6ad277a8dc65755cf28452eff4e28fc7f7ccbff5ee8ce42dc1cb65905f0806"
+  },
+  "elapsed": 1.0569276109999919,
+  "error": ""
+}

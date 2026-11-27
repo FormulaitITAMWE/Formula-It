@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01722",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Si disinteressano significa che qualcuno o qualcosa smette di interessarsi a qualcosa o qualcuno.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "51bd0d9e52e5fe0fefc54d0c77eccbaa7388417271abcfc7ac568679ca10418e"
+  },
+  "elapsed": 1.0360208780002722,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02214",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Agiscono in modo diverso rispetto a quanto previsto o usuale.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'espressione indica un'azione che si discosta dalla norma, implicando una sostituzione o un'alternativa.",
+    "response_hash": "95b7d28f84d540a715432a8b32cf8ce055054fe1ad00920ed0d909457fd938e4"
+  },
+  "elapsed": 5.139775411000301,
+  "error": ""
+}

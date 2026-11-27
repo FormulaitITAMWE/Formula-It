@@ -1,0 +1,4 @@
+DEFINITION: Ripristinare il livello di carburante o di un altro fluido in un veicolo o in un impianto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

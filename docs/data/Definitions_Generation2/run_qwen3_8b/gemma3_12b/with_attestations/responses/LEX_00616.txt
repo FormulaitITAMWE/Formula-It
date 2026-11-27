@@ -1,0 +1,4 @@
+DEFINITION: Espressione idiomatica che indica una serie di risultati, esperienze o successi conseguiti da una persona o entità.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è polirematica e il significato non è desumibile dalla somma dei significati dei singoli componenti.

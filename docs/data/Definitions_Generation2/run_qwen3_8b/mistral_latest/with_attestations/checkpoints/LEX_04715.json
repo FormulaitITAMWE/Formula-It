@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04715",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Sparare a zero significa distruggere completamente qualcosa, senza alcuna considerazione o attenzione.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "043ff1140755bde937d865979c7399c550670b931ff8913648b7ce4b59636a60"
+  },
+  "elapsed": 1.3773493290027545,
+  "error": ""
+}

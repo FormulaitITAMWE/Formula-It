@@ -1,0 +1,4 @@
+DEFINITION: eseguire un rifornimento di beni o risorse
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

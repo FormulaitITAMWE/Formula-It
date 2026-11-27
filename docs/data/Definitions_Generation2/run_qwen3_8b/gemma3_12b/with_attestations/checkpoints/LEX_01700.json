@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01700",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Esprimersi in modo positivo e compiaciuto riguardo a qualcosa o qualcuno.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione combina il verbo \"dire\" con l'aggettivo \"soddisfatto\", indicando una dichiarazione di appagamento.",
+    "response_hash": "4c9b8c7c322f782bc1772312a77a4c30566fa1fce1a2b7f04287511934617704"
+  },
+  "elapsed": 89.81171462099883,
+  "error": ""
+}

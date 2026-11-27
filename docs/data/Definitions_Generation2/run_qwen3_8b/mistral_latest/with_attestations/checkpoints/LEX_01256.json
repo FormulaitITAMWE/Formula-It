@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01256",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Continuare su questa strada significa proseguire sulla stessa via o in un determinato percorso.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "338b153021f72967e11245676d3ffc716469b6c318f5c16be2244fbc696cb329"
+  },
+  "elapsed": 1.1653404890021193,
+  "error": ""
+}

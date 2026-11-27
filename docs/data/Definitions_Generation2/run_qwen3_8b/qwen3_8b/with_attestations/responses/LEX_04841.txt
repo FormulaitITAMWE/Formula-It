@@ -1,0 +1,4 @@
+DEFINITION: essere soggetti a una sanzione per un comportamento scorretto
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

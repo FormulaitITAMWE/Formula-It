@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03888",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere l'idea di non dedicare ulteriore energia o attenzione a qualcosa",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "132ed096acb4bc07fc8b481a15b2ddc336026965fb7683f322a20933168526ef"
+  },
+  "elapsed": 1.6476074359998165,
+  "error": ""
+}

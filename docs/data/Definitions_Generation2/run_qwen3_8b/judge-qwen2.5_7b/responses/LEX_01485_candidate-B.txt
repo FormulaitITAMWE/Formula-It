@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 0
+REASON: La definizione è circolare e non corrisponde al significato dell'espressione, che si riferisce a conferire un rango o un livello sociale/politico a una città.

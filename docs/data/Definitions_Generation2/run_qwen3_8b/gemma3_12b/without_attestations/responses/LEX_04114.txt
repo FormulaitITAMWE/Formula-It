@@ -1,0 +1,4 @@
+DEFINITION: Riflettere con ansia o apprensione su qualcosa o qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Deriva dalla combinazione del pronome riflessivo "si" e del verbo "preoccupare".

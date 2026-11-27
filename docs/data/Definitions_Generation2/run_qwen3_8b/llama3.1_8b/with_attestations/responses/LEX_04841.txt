@@ -1,0 +1,4 @@
+DEFINITION: Sostenere un risarcimento o una punizione.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: Nessuna

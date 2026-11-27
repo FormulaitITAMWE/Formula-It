@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01592",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Avverbiale derivante dalla preposizione \"di\" e dal sostantivo \"fronte\", indica una posizione opposta a quella da cui si guarda o si parte.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione si basa sulla combinazione dei due elementi lessicali e sul loro significato contestuale.",
+    "response_hash": "db21000f992e69135257d05deb2012da4a27b9246b07b59f786e9a042810503d"
+  },
+  "elapsed": 6.803089935994649,
+  "error": ""
+}

@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione non si adatta al contesto, dove "laureatosi vincitore" si riferisce a un corridore ciclista che ha vinto una gara, non a una laurea accademica.

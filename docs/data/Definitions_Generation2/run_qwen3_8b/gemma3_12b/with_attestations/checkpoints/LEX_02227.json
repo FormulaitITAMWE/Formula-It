@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02227",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Agire intenzionalmente per suscitare reazioni o polemiche attraverso comportamenti o affermazioni provocatorie.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione si basa sull'analisi dei componenti lessicali e del contesto fornito dall'attestazione.",
+    "response_hash": "fdf23e81e9976e64c76c7e6862af114dc63c2c930b5d70aa9363b9de0d73ce37"
+  },
+  "elapsed": 91.98641241900259,
+  "error": ""
+}

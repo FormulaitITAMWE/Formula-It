@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02658",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere un'ipotesi o una possibilità, in particolare da un'autorità o un organo di potere.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "b5db821a916b897290df7c4072a60756c694a81fac33865118b1b82757913cfe"
+  },
+  "elapsed": 1.2647536499971466,
+  "error": ""
+}

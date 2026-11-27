@@ -1,0 +1,28 @@
+{
+  "source_model": "gemma3:12b",
+  "source_condition": "with_attestations",
+  "definition_hash": "0f1818f316618130",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04534",
+    "canonical_form": "se se adombrava",
+    "candidate": "E",
+    "definition": "Riflettere su se stessi, esaminarsi interiormente.",
+    "semantic_0_3": 1,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 2,
+    "total_score_0_12": 7,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è parziale e non cattura il significato dell'espressione, che si riferisce a un'azione di riflettere o considerare qualcosa in modo veloce e fugace, non a un'esame interno.",
+    "source_model": "gemma3:12b",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.6148,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04534_candidate-E.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04534_candidate-E.txt",
+    "error": ""
+  }
+}

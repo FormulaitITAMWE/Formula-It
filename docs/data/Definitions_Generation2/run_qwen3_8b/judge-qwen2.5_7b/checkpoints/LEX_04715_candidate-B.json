@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "with_attestations",
+  "definition_hash": "d1cce3b0970fdd5c",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04715",
+    "canonical_form": "sparare a zero",
+    "candidate": "B",
+    "definition": "Sparare a zero significa distruggere completamente qualcosa, senza alcuna considerazione o attenzione.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 3,
+    "total_score_0_12": 10,
+    "operational_A_R_N": "A",
+    "reason": "La definizione è sostanzialmente corretta ma potrebbe essere più precisa. L'attestazione è pienamente coerente.",
+    "source_model": "mistral:latest",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.18,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04715_candidate-B.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04715_candidate-B.txt",
+    "error": ""
+  }
+}

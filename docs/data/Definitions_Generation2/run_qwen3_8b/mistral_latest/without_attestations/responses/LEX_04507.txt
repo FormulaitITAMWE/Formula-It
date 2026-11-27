@@ -1,0 +1,4 @@
+DEFINITION: Si scatena indica causare qualcosa di violento o improvviso.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

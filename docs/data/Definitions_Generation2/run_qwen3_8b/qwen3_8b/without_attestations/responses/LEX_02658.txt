@@ -1,0 +1,4 @@
+DEFINITION: L'azione di proporre un'ipotesi da parte di un ente o persona.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

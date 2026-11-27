@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 0
+LEXICOGRAPHIC: 1
+SUPPORTED: 0
+REASON: La definizione è circolare e non fornisce informazioni utili.

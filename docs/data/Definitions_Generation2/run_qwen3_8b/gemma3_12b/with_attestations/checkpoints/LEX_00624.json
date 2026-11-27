@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00624",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Avere modo indica la possibilità o l'opportunità di fare qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Deriva dalla combinazione di \"avere\" e \"modo\", con un significato che va oltre la semplice presenza di un modo.",
+    "response_hash": "7be5f75becb7ab0989361f85b0daddd56bb08e397187babefdfc7100387fec53"
+  },
+  "elapsed": 5.691866993001895,
+  "error": ""
+}

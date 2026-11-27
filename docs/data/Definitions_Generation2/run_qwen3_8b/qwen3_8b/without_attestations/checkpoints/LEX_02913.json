@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02913",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "evento imprevisto che ha causato un effetto negativo",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "d00c703e05b8f2b4924e276dc64021600d9998db96df1f893a62155672adcf14"
+  },
+  "elapsed": 0.879037791997689,
+  "error": ""
+}

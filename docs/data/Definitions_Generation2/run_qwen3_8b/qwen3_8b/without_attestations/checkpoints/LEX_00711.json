@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00711",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere la consapevolezza di un fatto accaduto",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "7cb6708b7c64a1275f4501fe33e1c43c142824b2d54d2f9138ed04d94cd2eb7c"
+  },
+  "elapsed": 0.9564689510007156,
+  "error": ""
+}

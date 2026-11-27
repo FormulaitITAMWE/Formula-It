@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01475",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Donare qualcosa a qualcuno",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "571a5b33363bcf4200b6f8ff4ee27b1b24ac11508ab0560f3f680a6433f5a1fd"
+  },
+  "elapsed": 0.7231856619982864,
+  "error": ""
+}

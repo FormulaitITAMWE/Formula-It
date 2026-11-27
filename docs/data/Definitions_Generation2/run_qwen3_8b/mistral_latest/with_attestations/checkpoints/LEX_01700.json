@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01700",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Adattamento verbale che indica che qualcosa o qualcuno è soddisfatto o soddisfatta di qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'attestazione fornita mostra l'uso del verbo \"dire\" seguito dall'aggettivo \"soddisfatto\" per esprimere la soddisfazione di una maggioranza.",
+    "response_hash": "231f30f4dc2723c2b0c54b8d6da061b1dfc0705253d19c020a2374bbf23be9f1"
+  },
+  "elapsed": 2.0119836869998835,
+  "error": ""
+}

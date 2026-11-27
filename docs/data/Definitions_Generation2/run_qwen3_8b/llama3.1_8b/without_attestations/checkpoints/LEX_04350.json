@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04350",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Ridurre i margini significa ridurre la larghezza o l'ampiezza di qualcosa che si trova ai bordi o ai limiti di qualcosa else.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "2a782a9d38335616a5189e150923ae1d9674eeb7e2cf7fb98efc0ca3858e4fff"
+  },
+  "elapsed": 1.2104988909995882,
+  "error": ""
+}

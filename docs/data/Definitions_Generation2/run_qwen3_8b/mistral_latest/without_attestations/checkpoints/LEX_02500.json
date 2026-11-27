@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02500",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Giustificare significa dare una spiegazione o una ragione per giustificare una propria azione o una propria posizione.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "5f7db5f3feb79367bae8ee419945f9e868958c0ab140bf4e267c48ac49ab55f4"
+  },
+  "elapsed": 1.2678645570013032,
+  "error": ""
+}

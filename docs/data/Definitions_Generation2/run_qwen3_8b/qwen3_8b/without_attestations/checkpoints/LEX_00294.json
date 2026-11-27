@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00294",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione preposizionale che indica una posizione o un stato esterno a qualcosa",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "e32e1ff6efd4a1630920cfffcd3a7864bb8c15aa72602515887638827d9db72c"
+  },
+  "elapsed": 1.0381834370018623,
+  "error": ""
+}

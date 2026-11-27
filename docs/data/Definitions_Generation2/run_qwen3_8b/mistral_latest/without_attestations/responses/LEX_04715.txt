@@ -1,0 +1,5 @@
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Definizione basata sulle informazioni fornite nell'input.
+DEFINITION: Verbo che indica l'azione di sparare a qualcosa o qualcuno, con l'aggiunta del preposizione 'a' e del numero 'zero' che indica il bersaglio.
+Esempio: Sparare a zero (sparare al bersaglio).

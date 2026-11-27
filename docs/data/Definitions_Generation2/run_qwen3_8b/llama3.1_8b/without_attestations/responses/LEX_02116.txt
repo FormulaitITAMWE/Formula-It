@@ -1,0 +1,4 @@
+DEFINITION: chiarire o rendere più chiaro qualcosa o qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

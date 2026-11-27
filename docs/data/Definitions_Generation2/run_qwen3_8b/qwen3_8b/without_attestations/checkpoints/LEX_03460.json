@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03460",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica un'ampia varietà di colori",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "8516806f72b405823061c82ea92b44f76857abc293fd470db1ab64e1d3d01eef"
+  },
+  "elapsed": 1.0629078419988218,
+  "error": ""
+}

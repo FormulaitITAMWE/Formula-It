@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05116",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Offendere o ferire i sentimenti di qualcuno.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è formata da un verbo (\"urtare\") e un sostantivo (\"sensibilità\"), e il significato complessivo si riferisce a un'azione che provoca sofferenza emotiva.",
+    "response_hash": "26760119ab73482e02b8d1a48d4213eff1a8ea3baa62ef2abf518eeee2f2c5dc"
+  },
+  "elapsed": 31.509746866999194,
+  "error": ""
+}

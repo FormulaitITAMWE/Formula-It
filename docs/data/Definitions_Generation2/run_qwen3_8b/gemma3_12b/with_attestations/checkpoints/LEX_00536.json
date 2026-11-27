@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00536",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Forma verbale congiuntiva di \"arenare\" accompagnata dalla particella pronominale \"si\", indicante un'azione che si blocca o si interrompe.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione si basa sull'analisi della forma verbale e del contesto fornito.",
+    "response_hash": "9e487451e55702c316270d6b0eba671de5d2db2669502c66db0c4303d40959a1"
+  },
+  "elapsed": 53.088310005001404,
+  "error": ""
+}

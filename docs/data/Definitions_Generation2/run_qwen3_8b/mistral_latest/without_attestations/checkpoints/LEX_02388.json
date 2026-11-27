@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02388",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Fornire\" significa \"offrire qualcosa, fornire un servizio o un aiuto\".",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "c9cc156d925a40f4ed85c19f27418ed957caebdab83b0e6510aeb980706adb95"
+  },
+  "elapsed": 1.0832550810009707,
+  "error": ""
+}

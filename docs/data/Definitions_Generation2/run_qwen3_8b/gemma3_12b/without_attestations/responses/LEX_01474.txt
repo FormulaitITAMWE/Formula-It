@@ -1,0 +1,4 @@
+DEFINITION: Trasmettere o provocare determinate emozioni o percezioni.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione combina il verbo "dare" con il sostantivo "sensazioni", indicando un'azione che produce un effetto emotivo o percettivo.

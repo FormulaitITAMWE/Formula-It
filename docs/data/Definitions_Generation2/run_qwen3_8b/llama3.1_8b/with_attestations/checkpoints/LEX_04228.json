@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04228",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione polirematica formata da \"raccolta\" e \"firma\" che indica un insieme di firme raccolte.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "4df7a8e79f3db7e90355048f675206fdd0df8a9585ce53795a4b1b425f734fd2"
+  },
+  "elapsed": 1.1930745350000507,
+  "error": ""
+}

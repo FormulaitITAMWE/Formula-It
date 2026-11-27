@@ -1,0 +1,4 @@
+DEFINITION: Iniziare un'azione o un processo
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è sostanzialmente corretta ma non cattura completamente il contesto specifico fornito. L'espressione "non hanno nulla da temere" ha un significato leggero e ampio, mentre la definizione è più astratta.

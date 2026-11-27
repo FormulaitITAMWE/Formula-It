@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01089",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"ci siamo messi in gioco\" significa \"ci siamo impegnati in qualcosa, come una partita o un gioco, per conto nostro.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "6af17ca89dc855a8f5fae215240820bcfb8240374cfcaacd9352a024a7c72e98"
+  },
+  "elapsed": 1.4390030169997772,
+  "error": ""
+}

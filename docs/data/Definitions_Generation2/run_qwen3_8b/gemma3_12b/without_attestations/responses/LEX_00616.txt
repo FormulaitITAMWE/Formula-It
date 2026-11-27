@@ -1,0 +1,4 @@
+DEFINITION: Possedere o aver conseguito risultati significativi.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un bilancio positivo di risultati ottenuti.

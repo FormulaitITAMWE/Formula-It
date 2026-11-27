@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02226",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Creare un piano o un progetto organizzato.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "462f79f18c7b4b283fbd4bbc9a4fab45104547c2559f1671d6d630ebd2cb8f57"
+  },
+  "elapsed": 0.7376279370000702,
+  "error": ""
+}

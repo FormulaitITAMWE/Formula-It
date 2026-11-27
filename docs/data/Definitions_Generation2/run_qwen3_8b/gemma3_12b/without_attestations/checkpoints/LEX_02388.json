@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02388",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Dare o offrire qualcosa, in particolare risorse o aiuto, per uno scopo specifico.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione polirematica combina l'azione di \"fornire\" con l'oggetto \"contributo\".",
+    "response_hash": "5f8537be032b2f653f997778c21380ab99fad7263a710f93122ef898bb756bd3"
+  },
+  "elapsed": 5.361065476994554,
+  "error": ""
+}

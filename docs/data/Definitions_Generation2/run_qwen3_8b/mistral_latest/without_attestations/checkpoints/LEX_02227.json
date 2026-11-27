@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02227",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Facendo provocazioni\" significa \"provocare con forti provocazioni\".",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "983f83c286f32e262f1f8338bdd903794632c16e45b0b89a8bf0d6173ccfc82f"
+  },
+  "elapsed": 0.891195026000787,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02143",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Fattare una distinzione significa fare una distinzione, cioè creare una differenza tra due o più cose.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "8b7b31b000873b8fa38096039d66c3cf24fc8e035b28c01212c30012040d9e48"
+  },
+  "elapsed": 1.0859967340002186,
+  "error": ""
+}

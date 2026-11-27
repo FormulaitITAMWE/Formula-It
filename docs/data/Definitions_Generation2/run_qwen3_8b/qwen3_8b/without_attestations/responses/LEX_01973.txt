@@ -1,0 +1,4 @@
+DEFINITION: indicare che una moneta è in circolazione
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

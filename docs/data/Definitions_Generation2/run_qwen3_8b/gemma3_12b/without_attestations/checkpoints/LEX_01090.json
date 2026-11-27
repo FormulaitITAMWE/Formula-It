@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01090",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Forma pronominale impersonale che indica l'azione di impegnarsi o partecipare a qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'analisi dei componenti permette di identificare una costruzione pronominale impersonale con verbo all'infinito.",
+    "response_hash": "8597be24cd992f514cce22fd3f445f0e734110514090029df41f437856a8f5d9"
+  },
+  "elapsed": 5.381611046999751,
+  "error": ""
+}

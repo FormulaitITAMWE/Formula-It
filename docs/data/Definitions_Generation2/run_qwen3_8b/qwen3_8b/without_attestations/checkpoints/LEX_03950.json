@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03950",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica una pluralità di entità non specificate",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "b6fec55f25978cc9c0630cd8e9b8d0728e46d7148e5d9e7527b242fe58111ce0"
+  },
+  "elapsed": 0.8612678720019176,
+  "error": ""
+}

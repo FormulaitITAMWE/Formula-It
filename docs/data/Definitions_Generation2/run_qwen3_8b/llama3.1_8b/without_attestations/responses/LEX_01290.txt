@@ -1,0 +1,4 @@
+DEFINITION: Si è costituito significa che una persona o un'organizzazione ha assunto una forma ufficiale o ha iniziato a funzionare.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Verbo trascorrente che indica l'atto di soddisfare qualcosa o qualcuno, implicando che la cosa o la persona richiesta è stata soddisfatta.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

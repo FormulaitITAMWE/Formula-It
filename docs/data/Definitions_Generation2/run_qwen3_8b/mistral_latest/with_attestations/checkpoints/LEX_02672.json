@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02672",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Impegnarsi significa assumere un impegno o un compromesso, impegnandosi a fare qualcosa o a seguire una determinata azione.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "85b4c60d75ec83be532f146da316e84fcd83fe67eec3848d6c3006a0c2def5fe"
+  },
+  "elapsed": 1.3162348460027715,
+  "error": ""
+}

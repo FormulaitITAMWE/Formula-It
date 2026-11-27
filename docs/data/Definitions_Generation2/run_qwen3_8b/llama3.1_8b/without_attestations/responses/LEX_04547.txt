@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica qualcosa che è uguale a se stesso.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

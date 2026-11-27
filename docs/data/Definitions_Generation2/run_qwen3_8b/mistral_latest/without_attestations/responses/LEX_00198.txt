@@ -1,0 +1,4 @@
+DEFINITION: Accompagnare qualcuno significa accompagnarlo o essere con lui in qualche situazione.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

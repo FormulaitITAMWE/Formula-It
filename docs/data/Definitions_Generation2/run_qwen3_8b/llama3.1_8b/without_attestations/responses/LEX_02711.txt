@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica una parte di qualcosa che è considerata di buona qualità.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

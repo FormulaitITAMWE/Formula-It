@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03093",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Persona che ha ottenuto la laurea e ha vinto un concorso o un premio.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "nessuna",
+    "response_hash": "b5e49d02f4af03408ec03711b62ad9dc7ab8e5d9621cee7005a63bfe51344a74"
+  },
+  "elapsed": 0.9368126169974857,
+  "error": ""
+}

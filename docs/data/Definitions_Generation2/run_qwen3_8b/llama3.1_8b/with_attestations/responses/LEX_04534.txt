@@ -1,0 +1,4 @@
+DEFINITION: Verbo composto da "se" e "adombrava", che indica un'ombra o un'immagine di qualcosa.
+STATUS: generated
+CONFIDENCE: 0.80
+NOTES: nessuna

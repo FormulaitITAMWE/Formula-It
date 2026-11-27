@@ -1,0 +1,4 @@
+DEFINITION: Avverbiale derivante dalla preposizione "di" e dal sostantivo "fronte", indica una posizione opposta a quella da cui si guarda o si parte.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione si basa sulla combinazione dei due elementi lessicali e sul loro significato contestuale.

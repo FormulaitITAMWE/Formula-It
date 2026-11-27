@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02155",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "fare finta è un'espressione verbale che indica l'atto di simulare una condotta o un atteggiamento non reale.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "db7176dbf1414f26c08d9c63951da609995ee204f5839ae98ece5f6125f63575"
+  },
+  "elapsed": 2.0011015119998774,
+  "error": ""
+}

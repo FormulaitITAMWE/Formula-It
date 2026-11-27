@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04430",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "riflettere su un fatto già accaduto",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "1713aead9096783bc6836d4652afaa568a3058c6321ce2480fc65a8bfebe2a12"
+  },
+  "elapsed": 1.2479946669991477,
+  "error": ""
+}

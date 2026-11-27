@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00547",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "raggiungere una fase successiva di una competizione o processo decisionale",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "06a88a090780fe5790a52c514edecb69f12e9b637d56074582d6d09d44959541"
+  },
+  "elapsed": 1.0212383730031434,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: "a scelta" è un espressione polirematica italiana che indica la possibilità di scegliere tra più opzioni, come in un esame a scelta multipla.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

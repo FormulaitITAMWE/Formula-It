@@ -1,0 +1,28 @@
+{
+  "source_model": "qwen3:8b",
+  "source_condition": "without_attestations",
+  "definition_hash": "4a568b4813bda4f7",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_03460",
+    "canonical_form": "passarne di tutti i colori",
+    "candidate": "E",
+    "definition": "espressione che indica un'ampia varietà di colori",
+    "semantic_0_3": 0,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 1,
+    "supported_0_3": 0,
+    "total_score_0_12": 3,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è errata semanticamente, poiché \"passar di tutti i colori\" non si riferisce a un'ampia varietà di colori, ma a esperienze o situazioni difficili o problematiche.",
+    "source_model": "qwen3:8b",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.6053,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_03460_candidate-E.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_03460_candidate-E.txt",
+    "error": ""
+  }
+}

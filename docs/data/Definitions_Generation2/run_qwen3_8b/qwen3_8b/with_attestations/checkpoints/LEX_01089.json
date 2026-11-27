@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01089",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere l'atto di impegnarsi in un'attività o in un progetto condiviso",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "201908842e5f017770bb5961f171bc17bdcb88f382595ac6213ab3af8ff92ef3"
+  },
+  "elapsed": 1.13046524800302,
+  "error": ""
+}

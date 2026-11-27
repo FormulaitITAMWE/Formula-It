@@ -1,0 +1,4 @@
+DEFINITION: Causare formalmente il congedo di una persona dalla carica che ricopre.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un'azione che porta direttamente alla cessazione del mandato di qualcuno.

@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 0
+LEXICOGRAPHIC: 1
+SUPPORTED: 0
+REASON: La definizione è parziale e circolare, non spiega il significato dell'espressione.

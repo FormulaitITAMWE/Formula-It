@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04961",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Tirala corda\" è un'espressione polirematica che significa \"prendere in giro, deridere\".",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "L'espressione è composta da due parole: \"tirala\" (da \"tirare\" con il significato di \"prendere in giro\") e \"corda\" (da \"corde\" con il significato di \"derisione\").",
+    "response_hash": "4636be7706f8d3905e5387e43f158f88efb859a2f746aed582fd3d001654a8c8"
+  },
+  "elapsed": 2.1593727769977704,
+  "error": ""
+}

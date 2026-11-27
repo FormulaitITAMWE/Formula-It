@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03053",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Si lancia a rete significa \"si getta nella rete per cercare di segnare un gol\".",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "L'espressione è attestata nel testo fornito. Il verbo \"lanciare\" indica l'azione di gettare qualcosa, mentre \"a rete\" indica la direzione verso la rete da segnare un gol.",
+    "response_hash": "a6b75f4dc1eab31965a051c972e7fa6c0c369daab5a9fd4b3fe9d2942f618a63"
+  },
+  "elapsed": 2.429232784001215,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Portare qualcosa dietro significa trasportare o accompagnare qualcosa o qualcuno in un luogo o in una situazione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

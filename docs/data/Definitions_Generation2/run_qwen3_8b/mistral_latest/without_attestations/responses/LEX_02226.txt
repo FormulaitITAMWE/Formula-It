@@ -1,0 +1,4 @@
+DEFINITION: "Programma" è un termine che indica un insieme di istruzioni scritte in un linguaggio di programmazione, che vengono eseguite da un computer per realizzare un determinato compito.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

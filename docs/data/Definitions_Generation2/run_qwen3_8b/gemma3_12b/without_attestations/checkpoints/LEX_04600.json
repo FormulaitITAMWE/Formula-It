@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04600",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Provare un senso di appartenenza a un gruppo o a un'entità.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione combina il verbo \"sentire\" con il pronome riflessivo e il sostantivo \"parte\", indicando un'esperienza soggettiva di inclusione.",
+    "response_hash": "14c3d6b1dcd4d11b7b4e53fdd8731db14eacbaf2c3229b59c8dfeb45439395ab"
+  },
+  "elapsed": 103.23767479699745,
+  "error": ""
+}

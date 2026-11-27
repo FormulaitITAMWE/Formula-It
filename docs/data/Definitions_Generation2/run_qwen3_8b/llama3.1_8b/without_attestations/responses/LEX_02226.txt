@@ -1,0 +1,4 @@
+DEFINITION: Creare un piano o un progetto organizzato.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

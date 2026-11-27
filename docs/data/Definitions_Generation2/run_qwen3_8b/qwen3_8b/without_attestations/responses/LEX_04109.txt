@@ -1,0 +1,4 @@
+DEFINITION: Azione di prendere una rivincita in modo esplicito e diretto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

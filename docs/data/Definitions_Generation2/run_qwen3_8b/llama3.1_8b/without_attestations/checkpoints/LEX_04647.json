@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04647",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Si sono resi noti o appariscono chiaramente.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "76bc9d564bbadf0fb591e74e347782e3a1279c216708b8d7782a2c8684bb9433"
+  },
+  "elapsed": 0.8262282149989915,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05116",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "provocare un sentimento di disagio o offesa in qualcuno",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "3b51cf548c3c1d28edc4eb891d90e4b1fa7ed38791622579d98e2b04d73be6c1"
+  },
+  "elapsed": 3.5758173929971235,
+  "error": ""
+}

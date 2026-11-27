@@ -1,0 +1,4 @@
+DEFINITION: Laureatosi vincitore è un verbo composto che indica l'atto di essere stato il vincitore di una competizione dopo aver ottenuto il titolo di laureato.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

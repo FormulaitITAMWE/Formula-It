@@ -1,0 +1,4 @@
+DEFINITION: Succedere, verificarsi in un determinato posto o momento.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione combina il verbo "avere" con il sostantivo "luogo" per indicare la localizzazione di un evento.

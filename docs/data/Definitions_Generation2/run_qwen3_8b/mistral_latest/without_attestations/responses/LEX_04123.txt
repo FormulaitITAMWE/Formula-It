@@ -1,0 +1,4 @@
+DEFINITION: Presentarsi significa presentarsi in una determinata situazione, ad esempio in un'udienza o in un'intervista, con l'intenzione di essere visti o ascoltati.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

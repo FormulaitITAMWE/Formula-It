@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04120",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "Esprimere una situazione in cui ci sono difficoltà significative",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "c2ea249c2f2b2088b60b784aa649dd564df667307dd2831450c505da175ae9f4"
+  },
+  "elapsed": 0.8855122800014215,
+  "error": ""
+}

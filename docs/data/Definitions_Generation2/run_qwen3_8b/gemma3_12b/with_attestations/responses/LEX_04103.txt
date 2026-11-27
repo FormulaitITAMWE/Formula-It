@@ -1,0 +1,4 @@
+DEFINITION: Espressione idiomatica che indica l'inizio di un'esistenza, di un'attività o di un fenomeno, spesso in senso figurato.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione combina il verbo "prendere" con il sostantivo "vita" in un significato unitario che va oltre la somma delle parti.

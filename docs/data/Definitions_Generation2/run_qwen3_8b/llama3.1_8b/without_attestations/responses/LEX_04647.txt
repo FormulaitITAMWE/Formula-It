@@ -1,0 +1,4 @@
+DEFINITION: Si sono resi noti o appariscono chiaramente.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01290",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo che indica l'atto di formare un gruppo o un'organizzazione per affrontare un problema o una questione comune.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "16d96bbc0b0f8f37947c11fd3da6fb351c308898bacea87c9a705372907f7061"
+  },
+  "elapsed": 1.3364109829999506,
+  "error": ""
+}

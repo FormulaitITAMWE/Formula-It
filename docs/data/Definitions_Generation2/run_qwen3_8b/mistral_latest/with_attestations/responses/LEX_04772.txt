@@ -1,0 +1,4 @@
+DEFINITION: "Stare stretti" significa avere una posizione o una situazione stretta, stretta o ristretta, in senso figurato o letterale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è attestata nel testo "Se ci state stretti, a qualunque religione apparteniate, evacuate velocemente." e implica una situazione stretta o ristretta.

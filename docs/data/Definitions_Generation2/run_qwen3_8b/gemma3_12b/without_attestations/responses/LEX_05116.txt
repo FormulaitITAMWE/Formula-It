@@ -1,0 +1,4 @@
+DEFINITION: Offendere o ferire i sentimenti di qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è formata da un verbo ("urtare") e un sostantivo ("sensibilità"), e il significato complessivo si riferisce a un'azione che provoca sofferenza emotiva.

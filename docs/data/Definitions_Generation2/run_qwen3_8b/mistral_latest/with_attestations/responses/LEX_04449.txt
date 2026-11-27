@@ -1,0 +1,4 @@
+DEFINITION: Rompono il cazzo è una espressione polirematica che indica una situazione o una cosa che causa grande disagio o fastidio.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è attestata nella fonte MWE_Annotation_ITA e il significato è derivato dalla composizione dei suoi componenti.

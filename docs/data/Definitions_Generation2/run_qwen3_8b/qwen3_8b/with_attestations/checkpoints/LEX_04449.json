@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04449",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione colloquiale per indicare qualcosa che causa fastidio o irritazione",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "a5f96521ad3bc737aaa3fb7d7d87e010b26adee0ce0645036aa8f573b85496ce"
+  },
+  "elapsed": 1.078603515998111,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Tagli le gambe è un'espressione polirematica che significa "chiudere o limitare le uscite di un luogo, ad esempio di una città o di un centro abitato."
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è attestata nel testo "MWE_Annotation_ITA__BOD2018_315_MWE1". Il significato è dedotto dalla frase "non c' è più via d' uscita" che segue l'espressione.

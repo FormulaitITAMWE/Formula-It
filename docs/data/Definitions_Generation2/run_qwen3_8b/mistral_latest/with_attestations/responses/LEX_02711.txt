@@ -1,0 +1,4 @@
+DEFINITION: "In buono parte" è un espressione polirematica che indica una quantità o una percentuale significativa ma non esatta di qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è attestata nel lessico italiano e indica una quantità significativa ma non esatta di qualcosa.

@@ -1,0 +1,4 @@
+DEFINITION: "Ha preso atto" significa "ha avuto conoscenza di qualcosa, ha preso nota di qualcosa".
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: L'espressione è composta da "avere" (che indica l'azione di avere conoscenza), "preso" (che indica l'azione di prendere atto) e "atto" (che indica ciò che viene preso atto). L'espressione è attestata nel testo "Il tutto gestito e redatto dal dirigente del settore urbanistica, senza nessun intervento politico con la giunta che ha preso atto senza assolutamente intervenire."

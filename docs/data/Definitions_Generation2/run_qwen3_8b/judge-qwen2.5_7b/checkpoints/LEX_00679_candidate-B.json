@@ -1,0 +1,28 @@
+{
+  "source_model": "llama3.1:8b",
+  "source_condition": "with_attestations",
+  "definition_hash": "ffe18810808edb19",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_00679",
+    "canonical_form": "avere il minimo di impatto",
+    "candidate": "B",
+    "definition": "Esprimere un'azione o un evento con un effetto minimamente disturbante o dannoso.",
+    "semantic_0_3": 3,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 3,
+    "supported_0_3": 3,
+    "total_score_0_12": 12,
+    "operational_A_R_N": "A",
+    "reason": "Definizione corretta e coerente con le attestazioni fornite.",
+    "source_model": "llama3.1:8b",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 0.9194,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_00679_candidate-B.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_00679_candidate-B.txt",
+    "error": ""
+  }
+}

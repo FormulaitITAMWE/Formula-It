@@ -1,0 +1,4 @@
+DEFINITION: apriamo a significa iniziare un dialogo o un confronto con un'altra parte.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

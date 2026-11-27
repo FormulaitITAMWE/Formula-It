@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00515",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "apriamo a significa iniziare un dialogo o un confronto con un'altra parte.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "5db784e0593f3a75ca20cf33c742a293da0b5463913164b8ed447e7e50d9d690"
+  },
+  "elapsed": 1.0639125349989627,
+  "error": ""
+}

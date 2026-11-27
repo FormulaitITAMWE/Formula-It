@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è parziale e limitata a un contesto specifico (rappresentazione teatrale/cinematografica), mentre l'espressiono si usa anche nel senso più ampio di "cessare di essere rilevante o di uscire dal campo di attività".

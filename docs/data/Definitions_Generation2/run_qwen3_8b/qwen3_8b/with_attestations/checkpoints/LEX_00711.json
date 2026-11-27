@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00711",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere l'accettazione o la riconoscenza di un fatto o una decisione",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "adcf1a1c52a02266cd8de4a5b26f1e808f0fa9b0b13f90d3ce8b95600b8fb5e5"
+  },
+  "elapsed": 1.3566324679995887,
+  "error": ""
+}

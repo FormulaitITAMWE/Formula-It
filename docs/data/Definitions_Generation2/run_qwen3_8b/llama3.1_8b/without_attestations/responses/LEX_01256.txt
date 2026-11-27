@@ -1,0 +1,4 @@
+DEFINITION: Continuare su una strada specifica, mantenendo la direzione scelta.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04961",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Azione di strattonare o tirare una corda.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'analisi dei componenti indica una locuzione verbale composta da una preposizione e un nome.",
+    "response_hash": "f6a3826f7f54848430ea6dde85e695449ca3c2a6d6bcd1bf37a7a158f0fd47e2"
+  },
+  "elapsed": 54.72776687699661,
+  "error": ""
+}

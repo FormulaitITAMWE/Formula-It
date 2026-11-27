@@ -1,0 +1,5 @@
+SEMANTIC: 0
+ATTESTATION: 0
+LEXICOGRAPHIC: 0
+SUPPORTED: 0
+REASON: La definizione è circolare, spiega "tira di sinistro" definendolo come un'azione inaspettata, mentre l'espressione specifica un tipo di tiro in calcio.

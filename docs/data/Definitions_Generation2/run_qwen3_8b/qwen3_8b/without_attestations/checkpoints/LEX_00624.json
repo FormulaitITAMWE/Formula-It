@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00624",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "indicare che si possiede un certo modo di agire o comportarsi",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "ab7716a1341a9ea90cb7d6a846e0cebd7fdf32b8f1d112e9499c202b2df177b5"
+  },
+  "elapsed": 0.9237887589988532,
+  "error": ""
+}

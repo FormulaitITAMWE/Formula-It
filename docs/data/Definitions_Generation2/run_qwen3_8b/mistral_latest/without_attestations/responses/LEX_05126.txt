@@ -1,0 +1,4 @@
+DEFINITION: Esce di scena significa uscire dalla rappresentazione teatrale o cinematografica, lasciando il palcoscenico o la macchina da presa.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

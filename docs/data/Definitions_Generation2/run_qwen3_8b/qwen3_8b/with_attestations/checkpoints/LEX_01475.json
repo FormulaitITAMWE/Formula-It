@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01475",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "dare un senso a una situazione o a un evento",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "80b3b732ba1e2da06605c3bc178f9862f516ad9aa26aed2b1b37feec2520dc09"
+  },
+  "elapsed": 1.3743673839999246,
+  "error": ""
+}

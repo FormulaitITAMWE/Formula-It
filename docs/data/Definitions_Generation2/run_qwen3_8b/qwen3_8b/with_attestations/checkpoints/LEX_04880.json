@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04880",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica un'azione di tagliare le gambe, metaforicamente significando un'azione estremamente dolorosa o disperata",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "43f250443789130247181891ff41cfed25566ce9b38fd8a1085919501a9d6ba8"
+  },
+  "elapsed": 1.3883451790024992,
+  "error": ""
+}

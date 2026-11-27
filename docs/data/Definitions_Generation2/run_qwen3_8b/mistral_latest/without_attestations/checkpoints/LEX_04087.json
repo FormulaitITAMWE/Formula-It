@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04087",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Acquistare o prendere una parola, cioè un oggetto linguistico costituito da una successione di suoni o di caratteri che ha un significato specifico nella lingua italiana.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "a32ea8b52439322984942bb9b043cc8a8c78a017f248e6e42aa53a4d0d88dd30"
+  },
+  "elapsed": 1.4937473850004608,
+  "error": ""
+}

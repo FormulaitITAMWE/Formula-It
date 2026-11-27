@@ -1,0 +1,4 @@
+DEFINITION: agire in modo da influenzare decisioni pubbliche o politiche
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

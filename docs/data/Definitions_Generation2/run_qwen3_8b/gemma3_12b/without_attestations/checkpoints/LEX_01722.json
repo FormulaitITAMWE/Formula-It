@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01722",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Evitare di prendere parte o mostrare interesse per qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Descrive l'azione espressa dal verbo composto, riferita a soggetti plurali.",
+    "response_hash": "f7ec4bffc36cea4ced966fca4cf5a50a691f6a739c4d9da34f0694227c5abc80"
+  },
+  "elapsed": 4.472110294998856,
+  "error": ""
+}

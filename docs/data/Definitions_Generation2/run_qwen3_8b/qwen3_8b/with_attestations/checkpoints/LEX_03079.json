@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03079",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "lasciando spazio significa permettere o creare condizioni per l'ingresso o l'espansione di qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "2d6c2d7e6d5fa990f71a52dd68523011e9e4a9737dd4576e0f2a0650d9b6ba1a"
+  },
+  "elapsed": 1.576774048000516,
+  "error": ""
+}

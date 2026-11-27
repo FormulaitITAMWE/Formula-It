@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04715",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Verbo che indica l'azione di sparare a qualcosa o qualcuno, con l'aggiunta del preposizione 'a' e del numero 'zero' che indica il bersaglio. Esempio: Sparare a zero (sparare al bersaglio).",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Definizione basata sulle informazioni fornite nell'input. DEFINITION: Verbo che indica l'azione di sparare a qualcosa o qualcuno, con l'aggiunta del preposizione 'a' e del numero 'zero' che indica il bersaglio. Esempio: Sparare a zero (sparare al bersaglio).",
+    "response_hash": "fd065548d8885a88ff5bc691928d14c1c8d0a75c7716b3e1413c829bea583142"
+  },
+  "elapsed": 2.138104822002788,
+  "error": ""
+}

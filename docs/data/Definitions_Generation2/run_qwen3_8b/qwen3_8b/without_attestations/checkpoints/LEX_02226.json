@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02226",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "comporre un piano dettagliato di azioni",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "49df9e602a89cebbfd13347842bb378ce83026fc66b714ccffce035e880c1cec"
+  },
+  "elapsed": 1.046741963000386,
+  "error": ""
+}

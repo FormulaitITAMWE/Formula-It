@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04715",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "azione di comportarsi in modo inutile o inefficace, senza produrre risultati significativi",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "ad5fe4de1b98e0bd4cb2f556e77165ceda07cb574f77fc5247acc01d352580aa"
+  },
+  "elapsed": 1.149433926999336,
+  "error": ""
+}

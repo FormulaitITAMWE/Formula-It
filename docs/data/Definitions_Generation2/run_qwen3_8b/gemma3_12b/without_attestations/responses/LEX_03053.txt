@@ -1,0 +1,4 @@
+DEFINITION: Afferrare o catturare qualcuno in modo improvviso e inaspettato, spesso con l'intento di ingannarlo o sfruttarlo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione metaforicamente richiama l'azione di pescare con una rete.

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03950",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica un fenomeno linguistico in cui un sostantivo ha un plurale senza singolare",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "49c996a9bbeeabebcff193b360eb37c8be089b4ddcb62475afb53aa4887dd6fa"
+  },
+  "elapsed": 1.4603655049977533,
+  "error": ""
+}

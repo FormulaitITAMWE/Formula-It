@@ -1,0 +1,4 @@
+DEFINITION: Attribuire un nome a qualcosa o qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica l'atto di dare una denominazione.

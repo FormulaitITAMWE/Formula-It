@@ -1,0 +1,4 @@
+DEFINITION: spazio aperto
+STATUS: needs_review
+CONFIDENCE: 0.65
+NOTES: nessuna

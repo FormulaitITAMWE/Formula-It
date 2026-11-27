@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01783",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Azione di compiere intercettazioni, ovvero di captare comunicazioni o attività in modo segreto o autorizzato.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione si basa sull'analisi dei componenti lessicali e del contesto fornito.",
+    "response_hash": "c67aaffef862facaa63d3a5b3071fe7f864dbcba432db2b20092844c2a5b83de"
+  },
+  "elapsed": 79.83944508200148,
+  "error": ""
+}

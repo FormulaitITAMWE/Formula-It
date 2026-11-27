@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03840",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione preposizionale che introduce un complemento di termine",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "ebb1ca3b4c85ec0580aad0bc6fa8fa20076b360fc3cffa9c49b688509837ffa0"
+  },
+  "elapsed": 0.9106706389975443,
+  "error": ""
+}

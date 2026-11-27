@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01375",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Inizio, azione di dare inizio a qualcosa.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "c6595118c8399c2001225e0c2c5b9aeb966d6e12d4b2c22fb33dd274671e2265"
+  },
+  "elapsed": 0.8091271479970601,
+  "error": ""
+}

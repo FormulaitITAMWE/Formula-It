@@ -1,0 +1,4 @@
+DEFINITION: Indica che qualcosa, ad esempio un pallone, supera di poco un limite o un obiettivo prefissato.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione mostra l'uso in riferimento a un pallonetto che mancava il bersaglio per un soffio.

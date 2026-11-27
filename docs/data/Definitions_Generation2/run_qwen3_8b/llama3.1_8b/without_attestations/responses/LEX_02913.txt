@@ -1,0 +1,4 @@
+DEFINITION: Incidente che ha causato un effetto o una conseguenza.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

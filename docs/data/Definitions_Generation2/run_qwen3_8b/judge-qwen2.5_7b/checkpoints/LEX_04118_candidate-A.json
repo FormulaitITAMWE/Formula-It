@@ -1,0 +1,28 @@
+{
+  "source_model": "gemma3:12b",
+  "source_condition": "with_attestations",
+  "definition_hash": "6c232b6f6babf4e1",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04118",
+    "canonical_form": "presentato le sue dimissioni",
+    "candidate": "A",
+    "definition": "Formalmente comunicare la rinuncia a un incarico o a una posizione.",
+    "semantic_0_3": 3,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 3,
+    "supported_0_3": 3,
+    "total_score_0_12": 12,
+    "operational_A_R_N": "A",
+    "reason": "Nessun difetto rilevabile.",
+    "source_model": "gemma3:12b",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 0.8465,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04118_candidate-A.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04118_candidate-A.txt",
+    "error": ""
+  }
+}

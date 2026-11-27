@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03888",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Spendere il tempo in attività improduttive o non essenziali.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica un'azione di spreco di tempo, come emerge dalle attestazioni.",
+    "response_hash": "0599e7f9041b9647cf4cbb69014974bc4ac10a0f0b2bbede5ca6355728025ab5"
+  },
+  "elapsed": 4.727334326998971,
+  "error": ""
+}

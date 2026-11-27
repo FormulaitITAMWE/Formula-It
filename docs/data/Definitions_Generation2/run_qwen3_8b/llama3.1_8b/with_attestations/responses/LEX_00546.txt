@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica formata da "arrivare" e "a" che indica il raggiungimento di un limite o un'estremità.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04005",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Portare dietro significa condurre qualcosa dietro di sé.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "a6dcf7210160cca9d3db986a500931751e7612971a1cfa26b6e9903285f90d0e"
+  },
+  "elapsed": 1.0197312630007218,
+  "error": ""
+}

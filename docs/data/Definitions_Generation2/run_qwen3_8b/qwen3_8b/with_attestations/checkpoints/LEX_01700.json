@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01700",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere un giudizio positivo su un fatto o una situazione",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "5e7f258c4d2d1e149e26ebbf03b971e1be9fdbfefe79b6f9a443bbed7e5994d7"
+  },
+  "elapsed": 0.9386938159987039,
+  "error": ""
+}

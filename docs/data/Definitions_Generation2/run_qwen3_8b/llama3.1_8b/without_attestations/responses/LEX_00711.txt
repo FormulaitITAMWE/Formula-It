@@ -1,0 +1,4 @@
+DEFINITION: Avere preso atto significa riconoscere o accettare qualcosa come vero o reale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

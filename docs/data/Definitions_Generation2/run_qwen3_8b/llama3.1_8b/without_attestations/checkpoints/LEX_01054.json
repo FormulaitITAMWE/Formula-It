@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01054",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere rammarico o pentimento per un'azione o comportamento.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "3814175e351b8217816b0ae3b873b35e9b15932b4a926077d19ae0a34908f3c0"
+  },
+  "elapsed": 0.8322644600011699,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02222",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Agire, operare o comportarsi nel contesto della vita pubblica e delle istituzioni politiche, spesso con l'intento di influenzare decisioni o raggiungere obiettivi specifici.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione si basa sull'analisi del comportamento descritto nelle attestazioni, evitando riferimenti circolari.",
+    "response_hash": "d5508e093a35a7473f367dd93d6504392db145f8617a1dfdf9de40d588af41bf"
+  },
+  "elapsed": 889.8358214769978,
+  "error": ""
+}

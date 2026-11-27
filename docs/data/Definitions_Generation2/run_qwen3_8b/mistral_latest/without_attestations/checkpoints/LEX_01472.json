@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01472",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Segnale che indica l'azione di dare qualcosa.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "1cdda7ba639482430592426f0b8f40e1cb937f9300df304800f4e7ff4cccbab5"
+  },
+  "elapsed": 0.8364239260008617,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04107",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Occuparsi di qualcuno o qualcosa per il suo bene o per evitare problemi.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "c547cb97f8a1dc1493b92a0b333f3c8a23d9271ca9d48cf21dfd450881bb63b7"
+  },
+  "elapsed": 0.9375088649976533,
+  "error": ""
+}

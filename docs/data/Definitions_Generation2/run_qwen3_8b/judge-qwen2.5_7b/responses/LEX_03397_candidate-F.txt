@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione è parzialmente corretta ma non cattura completamente il significato dell'espressione, che si riferisce alla partecipazione a una competizione sportiva, non necessariamente militare.

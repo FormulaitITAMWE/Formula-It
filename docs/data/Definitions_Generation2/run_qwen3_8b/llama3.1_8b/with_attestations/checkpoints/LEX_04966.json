@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04966",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Toccare o colpire con la sinistra parte del corpo o di un oggetto.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "fa725c1ad749556ebd5f73987c246e71c2137ca5187e75f456ce6a3f3102691c"
+  },
+  "elapsed": 0.9986956649991043,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04772",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere un senso di unità o solidarietà con qualcuno o qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "681814a2502082f5946208794c037a3d6b24412df3d71aa2210f081fdc521819"
+  },
+  "elapsed": 0.9641401549997681,
+  "error": ""
+}

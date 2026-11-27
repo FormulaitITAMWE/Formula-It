@@ -1,0 +1,4 @@
+DEFINITION: Verbo che indica l'azione di abbandonare o ritirarsi dalla scena, spesso usato per riferirsi alla fine della distribuzione di un formato di registrazione video.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

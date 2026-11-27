@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione è corretta ma non specifica che "a scelta" si riferisce a un insieme di opzioni da scegliere, come suggeriscono le attestazioni.

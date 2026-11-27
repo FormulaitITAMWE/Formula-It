@@ -1,0 +1,4 @@
+DEFINITION: dare un senso a una situazione o a un evento
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

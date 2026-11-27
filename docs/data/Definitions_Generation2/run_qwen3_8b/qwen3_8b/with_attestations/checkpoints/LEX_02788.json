@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02788",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione preposizionale che indica la situazione di trovarsi in un ambiente o contesto specifico",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "f54c79bc8900658552276bfaa320398d4d99b7e9d12d2205ab132c1db96b7e1a"
+  },
+  "elapsed": 1.485842109999794,
+  "error": ""
+}

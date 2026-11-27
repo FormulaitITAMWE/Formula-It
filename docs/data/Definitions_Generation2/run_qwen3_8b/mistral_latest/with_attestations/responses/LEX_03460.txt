@@ -1,0 +1,5 @@
+STATUS: generated
+CONFIDENCE: 0.9
+NOTES: Definizione basata sull'attestazione fornita.
+DEFINITION: "passare di tutti i colori" è un'espressione polirematica che significa "essere in tutte le varie condizioni o situazioni".
+Esempio: "abbiam passate di tutti i colori in questa casa" significa "abbiamo passato attraverso tutte le varie condizioni o situazioni in questa casa".

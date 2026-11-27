@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04437",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Si\" è un pronomime personale usato per indicare la seconda persona singolare, che può anche esprimere un atto di richiesta o di rivolgimento verso qualcuno.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "69ca99613532e1d7fa3c9f8a35e6b69178d36db747e45f3b0f1c2c028296b4bd"
+  },
+  "elapsed": 1.7751352689992927,
+  "error": ""
+}

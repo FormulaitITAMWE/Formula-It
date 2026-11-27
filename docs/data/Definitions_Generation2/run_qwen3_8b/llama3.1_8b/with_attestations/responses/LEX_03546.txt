@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica composta da "non" (negazione), "avere" (verbo) e "idea" (sostantivo), che indica mancanza di conoscenza o comprensione su qualcosa.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: Nessuna

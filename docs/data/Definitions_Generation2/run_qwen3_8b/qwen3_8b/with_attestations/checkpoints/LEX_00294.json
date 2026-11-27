@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00294",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica una posizione o un valore esterno rispetto a un riferimento",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "81c1ebbc51da6f81759f736f86a5cd2324b6c981ef53d04fd44c23db03541003"
+  },
+  "elapsed": 1.37453871300022,
+  "error": ""
+}

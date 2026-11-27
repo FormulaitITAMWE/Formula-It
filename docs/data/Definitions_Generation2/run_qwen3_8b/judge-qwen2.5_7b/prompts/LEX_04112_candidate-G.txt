@@ -1,0 +1,49 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente e severo.
+
+Valuti UNA sola definizione di un'espressione polirematica italiana, confrontandola con la forma e con le attestazioni fornite. Non confrontare altre candidate e non citare fonti esterne.
+
+Assegna un intero da 0 a 3 a ciascun criterio, secondo questa scala.
+
+SEMANTIC (correttezza semantica)
+0 = errata; 1 = parzialmente corretta; 2 = sostanzialmente corretta; 3 = corretta.
+
+ATTESTATION (coerenza con le attestazioni)
+0 = contraddice i contesti; 1 = aderenza debole; 2 = coerente; 3 = pienamente coerente con tutti i contesti.
+
+LEXICOGRAPHIC (qualità lessicografica)
+0 = inutilizzabile; 1 = debole; 2 = adeguata; 3 = chiara, autonoma e non circolare.
+Una definizione circolare, che spiega l'espressione ripetendone la parola principale o il lemma (per esempio «mangiare» definito come «azione di mangiare»), riceve al massimo 1.
+
+SUPPORTED (assenza di informazioni non supportate)
+0 = aggiunte gravi; 1 = aggiunte problematiche; 2 = aggiunte minime; 3 = nessuna informazione non supportata dalle attestazioni.
+
+Usa tutta la scala. Il punteggio 3 è riservato a definizioni senza difetti rilevabili: nel dubbio assegna 2. Non dare lo stesso punteggio a tutti i criteri per inerzia.
+
+Rispondi soltanto nei cinque campi richiesti.
+
+USER PROMPT
+===========
+FORMA: prendersi troppo sul serio
+
+ATTESTAZIONI:
+- [7000614_2_MWE2] Chi si prende troppo sul serio, in ogni circostanza è alla fine "un povero diavolo", come si dice dalle nostre parti, incapace di confrontarsicon gli altri, Tuttologi di professione, impettiti, convinti di tutto bene fare e di tutto sapere!
+- [7000567_7_MWE2] Se volete saperlo, ma anche se non volete, in questo periodo della mia vita mi trovo ad essere abbastanza arrabbiato con tutte le convenzioni della nostra società. vorrei tanto che molti, iniziassero a non prendersi troppo sul serio, perchè poi si cade nel ridicolo.
+
+DEFINIZIONE:
+prendersi troppo sul serio significa prendere una cosa o una situazione troppo a cuore, mostrando eccessiva preoccupazione o serietà.
+
+Compila esattamente questi cinque campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- REASON deve indicare il difetto principale (oppure "nessun difetto"), massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

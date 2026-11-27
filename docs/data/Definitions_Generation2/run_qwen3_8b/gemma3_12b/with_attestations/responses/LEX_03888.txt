@@ -1,0 +1,4 @@
+DEFINITION: Spendere il tempo in attività improduttive o non essenziali.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un'azione di spreco di tempo, come emerge dalle attestazioni.

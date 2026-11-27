@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01866",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Non sapere qualcosa; essere ignaro di una situazione o di un fatto.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione deriva dalla metafora della mancanza di luce, associata all'ignoranza.",
+    "response_hash": "ccb308f4f826a4550b82be25c536bc27cf0d5c6c4f89e4d2dba41a9585212a8a"
+  },
+  "elapsed": 4.713724305998767,
+  "error": ""
+}

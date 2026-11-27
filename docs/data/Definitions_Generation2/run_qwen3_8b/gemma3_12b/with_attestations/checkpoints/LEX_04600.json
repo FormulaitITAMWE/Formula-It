@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04600",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Provare l'appartenenza a un gruppo, a un'organizzazione o a un contesto più ampio.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'attestazione fornita suggerisce un senso di inclusione e appartenenza.",
+    "response_hash": "cc6e01aa0c78516ff99eb04f2708098efb6bfeea847bf7e05d356b75df3dd9ae"
+  },
+  "elapsed": 5.29709217999698,
+  "error": ""
+}

@@ -1,0 +1,5 @@
+SEMANTIC: 0
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 0
+REASON: La definizione è errata semanticamente, poiché "milita in" si riferisce alla partecipazione a una competizione sportiva, non all'uso della forza armata o al combattimento per un gruppo o una causa.

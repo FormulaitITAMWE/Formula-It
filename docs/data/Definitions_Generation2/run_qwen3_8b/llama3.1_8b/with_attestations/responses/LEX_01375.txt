@@ -1,0 +1,4 @@
+DEFINITION: Dare inizio a qualcosa, iniziare un processo o un'attività.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

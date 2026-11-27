@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04362",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Rifiutarsi di fare qualcosa o di accettare qualcosa, opporvisi attivamente.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Il verbo esprime un'azione di rifiuto intenzionale e spesso con una componente di opposizione.",
+    "response_hash": "943af55527e3009206f6f9f41ae2c124acac3172aebc8407c11f38fedb2253fe"
+  },
+  "elapsed": 81.96616436500335,
+  "error": ""
+}

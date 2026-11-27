@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00135",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Insieme di esami o opzioni tra cui il destinatario può scegliere.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica un gruppo di opzioni selezionabili, come esami da sostenere.",
+    "response_hash": "7fa5ea72d34f3665dedb023fcedb06110fb6a7c1398486a225e219f9e959d18c"
+  },
+  "elapsed": 299.6254730619985,
+  "error": ""
+}

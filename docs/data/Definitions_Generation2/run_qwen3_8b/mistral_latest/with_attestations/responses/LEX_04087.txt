@@ -1,0 +1,4 @@
+DEFINITION: "Prendere la parola" significa assumere il controllo della conversazione o della discussione, prendendo l'iniziativa per parlare o per rispondere a qualcuno.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: nessuna

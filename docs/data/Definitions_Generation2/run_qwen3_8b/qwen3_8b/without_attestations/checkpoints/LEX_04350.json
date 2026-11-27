@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04350",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "ridurre i margini è un'azione di diminuire la distanza tra elementi o di restringere gli spazi disponibili",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "e3483275ed6563f5f8bc703eea9238ab615b25e3d8ac157cb5392f7f66bd79c5"
+  },
+  "elapsed": 1.187633397999889,
+  "error": ""
+}

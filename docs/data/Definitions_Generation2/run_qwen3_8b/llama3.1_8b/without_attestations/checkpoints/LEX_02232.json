@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02232",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Ripristinare il livello di carburante o di un altro fluido in un veicolo o in un impianto.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "bda43117f980c2009d2cc949121e50e4b5d33d8ce8a1932e538b94f186e015ba"
+  },
+  "elapsed": 1.1746999579991098,
+  "error": ""
+}

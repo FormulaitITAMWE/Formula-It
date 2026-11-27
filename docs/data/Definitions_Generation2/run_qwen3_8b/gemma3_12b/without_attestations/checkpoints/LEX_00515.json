@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00515",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Iniziare a fare qualcosa, spesso un'attività o un processo.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica l'inizio di un'azione, implicando un'apertura o introduzione a essa.",
+    "response_hash": "9953a7fb5d75d94b89e8eb0254b84534fa6eb5a3886a6e25b090546e4beed880"
+  },
+  "elapsed": 5.233815958999912,
+  "error": ""
+}

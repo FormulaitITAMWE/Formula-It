@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica la possibilità di selezionare tra diverse opzioni.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Combinazione di preposizione e nome, con significato unitario.

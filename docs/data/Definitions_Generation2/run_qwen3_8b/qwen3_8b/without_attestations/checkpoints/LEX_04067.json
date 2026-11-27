@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04067",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "assumere il nome di qualcuno o qualcosa",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "d2d4d323a03a2b2a9501663eb153716d5fb1cdb47291f2f7fc2451a282ffdd78"
+  },
+  "elapsed": 0.8229179869995278,
+  "error": ""
+}

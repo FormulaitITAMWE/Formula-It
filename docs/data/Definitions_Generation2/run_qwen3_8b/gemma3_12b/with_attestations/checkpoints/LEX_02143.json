@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02143",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "(v.) Stabilire una differenza o una separazione tra elementi diversi.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica l'atto di differenziare, reso evidente dall'attestazione fornita.",
+    "response_hash": "310d9291a59c9d195cdd6224342b8799d0636605eee534b51fc9ba7e8584c886"
+  },
+  "elapsed": 76.88879648800139,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01089",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere impegno e partecipazione in un'attività o situazione congiuntamente con qualcuno.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "228f48443c827eb14641b7bf2d2d7e779482c8a423f128ae8d10b8d142cd350e"
+  },
+  "elapsed": 1.1270649990001402,
+  "error": ""
+}

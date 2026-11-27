@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00198",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Avere l'abitudine di frequentarsi o stare insieme, spesso in modo stabile e duraturo.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica una relazione di frequentazione e vicinanza, come evidenziato dalle attestazioni che descrivono legami tra specie animali e simboli di fedeltà coniugale.",
+    "response_hash": "90ee7c1b05947138ebbefd790ae1c1586bb541508355237a1af40a3a97b4edbc"
+  },
+  "elapsed": 46.79799942599857,
+  "error": ""
+}

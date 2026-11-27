@@ -1,0 +1,4 @@
+DEFINITION: Esprimere un'azione o un evento con un effetto minimamente disturbante o dannoso.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: Nessuna

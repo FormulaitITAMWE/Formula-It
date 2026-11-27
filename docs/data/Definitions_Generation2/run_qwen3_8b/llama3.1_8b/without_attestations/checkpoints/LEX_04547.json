@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04547",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione che indica qualcosa che è uguale a se stesso.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "a0164aac1ee6851c96693a46d93600af96de8d098f36def862bad94a22bbe01c"
+  },
+  "elapsed": 0.833703937001701,
+  "error": ""
+}

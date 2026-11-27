@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02535",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione di ringraziamento intensificato.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "578eb3cd7b8245cbd3718c5f17e7916294bdaf8dc5a486a5f9f4dcbcbb0d9c0c"
+  },
+  "elapsed": 11.097769375999633,
+  "error": ""
+}

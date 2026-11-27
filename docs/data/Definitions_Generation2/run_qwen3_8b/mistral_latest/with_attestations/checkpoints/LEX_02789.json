@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02789",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Preposizione che indica la posizione di qualcosa tra due o più entità, generalmente di dimensioni paragonabili. Esempio: \"Il libro è in mezzo ai libri.\" In questo caso, \"in mezzo ai\" indica che il libro si trova tra i libri.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "Attestazione presente nell'input. DEFINITION: Preposizione che indica la posizione di qualcosa tra due o più entità, generalmente di dimensioni paragonabili. Esempio: \"Il libro è in mezzo ai libri.\" In questo caso, \"in mezzo ai\" indica che il libro si trova tra i libri.",
+    "response_hash": "832cc4e97076ef314ef3f8cfe4c28a9e7c48a45f77d871923a151297b339aaa6"
+  },
+  "elapsed": 2.056285750000825,
+  "error": ""
+}

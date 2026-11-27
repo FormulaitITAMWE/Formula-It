@@ -1,0 +1,4 @@
+DEFINITION: Rivolgersi indica l'atto di chiedere aiuto, consiglio o informazioni a qualcuno, oppure di indirizzare un'azione o un'espressione a una persona o ente.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'analisi delle attestazioni mostra un uso variegato, ma coerente con l'idea di "indirizzare" una richiesta o un'azione.

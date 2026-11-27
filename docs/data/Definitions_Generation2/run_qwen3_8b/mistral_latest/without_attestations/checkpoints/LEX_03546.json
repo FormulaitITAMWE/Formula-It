@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03546",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Non è l'avere una precisa idea.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione è basata sulle informazioni fornite e sulla conoscenza linguistica interna.",
+    "response_hash": "a22fdd40a233ab08edb15193d4b33dc79d9f557bbd681a6a4c42fda37c05f121"
+  },
+  "elapsed": 1.1976285340024333,
+  "error": ""
+}

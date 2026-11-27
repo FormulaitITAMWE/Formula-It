@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05142",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Esclamazione retorica usata per esprimere incredulità o disappunto verso il comportamento o le decisioni altrui.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione combina un sostantivo (valli) con una preposizione e un verbo all'infinito, creando un'espressione idiomatica.",
+    "response_hash": "1d68c86e1cb90bec4c257183a7f984588a474193c79525359a4cc6ef9893217a"
+  },
+  "elapsed": 7.317902047001553,
+  "error": ""
+}

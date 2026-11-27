@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00195",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "Accogliendo la richiesta significa decidere di adottare una richiesta in modo positivo e ufficialmente.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "286883881fecfb290374cb86e17bae01a646e6ffabab2f517108785ac074ef02"
+  },
+  "elapsed": 1.2276206429996819,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica un'azione improvvisa e intensa
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,4 @@
+DEFINITION: esprimere un atto di scusa per un'azione ritenuta inopportuna o impropria
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

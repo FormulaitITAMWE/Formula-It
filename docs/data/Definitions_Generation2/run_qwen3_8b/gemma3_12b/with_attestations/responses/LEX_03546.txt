@@ -1,0 +1,4 @@
+DEFINITION: Espressione idiomatica che indica ignoranza o mancanza di conoscenza su un determinato argomento o persona.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è formata da elementi lessicali indipendenti che, combinati, assumono un significato specifico e non desumibile dalle loro singole accezioni.

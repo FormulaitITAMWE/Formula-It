@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00546",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Costruzione verbale che indica il raggiungimento di un punto estremo, un limite o una conseguenza, spesso inaspettata o indesiderata.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica un'azione che si protrae fino a un punto limite, come evidenziato dalle attestazioni.",
+    "response_hash": "f9917326d3249d913ea4a8d3f0f563ac5f01cda0cb89cf0c87cdb8233a16f522"
+  },
+  "elapsed": 138.30062226600057,
+  "error": ""
+}

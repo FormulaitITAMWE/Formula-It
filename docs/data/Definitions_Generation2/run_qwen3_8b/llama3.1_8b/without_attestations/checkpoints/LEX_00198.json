@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00198",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo che indica l'azione di accompagnare qualcuno o qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "c517c6c161da23f04225923d3ba7902eed973730ecb05ea38216685c29de456d"
+  },
+  "elapsed": 0.8958373179993941,
+  "error": ""
+}

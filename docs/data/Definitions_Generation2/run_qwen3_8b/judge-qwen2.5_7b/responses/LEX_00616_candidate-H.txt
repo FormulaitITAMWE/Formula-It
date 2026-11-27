@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 1
+REASON: La definizione è parzialmente corretta ma non cattura il significato specifico dell'espressione "ha al suo attivo". L'espressione si riferisce a un'azione o un fatto positivo o significativo, non necessariamente a un'attività o un'azienda in funzione.

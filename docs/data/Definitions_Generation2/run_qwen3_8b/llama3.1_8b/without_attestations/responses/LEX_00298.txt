@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica una distanza o una differenza rispetto a un luogo o una situazione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

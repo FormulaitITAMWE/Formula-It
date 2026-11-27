@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04914",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Periodo di tempo impiegato in attività improduttive o inutili.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Combinazione di \"tempo\" (sostantivo) e il participio passato di \"perdere\", che indica un'azione compiuta sul tempo.",
+    "response_hash": "31e4ccb9e97039bb460d3f14180f734b4c42295f70cb029f307de3969ac5c9a2"
+  },
+  "elapsed": 91.50803692699992,
+  "error": ""
+}

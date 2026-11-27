@@ -1,0 +1,4 @@
+DEFINITION: Firing blanks, sparare senza colpire il bersaglio.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

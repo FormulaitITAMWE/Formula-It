@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04123",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Presentarsi indica l'atto di comparire o apparire in un luogo o in un'occasione specifica, solitamente per presentare qualcosa o qualcuno.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "a5952153a8858587390a1df61d248389e2aee6c4ded63e6ee415c9583325afad"
+  },
+  "elapsed": 59.51052339400121,
+  "error": ""
+}

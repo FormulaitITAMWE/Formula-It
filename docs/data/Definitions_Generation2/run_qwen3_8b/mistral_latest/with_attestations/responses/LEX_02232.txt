@@ -1,0 +1,4 @@
+DEFINITION: Acquistare carburante o altre necessità durante la corsa.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

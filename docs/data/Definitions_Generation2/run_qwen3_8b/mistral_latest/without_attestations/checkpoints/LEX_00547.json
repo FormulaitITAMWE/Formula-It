@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00547",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Arrivare al balottaggio significa raggiungere la fase finale di un'elezione, in cui due candidati si sfidano per determinare il vincitore.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "fcc0d039f9907152e1c4bfc6949eaa2be05a107abeb8b26e6257e5ef50cdfa6d"
+  },
+  "elapsed": 1.4133184470010747,
+  "error": ""
+}

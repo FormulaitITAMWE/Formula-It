@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00616",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "avere un record di imprese o successi.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "dd049ecdb5d8d26ecd617c7b48366700e794400fa3ee1dcf68b64dd94ec1aee1"
+  },
+  "elapsed": 0.9148573389975354,
+  "error": ""
+}

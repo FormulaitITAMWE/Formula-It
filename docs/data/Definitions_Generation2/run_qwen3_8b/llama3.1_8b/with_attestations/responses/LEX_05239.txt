@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica che significa "dirci tutta la verità" o "essere sinceri fino in fondo".
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

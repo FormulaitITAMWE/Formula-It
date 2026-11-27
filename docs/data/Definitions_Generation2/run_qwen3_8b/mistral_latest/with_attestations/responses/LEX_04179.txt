@@ -1,0 +1,4 @@
+DEFINITION: "Provocare danni" significa causare danni o danneggiare qualcosa, spesso in modo intenzionale o involontario.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

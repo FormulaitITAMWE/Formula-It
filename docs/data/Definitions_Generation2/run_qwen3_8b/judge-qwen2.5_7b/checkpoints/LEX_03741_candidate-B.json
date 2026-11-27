@@ -1,0 +1,28 @@
+{
+  "source_model": "llama3.1:8b",
+  "source_condition": "without_attestations",
+  "definition_hash": "37df63d1312d1350",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_03741",
+    "canonical_form": "pagando il prezzo",
+    "candidate": "B",
+    "definition": "Pagare il prezzo significa effettuare il pagamento di un importo stabilito per un bene o servizio.",
+    "semantic_0_3": 1,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 1,
+    "supported_0_3": 0,
+    "total_score_0_12": 4,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è troppo ampia e non cattura il significato metaforico dell'espressione, che si riferisce a subire un costo o un danno come conseguenza di una decisione o di un evento.",
+    "source_model": "llama3.1:8b",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.585,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_03741_candidate-B.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_03741_candidate-B.txt",
+    "error": ""
+  }
+}

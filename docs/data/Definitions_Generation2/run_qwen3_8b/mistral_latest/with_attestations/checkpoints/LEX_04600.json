@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04600",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Sentirsi parte\" significa sentirsi partecipe o coinvolto in qualcosa.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "L'espressione è attestata in \"E ogni uomo ha bisogno di sentirsi parte di qualcosa.\"",
+    "response_hash": "b21a8e34f6c5a1a71ef5471781c22cd2c03919f2fa41253f4f89e08e898f64de"
+  },
+  "elapsed": 1.5031270100007532,
+  "error": ""
+}

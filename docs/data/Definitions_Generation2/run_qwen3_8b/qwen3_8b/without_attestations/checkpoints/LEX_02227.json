@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02227",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "azione di fare provocazioni forti",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "d1e2987c443165fc729d4912fcea1473939baba0d111134ba3616a1b61690f35"
+  },
+  "elapsed": 0.8235943430008774,
+  "error": ""
+}

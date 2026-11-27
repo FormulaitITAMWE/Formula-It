@@ -1,0 +1,4 @@
+DEFINITION: Evitare di prendere parte o mostrare interesse per qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Descrive l'azione espressa dal verbo composto, riferita a soggetti plurali.

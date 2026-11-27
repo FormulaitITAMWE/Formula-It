@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione è sostanzialmente corretta ma non copre completamente il significato originale, che si riferisce più al possesso di un risultato o un record piuttosto che a un semplice possesso.

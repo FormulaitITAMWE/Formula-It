@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00294",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Preposizione composta che indica una posizione o una direzione all'esterno di qualcosa. Esempio: \"Al di fuori della stanza\" (in una posizione all'esterno della stanza).",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Definizione basata sui componenti forniti. DEFINITION: Preposizione composta che indica una posizione o una direzione all'esterno di qualcosa. Esempio: \"Al di fuori della stanza\" (in una posizione all'esterno della stanza).",
+    "response_hash": "1c7b73c8b1bfbda1967063850ef0082870eaf4d307e72da6b843cb94a21dc6db"
+  },
+  "elapsed": 1.7472794729983434,
+  "error": ""
+}

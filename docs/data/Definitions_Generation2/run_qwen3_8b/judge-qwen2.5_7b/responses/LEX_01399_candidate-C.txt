@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è parziale e non cattura il senso di "dar esami", che implica l'atto di sottoporre qualcuno a un esame.

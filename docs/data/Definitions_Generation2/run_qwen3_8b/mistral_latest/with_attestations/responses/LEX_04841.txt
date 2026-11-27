@@ -1,0 +1,4 @@
+DEFINITION: Subirà una penalità significa subire una sanzione, in questo caso una penalità, come conseguenza di un'infrazione regolamentare.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna.

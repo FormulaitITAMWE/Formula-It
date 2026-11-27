@@ -1,0 +1,4 @@
+DEFINITION: Esprimere l'intenzione di mantenere un comportamento o un percorso precedentemente intrapreso.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica perseveranza in un'azione o direzione.

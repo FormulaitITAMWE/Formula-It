@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "with_attestations",
+  "definition_hash": "034968c02933052b",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_00294",
+    "canonical_form": "al di fuori",
+    "candidate": "F",
+    "definition": "Espressione polirematica che indica qualcosa che è oltre un determinato limite o confine.",
+    "semantic_0_3": 3,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 3,
+    "supported_0_3": 3,
+    "total_score_0_12": 12,
+    "operational_A_R_N": "A",
+    "reason": "Definizione corretta e coerente con le attestazioni fornite.",
+    "source_model": "mistral:latest",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 0.905,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_00294_candidate-F.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_00294_candidate-F.txt",
+    "error": ""
+  }
+}

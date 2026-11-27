@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03564",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Non chiudere mai occhio significa non interrompere mai di guardare qualcosa.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "ad445def5babce38975fde8454cd485af2f79993db41b4c47d189f83d476687c"
+  },
+  "elapsed": 0.9966766400029883,
+  "error": ""
+}

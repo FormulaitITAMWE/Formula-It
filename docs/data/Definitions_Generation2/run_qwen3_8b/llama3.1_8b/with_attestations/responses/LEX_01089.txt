@@ -1,0 +1,4 @@
+DEFINITION: Esprimere impegno e partecipazione in un'attività o situazione congiuntamente con qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

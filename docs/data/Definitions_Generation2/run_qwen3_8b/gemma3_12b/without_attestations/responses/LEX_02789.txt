@@ -1,0 +1,4 @@
+DEFINITION: Espressione idiomatica che indica una posizione centrale o intermedia.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La fusione preposizionale e l'ordine degli elementi suggeriscono un'espressione fissa.

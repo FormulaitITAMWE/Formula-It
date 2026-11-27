@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01472",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "dare un segnale per indicare una posizione o un'azione chiara e decisa",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "f6d9d8c32f9e4bb2ef91b1f9aefafcdc6fb315969230428119a74b73bd3ea04e"
+  },
+  "elapsed": 1.6722267539989843,
+  "error": ""
+}

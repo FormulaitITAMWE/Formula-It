@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02034",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Sostanza immaginaria composta da parti diverse.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "aec7c5472948ab0410e32e30fc4ae49aeda9e5e7a5cd3a0b670af3204ee04d80"
+  },
+  "elapsed": 0.7698070779988484,
+  "error": ""
+}

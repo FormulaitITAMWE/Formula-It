@@ -1,0 +1,28 @@
+{
+  "source_model": "qwen3:8b",
+  "source_condition": "without_attestations",
+  "definition_hash": "1927d15d951e7b10",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_02227",
+    "canonical_form": "facendo forti provocazioni",
+    "candidate": "D",
+    "definition": "azione di fare provocazioni forti",
+    "semantic_0_3": 3,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 3,
+    "supported_0_3": 3,
+    "total_score_0_12": 12,
+    "operational_A_R_N": "A",
+    "reason": "Definizione corretta e coerente con l'attestazione fornita.",
+    "source_model": "qwen3:8b",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 0.9783,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_02227_candidate-D.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_02227_candidate-D.txt",
+    "error": ""
+  }
+}

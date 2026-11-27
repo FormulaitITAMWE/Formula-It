@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00679",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Avere il minimo di impatto significa agire in modo da minimizzare l'influenza negativa o positiva su un determinato ambiente o sistema.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione è basata su tre attestazioni fornite.",
+    "response_hash": "21fcfa4ef566e51a4ec7d9d849d64ec61ede06cbd51d3ea6b78f8c36b467f425"
+  },
+  "elapsed": 1.6127236869979242,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Causare o reso possibile la produzione di danni.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Combinazione di "provocare" (nel senso di causare) e "danni".

@@ -1,0 +1,4 @@
+DEFINITION: esprimere l'accettazione o la riconoscenza di un fatto o una decisione
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,28 @@
+{
+  "source_model": "llama3.1:8b",
+  "source_condition": "without_attestations",
+  "definition_hash": "3e801e1bb4302c30",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04067",
+    "canonical_form": "prendere il nome",
+    "candidate": "B",
+    "definition": "Prendere il nome significa assumere un ruolo o un titolo.",
+    "semantic_0_3": 1,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 1,
+    "supported_0_3": 1,
+    "total_score_0_12": 5,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è parziale e non cattura completamente il significato dell'espressione, che si riferisce alla derivazione del nome di un luogo o di un oggetto.",
+    "source_model": "llama3.1:8b",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.4085,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04067_candidate-B.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04067_candidate-B.txt",
+    "error": ""
+  }
+}

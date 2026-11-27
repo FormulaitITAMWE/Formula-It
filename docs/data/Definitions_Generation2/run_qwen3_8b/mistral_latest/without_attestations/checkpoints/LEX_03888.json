@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03888",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Il verbo \"perdere\" significa \"dare perduta qualcosa di proprio, perdere qualcosa in generale, perdere tempo\".",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "775ec06d6da2fb09a4507745deadd371939dc3bc471c630c255b6fb6619c525a"
+  },
+  "elapsed": 1.2344478310005798,
+  "error": ""
+}

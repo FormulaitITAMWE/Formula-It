@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "without_attestations",
+  "definition_hash": "9663042ebadc6f09",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_05142",
+    "canonical_form": "valli a capire",
+    "candidate": "E",
+    "definition": "Verbo che indica l'atto di comprendere o capire qualcosa, spesso usato in espressioni come \"valli a capire\" per indicare una situazione o una cosa che è facile da capire.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 2,
+    "total_score_0_12": 8,
+    "operational_A_R_N": "R",
+    "reason": "La definizione è chiara ma non necessita di essere divisa in due parti.",
+    "source_model": "mistral:latest",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.0101,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_05142_candidate-E.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_05142_candidate-E.txt",
+    "error": ""
+  }
+}

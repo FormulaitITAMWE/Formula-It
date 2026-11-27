@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01973",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "indicazione di una soluzione futura che sarà considerata valida o accettabile",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "b9baf09f206b363160db88cbbf264e2c05da5d425caef554529b6fc6d1767eba"
+  },
+  "elapsed": 1.6657719940012612,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: esprimere frustrazione o sconcerto per un'azione o decisione incomprensibile
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Esprimere un forte stato d'animo, spesso di sorpresa o incredulità, per qualcosa che è accaduto.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

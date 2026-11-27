@@ -1,0 +1,4 @@
+DEFINITION: Rifiutarsi di fare qualcosa o di accettare qualcosa, opporvisi attivamente.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Il verbo esprime un'azione di rifiuto intenzionale e spesso con una componente di opposizione.

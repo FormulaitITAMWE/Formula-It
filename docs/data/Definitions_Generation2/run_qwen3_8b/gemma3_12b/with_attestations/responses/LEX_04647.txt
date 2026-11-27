@@ -1,0 +1,4 @@
+DEFINITION: Venire a galla, manifestarsi in modo evidente e degno di nota.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'espressione descrive un'azione di rendere qualcosa o qualcuno visibile e importante.

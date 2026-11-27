@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02214",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere l'idea che alcuni elementi fanno parte di un insieme o di un gruppo.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "ab8edc2ec98c8e54f49c5c67c3fa08dda940475450c98e2c79430c10f83cd4c0"
+  },
+  "elapsed": 0.9846515380013443,
+  "error": ""
+}

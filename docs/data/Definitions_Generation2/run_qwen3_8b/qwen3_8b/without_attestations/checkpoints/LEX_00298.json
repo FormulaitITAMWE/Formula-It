@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00298",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione preposizionale che indica una posizione o un luogo oltre un punto specifico",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "3cd9099d6cc828633bdaca7e4cceba112a374d6e67cd1f477e08314a71a54dea"
+  },
+  "elapsed": 1.152247844998783,
+  "error": ""
+}

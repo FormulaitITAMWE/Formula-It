@@ -1,0 +1,4 @@
+DEFINITION: Andrà a indica il movimento verso un luogo specifico.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03079",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Concesso, permesso, rendendo possibile l'ingresso o l'azione di qualcos'altro.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Deriva dalla combinazione di \"lasciare\" (nel senso di permettere) e \"spazio\" (inteso come area disponibile).",
+    "response_hash": "db6df4c444ff5833bf41649720ef9d082bfdfd6f5fce6292966258eeac177c70"
+  },
+  "elapsed": 6.0093283759997576,
+  "error": ""
+}

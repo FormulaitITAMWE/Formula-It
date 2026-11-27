@@ -1,0 +1,4 @@
+DEFINITION: Preposizione che indica una scelta, scegliere tra diverse opzioni.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

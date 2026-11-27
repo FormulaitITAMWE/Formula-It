@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00752",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Avvicinarsi significa avvicinarsi a qualcosa o qualcuno, spostandosi verso di esso.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "b696b949f4ffe88df98ecfd11173d7fa08e0afe5e63e34bb4dc67f0a956a8175"
+  },
+  "elapsed": 1.485517613000411,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Si sottoponeva è un verbo passato di sottoporre, che indica l'atto di sottomettersi a qualcosa o a qualcuno.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

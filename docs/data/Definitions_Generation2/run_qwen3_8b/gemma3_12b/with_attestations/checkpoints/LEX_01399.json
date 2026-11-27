@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01399",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Sottoporsi a una valutazione o verifica accademica.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'espressione si riferisce all'atto di sostenere prove di valutazione, come esami scolastici o universitari.",
+    "response_hash": "fb0a406af180dd0bb6703b86de22fddc7cebb5d7c1fdb294aaae4ecd783be153"
+  },
+  "elapsed": 181.3134586089982,
+  "error": ""
+}

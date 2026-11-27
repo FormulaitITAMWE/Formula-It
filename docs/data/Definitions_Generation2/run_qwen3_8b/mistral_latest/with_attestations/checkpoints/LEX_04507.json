@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04507",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Verbo trascorrente che indica un atto di reagire o di perdere il controllo, come in \"Trezeguet si scatena\".",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "cfe7ef285e54a94afd5ae3a1eda9a8130d7c17b6c8a85f1371badf1c19f41d3e"
+  },
+  "elapsed": 1.3074515879998216,
+  "error": ""
+}

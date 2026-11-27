@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "with_attestations",
+  "definition_hash": "c4b8c4a7a8f41e2c",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_05149",
+    "canonical_form": "vederci chiaro",
+    "candidate": "D",
+    "definition": "Vedereci chiaro è un'espressione polirematica che significa chiarire le intenzioni o i piani di qualcuno, in modo che sia compreso il suo scopo o il suo proposito.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 2,
+    "total_score_0_12": 8,
+    "operational_A_R_N": "R",
+    "reason": "La definizione è parziale e non cattura completamente il significato dell'espressione, che si riferisce più al chiarimento di una situazione o a prendere una decisione informata.",
+    "source_model": "mistral:latest",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.4742,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_05149_candidate-D.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_05149_candidate-D.txt",
+    "error": ""
+  }
+}

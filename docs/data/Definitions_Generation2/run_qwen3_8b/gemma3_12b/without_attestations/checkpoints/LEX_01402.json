@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01402",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Far acquisire notorietà o reputazione.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica l'azione di rendere qualcuno o qualcosa famoso.",
+    "response_hash": "63bf655e44b75db583796a05dde696febcf82f76d117f3098113742e783c2996"
+  },
+  "elapsed": 60.18484969299607,
+  "error": ""
+}

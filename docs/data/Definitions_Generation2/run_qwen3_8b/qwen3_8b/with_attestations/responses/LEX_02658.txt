@@ -1,0 +1,4 @@
+DEFINITION: esprimere un'ipotesi da parte di un'autorità
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

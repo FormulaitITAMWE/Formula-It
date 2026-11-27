@@ -1,0 +1,4 @@
+DEFINITION: Esprimere rammarico o pentimento per un'azione o un'affermazione, spesso con l'intento di attenuare una colpa o un'offesa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è formata da un verbo ("chiedere") seguito da un verbo all'infinito ("scusare"), e indica un atto di scuse.

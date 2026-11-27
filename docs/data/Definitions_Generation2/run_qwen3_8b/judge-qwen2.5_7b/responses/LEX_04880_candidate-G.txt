@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione utilizza metafore non chiare e non riflette esattamente l'uso attuale dell'espressione.

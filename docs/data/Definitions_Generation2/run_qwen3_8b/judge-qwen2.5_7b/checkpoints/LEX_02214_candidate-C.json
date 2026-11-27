@@ -1,0 +1,28 @@
+{
+  "source_model": "llama3.1:8b",
+  "source_condition": "with_attestations",
+  "definition_hash": "5cb022c5e4973907",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_02214",
+    "canonical_form": "fanno invece parte",
+    "candidate": "C",
+    "definition": "Fare parte di qualcosa significa essere una componente o un elemento di esso.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 3,
+    "total_score_0_12": 10,
+    "operational_A_R_N": "A",
+    "reason": "La definizione è corretta ma generica; le attestazioni mostrano un uso specifico che richiede una definizione più precisa.",
+    "source_model": "llama3.1:8b",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.1872,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_02214_candidate-C.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_02214_candidate-C.txt",
+    "error": ""
+  }
+}

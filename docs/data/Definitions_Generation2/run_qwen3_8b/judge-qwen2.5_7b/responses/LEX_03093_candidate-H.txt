@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione è corretta ma presenta un difetto lessicografico, poiché "laureatosi vincitore" è un aggettivo composto, non un verbo.

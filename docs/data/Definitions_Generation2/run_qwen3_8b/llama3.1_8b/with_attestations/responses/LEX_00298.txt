@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica che indica un luogo o una situazione lontana o al di fuori di qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

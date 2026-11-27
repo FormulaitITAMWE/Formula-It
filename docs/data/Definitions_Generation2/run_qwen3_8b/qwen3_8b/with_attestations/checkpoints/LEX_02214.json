@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02214",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere che un elemento è incluso in un insieme o contesto specifico",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "1ed56e077b549fec8e5b8584f2e723b2e837d07c1ee5e5ca466ddd74fd9c4c6f"
+  },
+  "elapsed": 0.9973582299971895,
+  "error": ""
+}

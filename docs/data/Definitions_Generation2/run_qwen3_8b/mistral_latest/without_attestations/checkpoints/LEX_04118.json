@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04118",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Presentare le dimissioni significa formalmente rinunciare a un incarico o a un posto di lavoro.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "1585163d841f2321f214a29acb5bad963c40332bf38452367f75396e624a5e99"
+  },
+  "elapsed": 1.1414827349981351,
+  "error": ""
+}

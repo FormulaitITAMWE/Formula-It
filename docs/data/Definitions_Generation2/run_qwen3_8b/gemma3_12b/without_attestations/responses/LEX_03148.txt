@@ -1,0 +1,4 @@
+DEFINITION: Espressione anglicismo che indica qualcosa offerto a un prezzo contenuto o inferiore alla media.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: Deriva dall'unione di "low" (basso) e "cost" (costo), indicando un costo ridotto.

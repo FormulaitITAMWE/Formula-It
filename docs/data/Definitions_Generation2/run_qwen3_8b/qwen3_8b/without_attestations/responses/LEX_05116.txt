@@ -1,0 +1,4 @@
+DEFINITION: provocare un sentimento di disagio o offesa in qualcuno
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

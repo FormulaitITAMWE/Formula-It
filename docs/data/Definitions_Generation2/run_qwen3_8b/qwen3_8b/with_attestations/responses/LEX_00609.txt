@@ -1,0 +1,4 @@
+DEFINITION: esprimere formalmente una rivendicazione con un tono assertivo
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

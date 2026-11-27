@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04449",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Situazione di fallimento o di disastro, espressa in modo offensivo e disprezzante.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'espressione \"rompono il cazzo\" è una espressione polirematica informale, di natura offensiva e disprezzante, che indica una situazione di fallimento o di disastro. DEFINITION: Situazione di fallimento o di disastro, espressa in modo offensivo e disprezzante.",
+    "response_hash": "248efd24bfd3652f7d656f021d2c822bc41c2ec29c9e156e91c9094d4fad9090"
+  },
+  "elapsed": 1.9437553850002587,
+  "error": ""
+}

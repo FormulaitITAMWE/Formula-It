@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01866",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "non sapere qualcosa a causa di mancanza di informazioni",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "b4a0fe26b6e92c42f1fed6e946d0d924601e03e7fd6c1caf9399fe618cfd5087"
+  },
+  "elapsed": 0.8724335139995674,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Espressione volgare e offensiva che indica forte fastidio o irritazione causata da qualcosa o qualcuno.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'analisi dei componenti e la conoscenza della lingua suggeriscono un significato di forte disappunto.

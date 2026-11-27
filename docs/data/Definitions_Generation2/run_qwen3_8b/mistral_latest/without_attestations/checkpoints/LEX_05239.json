@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05239",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Espressione polirematica che, utilizzando la forma verbale \"vogliamo\" del verbo \"volere\", implica l'espressione \"dire tutto\" con la forma verbale \"dirla\" del verbo \"dire\".",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "b7d3d82c124d750be6aa0d92aa51efad4252dca613612a1ff653ef47cda60148"
+  },
+  "elapsed": 1.9267480939997768,
+  "error": ""
+}

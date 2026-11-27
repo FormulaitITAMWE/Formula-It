@@ -1,0 +1,4 @@
+DEFINITION: Assicurarsi provviste, in particolare di carburante o beni necessari.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un'azione che implica l'ottenimento di qualcosa di richiesto.

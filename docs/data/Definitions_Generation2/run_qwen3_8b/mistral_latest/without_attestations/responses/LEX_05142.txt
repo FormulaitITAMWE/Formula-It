@@ -1,0 +1,4 @@
+DEFINITION: Verbo che indica l'atto di comprendere o capire qualcosa, spesso usato in espressioni come "valli a capire" per indicare una situazione o una cosa che è facile da capire.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

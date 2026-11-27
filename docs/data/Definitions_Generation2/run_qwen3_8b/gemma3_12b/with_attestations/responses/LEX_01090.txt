@@ -1,0 +1,4 @@
+DEFINITION: Si usa per indicare l'intervento o l'aggiunta di persone o entità a una situazione già in corso, spesso in modo indesiderato o problematico.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'attestazione mostra l'uso in un contesto di lamentela per un'aggiunta inattesa.

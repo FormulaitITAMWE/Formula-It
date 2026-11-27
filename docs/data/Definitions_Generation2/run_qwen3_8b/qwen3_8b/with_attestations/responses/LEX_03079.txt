@@ -1,0 +1,4 @@
+DEFINITION: lasciando spazio significa permettere o creare condizioni per l'ingresso o l'espansione di qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

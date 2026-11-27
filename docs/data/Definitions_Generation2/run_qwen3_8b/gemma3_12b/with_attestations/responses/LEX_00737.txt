@@ -1,0 +1,4 @@
+DEFINITION: Espressione idiomatica che indica la richiesta o la disponibilità di un suggerimento, un parere o una soluzione a un problema.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione mostra l'uso in contesto di richiesta di chiarimento.

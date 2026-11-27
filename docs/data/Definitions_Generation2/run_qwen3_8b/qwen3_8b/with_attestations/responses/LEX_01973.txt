@@ -1,0 +1,4 @@
+DEFINITION: indicazione di una soluzione futura che sarà considerata valida o accettabile
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

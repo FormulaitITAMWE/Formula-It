@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04715",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Firing blanks, sparare senza colpire il bersaglio.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "c7374fdd538cb74be8bdb9fa25442f6927c23004c7febf719f9396760695c17f"
+  },
+  "elapsed": 0.7895601589989383,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: indicare che qualcuno o qualcosa si è reso visibile o riconoscibile
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

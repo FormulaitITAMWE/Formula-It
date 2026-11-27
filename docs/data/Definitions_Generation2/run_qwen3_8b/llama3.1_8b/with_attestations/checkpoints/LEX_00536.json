@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00536",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo composto da \"si\" e \"arenare\" in forma condizionale.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "nessuna",
+    "response_hash": "a0d0ec51386216df6a0b524280c931ff2f586e36e98bad7dd8bedb6126298541"
+  },
+  "elapsed": 10.329498170998704,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Assumere un atteggiamento eccessivamente formale e pomposo, attribuendo grande importanza a sé stessi o alle proprie azioni.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un'eccessiva serietà e mancanza di umorismo.

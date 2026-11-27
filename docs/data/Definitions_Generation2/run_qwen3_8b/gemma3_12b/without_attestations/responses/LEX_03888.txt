@@ -1,0 +1,4 @@
+DEFINITION: Sprecare o far passare il tempo in attività improduttive o non necessarie.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione si basa sul significato dei due componenti lessicali e sulla loro combinazione idiomatica.

@@ -1,0 +1,4 @@
+DEFINITION: Azione di raccogliere firme su un documento.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Deriva dalla combinazione di "raccolta" (atto di raccogliere) e "firma" (sottoscrizione). L'attestazione conferma il significato di azione collettiva.

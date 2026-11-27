@@ -1,0 +1,4 @@
+DEFINITION: "Lasciando spazio" implica creare un vuoto o un'apertura per qualcosa, in questo contesto, per l'invasione islamica.
+STATUS: generated
+CONFIDENCE: 0.9
+NOTES: La definizione è basata sull'attestazione fornita.

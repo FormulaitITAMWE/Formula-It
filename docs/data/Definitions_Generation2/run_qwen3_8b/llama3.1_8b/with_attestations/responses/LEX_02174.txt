@@ -1,0 +1,4 @@
+DEFINITION: Fare il tempo significa raggiungere o superare un limite di tempo stabilito.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

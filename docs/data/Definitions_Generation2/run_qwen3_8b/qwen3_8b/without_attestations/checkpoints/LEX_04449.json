@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04449",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione colloquiale per esprimere irritazione o frustrazione verso un comportamento fastidioso",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "3a4b83dc6bc5dec7832efc81525fbbafe24ec84bab508046de5ba9f0a5ba15f8"
+  },
+  "elapsed": 1.0749592590000248,
+  "error": ""
+}

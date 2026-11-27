@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: Definizione troppo ampia e spiegazione del verbo "avere" inutile.

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03397",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Utilizzare la forza armata o combattere per un gruppo o una causa.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "3b8b9a78afd639ca3bd9dc5431aae4fe01f75834e404de2b840e0e15823b0f55"
+  },
+  "elapsed": 0.8976592290018743,
+  "error": ""
+}

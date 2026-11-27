@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02155",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Fare finta è un verbo che indica l'azione di fingere di avere qualcosa, di fare qualcosa o di sapere qualcosa, senza che ciò sia vero.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna.",
+    "response_hash": "87473150131508fe469d3edcf85c468bd4c8771deaa8691da348d80bbc89f344"
+  },
+  "elapsed": 1.8117385049990844,
+  "error": ""
+}

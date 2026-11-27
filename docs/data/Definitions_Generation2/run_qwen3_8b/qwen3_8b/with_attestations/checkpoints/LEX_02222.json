@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02222",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "fare politica è un'espressione che indica l'azione di partecipare o influenzare gli affari pubblici, spesso in modo strategico o discutibile.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "e92e8b4a369521be61d24b521804784c46dffdabc4f235a7bed26bbce77f3d92"
+  },
+  "elapsed": 1.8423296450018825,
+  "error": ""
+}

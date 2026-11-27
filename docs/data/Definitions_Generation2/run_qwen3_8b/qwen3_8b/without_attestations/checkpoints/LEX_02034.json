@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02034",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione verbale che indica una situazione irrealizzabile o impossibile",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "4f557025d163a33582d268e2466f2d6605cc15ff9ff33fa563a9c4c424a5383e"
+  },
+  "elapsed": 132.2970274160034,
+  "error": ""
+}

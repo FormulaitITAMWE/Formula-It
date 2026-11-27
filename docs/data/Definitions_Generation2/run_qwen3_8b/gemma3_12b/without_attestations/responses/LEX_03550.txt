@@ -1,0 +1,4 @@
+DEFINITION: Esprimere assenza di preoccupazioni o pericoli imminenti.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica una condizione di sicurezza e tranquillità.

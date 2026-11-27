@@ -1,0 +1,4 @@
+DEFINITION: Verbo riflessivo che indica l'azione di rendersi conto di qualcosa o qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Deriva dalla combinazione del pronome riflessivo "si" e del verbo "accorgersi".

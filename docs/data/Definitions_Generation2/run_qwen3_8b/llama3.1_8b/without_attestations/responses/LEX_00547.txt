@@ -1,0 +1,4 @@
+DEFINITION: Raggiungere lo stadio finale di una competizione elettorale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

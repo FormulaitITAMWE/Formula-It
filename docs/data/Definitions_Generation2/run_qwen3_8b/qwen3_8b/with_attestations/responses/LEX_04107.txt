@@ -1,0 +1,4 @@
+DEFINITION: assumere responsabilità per il benessere di qualcuno o qualcosa
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

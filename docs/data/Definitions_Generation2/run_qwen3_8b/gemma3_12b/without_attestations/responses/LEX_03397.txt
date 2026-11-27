@@ -1,0 +1,4 @@
+DEFINITION: Fa parte di un'organizzazione militare.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica l'appartenenza a un corpo militare.

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04961",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "azione di tirare una corda",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "623014f2a6c6ef3b5625819624fd5d6e02e6dce11dfdb0b377dcef678a55f95c"
+  },
+  "elapsed": 0.733901985000557,
+  "error": ""
+}

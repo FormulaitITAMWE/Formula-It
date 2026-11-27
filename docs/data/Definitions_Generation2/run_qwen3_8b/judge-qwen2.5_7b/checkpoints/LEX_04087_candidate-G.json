@@ -1,0 +1,28 @@
+{
+  "source_model": "gemma3:12b",
+  "source_condition": "without_attestations",
+  "definition_hash": "6a69b8f34f2b32f3",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04087",
+    "canonical_form": "preso la parola",
+    "candidate": "G",
+    "definition": "Afferrare o cogliere una parola, spesso in senso figurato, per comprenderla o ricordarla.",
+    "semantic_0_3": 1,
+    "attestation_0_3": 0,
+    "lexicographic_0_3": 1,
+    "supported_0_3": 0,
+    "total_score_0_12": 2,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è parziale e non cattura il senso di \"prendere la parola\", che implica l'inizio di una narrazione o discussione.",
+    "source_model": "gemma3:12b",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.3531,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04087_candidate-G.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04087_candidate-G.txt",
+    "error": ""
+  }
+}

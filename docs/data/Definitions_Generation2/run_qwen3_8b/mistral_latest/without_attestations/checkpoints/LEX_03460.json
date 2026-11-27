@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03460",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Passare di tutti i colori\" è un'espressione polirematica che significa \"essere cambiare continuamente di opinione, atteggiamento o aspetto\".",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è composta da un verbo (\"abbiam\") al passato, un aggettivo (\"passato\") e un sostantivo (\"colore\"), tutti con significati diversi, ma che insieme creano un'espressione polirematica. Il verbo \"abbiam\" è un'abbreviazione di \"abbiamo passato\", che significa \"abbiamo fatto qualcosa di passato\", mentre \"passato\" ha il significato di \"cambiato\" e \"colore\" ha il significato di \"colore\". L'espressione \"di tutti i colori\" è un'espressione idiomatica che",
+    "response_hash": "81dbd93cc17867a3502fd305bafa45902be2826bb313b1c59b531f35bd31fe72"
+  },
+  "elapsed": 4.089316216002771,
+  "error": ""
+}

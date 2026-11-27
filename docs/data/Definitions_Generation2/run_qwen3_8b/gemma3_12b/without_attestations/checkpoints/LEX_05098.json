@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05098",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Quantità considerevole o abbondante di qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è idiomatica e il significato non deriva direttamente dalla somma dei significati dei singoli componenti.",
+    "response_hash": "0b60fa6c34dc5eef5900bea14b685a6e52cd1dced4c0dcde9a36c9c4f4b5ef31"
+  },
+  "elapsed": 4.594556994998129,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02227",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Facendo forti provocazioni\" è un verbo italiano che indica l'azione di provocare con una forza particolarmente intensa, spesso con lo scopo di provocare una reazione o una discussione.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è attestata nell'esempio fornito.",
+    "response_hash": "c3d83edef3c677229fc5c477ddbf2439771f18df3fd1822a930661cc87281e22"
+  },
+  "elapsed": 1.831946289003099,
+  "error": ""
+}

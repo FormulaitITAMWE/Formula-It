@@ -1,0 +1,4 @@
+DEFINITION: Fare rifornimento significa effettuare la procedura di ricarica del carburante della vettura durante una gara.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

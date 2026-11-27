@@ -1,0 +1,4 @@
+DEFINITION: dare sensazioni è un'espressione che indica provocare emozioni o reazioni psicologiche in qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Assumere la responsabilità di fornire assistenza e sostegno a qualcuno o qualcosa, provvedendo ai suoi bisogni.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un'azione di assistenza e responsabilità, come emerge dalle attestazioni che parlano di assistenza infermieristica e cura di aiuole.

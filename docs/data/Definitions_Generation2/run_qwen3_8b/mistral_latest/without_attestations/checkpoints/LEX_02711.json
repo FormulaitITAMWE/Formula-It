@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02711",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"in buono parte\" è un'espressione polirematica che indica che qualcosa ha una qualità positiva in una parte significativa, ma non necessariamente in tutta la sua estensione. Esempio: \"Il progetto è in buono parte realizzabile, ma ci sono alcuni problemi da risolvere.\"",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna DEFINITION: \"in buono parte\" è un'espressione polirematica che indica che qualcosa ha una qualità positiva in una parte significativa, ma non necessariamente in tutta la sua estensione. Esempio: \"Il progetto è in buono parte realizzabile, ma ci sono alcuni problemi da risolvere.\"",
+    "response_hash": "56c9f5588c89d207ef21c3309f2e72a1f332f2d90beabd35266bfbe81a9d13fd"
+  },
+  "elapsed": 2.2350100289986585,
+  "error": ""
+}

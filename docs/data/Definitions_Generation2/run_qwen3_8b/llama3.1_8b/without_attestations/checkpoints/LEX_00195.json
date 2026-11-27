@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00195",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo che indica l'atto di ricevere e soddisfare una richiesta.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "9f2ff3ae12d5fc000bea5bde687e7395f0670176f2d4ab65af956ff280695a6e"
+  },
+  "elapsed": 38.00143325400131,
+  "error": ""
+}

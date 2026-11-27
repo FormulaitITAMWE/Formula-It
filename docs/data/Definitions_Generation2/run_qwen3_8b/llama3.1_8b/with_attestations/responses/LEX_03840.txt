@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica composta da "per il resto", che indica l'insieme delle cose che non sono state menzionate o specificate.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

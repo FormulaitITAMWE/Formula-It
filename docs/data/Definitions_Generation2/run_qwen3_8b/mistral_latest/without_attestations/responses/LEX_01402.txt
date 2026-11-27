@@ -1,0 +1,4 @@
+DEFINITION: Darà fama significa "darà notorietà o rinomanza a qualcuno o qualcosa".
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

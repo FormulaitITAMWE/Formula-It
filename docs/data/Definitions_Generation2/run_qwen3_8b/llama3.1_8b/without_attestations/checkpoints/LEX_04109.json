@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04109",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Recupero di un vantaggio o di un risultato precedente.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "ca51d5a4aa4e110dba3898198cbeb6f36e358fb22ae31579ffe6202afaf5234c"
+  },
+  "elapsed": 2.6355985770023835,
+  "error": ""
+}

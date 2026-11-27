@@ -1,0 +1,4 @@
+DEFINITION: Calciare un oggetto, tipicamente un pallone, con il piede sinistro.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione descrive un'azione specifica nel contesto sportivo, in particolare nel calcio.

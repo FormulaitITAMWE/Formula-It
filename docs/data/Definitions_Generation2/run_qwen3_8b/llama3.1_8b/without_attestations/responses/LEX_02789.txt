@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica una posizione centrale o intermedia.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04228",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Insieme di firme raccolte.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Descrizione basata sui componenti lessicali.",
+    "response_hash": "41f255b906296dc66cefc5abdfe8f51685fa1bd4a5b1875b38107a425a9d3ac0"
+  },
+  "elapsed": 3.6173591689948807,
+  "error": ""
+}

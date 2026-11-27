@@ -1,0 +1,28 @@
+{
+  "source_model": "llama3.1:8b",
+  "source_condition": "without_attestations",
+  "definition_hash": "85354bd52aa2993f",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_01236",
+    "canonical_form": "conquistato il TITOLO",
+    "candidate": "B",
+    "definition": "Verbo che indica l'aver ottenuto un titolo.",
+    "semantic_0_3": 3,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 3,
+    "supported_0_3": 3,
+    "total_score_0_12": 12,
+    "operational_A_R_N": "A",
+    "reason": "Definizione corretta, coerente con le attestazioni e chiara.",
+    "source_model": "llama3.1:8b",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 0.948,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_01236_candidate-B.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_01236_candidate-B.txt",
+    "error": ""
+  }
+}

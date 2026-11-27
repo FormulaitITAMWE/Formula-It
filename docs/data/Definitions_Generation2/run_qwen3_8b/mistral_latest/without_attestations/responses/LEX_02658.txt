@@ -1,0 +1,4 @@
+DEFINITION: Il verbo "suggerire" indica l'azione di suggerire o proporre qualcosa, in particolare un'ipotesi.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04706",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Forma verbale di terza persona singolare dell'indicativo presente del verbo sottoporre, preceduta dal pronome riflessivo si.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Descrizione basata sui componenti lessicali e sulla loro combinazione.",
+    "response_hash": "e360aaad2e04d4a456f2ff11370d10b880f728ab4436b40a25f9dd0ac14541fe"
+  },
+  "elapsed": 1122.096829229995,
+  "error": ""
+}

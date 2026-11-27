@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04437",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo che significa rivolgersi a qualcuno o a qualcosa per chiedere aiuto, informazioni o servizi.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "b5c26df69b617008939a7b715ade422b171994f90228d26d0571be7acaf29e6a"
+  },
+  "elapsed": 1.3636166120013513,
+  "error": ""
+}

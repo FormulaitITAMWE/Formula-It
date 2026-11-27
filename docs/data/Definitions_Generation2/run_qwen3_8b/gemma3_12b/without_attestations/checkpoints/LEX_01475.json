@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01475",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Trasmettere o comunicare un'idea, un'emozione o un'informazione.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione \"dare il senso\" implica un atto di comunicazione o interpretazione.",
+    "response_hash": "23ac492449d99241c5107832d8bd0be2a63f6b6b6768a3d9b88837b8c40ab965"
+  },
+  "elapsed": 5.204646397003671,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Verbo che esprime l'azione di sottoporsi a qualcosa, in particolare a un trattamento o a un'attività.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

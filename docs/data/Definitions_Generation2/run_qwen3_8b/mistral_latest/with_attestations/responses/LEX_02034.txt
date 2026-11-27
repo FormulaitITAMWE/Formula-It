@@ -1,0 +1,4 @@
+DEFINITION: Una chimera è un'illusione, una cosa immaginaria o irrealizzabile, come un posto fisso sconosciuto e inaccessibile per i giovani italiani dopo aver terminato gli studi.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione fornita mostra che la parola "chimera" è usata per riferirsi a qualcosa di irrealizzabile o immaginario, in questo caso un posto fisso.

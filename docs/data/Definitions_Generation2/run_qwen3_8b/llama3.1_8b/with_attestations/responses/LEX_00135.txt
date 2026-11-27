@@ -1,0 +1,4 @@
+DEFINITION: Esame o materia scelta tra quelle disponibili.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

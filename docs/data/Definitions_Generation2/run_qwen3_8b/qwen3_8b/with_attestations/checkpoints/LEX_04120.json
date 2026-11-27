@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04120",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere una situazione che comporta difficoltà o ostacoli significativi",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "96aa5a5de58f097f3564e3b0bcdd5a457e3653f85066e41d4fbf2b32c20d6c99"
+  },
+  "elapsed": 1.3119697069996619,
+  "error": ""
+}

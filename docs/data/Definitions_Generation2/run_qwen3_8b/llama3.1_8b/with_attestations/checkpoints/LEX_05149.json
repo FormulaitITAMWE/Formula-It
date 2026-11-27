@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05149",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere desiderio di chiarezza o di informazione prima di prendere una decisione.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "fdda58cee970f7788fb975f5db158a55b967c78aecd1e677240b9aebccc402c5"
+  },
+  "elapsed": 1.0192872750012612,
+  "error": ""
+}

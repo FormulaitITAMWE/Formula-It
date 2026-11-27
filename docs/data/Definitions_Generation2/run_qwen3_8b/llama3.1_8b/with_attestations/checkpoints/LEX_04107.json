@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04107",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Assumersi la responsabilità di provvedere alle esigenze di qualcuno o qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "9efc22cdf1a7f66b9cad05a6d6fbe4001da40bf8a614c46a1ec3d0a2c8e1310b"
+  },
+  "elapsed": 1.1065694909993908,
+  "error": ""
+}

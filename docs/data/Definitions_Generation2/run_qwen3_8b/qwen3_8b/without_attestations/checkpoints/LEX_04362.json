@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04362",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "rifiutare se stessi",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "2f3e8a30a2fbee47f110a612c0ca345d233ac94088df6f34e425b98333d7d428"
+  },
+  "elapsed": 0.8260408310015919,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02056",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Impedire che si verifichi una situazione imbarazzante o disonorevole.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione polirematica implica un'azione volta a scongiurare un evento che causerebbe vergogna.",
+    "response_hash": "baef173efaa617dcac9767bf8ae8f1b6d749fecf0967e64acdf4ad8ff7d5f3ad"
+  },
+  "elapsed": 83.94760749200213,
+  "error": ""
+}

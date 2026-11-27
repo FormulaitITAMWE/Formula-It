@@ -1,0 +1,4 @@
+DEFINITION: Forma verbale congiuntiva di "arenare" accompagnata dalla particella pronominale "si", indicante un'azione che si blocca o si interrompe.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione si basa sull'analisi della forma verbale e del contesto fornito.

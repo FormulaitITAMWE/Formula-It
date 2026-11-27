@@ -1,0 +1,4 @@
+DEFINITION: Avvicinarsi significa avvicinarsi a qualcosa o qualcuno, spostandosi verso di esso.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

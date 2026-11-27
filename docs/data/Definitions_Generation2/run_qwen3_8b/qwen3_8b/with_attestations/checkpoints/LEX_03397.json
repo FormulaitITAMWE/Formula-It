@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03397",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "indicare la partecipazione di una squadra a un campionato",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "f03273813907285da3b22f0cae387261dc9460434c44559c3b77f64bc3099faa"
+  },
+  "elapsed": 1.4008587960015575,
+  "error": ""
+}

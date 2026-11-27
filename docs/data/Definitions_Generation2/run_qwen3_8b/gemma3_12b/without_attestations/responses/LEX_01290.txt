@@ -1,0 +1,4 @@
+DEFINITION: Formarsi o crearsi, spesso in riferimento a un'organizzazione o a un gruppo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Descrive il processo di formazione implicito nella forma verbale.

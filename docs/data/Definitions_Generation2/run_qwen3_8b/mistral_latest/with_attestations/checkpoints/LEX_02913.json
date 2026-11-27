@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02913",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "L'incidente ha causato o potrebbe aver causato l'evento o la situazione che segue.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "24241404738eb1f3ca29b87c417d46b30a8fbaa904611412c76c455e8cfea16d"
+  },
+  "elapsed": 1.210311841001385,
+  "error": ""
+}

@@ -1,0 +1,28 @@
+{
+  "source_model": "gemma3:12b",
+  "source_condition": "without_attestations",
+  "definition_hash": "8d4795881c30e605",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_01485",
+    "canonical_form": "dare alla città questo nuovo status",
+    "candidate": "A",
+    "definition": "Attribuire ufficialmente una posizione o condizione a un centro urbano.",
+    "semantic_0_3": 3,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 3,
+    "supported_0_3": 3,
+    "total_score_0_12": 12,
+    "operational_A_R_N": "A",
+    "reason": "Definizione corretta e coerente con l'attestazione fornita.",
+    "source_model": "gemma3:12b",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.0411,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_01485_candidate-A.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_01485_candidate-A.txt",
+    "error": ""
+  }
+}

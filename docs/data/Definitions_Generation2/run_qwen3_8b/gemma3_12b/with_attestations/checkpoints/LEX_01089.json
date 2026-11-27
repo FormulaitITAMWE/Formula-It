@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01089",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Espressione idiomatica che indica l'aver intrapreso un'azione rischiosa o impegnativa, spesso con l'obiettivo di raggiungere un determinato risultato.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione assume un significato più ampio rispetto alla semplice azione di \"mettere in gioco\" qualcosa di materiale.",
+    "response_hash": "5bb38b650a54f0dcb4b413bb5fd99386cb8b4691b40aa09e1f6a2f8dc79c40a6"
+  },
+  "elapsed": 84.88312271199902,
+  "error": ""
+}

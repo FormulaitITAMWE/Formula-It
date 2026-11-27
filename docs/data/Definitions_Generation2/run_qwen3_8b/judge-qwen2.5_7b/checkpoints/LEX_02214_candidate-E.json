@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "with_attestations",
+  "definition_hash": "7df19c8d3c7aef99",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_02214",
+    "canonical_form": "fanno invece parte",
+    "candidate": "E",
+    "definition": "\"Fare invece parte\" è una espressione polirematica che indica l'appartenenza di qualcosa a un determinato gruppo o insieme, in opposizione a qualcosa che non fa parte di esso.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 2,
+    "total_score_0_12": 8,
+    "operational_A_R_N": "R",
+    "reason": "La definizione è chiara ma ripete parzialmente l'espressione stessa.",
+    "source_model": "mistral:latest",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.0136,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_02214_candidate-E.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_02214_candidate-E.txt",
+    "error": ""
+  }
+}

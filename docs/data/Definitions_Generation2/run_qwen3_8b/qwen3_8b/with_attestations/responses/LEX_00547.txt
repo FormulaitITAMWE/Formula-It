@@ -1,0 +1,4 @@
+DEFINITION: raggiungere una fase successiva di una competizione o processo decisionale
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

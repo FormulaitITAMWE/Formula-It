@@ -1,0 +1,4 @@
+DEFINITION: Effettuare le intercettazioni significa realizzare le operazioni di ascolto o sorveglianza autorizzate dal giudice.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

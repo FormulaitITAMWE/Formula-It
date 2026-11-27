@@ -1,0 +1,4 @@
+DEFINITION: Avere al suo attivo significa avere esperienza o attività in qualcosa, come dimostrato dai casi "Luca Zaia" e "Horst Rippert".
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

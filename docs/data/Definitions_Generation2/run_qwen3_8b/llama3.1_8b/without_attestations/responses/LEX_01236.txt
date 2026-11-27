@@ -1,0 +1,4 @@
+DEFINITION: Verbo che indica l'aver ottenuto un titolo.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: nessuna

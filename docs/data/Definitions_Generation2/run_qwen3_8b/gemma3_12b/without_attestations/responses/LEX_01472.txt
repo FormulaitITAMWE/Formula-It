@@ -1,0 +1,4 @@
+DEFINITION: Trasmettere qualcosa, come un avviso o un'istruzione, attraverso un segnale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione polirematica combina l'azione di "dare" con l'oggetto "segnale".

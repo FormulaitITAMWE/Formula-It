@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04503",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Sbrigarsela è un'espressione polirematica che indica l'azione di risolvere o affrontare un problema o una situazione irregolare, spesso in riferimento a una persona o a una regola.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è composta da sbrigare (risolvere, affrontare) e se (che), con la (lo, la) che funge da complemento oggetto. L'espressione è attestata nel testo \"Chiamiamo in causa un controllo maggiore e poi chi è irregolare deve sbrigarsela con la legge.\"",
+    "response_hash": "ea32df0a342da727f7fbdb94243623ca9dc18eaf5bda9e8469890a3c136329a3"
+  },
+  "elapsed": 3.2740487009978096,
+  "error": ""
+}

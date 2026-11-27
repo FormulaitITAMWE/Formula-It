@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04350",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Diminuire l'ampiezza dei margini.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è interpretabile come un'azione diretta su \"margini\".",
+    "response_hash": "319eb812e0319f521ed0c180f4e435b46956a2ae36001cc5b823478550c7be2a"
+  },
+  "elapsed": 5.29928485200071,
+  "error": ""
+}

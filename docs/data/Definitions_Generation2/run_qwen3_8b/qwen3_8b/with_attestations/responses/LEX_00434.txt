@@ -1,0 +1,4 @@
+DEFINITION: espressione verbale che indica l'azione di recarsi in un luogo specifico
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

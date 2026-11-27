@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04534",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Adombrare significa \"avere un'ombra, un'immagine indistinta o un'impressione\" quando si usa il verbo se adombrava.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "fcd88c5f144aa899e5ff98fb2a21c2dc18d9d52c659daaf6a56d20bee642a4c1"
+  },
+  "elapsed": 1.2953776829999697,
+  "error": ""
+}

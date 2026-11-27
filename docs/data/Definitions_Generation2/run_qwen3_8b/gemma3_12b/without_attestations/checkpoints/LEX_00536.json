@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00536",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Forma verbale congiuntiva terza persona singolare del verbo \"arenare\", preceduta dal pronome riflessivo \"si\".",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Descrizione basata sui componenti lessicali e sulla forma verbale forniti.",
+    "response_hash": "914ca29056578f0967b2cfbed7883de98f05b8566451ec0b45fdca37307272c4"
+  },
+  "elapsed": 91.25558445500064,
+  "error": ""
+}

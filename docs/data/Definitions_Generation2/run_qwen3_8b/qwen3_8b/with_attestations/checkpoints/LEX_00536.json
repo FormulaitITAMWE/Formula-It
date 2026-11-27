@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00536",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica un evento che potrebbe interrompere o bloccare un processo",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "4676c0fdf6943c8872bf1668d91575250dd7f689d05525e13ded084e83344c3a"
+  },
+  "elapsed": 18.86240427500161,
+  "error": ""
+}

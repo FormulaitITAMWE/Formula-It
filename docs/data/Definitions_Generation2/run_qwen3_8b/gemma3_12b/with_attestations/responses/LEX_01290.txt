@@ -1,0 +1,4 @@
+DEFINITION: Agire legalmente come parte attiva in una causa o procedimento, spesso per tutelare un interesse o un diritto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica l'atto di costituirsi in giudizio, desumibile dal contesto delle attestazioni.

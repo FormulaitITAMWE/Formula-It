@@ -1,0 +1,4 @@
+DEFINITION: Ottenere un successo o un vantaggio dopo essere stati sconfitti o svantaggiati.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione implica un'azione volta a compensare un precedente torto o fallimento.

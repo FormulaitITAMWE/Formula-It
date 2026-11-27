@@ -1,0 +1,4 @@
+DEFINITION: Il verbo "perdere" significa "dare perduta qualcosa di proprio, perdere qualcosa in generale, perdere tempo".
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

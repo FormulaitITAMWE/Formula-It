@@ -1,0 +1,4 @@
+DEFINITION: Verbo che indica l'atto di liberare un'energia o un'azione trattenuta.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

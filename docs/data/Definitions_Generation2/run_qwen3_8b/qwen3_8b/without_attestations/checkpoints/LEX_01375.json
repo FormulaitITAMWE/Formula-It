@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01375",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "Iniziare un'azione o un processo",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "f78e43227627412864ce991c1eaf5c9998a5e00835ecbd107e4a6c64e0d3596c"
+  },
+  "elapsed": 0.8024000990008062,
+  "error": ""
+}

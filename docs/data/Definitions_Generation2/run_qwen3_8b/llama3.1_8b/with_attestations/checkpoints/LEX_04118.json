@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04118",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Presentare le dimissioni significa fare la richiesta formale di lasciare un incarico o un ruolo.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "11ada526ac945b83a7bbe402be6ae7aa24adbfca7cdaf8a8f9f98b66cc57e4dc"
+  },
+  "elapsed": 1.08325208700262,
+  "error": ""
+}

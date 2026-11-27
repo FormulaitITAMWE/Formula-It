@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è generale e non specifica il contesto in cui si usa l'espressione "ridotto i margini".

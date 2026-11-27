@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00198",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica un'azione di accompagnamento spontaneo o incondizionato",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "6cc2410d008736202f8e337643751b90036d2851042ce656b71df4f18b0eb5ee"
+  },
+  "elapsed": 1.0390892780014838,
+  "error": ""
+}

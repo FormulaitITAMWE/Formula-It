@@ -1,0 +1,4 @@
+DEFINITION: Esprime un'incertezza o un timore leggero causato da una situazione imprevedibile.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

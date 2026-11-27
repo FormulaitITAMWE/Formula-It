@@ -1,0 +1,4 @@
+DEFINITION: Principalmente, per una porzione significativa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Si basa sull'attestazione fornita e sul significato letterale dei componenti.

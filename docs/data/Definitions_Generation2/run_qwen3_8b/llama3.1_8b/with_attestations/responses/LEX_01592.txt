@@ -1,0 +1,4 @@
+DEFINITION: Preposizione di localizzazione, indicante la posizione di qualcosa rispetto a un punto di riferimento.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

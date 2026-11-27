@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00711",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo composto che significa prendere consapevolezza o riconoscere qualcosa.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "Nessuna",
+    "response_hash": "21d0aec6c2cab191a06f73774ef781c7054001575a776cc04d4cb129bfa175c4"
+  },
+  "elapsed": 1.024861874000635,
+  "error": ""
+}

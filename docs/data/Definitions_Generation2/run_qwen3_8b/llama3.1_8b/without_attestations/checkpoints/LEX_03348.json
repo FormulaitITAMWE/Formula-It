@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03348",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere un po' di preoccupazione o inquietudine.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "2fa567da71d26bd1234310893e0c80e8c10df6843a192d6959ea9001a1da5ad0"
+  },
+  "elapsed": 0.8597158630000195,
+  "error": ""
+}

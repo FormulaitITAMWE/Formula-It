@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02056",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Evitare la vergogna significa cercare di non essere coinvolti in una situazione che potrebbe portare a una sensazione di vergogna o imbarazzo.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione è basata sull'attestazione fornita e sulla conoscenza linguistica interna. La parola \"evitare\" è un verbo che indica l'azione di non fare qualcosa per evitare un certo risultato, mentre \"vergogna\" è un sostantivo che indica una sensazione di imbarazzo o vergogna.",
+    "response_hash": "23c9632de476e11f67e3953c2b557329d981232003af73e5943dbc7a016b6163"
+  },
+  "elapsed": 2.9655531249991327,
+  "error": ""
+}

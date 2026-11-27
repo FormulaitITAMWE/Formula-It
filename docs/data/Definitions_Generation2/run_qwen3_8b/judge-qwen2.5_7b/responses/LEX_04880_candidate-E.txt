@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è sostanzialmente corretta ma non cattura completamente l'idea di "neutralizzazione" delle risorse o delle capacità. L'attestazione è coerente ma il contesto è limitato.

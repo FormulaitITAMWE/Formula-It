@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica un diritto o un vantaggio che si possiede.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

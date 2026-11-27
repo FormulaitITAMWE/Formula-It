@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02174",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere che qualcosa è stato fatto in un momento specifico del passato.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "2b0cc873bd61ac5992b7eb218fdbfa6cb55a11d8f42a9604c372a2eb7938a555"
+  },
+  "elapsed": 0.8851773309979762,
+  "error": ""
+}

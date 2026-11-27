@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00546",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Esprime il raggiungimento di un limite o di una situazione estrema.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica un'azione che si protrae fino a un punto limite.",
+    "response_hash": "cd066c4e3029804884d4929cd4338ce59dfb8a816dfc5170d3f67b2d44c7fcf7"
+  },
+  "elapsed": 9.196963039001275,
+  "error": ""
+}

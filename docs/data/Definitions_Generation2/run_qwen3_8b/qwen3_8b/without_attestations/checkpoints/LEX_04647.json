@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04647",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione verbale che indica l'azione di mettere in evidenza qualcosa",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "521b31602648c067c75f800f91567918024152a8449eadc61ad4a92bae66c28b"
+  },
+  "elapsed": 0.9826534169988008,
+  "error": ""
+}

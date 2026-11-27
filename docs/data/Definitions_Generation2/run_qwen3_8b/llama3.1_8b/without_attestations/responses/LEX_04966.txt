@@ -1,0 +1,4 @@
+DEFINITION: Direzione di sinistra.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: nessuna

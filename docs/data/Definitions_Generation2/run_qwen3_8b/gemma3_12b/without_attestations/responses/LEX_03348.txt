@@ -1,0 +1,4 @@
+DEFINITION: Provoca o suscita un sentimento di ansia.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'espressione polirematica descrive un'azione che produce ansia.

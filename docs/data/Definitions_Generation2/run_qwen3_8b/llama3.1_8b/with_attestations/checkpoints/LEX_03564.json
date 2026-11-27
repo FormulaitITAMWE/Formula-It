@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03564",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Non chiudere mai occhio significa non poter dormire o riposare.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "2c1defc14fcc0f1b78025eddb6deb81460928a82e01332ffddd26af58f562619"
+  },
+  "elapsed": 0.9114515949986526,
+  "error": ""
+}

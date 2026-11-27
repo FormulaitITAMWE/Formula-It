@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03888",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Sprecare o far passare il tempo in attività improduttive o non necessarie.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione si basa sul significato dei due componenti lessicali e sulla loro combinazione idiomatica.",
+    "response_hash": "7f514f87a4a276197d2137c4bf70154d88f58d7c89671ecf228aa2956bddf745"
+  },
+  "elapsed": 68.52890200799447,
+  "error": ""
+}

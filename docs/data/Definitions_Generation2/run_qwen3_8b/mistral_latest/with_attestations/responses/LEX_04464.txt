@@ -1,0 +1,4 @@
+DEFINITION: Accorgersi significa "accorgersi di qualcosa" o "comprendere qualcosa".
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione è basata sulle attestazioni fornite, dove "s'accorgono" è usato come complemento pronominale di "accorgersi".

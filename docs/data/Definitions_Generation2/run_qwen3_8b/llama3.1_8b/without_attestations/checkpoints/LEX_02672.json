@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02672",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Assumersi un impegno o un compito.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "4f8da15f9e88f16f5ed492cf2d00e93032c2a215abff857b4b3c52370512da3b"
+  },
+  "elapsed": 0.7688762690013391,
+  "error": ""
+}

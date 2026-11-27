@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04114",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Si preoccupare è un verbo che indica l'atto di occuparsi, preoccuparsi o preoccuparsi di qualcosa, con implicazione di preoccupazione o preoccupazione per qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione è basata su attestazioni che mostrano l'uso del verbo \"si preoccupare\" per indicare l'atto di occuparsi o preoccuparsi di qualcosa, con implicazione di preoccupazione o preoccupazione per qualcosa.",
+    "response_hash": "dc0145bf0c309545b26b4e88dca7ec613069290cb1679bcf45d8a9e4ab28d6c8"
+  },
+  "elapsed": 2.821316518999083,
+  "error": ""
+}

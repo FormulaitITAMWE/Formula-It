@@ -1,0 +1,21 @@
+FORMA: {canonical_form}
+
+ATTESTAZIONI:
+{attestations}
+
+DEFINIZIONE:
+{definition}
+
+Compila esattamente questi cinque campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- REASON deve indicare il difetto principale (oppure "nessun difetto"), massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

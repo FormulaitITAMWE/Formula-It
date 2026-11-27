@@ -1,0 +1,4 @@
+DEFINITION: Espressione idiomatica che indica l'assunzione di un rischio, di una responsabilità o di una sfida personale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Il significato complessivo non è desumibile dalla somma dei significati dei singoli componenti.

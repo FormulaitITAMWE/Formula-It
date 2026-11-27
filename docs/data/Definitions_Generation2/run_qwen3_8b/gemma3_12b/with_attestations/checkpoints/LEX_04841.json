@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04841",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "essere soggetto a una sanzione o a una conseguenza negativa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione si riferisce all'azione di \"subire\" qualcosa di negativo, in questo caso una \"penalità\".",
+    "response_hash": "5bae8725e8e3c913f2aa9a2dd73b7349573c824f1813a2693040d5a68250450a"
+  },
+  "elapsed": 5.415520950999053,
+  "error": ""
+}

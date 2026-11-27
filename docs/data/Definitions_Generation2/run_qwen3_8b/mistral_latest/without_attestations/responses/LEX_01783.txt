@@ -1,0 +1,4 @@
+DEFINITION: Azione di effettuare intercettazioni, ovvero di catturare e registrare comunicazioni o segnali tramite mezzi tecnici.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

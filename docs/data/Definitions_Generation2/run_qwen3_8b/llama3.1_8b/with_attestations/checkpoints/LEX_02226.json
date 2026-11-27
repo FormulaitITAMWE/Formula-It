@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02226",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Creare un piano o un progetto.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "0579195f2cd27d8f0114f92dc70ee71fd42c37263468fcc2e22eee99064ed376"
+  },
+  "elapsed": 0.7283064769981138,
+  "error": ""
+}

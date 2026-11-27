@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02500",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo che esprime l'atto di giustificare sé stesso o la propria azione.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "f14ff341db7021c32ba24be38eef356da7668c5c57e24cb1164ac82d9c5afb0b"
+  },
+  "elapsed": 1.076627341000858,
+  "error": ""
+}

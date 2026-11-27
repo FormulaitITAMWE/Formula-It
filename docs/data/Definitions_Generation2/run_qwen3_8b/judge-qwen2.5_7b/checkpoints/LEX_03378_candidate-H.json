@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "with_attestations",
+  "definition_hash": "1884a1d31a4ee767",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_03378",
+    "canonical_form": "mi faccio vivo",
+    "candidate": "H",
+    "definition": "\"mi faccio vivo\" è un'espressione polirematica che significa \"mi faccio apparire vivente, attivo o presente\".",
+    "semantic_0_3": 2,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 2,
+    "total_score_0_12": 8,
+    "operational_A_R_N": "R",
+    "reason": "La definizione è sostanzialmente corretta ma potrebbe essere più specifica. L'attestazione mostra un uso colloquiale, ma la definizione è troppo formale.",
+    "source_model": "mistral:latest",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.4031,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_03378_candidate-H.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_03378_candidate-H.txt",
+    "error": ""
+  }
+}

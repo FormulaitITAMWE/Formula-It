@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02500",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "Esprimere un motivo per cui un'azione è corretta o legittima.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "6b3c260c6cf396a545872fa382da3e9352ae21e57e667df90919a3f01241aa9b"
+  },
+  "elapsed": 0.9996234159989399,
+  "error": ""
+}

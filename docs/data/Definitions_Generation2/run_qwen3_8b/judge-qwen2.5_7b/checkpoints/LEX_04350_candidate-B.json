@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "without_attestations",
+  "definition_hash": "898668ad4a20ae3d",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04350",
+    "canonical_form": "ridotto i margini",
+    "candidate": "B",
+    "definition": "Ridurre i margini significa ridurre la dimensione o la larghezza di qualcosa, come di un testo o di un documento, per farlo più compatto o più facile da gestire.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 2,
+    "total_score_0_12": 8,
+    "operational_A_R_N": "R",
+    "reason": "La definizione è generale e non specifica il contesto in cui si usa l'espressione \"ridotto i margini\".",
+    "source_model": "mistral:latest",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.1805,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04350_candidate-B.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04350_candidate-B.txt",
+    "error": ""
+  }
+}

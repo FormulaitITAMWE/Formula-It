@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05239",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Espressione idiomatica che indica la volontà di esprimere un'opinione completa e sincera, senza omissioni o reticenze.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'attestazione suggerisce un contesto di franchezza e sincerità.",
+    "response_hash": "438051ae118b6163862337e460558d59d4eecffb3a89539a8d936563574f1f7a"
+  },
+  "elapsed": 63.90403742199851,
+  "error": ""
+}

@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 0
+REASON: La definizione è errata semanticamente, poiché "rifutarsi" significa rifiutare qualcosa o qualcuno, non rifiutare se stessi. L'attestazione mostra un uso corretto della frase. La definizione è anche circolare e non chiara.

@@ -1,0 +1,4 @@
+DEFINITION: Presentare o offrire qualcosa come aiuto o partecipazione a un'attività o progetto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione polirematica combina il verbo "fornire" con il sostantivo "contributo", indicando l'azione di offrire un contributo.

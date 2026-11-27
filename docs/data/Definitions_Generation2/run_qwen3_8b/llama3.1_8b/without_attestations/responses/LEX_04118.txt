@@ -1,0 +1,4 @@
+DEFINITION: Presentare le proprie dimissioni significa formalmente comunicare l'intenzione di lasciare un incarico o un lavoro.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

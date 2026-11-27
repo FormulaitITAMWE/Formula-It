@@ -1,0 +1,4 @@
+DEFINITION: espressione verbale che indica la mancanza di consapevolezza o di riconoscimento di una realtà
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00696",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Luogo dove qualcosa è avvenuto o è stato realizzato.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "3a6ed215e25e89fbbd6d9b875ba13d47b65bd764173d56c37e30add695cd9025"
+  },
+  "elapsed": 0.8834809330001008,
+  "error": ""
+}

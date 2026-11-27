@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione include un elemento non supportato (pronomime personale), che non è evidente dalle attestazioni.

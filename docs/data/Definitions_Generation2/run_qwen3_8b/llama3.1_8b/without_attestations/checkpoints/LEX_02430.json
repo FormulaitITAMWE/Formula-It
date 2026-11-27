@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02430",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione che indica una mancanza di relazione o di pertinenza con un argomento specifico.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "972095318d17c05a97c50ce67e66cedb1b5a4b8f21be7e5f2e5a222d9177b1df"
+  },
+  "elapsed": 1.0189302039980248,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05124",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Affermarsi con un margine minimo.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica un'uscita appena percepibile, un'eccedenza minima.",
+    "response_hash": "69224aa5d08543961c9ee67b4763de4559e05e98819ac147e9eb906fb5222a7c"
+  },
+  "elapsed": 4.156497418996878,
+  "error": ""
+}

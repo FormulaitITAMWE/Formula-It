@@ -1,0 +1,4 @@
+DEFINITION: Raccolta firme è un'azione collettiva che consiste nella raccolta di documenti firmati da una determinata quantità di persone, solitamente per promuovere una causa o una petizione.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

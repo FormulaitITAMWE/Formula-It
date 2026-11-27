@@ -1,0 +1,44 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: dare il senso
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-VID
+FONTI: PARSEME
+
+COMPONENTI:
+1. lemma=dare; forma=dare; POS=lexinfo:verb
+2. lemma=senso; forma=senso; POS=lexinfo:noun
+
+ATTESTAZIONI:
+- [0000005_71_MWE2] Colui che sovrasta tutti gli altri per la capacità di raccontare la fatica della povera gente e di dare un senso umile e religioso a quella fatica è Vincent Van Gogh, il pittore pazzo, morto suicida quando aveva appena 37 anni.
+- [0000426_51_MWE1] Le zoomate improvvise sui volti dei protagonisti, o le inquadrature in soggettiva di immagini distorte o turbinanti, che oggi sembrano banalità, sono invenzioni registiche di Hitchcock, così come l'effetto ricavato combinando una carrellata all'indietro con lo zoom, usato in "La donna che visse due volte" per dare il senso di vertigine.
+- [7000395_2_MWE2] Oppure quel paziente affetto da SLA, che mi ha detto, usando il comunicatore ottico perché non può parlare, che la sua vita lui vuole continuare a viverla tutta, anche se lui stesso anni prima aveva dichiarato, in reparto di rianimazione davanti a un amico mal ridotto dopo un incidente stradale, "Se mi dovesse succedere una cosa simile, lasciatemi morire" ma ora che è capitato a lui, dopo i primi mesi di fatica, sembra sia riuscito a dare un senso alla vicenda, aiutato dall'amorevole assistenza della famiglia.
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02226",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Elaborare un piano d'azione o un insieme di obiettivi da realizzare.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione combina il verbo \"fare\" con il sostantivo \"programma\", indicando l'atto di creare o sviluppare un programma.",
+    "response_hash": "7355c9c4fee228dcfb62a06fb2dd5e65d5bee4fbe88356c59103313ce58fb25b"
+  },
+  "elapsed": 8.254047278998769,
+  "error": ""
+}

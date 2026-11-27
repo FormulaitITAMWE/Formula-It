@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04503",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Risolvere una situazione o un problema con risorse limitate o in modo rapido e autonomo.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "L'espressione implica un'azione di \"sbrigare\" qualcosa, con l'ausilio di \"se\" (riflessivo) e \"la\" (complemento oggetto).",
+    "response_hash": "8dc23b273d2f0152c16d08123c24947dab23c279db6d2916f02920e6d2649f14"
+  },
+  "elapsed": 82.30174752300081,
+  "error": ""
+}

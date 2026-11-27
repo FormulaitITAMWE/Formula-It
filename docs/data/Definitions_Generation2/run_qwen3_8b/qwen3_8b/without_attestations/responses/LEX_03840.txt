@@ -1,0 +1,4 @@
+DEFINITION: espressione preposizionale che introduce un complemento di termine
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

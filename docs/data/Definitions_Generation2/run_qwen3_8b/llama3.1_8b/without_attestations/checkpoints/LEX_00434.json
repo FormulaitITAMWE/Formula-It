@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00434",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo composto che esprime l'azione di recarsi in un luogo, con l'indicazione della direzione.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "b32891178e64e8a80fe67c2ea4f206cb7902d8d615e7bc4f9f9068f1a38f2f6e"
+  },
+  "elapsed": 1.0536661240003014,
+  "error": ""
+}

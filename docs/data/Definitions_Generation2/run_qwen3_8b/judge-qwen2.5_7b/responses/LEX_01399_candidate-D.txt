@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è sostanzialmente corretta ma non copre tutti i contesti possibili dell'espressione. L'atto di amministrare un esame può anche implicare la supervisione durante l'esame, non solo l'amministrazione iniziale.

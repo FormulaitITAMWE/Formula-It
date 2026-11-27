@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01256",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Esprimere l'intenzione di mantenere un comportamento o un percorso precedentemente intrapreso.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica perseveranza in un'azione o direzione.",
+    "response_hash": "6d889840d817407d37d89aca343f3931d9c836e7a4e57652c20e4540ee28c98f"
+  },
+  "elapsed": 5.616289315999893,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Trovare o essere in una condizione di spazio limitato o mancanza di libertà di movimento.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Descrive il significato complessivo dell'espressione polirematica, basandosi sui lemmi e sulla loro combinazione.

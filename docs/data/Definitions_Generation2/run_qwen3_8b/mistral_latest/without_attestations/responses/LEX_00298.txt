@@ -1,0 +1,5 @@
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Definizione basata sulle informazioni fornite.
+DEFINITION: Preposizione fusa che indica una posizione o luogo distante o lontano.
+Esempio: "Al di là della montagna" (in un luogo oltre la montagna).

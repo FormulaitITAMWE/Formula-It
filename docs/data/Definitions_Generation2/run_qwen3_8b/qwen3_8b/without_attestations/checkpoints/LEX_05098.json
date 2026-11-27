@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05098",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica una quantità elevata di qualcosa",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "281eb385e8f89a14ba05406a671c65fda389df07353e2ffd84854914a12b976c"
+  },
+  "elapsed": 0.8690084370027762,
+  "error": ""
+}

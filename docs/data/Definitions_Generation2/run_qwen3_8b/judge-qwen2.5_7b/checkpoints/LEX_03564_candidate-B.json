@@ -1,0 +1,28 @@
+{
+  "source_model": "gemma3:12b",
+  "source_condition": "without_attestations",
+  "definition_hash": "8007154103bda6b8",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_03564",
+    "canonical_form": "non chiudere mai occhio",
+    "candidate": "B",
+    "definition": "Evitare di addormentarsi o di perdere di vista qualcosa.",
+    "semantic_0_3": 1,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 2,
+    "total_score_0_12": 8,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è parziale e non cattura completamente l'espressione, che si riferisce specificamente all'assenza di sonno.",
+    "source_model": "gemma3:12b",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.2454,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_03564_candidate-B.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_03564_candidate-B.txt",
+    "error": ""
+  }
+}

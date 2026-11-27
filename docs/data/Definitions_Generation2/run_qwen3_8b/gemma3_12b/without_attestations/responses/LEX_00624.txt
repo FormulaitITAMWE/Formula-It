@@ -1,0 +1,4 @@
+DEFINITION: Possedere la capacità o l'opportunità di fare qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è formata da un verbo e un nome, con il verbo che assume diverse forme.

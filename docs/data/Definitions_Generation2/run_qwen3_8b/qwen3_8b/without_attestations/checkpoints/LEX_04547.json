@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04547",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica identità o equivalenza tra due entità",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "9d45d53f4e10e89d36924b7adc9eb0b844247ef52a7cf06e967d26935a8d05d6"
+  },
+  "elapsed": 0.8632078919981723,
+  "error": ""
+}

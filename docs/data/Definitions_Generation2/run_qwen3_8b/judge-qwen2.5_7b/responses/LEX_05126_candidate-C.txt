@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è parzialmente corretta ma limitata all'ambito teatrale e cinematografico, mentre l'espressiono si usa anche nel senso più ampio di "cessare di essere rilevante".

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01399",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Esami sono esami scolastici o professionali che si svolgono per valutare le conoscenze di un individuo.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "b681e8aa777ec816404464e95b038f4e3dca2cc4ac714e7fa506a0ab911d612c"
+  },
+  "elapsed": 1.195794396000565,
+  "error": ""
+}

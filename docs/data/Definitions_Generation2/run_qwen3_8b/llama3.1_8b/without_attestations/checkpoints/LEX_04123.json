@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04123",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Presentarsi significa esprimere la propria identità o presentare un'idea in modo formale o informale.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "b45603e4ebf74452e437368f7491fbe1f33a64b9c30411096c8726514fcebfe4"
+  },
+  "elapsed": 1.0623538129984809,
+  "error": ""
+}

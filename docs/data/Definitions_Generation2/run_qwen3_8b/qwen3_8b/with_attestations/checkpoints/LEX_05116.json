@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05116",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "provocare un fastidio o una reazione emotiva in qualcuno",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "eb6ef33aa5d2ebe8d2d69e1beae90f13fc5077d43f6cf5e6f6dd29eaf983beb2"
+  },
+  "elapsed": 1.3990954759974557,
+  "error": ""
+}

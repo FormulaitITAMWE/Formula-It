@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01090",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Ci si mettono\" è una espressione polirematica composta da due pronomi personali (\"ci\" e \"si\") e dal verbo \"mettere\" (in forma coniugata \"mettono\"). L'espressione indica che qualcuno si mette a fare qualcosa, solitamente in un contesto in cui si fa riferimento a un atto o una decisione che è già in corso o che è stato preso da qualcuno.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "46dfd1dbcf8d8268b7784100667236991dbf332be2504db4d968dca50efa1364"
+  },
+  "elapsed": 2.711785707000672,
+  "error": ""
+}

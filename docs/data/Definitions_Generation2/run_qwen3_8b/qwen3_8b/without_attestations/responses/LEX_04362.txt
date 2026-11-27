@@ -1,0 +1,4 @@
+DEFINITION: rifiutare se stessi
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

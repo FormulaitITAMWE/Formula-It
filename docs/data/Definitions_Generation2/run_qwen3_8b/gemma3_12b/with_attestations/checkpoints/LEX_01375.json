@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01375",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Iniziare, introdurre qualcosa di nuovo.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica l'atto di iniziare un processo o una serie di azioni.",
+    "response_hash": "97afc4bc3d7474b8753cbd23e6286eb9a7723b3c044cd5c777414a5689760308"
+  },
+  "elapsed": 40.86324324599991,
+  "error": ""
+}

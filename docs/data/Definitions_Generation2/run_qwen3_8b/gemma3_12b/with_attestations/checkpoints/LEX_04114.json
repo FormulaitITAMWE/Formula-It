@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04114",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Esprimere inquietudine o attenzione verso qualcosa o qualcuno.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'analisi dei contesti mostra una varietà di significati, dal provare cura a manifestare apprensione.",
+    "response_hash": "82a761ee6ae16386f884ceab45479ffa21674b332b0e02af9e8bd0303a1d0277"
+  },
+  "elapsed": 75.50612095899851,
+  "error": ""
+}

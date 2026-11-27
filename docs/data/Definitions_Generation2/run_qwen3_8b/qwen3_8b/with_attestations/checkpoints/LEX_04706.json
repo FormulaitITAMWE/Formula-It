@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04706",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esporre se stessi a una situazione o a un trattamento",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "f89eaf9256be483ab0b42112540b5c52b498c40114edbcf8accf955898320282"
+  },
+  "elapsed": 0.9979204769988428,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04841",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Subirà una penalità significa subire una sanzione o una punizione.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "d499ef4b670c42de60ca6f89f25fc1cd028d49e97d8261c64095439cdeaef099"
+  },
+  "elapsed": 0.9814081340009579,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: muoversi verso qualcosa o qualcuno
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02214",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "In un contesto specifico, indica gli elementi che sono inclusi in un insieme o gruppo, in contrapposizione ad altri.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione si riferisce all'inclusione di elementi in una categoria, come si evince dall'attestazione fornita.",
+    "response_hash": "5d4bf4b39ccabba6d1cb3e2bcc477edced61c0e01360bf67fd8bde0ecefb756b"
+  },
+  "elapsed": 113.92917812899759,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: "Pagando il prezzo" significa "pagare il costo di qualcosa".
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

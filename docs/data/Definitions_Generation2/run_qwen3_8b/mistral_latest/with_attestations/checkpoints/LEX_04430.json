@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04430",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Trovarsi in una determinata situazione o posizione, spesso in modo imprevisto o casuale.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "6375382c8965b97a8b338d0d2441071c3e2ffc27d503a5152b80b975a71548f3"
+  },
+  "elapsed": 1.3607859420008026,
+  "error": ""
+}

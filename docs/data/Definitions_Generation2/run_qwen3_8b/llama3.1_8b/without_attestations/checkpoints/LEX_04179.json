@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04179",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Subire un danno a causa di un'azione o un comportamento.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "ce3ad54fe19449df814b129058f3cdc7ecca6b5d90587d875a787bedab9ba27a"
+  },
+  "elapsed": 0.8479073599992262,
+  "error": ""
+}

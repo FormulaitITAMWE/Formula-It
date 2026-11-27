@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04547",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica la proprietà di un soggetto rispetto a se stesso",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "e4c3885164d777d7b5833697dc03551d5d26b45468c106cb4aad93ea6c7a97d9"
+  },
+  "elapsed": 0.9192942590016173,
+  "error": ""
+}

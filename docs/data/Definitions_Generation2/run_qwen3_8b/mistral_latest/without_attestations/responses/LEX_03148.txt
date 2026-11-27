@@ -1,0 +1,4 @@
+DEFINITION: "Low cost" è un'espressione polirematica che indica un prezzo o un costo basso.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

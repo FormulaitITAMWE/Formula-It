@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01090",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione polirematica che indica l'atto di mettere qualcosa o qualcuno in un luogo o in una situazione.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "a0ce455d707ec99618109546cc3a9ec8c95e92427611310b7e408d6a047f1b5a"
+  },
+  "elapsed": 1.1565733899988118,
+  "error": ""
+}

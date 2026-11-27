@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03950",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione linguistica che designa un concetto astratto o un oggetto invariabile, con forma plurale.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "f36cc6768c4b9b3e82bc916310d89753f328fa8c30912ddbae52e454e3c002e2"
+  },
+  "elapsed": 1.0841374439987703,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04107",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "assumere responsabilità per il benessere di qualcuno o qualcosa",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "8feb13c55b5ca2496a7aef8df434d342a0af02ce6c39e81987536c3b1fcfe8c2"
+  },
+  "elapsed": 0.9572835239996493,
+  "error": ""
+}

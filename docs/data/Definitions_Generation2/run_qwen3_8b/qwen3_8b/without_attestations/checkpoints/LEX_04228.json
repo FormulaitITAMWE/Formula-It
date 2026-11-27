@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04228",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "raccolta di firme effettuata da un gruppo di persone",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "69afe80909e63675b674ca9c8d1942d095b382c5736681551866eb1438f27083"
+  },
+  "elapsed": 0.9418360089985072,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: "Ne vado anche fiera" è un'espressione polirematica che significa "io vado anche se sono orgogliosa o superba".
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: L'espressione è composta da "ne" (pronome dimostrativo), "vado" (verbo avere il movimento verso), "fiero" (aggettivo che indica orgoglio o superbia) e "fiera" (forma femminile di "fiero"). L'espressione è composta da due MWE (Multi-Word Expressions): "ne vado" e "fiera".

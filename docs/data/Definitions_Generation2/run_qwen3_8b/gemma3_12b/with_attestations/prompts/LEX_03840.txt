@@ -1,0 +1,45 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: per il resto
+POS: non specificata
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/combinet/mwe-MWE
+FONTI: CombiNet, MWE_Annotation_ITA
+
+COMPONENTI:
+1. lemma=per; forma=per; POS=lexinfo:preposition
+2. lemma=il; forma=il; POS=lexinfo:definiteArticle
+3. lemma=resto; forma=resto; POS=lexinfo:commonNoun
+
+ATTESTAZIONI:
+- [MWE_Annotation_ITA__BOD2018_433_MWE1] e quella è un po' più particolare rispetto alle altr altri edifici però per il resto è tutta molto
+- [MWE_Annotation_ITA__TOD2005_298_MWE1] queste cose che quindi era molto conveniente perché per il resto
+- [MWE_Annotation_ITA__TOD2005_396_MWE1] e per il resto mh
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

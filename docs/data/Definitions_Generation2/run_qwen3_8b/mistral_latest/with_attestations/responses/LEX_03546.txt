@@ -1,0 +1,4 @@
+DEFINITION: Non ha idea significa non avere conoscenza o non essere a conoscenza di qualcosa.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: L'espressione è attestata nel corpus MWE_Annotation_ITA. Il verbo "avere" indica la presenza di conoscenza, mentre "non" ne nega la presenza. Il sostantivo "idea" è un complemento del verbo "avere" e indica ciò di cui si ha conoscenza.

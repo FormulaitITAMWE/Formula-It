@@ -1,0 +1,4 @@
+DEFINITION: Sottoporsi a valutazioni formali per accertare conoscenze o competenze.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione si riferisce all'atto di essere valutati tramite esami.

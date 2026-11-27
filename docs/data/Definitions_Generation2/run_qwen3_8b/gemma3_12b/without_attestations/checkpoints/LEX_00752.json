@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00752",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Verbo riflessivo che indica l'azione di rendere qualcosa o qualcuno più vicino.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione si basa sui lemmi e sulla natura riflessiva del verbo.",
+    "response_hash": "175465ec230f95732a4e789003d7e8e8d12f8ee4ef55c4cfb76d8dbc4ac3c168"
+  },
+  "elapsed": 4.892500624002423,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Esprimere orgoglio per qualcosa, manifestando soddisfazione e piacere.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione deriva dall'atto di "andare" in una condizione di "fierezza" e sottolinea la volontà di esibirla.

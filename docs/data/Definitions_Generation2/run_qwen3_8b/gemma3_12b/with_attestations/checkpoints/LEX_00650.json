@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00650",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Esprimere la pretesa o la legittimità di ottenere qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica un'asserzione di un titolo o di una facoltà.",
+    "response_hash": "c6ec71f4ed3b685712be1486115775ee957e40dbcabe3fc9b57c561d0e7aff68"
+  },
+  "elapsed": 5.171949272000347,
+  "error": ""
+}

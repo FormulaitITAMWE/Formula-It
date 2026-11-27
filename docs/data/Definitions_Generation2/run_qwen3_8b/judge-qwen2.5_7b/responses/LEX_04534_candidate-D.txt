@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 1
+REASON: La definizione ripete parola per parola l'espressione, rendendola circolare.

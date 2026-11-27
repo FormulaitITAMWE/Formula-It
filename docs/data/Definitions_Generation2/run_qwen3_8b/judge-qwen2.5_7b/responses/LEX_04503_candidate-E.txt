@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è sostanzialmente corretta ma potrebbe essere più specifica. L'attestazione mostra un uso del termine in contesto ma non fornisce una definizione diretta.

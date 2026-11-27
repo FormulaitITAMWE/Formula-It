@@ -1,0 +1,4 @@
+DEFINITION: Portare dietro significa portare qualcosa con sé, in particolare in modo non intenzionale o non desiderato.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è attestata nel testo fornito, dove si riferisce al trasportare il problema delle scorie.

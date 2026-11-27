@@ -1,0 +1,4 @@
+DEFINITION: Assumersi un impegno o un obbligo.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

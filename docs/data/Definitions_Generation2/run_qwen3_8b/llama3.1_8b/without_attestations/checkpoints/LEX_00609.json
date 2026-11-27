@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00609",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Presentare rivendicazioni in modo avanzato.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "3255f1995f71788238c7f22aceaf73edf8d4e5503845209e59276aef7126d159"
+  },
+  "elapsed": 0.8433650530023442,
+  "error": ""
+}

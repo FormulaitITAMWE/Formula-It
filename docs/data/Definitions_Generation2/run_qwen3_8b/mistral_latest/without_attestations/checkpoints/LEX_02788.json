@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02788",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Preposizione che indica una posizione centrale o intermedia tra due punti o entità. Esempio: \"Il libro è in mezzo alla tavola.\"",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna DEFINITION: Preposizione che indica una posizione centrale o intermedia tra due punti o entità. Esempio: \"Il libro è in mezzo alla tavola.\"",
+    "response_hash": "3da10b0019cc693492c17b90765901835b88afa051e81772883f5f23a5e9ae08"
+  },
+  "elapsed": 1.3704454110011284,
+  "error": ""
+}

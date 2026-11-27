@@ -1,0 +1,4 @@
+DEFINITION: Causare che qualcosa o qualcuno sia mantenuto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica l'azione di provvedere al mantenimento di qualcosa o qualcuno, spesso a carico di un'altra persona.

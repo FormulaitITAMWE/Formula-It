@@ -1,0 +1,4 @@
+DEFINITION: "Si misero in evidenza" significa "mettere in luce, rendere evidente".
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: L'espressione è composta da un verbo (si), un aggettivo (misero) e un preposizione (in), che insieme formano un'espressione polirematica. Il verbo si, qui usato come pronome riflessivo, indica l'azione di mettere qualcosa in evidenza. L'aggettivo misero indica che l'azione è stata eseguita in modo particolarmente evidente o marcato. La preposizione in indica la direzione o la posizione in cui l'azione è stata eseguita.

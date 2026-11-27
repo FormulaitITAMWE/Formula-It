@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02329",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"fine a se stesso\" è un aggettivo che indica qualcosa che è autosufficiente, privo di necessità di interazione con l'esterno, come descritto nel testo: \"il tuol il tuo ragionamento è un po' fine a se stesso\".",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione è basata sull'attestazione fornita e sulla conoscenza linguistica interna.",
+    "response_hash": "ac80fb5a04da7fda3397f907b46a10ed562bb994c9a0c4163771050452a5241b"
+  },
+  "elapsed": 2.5328790669991577,
+  "error": ""
+}

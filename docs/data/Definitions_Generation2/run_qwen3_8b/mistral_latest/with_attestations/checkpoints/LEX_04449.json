@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04449",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Rompono il cazzo è una espressione polirematica che indica una situazione o una cosa che causa grande disagio o fastidio.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è attestata nella fonte MWE_Annotation_ITA e il significato è derivato dalla composizione dei suoi componenti.",
+    "response_hash": "bf178759bd3316b0261d523c24d807f677be5f51e87b845d41fb0016eb537bb3"
+  },
+  "elapsed": 1.8709673349985678,
+  "error": ""
+}

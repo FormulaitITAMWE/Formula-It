@@ -1,0 +1,4 @@
+DEFINITION: Esprimere un'ipotesi come possibile spiegazione, attribuendola a una fonte specifica, in questo caso il Cremlino.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione polirematica si focalizza sull'atto di suggerire un'ipotesi, identificando la fonte di tale suggerimento.

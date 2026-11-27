@@ -1,0 +1,4 @@
+DEFINITION: Espressione idiomatica che indica l'aver intrapreso un'azione rischiosa o impegnativa, spesso con l'obiettivo di raggiungere un determinato risultato.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione assume un significato più ampio rispetto alla semplice azione di "mettere in gioco" qualcosa di materiale.

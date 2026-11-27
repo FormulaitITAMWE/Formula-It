@@ -1,0 +1,4 @@
+DEFINITION: Verbo composto che esprime l'azione di recarsi in un luogo, con l'indicazione della direzione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

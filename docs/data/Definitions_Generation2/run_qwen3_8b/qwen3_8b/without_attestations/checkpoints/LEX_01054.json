@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01054",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione verbale per chiedere scusa",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "787fa4eca6c9c44d8e455f659f9725ed547a12df1b01a8de0e4b1c70f941b900"
+  },
+  "elapsed": 0.8094170170006691,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica una posizione o un luogo non incluso in un determinato ambito o insieme.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

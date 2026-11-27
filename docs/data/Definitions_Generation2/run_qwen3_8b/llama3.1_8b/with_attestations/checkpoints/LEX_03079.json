@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03079",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo che indica l'atto di lasciare un luogo o una situazione per creare spazio a qualcos'altro.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "Nessuna",
+    "response_hash": "0b085545f403416a9070810f477f1064140485270b999395c4857810ddf20a1d"
+  },
+  "elapsed": 1.1858517760010727,
+  "error": ""
+}

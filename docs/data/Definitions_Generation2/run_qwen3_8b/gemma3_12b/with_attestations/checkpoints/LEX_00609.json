@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00609",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Presentare o sostenere formalmente delle rivendicazioni, in particolare di natura territoriale o legale.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione combina l'azione di \"avanzare\" con il concetto di \"rivendicazioni\", indicando un atto formale di asserzione.",
+    "response_hash": "00acf8860a8eaa558c49e0f4d6e8bba03c98a339707660c9b68067fddc320405"
+  },
+  "elapsed": 7.4092571809997025,
+  "error": ""
+}

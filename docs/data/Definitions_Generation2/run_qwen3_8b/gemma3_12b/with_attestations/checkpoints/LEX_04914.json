@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04914",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Tempo impiegato in attività improduttive o inutili.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione deriva dalla combinazione di \"tempo\" (sostantivo) e \"perso\" (participio passato del verbo \"perdere\"), indicando una perdita di tempo.",
+    "response_hash": "4ea25892c2ee17857828ee9cf5b58eb6d5cb3c4895cc664b31e27df589167915"
+  },
+  "elapsed": 7.314758090000396,
+  "error": ""
+}

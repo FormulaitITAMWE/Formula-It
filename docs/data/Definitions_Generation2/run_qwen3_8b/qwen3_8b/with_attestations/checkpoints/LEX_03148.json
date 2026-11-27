@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03148",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica un servizio economico e accessibile",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "d61198ed793da0e0d9e61a6322124369becec33751dfa62316b5670b99c50a7a"
+  },
+  "elapsed": 1.179479017999256,
+  "error": ""
+}

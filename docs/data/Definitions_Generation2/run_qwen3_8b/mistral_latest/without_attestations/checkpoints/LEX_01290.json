@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01290",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Costituirsi significa \"formare, crearsi, organizzarsi\".",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "3ee7c15519c492a561cfc660886b7ffa91f46a4228845b27b20c09ad0563b970"
+  },
+  "elapsed": 0.9351534399975208,
+  "error": ""
+}

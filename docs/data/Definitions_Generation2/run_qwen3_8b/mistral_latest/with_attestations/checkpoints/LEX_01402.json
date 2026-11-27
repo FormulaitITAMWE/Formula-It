@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01402",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Darà fama significa \"darà notorietà o popolarità a qualcosa o qualcuno\".",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "22ffb1134e5695ce1b0e1118640fb8fe0edddc3a13f1f81d83f723fd7c719a00"
+  },
+  "elapsed": 1.132336093000049,
+  "error": ""
+}

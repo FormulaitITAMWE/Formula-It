@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01659",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Di qualcuno o qualcosa si riferisce a trattare di qualcosa o qualcuno, indicando che si sta discutendo o trattando di un determinato argomento o soggetto.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "587caa5d51b6baad42b8453b89d114b7c6302dcf040131ce2d69d6590e72ec96"
+  },
+  "elapsed": 1.8850035890027357,
+  "error": ""
+}

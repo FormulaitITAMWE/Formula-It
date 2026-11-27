@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02281",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Causare che qualcosa o qualcuno sia mantenuto.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica l'azione di provvedere al mantenimento di qualcosa o qualcuno, spesso a carico di un'altra persona.",
+    "response_hash": "0961fbb1acdd7abedf25a8937933695c71908cdaf80cc7de000f69df939edd54"
+  },
+  "elapsed": 46.47161405799852,
+  "error": ""
+}

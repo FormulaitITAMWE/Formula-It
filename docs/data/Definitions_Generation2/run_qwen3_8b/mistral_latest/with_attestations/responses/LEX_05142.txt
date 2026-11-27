@@ -1,0 +1,4 @@
+DEFINITION: "Valli a capire" è un'espressione polirematica che indica una situazione in cui qualcuno o qualcosa deve essere compreso o capito, spesso in riferimento a una situazione o azione che è evidente o evidentemente sbagliata.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è composta da "valli" (valle, plurale) e "a capire" (capire, infinitivo). La valle, nel contesto, non ha il suo significato geografico, ma è usata come sinonimo di "situazione" o "cosa". "A capire" indica che qualcosa deve essere compreso o capito. L'espressione è usata per indicare che qualcosa è evidente o evidentemente sbagliato e che deve essere compreso

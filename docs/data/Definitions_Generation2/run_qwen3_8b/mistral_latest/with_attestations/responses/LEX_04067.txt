@@ -1,0 +1,4 @@
+DEFINITION: "Prendere il nome" è un verbo che indica l'azione di attribuire un nome a qualcosa, spesso in riferimento a un luogo o a un oggetto che prende il nome da un altro elemento esistente.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

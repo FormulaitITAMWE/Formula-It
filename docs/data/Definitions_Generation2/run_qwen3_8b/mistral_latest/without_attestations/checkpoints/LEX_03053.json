@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03053",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Si lancia a rete significa \"si getta nella rete\" o \"si connette alla rete\".",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Definizione basata sui componenti forniti. DEFINITION: Si lancia a rete significa \"si getta nella rete\" o \"si connette alla rete\".",
+    "response_hash": "0ebf4b5046049f417f7882a9d96c82da33f0d20797a28c1dd5336fb4af87a038"
+  },
+  "elapsed": 1.2930105720006395,
+  "error": ""
+}

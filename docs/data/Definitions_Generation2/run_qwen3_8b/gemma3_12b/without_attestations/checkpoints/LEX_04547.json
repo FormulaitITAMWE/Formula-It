@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04547",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Pronome riflessivo e aggettivo dimostrativo uniti per intensificare il riferimento a una persona o cosa precedentemente menzionata.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La combinazione \"se stesso\" indica un'azione compiuta dal soggetto su se stesso, o un riferimento enfatico a se stesso.",
+    "response_hash": "71fabebaee57912a9b85d4a959c43e4548beefb15e64d0dcee04f2fba0b33e30"
+  },
+  "elapsed": 6.09226047500124,
+  "error": ""
+}

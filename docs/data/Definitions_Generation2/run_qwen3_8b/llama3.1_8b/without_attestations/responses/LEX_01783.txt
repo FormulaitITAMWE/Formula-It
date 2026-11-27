@@ -1,0 +1,4 @@
+DEFINITION: Eseguire l'azione di intercettare qualcosa o qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

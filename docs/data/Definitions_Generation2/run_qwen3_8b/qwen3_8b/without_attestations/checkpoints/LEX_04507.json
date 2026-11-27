@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04507",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica un'azione improvvisa e intensa",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "86071cb806182880c85a2c3621bde6c4c887d24b959802401cfd9ea867c2b0b3"
+  },
+  "elapsed": 0.8440257490001386,
+  "error": ""
+}

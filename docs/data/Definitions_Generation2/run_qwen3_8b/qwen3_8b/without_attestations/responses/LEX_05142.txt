@@ -1,0 +1,4 @@
+DEFINITION: espressione verbale che indica l'atto di comprendere o interpretare qualcosa
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

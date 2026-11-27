@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00737",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Avete un' idea significa avere una comprensione generale o una percezione di qualcosa.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "a9c6967543aabf7a46856fad4b803168cd9bafa014fb094dc44895d15dcba679"
+  },
+  "elapsed": 1.1212113939982373,
+  "error": ""
+}

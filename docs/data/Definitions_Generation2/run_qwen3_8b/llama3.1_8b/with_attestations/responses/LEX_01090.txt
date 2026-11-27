@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica formata da "ci", "si" e "mettono", utilizzata per indicare l'arrivo di qualcuno o qualcosa in un luogo.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: Nessuna

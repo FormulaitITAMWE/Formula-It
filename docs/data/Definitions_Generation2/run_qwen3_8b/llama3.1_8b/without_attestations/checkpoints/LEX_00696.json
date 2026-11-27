@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00696",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo che esprime l'idea di accadere o succedere in un luogo specifico.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "643f90abe6f6d32e1a4ea1421e859a77d9f36d9bf78c0bd9913f9fc9b2cf398c"
+  },
+  "elapsed": 0.9937274170006276,
+  "error": ""
+}

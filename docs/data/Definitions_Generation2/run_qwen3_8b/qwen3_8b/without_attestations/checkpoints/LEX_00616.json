@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00616",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "indicare che una persona o entità possiede un certo numero di successi o risultati positivi",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "6a4b6b47517d9852124e54ce8f3b3726568421a25774ce70c1072d0b008ba41c"
+  },
+  "elapsed": 61.07731041999796,
+  "error": ""
+}

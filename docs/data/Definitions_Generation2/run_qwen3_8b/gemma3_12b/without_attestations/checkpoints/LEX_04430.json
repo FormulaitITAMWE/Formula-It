@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04430",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Trovare nuovamente qualcosa o qualcuno che era smarrito o perduto.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Descrive l'azione espressa dal verbo composto, basandosi sui lemmi dei componenti.",
+    "response_hash": "db58120054429046cc7202df27c0d523e9e0ac265cfac7ad32636ff54e91b9dd"
+  },
+  "elapsed": 4.8724648790012,
+  "error": ""
+}

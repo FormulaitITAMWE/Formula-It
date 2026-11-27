@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02143",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Fare distinzione significa separare o distinguere tra due cose, in particolare attraverso l'applicazione della chimica.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'attestazione fornita mostra che la distinzione viene fatta attraverso l'applicazione della chimica, quindi la definizione è basata su questa informazione.",
+    "response_hash": "bacd3c162757557403a1a1aeca2966a08981ac324bccc415119e7fa7001725d5"
+  },
+  "elapsed": 1.9093266720010433,
+  "error": ""
+}

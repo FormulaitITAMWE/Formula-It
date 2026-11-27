@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02222",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Fare politica\" significa \"adottare o applicare una politica\".",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "55a9d72453d95810b9240c8476bd0b9df319decec66bb74bbf924a5eab9b1166"
+  },
+  "elapsed": 0.9321553720001248,
+  "error": ""
+}

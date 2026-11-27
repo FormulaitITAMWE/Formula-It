@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00536",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Si arenare significa \"fallire o andare in bancarotta\" in un progetto, come implicato nel contesto della citazione fornita.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna.",
+    "response_hash": "efc6233f100d38d093d34f934699950b377832692b01e8be856cd1ece155dfda"
+  },
+  "elapsed": 9.04360013400219,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Esprimere di non avere la possibilità o la capacità di fare qualcosa.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

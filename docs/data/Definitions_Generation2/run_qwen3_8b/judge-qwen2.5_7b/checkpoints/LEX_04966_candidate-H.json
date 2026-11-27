@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "with_attestations",
+  "definition_hash": "bf274e6c7c7e6307",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04966",
+    "canonical_form": "tira di sinistro",
+    "candidate": "H",
+    "definition": "Verbo che indica l'azione di spostare o sollevarsi con una forza laterale a sinistra.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 3,
+    "total_score_0_12": 10,
+    "operational_A_R_N": "A",
+    "reason": "La definizione è corretta ma non specifica completamente l'azione sportiva.",
+    "source_model": "mistral:latest",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 0.9906,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04966_candidate-H.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04966_candidate-H.txt",
+    "error": ""
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "with_attestations",
+  "definition_hash": "0ac223d6b512f801",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04228",
+    "canonical_form": "raccolta firma",
+    "candidate": "E",
+    "definition": "Raccolta firme è un'azione collettiva che consiste nella raccolta di documenti firmati da una determinata quantità di persone, solitamente per promuovere una causa o una petizione.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 3,
+    "total_score_0_12": 9,
+    "operational_A_R_N": "R",
+    "reason": "La definizione è chiara ma non cattura completamente il contesto specifico della raccolta firma come MWE.",
+    "source_model": "mistral:latest",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.1502,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04228_candidate-E.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04228_candidate-E.txt",
+    "error": ""
+  }
+}

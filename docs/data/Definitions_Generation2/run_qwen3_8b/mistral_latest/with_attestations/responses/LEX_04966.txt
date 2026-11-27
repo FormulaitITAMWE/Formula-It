@@ -1,0 +1,4 @@
+DEFINITION: Verbo che indica l'azione di spostare o sollevarsi con una forza laterale a sinistra.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione "tira di sinistro" è un MWE (Multi-Word Expression) che non ha un significato letterale, ma implica un movimento laterale a sinistra.

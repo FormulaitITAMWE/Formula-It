@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04123",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo che indica l'atto di presentarsi a qualcuno o a qualcosa, spesso in un contesto formale o ufficiale.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "dbe94c1a0798e226ca814fe6a1e9f75e176f77e30e65c1b572fe356ed47db028"
+  },
+  "elapsed": 1.4314757520005514,
+  "error": ""
+}

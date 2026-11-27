@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04112",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "prendersi troppo sul serio significa prendere una cosa o una situazione troppo a cuore, mostrando eccessiva preoccupazione o serietà.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "714c6c7d54bd916420df2cbab560e09cc00a40d489b53be317d191f4303405c1"
+  },
+  "elapsed": 1.4860286700022698,
+  "error": ""
+}

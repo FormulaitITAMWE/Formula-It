@@ -1,0 +1,4 @@
+DEFINITION: Verbo che causa la dimissione di qualcuno o qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

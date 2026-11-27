@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01402",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "dare fama in senso causale",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "01cb7666ac83f1b5e6206af1c4edffb10ce309179c90779752af3eae76d83297"
+  },
+  "elapsed": 0.815107872000226,
+  "error": ""
+}

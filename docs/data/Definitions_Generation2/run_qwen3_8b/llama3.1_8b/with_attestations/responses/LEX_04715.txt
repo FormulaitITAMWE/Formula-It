@@ -1,0 +1,4 @@
+DEFINITION: Agire in modo disorganizzato o senza controllo, specialmente in una situazione difficile.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

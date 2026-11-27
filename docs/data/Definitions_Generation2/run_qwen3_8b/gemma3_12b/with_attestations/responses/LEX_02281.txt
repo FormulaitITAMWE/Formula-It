@@ -1,0 +1,4 @@
+DEFINITION: Ottenere mantenimento economico da qualcun altro, spesso in modo non lavorativo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione indica un contesto specifico (Accattone che si fa mantenere), ma il significato generale è più ampio.

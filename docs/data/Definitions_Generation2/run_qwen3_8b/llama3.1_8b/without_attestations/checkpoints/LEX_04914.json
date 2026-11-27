@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04914",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Tempo perso è un'azione di perdita di tempo.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "52a87a5247766163da498e9b4dee88e072f12837cfe3cea01d3fb5ce1d11ddf0"
+  },
+  "elapsed": 0.770288880001317,
+  "error": ""
+}

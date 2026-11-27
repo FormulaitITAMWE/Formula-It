@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04109",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Ottenere un successo o un vantaggio dopo essere stati sconfitti o svantaggiati.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione implica un'azione volta a compensare un precedente torto o fallimento.",
+    "response_hash": "674e8cf7018edfcef342db546c6df20c540806b42b4ddeefc669eb4aeb385693"
+  },
+  "elapsed": 5.231179340000381,
+  "error": ""
+}

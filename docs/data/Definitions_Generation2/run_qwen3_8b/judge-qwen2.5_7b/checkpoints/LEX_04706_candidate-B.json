@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "with_attestations",
+  "definition_hash": "a0146b4486d210bd",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04706",
+    "canonical_form": "si sottoponeva",
+    "candidate": "B",
+    "definition": "Si sottoponeva è un verbo passato di sottoporre, che indica l'atto di sottomettersi a qualcosa o a qualcuno.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 3,
+    "total_score_0_12": 10,
+    "operational_A_R_N": "A",
+    "reason": "La definizione è corretta ma non specifica il senso specifico dell'espressione \"si sottoponeva\".",
+    "source_model": "mistral:latest",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.1836,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04706_candidate-B.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04706_candidate-B.txt",
+    "error": ""
+  }
+}

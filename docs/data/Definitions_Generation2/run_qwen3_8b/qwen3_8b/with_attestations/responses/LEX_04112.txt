@@ -1,0 +1,4 @@
+DEFINITION: comportarsi in modo eccessivamente serio e convinto di sé
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

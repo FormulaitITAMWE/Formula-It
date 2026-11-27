@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01659",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere la propria opinione o giudizio su qualcuno o qualcosa, indicando chi o cosa si tratta.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "02f6654bd30c9ce70af3f58ce602bf421fa7e6dc98dfff59356662e45a30df74"
+  },
+  "elapsed": 1.4181243219973112,
+  "error": ""
+}

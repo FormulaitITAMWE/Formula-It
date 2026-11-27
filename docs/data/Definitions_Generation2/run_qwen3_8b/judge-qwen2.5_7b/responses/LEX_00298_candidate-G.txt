@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è sostanzialmente corretta ma manca la specifica che "al di là" può anche riferirsi a un concetto o a un stato di cose oltre un limite, non solo a un luogo.

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03461",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere orgoglio o soddisfazione per qualcosa.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "4bb34e45d536b6df6fc54554938723c94ea5564231db6cfb1bc098f014039361"
+  },
+  "elapsed": 0.8414507620000222,
+  "error": ""
+}

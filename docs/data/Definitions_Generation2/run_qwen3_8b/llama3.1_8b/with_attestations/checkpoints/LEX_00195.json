@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00195",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Accogliere una richiesta significa darle seguito o convalidarla.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "954e8b5511ad5a747c4fac876d870e12c71ea8e6f840e6a2e76df5c998ce4ff0"
+  },
+  "elapsed": 3.2922289060006733,
+  "error": ""
+}

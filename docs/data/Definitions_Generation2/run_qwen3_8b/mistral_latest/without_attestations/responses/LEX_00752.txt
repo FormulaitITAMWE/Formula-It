@@ -1,0 +1,4 @@
+DEFINITION: Avvicinare si riferisce a muoversi verso qualcosa o qualcuno, in modo da avvicinarsi a esso o a lui/lei.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04706",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Riflettere o sopportare con pazienza e costanza una difficoltà o un impegno, come farebbero gli altri soggetti coinvolti.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "La definizione si basa sull'attestazione e sul significato di \"sottoporre\" nel contesto di un'azione condivisa con altri.",
+    "response_hash": "08ecabacb333e563891acd5a3afb5034e1d5d5589c9f42f1a2599586d79d6e8d"
+  },
+  "elapsed": 6.521878270999878,
+  "error": ""
+}

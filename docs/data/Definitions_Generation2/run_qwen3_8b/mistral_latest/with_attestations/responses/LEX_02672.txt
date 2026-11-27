@@ -1,0 +1,4 @@
+DEFINITION: Impegnarsi significa assumere un impegno o un compromesso, impegnandosi a fare qualcosa o a seguire una determinata azione.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

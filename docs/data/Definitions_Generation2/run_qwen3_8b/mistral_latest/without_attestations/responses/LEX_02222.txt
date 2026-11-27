@@ -1,0 +1,4 @@
+DEFINITION: "Fare politica" significa "adottare o applicare una politica".
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

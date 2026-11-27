@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01973",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Diventare una soluzione comune e accettata.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "4cb608ccea78218751cbc1d6a904ec92f53362b183477fa45929aa9f62a02aeb"
+  },
+  "elapsed": 0.8281561799994961,
+  "error": ""
+}

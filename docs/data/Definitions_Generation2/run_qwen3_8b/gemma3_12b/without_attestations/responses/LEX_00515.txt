@@ -1,0 +1,4 @@
+DEFINITION: Iniziare a fare qualcosa, spesso un'attività o un processo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica l'inizio di un'azione, implicando un'apertura o introduzione a essa.

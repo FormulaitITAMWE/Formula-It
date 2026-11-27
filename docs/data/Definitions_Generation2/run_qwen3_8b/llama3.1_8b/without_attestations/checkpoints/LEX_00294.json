@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00294",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione che indica una posizione o un luogo non incluso in un determinato ambito o insieme.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "56c3ee027b24d9f2e09343bf945a5bba327a0cb861c3715fb5957f9ed42d8edf"
+  },
+  "elapsed": 1.0251270619992283,
+  "error": ""
+}

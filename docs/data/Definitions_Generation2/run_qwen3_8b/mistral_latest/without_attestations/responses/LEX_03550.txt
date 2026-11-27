@@ -1,0 +1,4 @@
+DEFINITION: "Non hanno nulla da temere" significa "non c'è nulla da temere" o "non ci sono motivi per temere".
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: L'espressione è composta da un verbo ausiliare "avere" (hanno) seguito dal verbo "temere" (temere), con l'avverbio "non" (non) che nega l'affermazione e il pronome "nulla" (nulla) che indica l'assenza di qualcosa da temere.

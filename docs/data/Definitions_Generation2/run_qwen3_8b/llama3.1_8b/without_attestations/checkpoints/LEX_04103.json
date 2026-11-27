@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04103",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Assumere un aspetto o una qualità vitale.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "37e15ad3fd9ad6a91c5bbb85ad27f422c0ebc5f43af6f735971fc4232ffccda0"
+  },
+  "elapsed": 0.8486603060009656,
+  "error": ""
+}

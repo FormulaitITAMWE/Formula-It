@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01783",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Effettuare le intercettazioni significa eseguire le operazioni necessarie per registrare o ascoltare le comunicazioni telefoniche o le trasmissioni di dati, spesso in modo clandestino.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "b8d664dc805bc6f3e9109d545c71dfad7284f4bdb42bf24cc91de1f106ef8ff9"
+  },
+  "elapsed": 1.6734433510027884,
+  "error": ""
+}

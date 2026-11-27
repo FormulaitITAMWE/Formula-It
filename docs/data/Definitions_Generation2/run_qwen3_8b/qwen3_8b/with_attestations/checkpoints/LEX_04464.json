@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04464",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione verbale che indica la mancanza di consapevolezza o di riconoscimento di una realtà",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "748684bd2c806cedb729164086e5a5921654fcfe9a57ce0e586de73fffac3ad4"
+  },
+  "elapsed": 1.3892918000019563,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04366",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo che indica l'atto di pubblicare o rendere disponibili nuove versioni di un prodotto o software.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "9589f4ef7920a0ecc43c214a14b0f775b5c5ad55a0c89e165578746efaa00799"
+  },
+  "elapsed": 1.213447513000574,
+  "error": ""
+}

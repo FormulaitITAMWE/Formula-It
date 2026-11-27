@@ -1,0 +1,4 @@
+DEFINITION: Espressione idiomatica che indica una selezione o determinazione di elementi o valori effettuata in modo arbitrario e non sistematico.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: Il significato è ricavabile dal contesto e dalla combinazione dei componenti lessicali.

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04103",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "prendere vita significa iniziare a esistere o a funzionare.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "39d19d8e0a1e9912333e8f4e2c28d4dc3652412a5c95ec128e00020adffb0192"
+  },
+  "elapsed": 0.9359324280012515,
+  "error": ""
+}

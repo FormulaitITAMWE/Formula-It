@@ -1,0 +1,4 @@
+DEFINITION: Risolvere una situazione o un problema con risorse limitate o in modo rapido e autonomo.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: L'espressione implica un'azione di "sbrigare" qualcosa, con l'ausilio di "se" (riflessivo) e "la" (complemento oggetto).

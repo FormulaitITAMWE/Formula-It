@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00752",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo che indica l'azione di avvicinarsi a qualcuno o qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "9b58945359c7ac270ba35759a5f0538a89525a738fe94cd5ec5e9e54a79cfc17"
+  },
+  "elapsed": 0.9091927650006255,
+  "error": ""
+}

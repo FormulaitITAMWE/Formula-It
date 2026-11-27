@@ -1,0 +1,4 @@
+DEFINITION: Pronome riflessivo e aggettivo dimostrativo uniti per intensificare il riferimento a una persona o cosa precedentemente menzionata.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La combinazione "se stesso" indica un'azione compiuta dal soggetto su se stesso, o un riferimento enfatico a se stesso.

@@ -1,0 +1,4 @@
+DEFINITION: Impedire a qualcosa o qualcuno di continuare o di avere successo, privandolo delle risorse necessarie.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'attestazione suggerisce un senso metaforico di privazione o neutralizzazione.

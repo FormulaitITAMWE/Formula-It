@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02232",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "eseguire un rifornimento di beni o risorse",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "aba10d46f6f3ca2f2f8b5ba2c794a4d7288b37f81f385eff307d40fb858e9d24"
+  },
+  "elapsed": 0.8364238260001002,
+  "error": ""
+}

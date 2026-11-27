@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "without_attestations",
+  "definition_hash": "b8df6867c01c8c99",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_03378",
+    "canonical_form": "mi faccio vivo",
+    "candidate": "A",
+    "definition": "Esprimo la mia esistenza o il fatto di essere presente fisicamente.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 2,
+    "total_score_0_12": 8,
+    "operational_A_R_N": "R",
+    "reason": "La definizione è sostanzialmente corretta ma non specifica il contesto comunicativo dell'espressione. L'attestazione mostra un uso informale e colloquiale, ma la definizione è troppo generica.",
+    "source_model": "mistral:latest",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.5931,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_03378_candidate-A.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_03378_candidate-A.txt",
+    "error": ""
+  }
+}

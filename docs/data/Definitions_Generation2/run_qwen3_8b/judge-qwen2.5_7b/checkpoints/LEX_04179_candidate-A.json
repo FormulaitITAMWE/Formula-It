@@ -1,0 +1,28 @@
+{
+  "source_model": "llama3.1:8b",
+  "source_condition": "without_attestations",
+  "definition_hash": "a5cb8d37a8743105",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04179",
+    "canonical_form": "provocato danni",
+    "candidate": "A",
+    "definition": "Subire un danno a causa di un'azione o un comportamento.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 2,
+    "total_score_0_12": 8,
+    "operational_A_R_N": "R",
+    "reason": "La definizione è sostanzialmente corretta ma non specifica il fattore causale, mentre le attestazioni indicano un uso più specifico con un'azione o comportamento causante i danni.",
+    "source_model": "llama3.1:8b",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.6201,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04179_candidate-A.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04179_candidate-A.txt",
+    "error": ""
+  }
+}

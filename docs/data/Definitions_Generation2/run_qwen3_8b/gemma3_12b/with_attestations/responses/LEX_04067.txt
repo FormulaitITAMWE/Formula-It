@@ -1,0 +1,4 @@
+DEFINITION: Attribuire un nome a un luogo, persona o cosa, in riferimento alla sua origine o caratteristica.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica l'atto di denominare qualcosa, spesso in relazione a una sua peculiarità o storia.

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02226",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere un piano d'azione attraverso un'idea o un progetto",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "7ddc8fd59b62ffe67e9b3207b01422f510fb4e1e379303515f5eb0ea5bedd1cc"
+  },
+  "elapsed": 1.2534824659996957,
+  "error": ""
+}

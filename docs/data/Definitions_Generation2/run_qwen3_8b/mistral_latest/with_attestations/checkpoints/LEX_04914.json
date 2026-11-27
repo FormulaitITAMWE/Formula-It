@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04914",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Il tempo perso è la perdita di tempo che un lavoratore può avere durante l'esecuzione di diverse attività a causa della divisione del lavoro.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "e2e2f789e9d38f7f6733fff5dee8d1c86fdd32d401098ec06d4034733cd41579"
+  },
+  "elapsed": 1.6686191350017907,
+  "error": ""
+}

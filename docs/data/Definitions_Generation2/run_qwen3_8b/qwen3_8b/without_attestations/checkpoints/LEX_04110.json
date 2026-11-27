@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04110",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "assumere la responsabilità di un'azione o di un risultato",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "2f792030b3b317cf3e05cefbefb163a2f851b537d81903fb1d834ab4cc11aa96"
+  },
+  "elapsed": 1.0126864750018285,
+  "error": ""
+}

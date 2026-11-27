@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05239",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica un desiderio di parlare senza filtri o censure",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "abb510068de9fca1d4ae8bd31daf9c83170e2c319ef99d9e423d8bed0739a119"
+  },
+  "elapsed": 1.0525646200003393,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica l'azione di rendersi visibile o disponibile
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03378",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Espressione idiomatica che indica la ripresa dei contatti o la manifestazione della propria presenza, spesso dopo un periodo di assenza o silenzio.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'analisi dei componenti e dell'unica attestazione suggerisce un significato di \"riprendere a comunicare\" o \"farsi sentire\".",
+    "response_hash": "b2267c95ccb94ee79329698a25df7f6c320d1ed6cdf75b0a83ae8234c36edc6f"
+  },
+  "elapsed": 6.504342374999396,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Espressione linguistica composta da un sostantivo plurale e un aggettivo che indica una quantità o una grandezza.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

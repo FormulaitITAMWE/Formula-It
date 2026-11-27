@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05142",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione verbale che indica l'atto di comprendere o interpretare qualcosa",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "e283c3944d60c4a155849a516b132cca4046801ebabb46c89a08796e4c0d2ed9"
+  },
+  "elapsed": 0.9670243889995618,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Affrontare e risolvere una situazione o un problema in modo autonomo, cavandosela.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'attestazione mostra un uso in riferimento alla gestione di conseguenze legali o sociali.

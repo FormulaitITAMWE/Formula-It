@@ -1,0 +1,53 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente e severo.
+
+Valuti UNA sola definizione di un'espressione polirematica italiana, confrontandola con la forma e con le attestazioni fornite. Non confrontare altre candidate e non citare fonti esterne.
+
+Assegna un intero da 0 a 3 a ciascun criterio, secondo questa scala.
+
+SEMANTIC (correttezza semantica)
+0 = errata; 1 = parzialmente corretta; 2 = sostanzialmente corretta; 3 = corretta.
+
+ATTESTATION (coerenza con le attestazioni)
+0 = contraddice i contesti; 1 = aderenza debole; 2 = coerente; 3 = pienamente coerente con tutti i contesti.
+
+LEXICOGRAPHIC (qualità lessicografica)
+0 = inutilizzabile; 1 = debole; 2 = adeguata; 3 = chiara, autonoma e non circolare.
+Una definizione circolare, che spiega l'espressione ripetendone la parola principale o il lemma (per esempio «mangiare» definito come «azione di mangiare»), riceve al massimo 1.
+
+SUPPORTED (assenza di informazioni non supportate)
+0 = aggiunte gravi; 1 = aggiunte problematiche; 2 = aggiunte minime; 3 = nessuna informazione non supportata dalle attestazioni.
+
+Usa tutta la scala. Il punteggio 3 è riservato a definizioni senza difetti rilevabili: nel dubbio assegna 2. Non dare lo stesso punteggio a tutti i criteri per inerzia.
+
+Rispondi soltanto nei cinque campi richiesti.
+
+USER PROMPT
+===========
+FORMA: fare politica
+
+ATTESTAZIONI:
+- [7000511_33_MWE1] Eccola al di fuori di Adria ho due mani che continuamente tirano la mia misera giacca ma io non intendevo, e mai l'ho inteso fare Politica.
+- [7000511_41_MWE1] Ma veramente credi che questo loro modo di fare politica sia futuro?
+- [7000580_20_MWE2] Una parte del nostro gruppo si tiene stretta, inconsolabilmente, questa bella esperienza qualcuno e amareggiata.Un 'altra parte prova, "rancore" per tutti e tutto quello che è accaduto, altri si rassegnano e delegano il loro potere a me che ho sempre voluto, non la carena, ma tentare di cambiare questo modo di fare politica che non ascolta più i veri bisogni della gente.
+- [7000706_24_MWE2] Non ho voluto strumentalizzare nessuno, ma siccome anch'io non ho peli sulla lingua, ho detto quello che pensavo e Panetto dovrebbe imparare a far politica, quella rivolta verso la gente, verso i problemi della città, invece ancora una volta brancola nel buio con progetti marziani e con idee sullo sviluppo di Adria che hanno la fantasia di Walt Disney: impraticabili e fuorvianti.
+- [7000543_15_MWE3] (per dargli le notizie, perchè da quando ha compreso che con il suo modo di scrivere... sono io che seguo il blog per suo conto riportando il suo pensiero) perchè mio padre abbia voluto affrontare questa avventura; si, lui che non ha mai amato la vita pubblica, che ha avuto sempre un diniego per la politica rifiutando ben più remunerati incarichi offerti da politici che nemmeno vi immaginate ad adria e il sig Ferrarese lo sa, si lui che... che ha sempre rinnegato in tutti questi anni il cambiamento attraverso la politica, si lui che io vorrei aver più a casa con noi, si lui che diceva che i po
+- [7000580_13_MWE3] Non è stato facile farsi anticipatori di un nuovo modo di fare politica, una politica che puntasse al rinnovamento non solo economico, ambientale, sociale ma anche un cambiamento delle coscienze, la cultura come mezzo di trasformazione, volevamo che i libri avrebbero cercato il singolo individuo per aiutarlo a riconoscersi... perché la nostra comunità così come ci viene rappresentata, in particolar modo dai futuri candidati sindaci, è una rappresentazione che porta inevitabilmente al collasso liquido delle relazioni proprio perché non rappresenta neanche lontanamente i veri bisogni di Adria in
+
+DEFINIZIONE:
+Agire, operare o comportarsi nel contesto della vita pubblica e delle istituzioni politiche, spesso con l'intento di influenzare decisioni o raggiungere obiettivi specifici.
+
+Compila esattamente questi cinque campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- REASON deve indicare il difetto principale (oppure "nessun difetto"), massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

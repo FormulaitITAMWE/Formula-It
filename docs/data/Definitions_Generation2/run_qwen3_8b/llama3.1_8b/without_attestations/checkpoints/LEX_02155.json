@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02155",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Fare come se non si facesse nulla, fingere di non essere interessati o di non fare nulla.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "0fe4c287617b22739c8398bb5db4b81b00209bf6c54c3c32bd96e9a0ee34005c"
+  },
+  "elapsed": 0.9381127220003691,
+  "error": ""
+}

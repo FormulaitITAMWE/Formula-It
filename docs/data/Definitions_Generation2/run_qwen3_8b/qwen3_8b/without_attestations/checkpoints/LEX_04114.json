@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04114",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere preoccupazione per un evento o una situazione",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "681fa759c1743366c604f1ba7d5378def36abb56b4c29f28559534dc0365f737"
+  },
+  "elapsed": 0.8539022129989462,
+  "error": ""
+}

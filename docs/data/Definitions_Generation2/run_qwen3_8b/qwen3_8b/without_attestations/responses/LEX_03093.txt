@@ -1,0 +1,4 @@
+DEFINITION: persona che ha conseguito un titolo accademico e ha vinto una competizione
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

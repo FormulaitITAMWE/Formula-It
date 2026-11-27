@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00679",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Avere il minimo di impatto significa avere un'azione o un effetto che ha il minimo impatto possibile su qualcosa o qualcuno.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "3ad608b9e7fb2acd5ef07793793a8f2e65e06a7c2b5babd4ed030cba8cdd0fb8"
+  },
+  "elapsed": 1.394085100000666,
+  "error": ""
+}

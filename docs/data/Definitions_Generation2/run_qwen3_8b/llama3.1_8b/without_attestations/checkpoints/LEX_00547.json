@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00547",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Raggiungere lo stadio finale di una competizione elettorale.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "aa465648ba18f39aa2d2592d80dd621a0c80938cbdd51ee097f32bffcc16053a"
+  },
+  "elapsed": 75.23076676799974,
+  "error": ""
+}

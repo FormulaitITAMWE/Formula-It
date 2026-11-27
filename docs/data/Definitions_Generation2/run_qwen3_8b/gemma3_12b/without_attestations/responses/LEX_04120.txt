@@ -1,0 +1,4 @@
+DEFINITION: Mostrava o evidenziava difficoltà o inconvenienti significativi.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Si basa sulla combinazione di "presentare" (nel senso di mostrare) e "problemi".

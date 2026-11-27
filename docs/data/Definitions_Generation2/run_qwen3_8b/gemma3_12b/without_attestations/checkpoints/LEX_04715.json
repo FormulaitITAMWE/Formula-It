@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04715",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Attaccare verbalmente o criticare aspramente qualcuno, senza ritegno.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione combina l'azione di \"sparare\" con il termine \"zero\" per indicare un attacco diretto e indiscriminato.",
+    "response_hash": "e0d05a8cdf7d399372b000b20e8672e754c6d6e1ed67e7f24a5f2b3c6793061f"
+  },
+  "elapsed": 89.06763233099628,
+  "error": ""
+}

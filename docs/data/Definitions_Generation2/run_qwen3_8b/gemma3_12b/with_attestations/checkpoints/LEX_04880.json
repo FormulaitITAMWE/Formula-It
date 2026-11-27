@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04880",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Impedire a qualcosa o qualcuno di continuare o di avere successo, privandolo delle risorse necessarie.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'attestazione suggerisce un senso metaforico di privazione o neutralizzazione.",
+    "response_hash": "08872b1a650e4815c520d6cfd8d2d30b1e92852f3cf9aeacfd05af1d63623020"
+  },
+  "elapsed": 58.83039212100266,
+  "error": ""
+}

@@ -1,0 +1,5 @@
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna
+DEFINITION: "in buono parte" è un'espressione polirematica che indica che qualcosa ha una qualità positiva in una parte significativa, ma non necessariamente in tutta la sua estensione.
+Esempio: "Il progetto è in buono parte realizzabile, ma ci sono alcuni problemi da risolvere."

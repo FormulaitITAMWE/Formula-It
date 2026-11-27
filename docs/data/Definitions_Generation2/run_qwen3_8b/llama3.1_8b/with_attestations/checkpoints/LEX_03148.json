@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03148",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione che indica un servizio di trasporto a basso costo.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "cc22cefb23d55a55a7aeb6e8ad9a4f009582e65c48a68927e2097376ccbca309"
+  },
+  "elapsed": 0.8746645749997697,
+  "error": ""
+}

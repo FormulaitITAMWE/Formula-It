@@ -1,0 +1,4 @@
+DEFINITION: Occuparsi di qualcuno o qualcosa per il suo bene o per evitare problemi.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

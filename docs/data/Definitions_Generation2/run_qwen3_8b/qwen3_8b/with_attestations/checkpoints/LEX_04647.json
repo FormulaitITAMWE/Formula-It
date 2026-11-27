@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04647",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "indicare che qualcuno o qualcosa si è reso visibile o riconoscibile",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "6f3c04767cea222c07dd155da835796d56cf0616d94c687b9c093f7a37f0e13a"
+  },
+  "elapsed": 1.7743410549992404,
+  "error": ""
+}

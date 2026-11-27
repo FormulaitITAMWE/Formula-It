@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02227",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "azione di provocare con forza attraverso discorsi o comportamenti",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "d084a80af0c503dc62a72e866923f416b594631f3a9d1de67439bcb1fe4f85d9"
+  },
+  "elapsed": 1.4564329679997172,
+  "error": ""
+}

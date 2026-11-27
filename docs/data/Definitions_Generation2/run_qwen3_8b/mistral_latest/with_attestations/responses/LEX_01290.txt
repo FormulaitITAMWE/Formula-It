@@ -1,0 +1,4 @@
+DEFINITION: Si costituire significa istituirsi o formarsi in qualità di ente o organo, come dimostrato nei casi di Comitati Antirumore, Comune di Vetralla e Comune di Adria.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

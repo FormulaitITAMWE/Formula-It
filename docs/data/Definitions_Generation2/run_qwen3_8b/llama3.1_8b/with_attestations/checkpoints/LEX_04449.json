@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04449",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione idiomatica che indica cose fastidiose o sgradevoli.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "6a83b78808692c7772198e3e2956267804da79934d14e990d618d45fc7c30b55"
+  },
+  "elapsed": 0.9486330939980689,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Trascinare o condurre qualcosa o qualcuno con sé, mantenendolo in una posizione arretrata rispetto a chi agisce.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un movimento in cui un elemento segue un altro, implicando una relazione di dipendenza o controllo.

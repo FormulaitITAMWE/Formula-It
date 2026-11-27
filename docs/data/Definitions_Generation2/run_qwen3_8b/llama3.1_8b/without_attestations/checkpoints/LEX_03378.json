@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03378",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere la propria presenza o attività in un contesto.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "78593ab41fc71060b802ccb36916b6d4abea499e7abc23b1f25280cb4e4458a1"
+  },
+  "elapsed": 0.8364744549980969,
+  "error": ""
+}

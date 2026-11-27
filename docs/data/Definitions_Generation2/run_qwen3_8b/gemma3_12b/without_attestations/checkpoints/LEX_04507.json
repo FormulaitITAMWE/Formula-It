@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04507",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Inizia improvvisamente e con forza, liberando energia o movimento represso.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Descrive l'azione espressa dal verbo composto, tenendo conto del pronome riflessivo.",
+    "response_hash": "4d48040c143452a7fac384056517a4777d176f82ac38766cb79703ce82d0fba5"
+  },
+  "elapsed": 5.472381965002569,
+  "error": ""
+}

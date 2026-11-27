@@ -1,0 +1,28 @@
+{
+  "source_model": "qwen3:8b",
+  "source_condition": "with_attestations",
+  "definition_hash": "c372de487825c809",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_02226",
+    "canonical_form": "fare un programma",
+    "candidate": "A",
+    "definition": "esprimere un piano d'azione attraverso un'idea o un progetto",
+    "semantic_0_3": 2,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 2,
+    "total_score_0_12": 8,
+    "operational_A_R_N": "R",
+    "reason": "La definizione è sostanzialmente corretta ma manca precisione. L'idea di \"esprimere un piano d'azione attraverso un'idea o un progetto\" è troppo vaga e potrebbe essere confusa con altre definizioni.",
+    "source_model": "qwen3:8b",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.7117,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_02226_candidate-A.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_02226_candidate-A.txt",
+    "error": ""
+  }
+}

@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione manca di specificità sul contesto sportivo e non è circolare, ma non è del tutto chiara senza contesto.

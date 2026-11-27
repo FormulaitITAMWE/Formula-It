@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02500",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo che significa spiegare o rendere giustificabile qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "b34bf2fdb4359145a47329a8190051e016d739ded732d5547632b963cc71f556"
+  },
+  "elapsed": 0.8366572949998954,
+  "error": ""
+}

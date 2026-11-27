@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04507",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Esprimere un'azione improvvisa e vigorosa, spesso con connotazione positiva di esuberanza o talento.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Deriva dalla combinazione del pronome riflessivo \"si\" e del verbo \"scatenare\", come evidenziato dall'attestazione fornita.",
+    "response_hash": "92d706adcb10a0970cc3185272d60844d1a26e2bc9f632f54aa16b9ae5a75b9c"
+  },
+  "elapsed": 95.0433182270026,
+  "error": ""
+}

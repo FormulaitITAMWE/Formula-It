@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02534",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Espressione polirematica che indica l'espressione di gratitudine o riconoscimento verso qualcuno, utilizzata dopo un'azione o un favore ricevuto.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "7fdb6dc8b16b0ea55d58c04518e6436d6978b9a3ca4100e0dd67889955be9c5e"
+  },
+  "elapsed": 1.582793171000958,
+  "error": ""
+}

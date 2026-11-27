@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01485",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Dare alla città questo nuovo status significa conferire a essa un determinato stato o rango.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "ad10af8023ee6aa259008b44e386f20e49d1a2c8864ad1b61629272938beeb60"
+  },
+  "elapsed": 1.0752571080010966,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03703",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Spazio aperto, luogo pubblico o privato non chiuso o delimitato.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'attestazione fornita indica che \"open\" è utilizzato come aggettivo per descrivere un \"space\" (luogo) aperto.",
+    "response_hash": "929205e64cfde9e657fa3a7214bc34514f9311eec2c0cece0bd472b5bf7f8e41"
+  },
+  "elapsed": 1.630419195000286,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03950",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Formula espressiva che indica una quantità considerata come plurale, pur riferendosi a un singolo elemento.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'analisi dei componenti suggerisce una costruzione complessa, ma il significato può essere desunto dalla combinazione dei termini.",
+    "response_hash": "d946fc8194dfc64d615823349d3f83d93320fd2426df307a183e7aa686216863"
+  },
+  "elapsed": 5.635259552000207,
+  "error": ""
+}

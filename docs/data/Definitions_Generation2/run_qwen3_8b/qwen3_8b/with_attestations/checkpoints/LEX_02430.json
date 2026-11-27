@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02430",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "Esprimere una deviazione dal discorso principale",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "0449b24ec26e2044b9b7683bddb54789cc9c4cc4137daf67de1e1626a4d53a4d"
+  },
+  "elapsed": 1.2233287650014972,
+  "error": ""
+}

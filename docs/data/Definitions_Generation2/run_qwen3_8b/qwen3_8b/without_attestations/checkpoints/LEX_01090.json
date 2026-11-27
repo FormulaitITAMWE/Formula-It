@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01090",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica l'azione di posizionarsi o introdursi in un contesto",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "ef4b5702f2c9cdce049535bd36adcb9eb0072147a4fb5806e4ed19c02312881e"
+  },
+  "elapsed": 1.1651558470002783,
+  "error": ""
+}

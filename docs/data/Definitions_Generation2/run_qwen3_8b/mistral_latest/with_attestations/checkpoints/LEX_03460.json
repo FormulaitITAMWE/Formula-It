@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03460",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"passare di tutti i colori\" è un'espressione polirematica che significa \"essere in tutte le varie condizioni o situazioni\". Esempio: \"abbiam passate di tutti i colori in questa casa\" significa \"abbiamo passato attraverso tutte le varie condizioni o situazioni in questa casa\".",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "Definizione basata sull'attestazione fornita. DEFINITION: \"passare di tutti i colori\" è un'espressione polirematica che significa \"essere in tutte le varie condizioni o situazioni\". Esempio: \"abbiam passate di tutti i colori in questa casa\" significa \"abbiamo passato attraverso tutte le varie condizioni o situazioni in questa casa\".",
+    "response_hash": "31e0d5499a917e616af051d42ecaa9ab3b87654f1853aa0fb1b82417e1ed2859"
+  },
+  "elapsed": 2.3668858359997103,
+  "error": ""
+}

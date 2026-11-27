@@ -1,0 +1,53 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente e severo.
+
+Valuti UNA sola definizione di un'espressione polirematica italiana, confrontandola con la forma e con le attestazioni fornite. Non confrontare altre candidate e non citare fonti esterne.
+
+Assegna un intero da 0 a 3 a ciascun criterio, secondo questa scala.
+
+SEMANTIC (correttezza semantica)
+0 = errata; 1 = parzialmente corretta; 2 = sostanzialmente corretta; 3 = corretta.
+
+ATTESTATION (coerenza con le attestazioni)
+0 = contraddice i contesti; 1 = aderenza debole; 2 = coerente; 3 = pienamente coerente con tutti i contesti.
+
+LEXICOGRAPHIC (qualità lessicografica)
+0 = inutilizzabile; 1 = debole; 2 = adeguata; 3 = chiara, autonoma e non circolare.
+Una definizione circolare, che spiega l'espressione ripetendone la parola principale o il lemma (per esempio «mangiare» definito come «azione di mangiare»), riceve al massimo 1.
+
+SUPPORTED (assenza di informazioni non supportate)
+0 = aggiunte gravi; 1 = aggiunte problematiche; 2 = aggiunte minime; 3 = nessuna informazione non supportata dalle attestazioni.
+
+Usa tutta la scala. Il punteggio 3 è riservato a definizioni senza difetti rilevabili: nel dubbio assegna 2. Non dare lo stesso punteggio a tutti i criteri per inerzia.
+
+Rispondi soltanto nei cinque campi richiesti.
+
+USER PROMPT
+===========
+FORMA: Si rivolge
+
+ATTESTAZIONI:
+- [6001009_23_MWE1] A Varsavia e in tutto lo Stato a mezzogiorno si sono rivolte al cielo migliaia di braccia unite per formare una catena della vita simbolica che attraverserà tutta la Polonia che rimarrà in lutto sino al giorno dei funerali.
+- [7000560_10_MWE3] noi avremmo il vantaggio di essere convenienti perchè area dove la vita costa poco. a proposito: vanno bene i paroloni, ma chi si deve rivolgere alla gente deve parlare come la gente. questo è segno distintivo di umiltà ed intelligenza.
+- [7000873_62_MWE1] Io proporrei, con dovuto rispetto, che i cittadini adriesi che accolgono benevolmente queste persone, di costituire un gruppo affiatato e di far sapere ai zingari che da loro devono rivolgersi il sabato o altri giorni, per richieste di denaro.
+- [6001618_4_MWE1] Il proprietario della Minardi Paul Stoddart si rivolge alla magistratura ottenendo una ingiunzione che gli consenta di partecipare, ma successivamente ritorna sui suoi passi e accetta di ritirare l'ingiunzione e di fare rapide modifiche alle sue vetture.
+- [6002888_2_MWE1] Nell'ambito di una inchiesta nei confronti del collettivo anarchico Crocenera, il 15 giugno 2004 la polizia postale si è rivolta al provider Aruba per avere accesso al server che ospita le caselle di posta del collettivo; il server è quello dell'associazione Investici, titolare dei domini e.
+- [7000820_16_MWE1] Si rivolge al consigliere Rondina sulla minaccia di tirare fuori scheletri dagli armadi ogni volta che verranno poste delle argomentazioni.
+
+DEFINIZIONE:
+Si rivolge significa rivolgere la parola a qualcuno, generalmente in un contesto formale o ufficiale.
+
+Compila esattamente questi cinque campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- REASON deve indicare il difetto principale (oppure "nessun difetto"), massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

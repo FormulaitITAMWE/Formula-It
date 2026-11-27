@@ -1,0 +1,4 @@
+DEFINITION: assumere la responsabilità per un atto o una decisione
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

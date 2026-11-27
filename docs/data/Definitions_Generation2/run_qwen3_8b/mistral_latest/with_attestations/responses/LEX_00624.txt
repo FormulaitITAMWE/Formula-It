@@ -1,0 +1,4 @@
+DEFINITION: Avere modo implica avere la possibilità o l'occasione di fare qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è attestata nel testo "non non ho ancora avuto modo quindi" dove "modo" indica la possibilità o l'occasione.

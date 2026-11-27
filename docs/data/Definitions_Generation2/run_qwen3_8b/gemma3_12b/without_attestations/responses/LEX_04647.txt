@@ -1,0 +1,4 @@
+DEFINITION: Venire a galla, rendersi visibili o noti.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'espressione implica una rivelazione o una manifestazione che prima era nascosta.

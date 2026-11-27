@@ -1,0 +1,4 @@
+DEFINITION: Area di lavoro o di attività caratterizzata da una disposizione ampia e aperta, senza pareti divisorie.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'attestazione suggerisce un contesto di ambiente fisico. La POS del secondo componente è incerta, ma "space" in questo contesto assume valore di nome.

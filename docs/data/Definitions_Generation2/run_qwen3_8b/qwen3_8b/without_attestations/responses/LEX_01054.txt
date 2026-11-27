@@ -1,0 +1,4 @@
+DEFINITION: espressione verbale per chiedere scusa
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

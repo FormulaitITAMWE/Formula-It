@@ -1,0 +1,4 @@
+DEFINITION: espressione preposizionale che indica una scelta effettuata
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

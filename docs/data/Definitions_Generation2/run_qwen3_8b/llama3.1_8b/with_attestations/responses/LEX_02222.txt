@@ -1,0 +1,4 @@
+DEFINITION: Fare politica significa intraprendere azioni o comportamenti finalizzati a influenzare o cambiare la politica o la gestione di un'istituzione o di un territorio.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

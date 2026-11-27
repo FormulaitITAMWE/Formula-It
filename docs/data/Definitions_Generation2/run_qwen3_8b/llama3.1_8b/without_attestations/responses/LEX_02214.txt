@@ -1,0 +1,4 @@
+DEFINITION: Esprimere l'idea che alcuni elementi fanno parte di un insieme o di un gruppo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

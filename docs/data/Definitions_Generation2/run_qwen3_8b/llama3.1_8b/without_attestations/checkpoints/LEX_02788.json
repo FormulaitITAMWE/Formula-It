@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02788",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione che indica una posizione centrale o intermedia.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "22c1cd7716880527deea5254d1403111d678499bae0b6682ab091520b24bbbd6"
+  },
+  "elapsed": 0.7912780289989314,
+  "error": ""
+}

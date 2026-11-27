@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02329",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione che indica un ragionamento o un discorso privo di relazione con la realtà o con gli altri aspetti considerati.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "Nessuna",
+    "response_hash": "010c0f2ba5f9d7d800ae11660fdb7bb5c808833ff67305c2228ad50e532e4338"
+  },
+  "elapsed": 1.2746177070002886,
+  "error": ""
+}

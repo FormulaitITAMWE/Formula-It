@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03741",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica un costo o conseguenza da sostenere per un'azione",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "460718701a396d72a68efdab38893aa25a3225be589c085758bb057683683869"
+  },
+  "elapsed": 1.4883719900026335,
+  "error": ""
+}

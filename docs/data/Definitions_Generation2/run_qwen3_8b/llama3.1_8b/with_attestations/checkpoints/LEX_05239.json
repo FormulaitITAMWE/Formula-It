@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05239",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione polirematica che significa \"dirci tutta la verità\" o \"essere sinceri fino in fondo\".",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "6ead5c6416531cad8cd972eb3c81408a7b1cb8b19c59b4c6fe3fe0a7ff957a00"
+  },
+  "elapsed": 1.1426415679998172,
+  "error": ""
+}

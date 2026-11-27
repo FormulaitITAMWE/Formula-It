@@ -1,0 +1,4 @@
+DEFINITION: Provocare emozioni o impressioni.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

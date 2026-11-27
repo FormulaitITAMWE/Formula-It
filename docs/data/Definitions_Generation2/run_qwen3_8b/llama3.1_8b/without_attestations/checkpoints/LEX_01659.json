@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01659",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere un'opinione o un giudizio su qualcuno.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "5f4256f34afb6ff685b7f098776633437611dd4ecb9f3b12cb6c89da989d2c2b"
+  },
+  "elapsed": 0.8678380919991469,
+  "error": ""
+}

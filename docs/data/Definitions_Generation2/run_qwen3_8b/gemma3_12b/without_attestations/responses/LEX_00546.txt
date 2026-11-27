@@ -1,0 +1,4 @@
+DEFINITION: Esprime il raggiungimento di un limite o di una situazione estrema.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un'azione che si protrae fino a un punto limite.

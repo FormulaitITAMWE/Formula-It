@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05124",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "indicare che qualcosa accade appena al di fuori di un limite",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "b72f7955c9a78aba6cddd92cce1da845132428770ae241573194e88909b7dba3"
+  },
+  "elapsed": 0.9241782059980324,
+  "error": ""
+}

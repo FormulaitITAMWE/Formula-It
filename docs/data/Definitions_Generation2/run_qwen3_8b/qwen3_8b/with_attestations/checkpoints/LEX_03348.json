@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03348",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere un'idea di preoccupazione o tensione causata da una situazione",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "288330f1589ede37db5688522c39cbb4179a6d8a3e8bcf9ac2eaab7952009e0a"
+  },
+  "elapsed": 1.105838933999621,
+  "error": ""
+}

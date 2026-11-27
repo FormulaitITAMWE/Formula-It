@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01659",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Espressione impersonale che indica l'argomento, la questione o la persona di cui si sta parlando.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione introduce un riferimento a qualcosa di specifico precedentemente menzionato o implicito.",
+    "response_hash": "a9741d576c6f60e9078405582bb4f7e2508f2fb80d0e904e9c0c111e57b61c5a"
+  },
+  "elapsed": 7.493727315999422,
+  "error": ""
+}

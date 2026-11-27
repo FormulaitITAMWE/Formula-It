@@ -1,0 +1,4 @@
+DEFINITION: "Prendere vita" significa prendere forma, esistere o essere creato, spesso in un contesto di nascita o sviluppo di qualcosa di nuovo o di ripristino di qualcosa che era stato distrutto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione è basata sulle attestazioni fornite, che mostrano l'uso del verbo "prendere" con il significato di "prendere forma" o "esistere" in relazione al sostantivo "vita".

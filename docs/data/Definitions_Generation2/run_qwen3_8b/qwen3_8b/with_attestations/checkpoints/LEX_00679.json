@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00679",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "avere un impatto ridotto o limitato",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "607640e7dfe89764d6d6bf5d852e77ffac72e9432c70928418b83c2d9d389191"
+  },
+  "elapsed": 0.9089434359993902,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02672",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Assumersi un impegno o un obbligo.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "18a37f0145ae2e360946a072c2c1fa462c8e1b92133906680a2f5f95fc4a73ac"
+  },
+  "elapsed": 0.8249670019977202,
+  "error": ""
+}

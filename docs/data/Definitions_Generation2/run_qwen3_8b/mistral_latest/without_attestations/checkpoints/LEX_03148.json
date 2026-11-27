@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03148",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Low cost\" è un'espressione polirematica che indica un prezzo o un costo basso.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "05af36aa81de7b33a18a7cbc66d35e9606558440f23bef20ac4c50de88fe6571"
+  },
+  "elapsed": 1.1012455870004487,
+  "error": ""
+}

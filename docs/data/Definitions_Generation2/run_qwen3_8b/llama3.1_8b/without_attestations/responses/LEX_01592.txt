@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica la posizione di qualcosa rispetto a qualcos'altro, in particolare la parte anteriore o opposta.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

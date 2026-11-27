@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "with_attestations",
+  "definition_hash": "f1ec1dc10e338195",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_00546",
+    "canonical_form": "arriva perfino a",
+    "candidate": "E",
+    "definition": "Arriva perfino a esprime l'arrivo a un punto estremo, oltre al normale limite di aspettative o di possibilità.",
+    "semantic_0_3": 3,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 3,
+    "supported_0_3": 3,
+    "total_score_0_12": 12,
+    "operational_A_R_N": "A",
+    "reason": "Nessun difetto rilevabile. La definizione è chiara e corrisponde bene alle attestazioni fornite.",
+    "source_model": "mistral:latest",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.1252,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_00546_candidate-E.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_00546_candidate-E.txt",
+    "error": ""
+  }
+}

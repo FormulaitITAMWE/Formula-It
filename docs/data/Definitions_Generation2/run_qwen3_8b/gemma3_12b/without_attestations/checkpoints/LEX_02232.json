@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02232",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Assicurarsi provviste, in particolare di carburante o beni necessari.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica un'azione che implica l'ottenimento di qualcosa di richiesto.",
+    "response_hash": "a491999ce58b8c1763cbf18d37207ae6464ddccc2956fc5113e00f4efc9342a6"
+  },
+  "elapsed": 4.979117322000093,
+  "error": ""
+}

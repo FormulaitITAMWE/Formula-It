@@ -1,0 +1,4 @@
+DEFINITION: Concesso, permesso, rendendo possibile l'ingresso o l'azione di qualcos'altro.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Deriva dalla combinazione di "lasciare" (nel senso di permettere) e "spazio" (inteso come area disponibile).

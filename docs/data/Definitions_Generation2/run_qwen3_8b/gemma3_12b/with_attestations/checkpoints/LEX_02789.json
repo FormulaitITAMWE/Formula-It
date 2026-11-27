@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02789",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Espressione che indica una posizione intermedia o inclusa tra elementi.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "La frase \"in mezzo ai mondi o no\" suggerisce una collocazione tra diverse realtà.",
+    "response_hash": "1ff4d669f82139d850057d13f1a7edcb3df84fc09a13d444a254af0396516d6f"
+  },
+  "elapsed": 4.6593041490014,
+  "error": ""
+}

@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è sostanzialmente corretta ma troppo generica, non cattura l'aspetto più specifico di "fare politica" come attività concreta e spesso controversa.

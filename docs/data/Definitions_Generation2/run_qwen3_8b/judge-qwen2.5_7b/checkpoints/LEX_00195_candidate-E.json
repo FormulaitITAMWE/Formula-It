@@ -1,0 +1,28 @@
+{
+  "source_model": "qwen3:8b",
+  "source_condition": "with_attestations",
+  "definition_hash": "72df94c872e34f8a",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_00195",
+    "canonical_form": "accogliendo la richiesta",
+    "candidate": "E",
+    "definition": "Accogliendo la richiesta significa decidere di adottare una richiesta in modo positivo e ufficialmente.",
+    "semantic_0_3": 3,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 3,
+    "supported_0_3": 3,
+    "total_score_0_12": 12,
+    "operational_A_R_N": "A",
+    "reason": "Definizione chiara e coerente con l'esempio fornito.",
+    "source_model": "qwen3:8b",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 0.9428,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_00195_candidate-E.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_00195_candidate-E.txt",
+    "error": ""
+  }
+}

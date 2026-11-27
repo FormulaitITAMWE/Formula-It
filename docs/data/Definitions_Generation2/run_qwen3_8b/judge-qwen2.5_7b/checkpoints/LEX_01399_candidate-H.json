@@ -1,0 +1,28 @@
+{
+  "source_model": "qwen3:8b",
+  "source_condition": "with_attestations",
+  "definition_hash": "8a3cc449a2146370",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_01399",
+    "canonical_form": "dare esami",
+    "candidate": "H",
+    "definition": "dare esami è un'espressione che indica l'atto di proporre o condurre un esame.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 2,
+    "total_score_0_12": 8,
+    "operational_A_R_N": "R",
+    "reason": "La definizione è sostanzialmente corretta ma non specifica se si tratta di esami accademici o di altri tipi di esami.",
+    "source_model": "qwen3:8b",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.2988,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_01399_candidate-H.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_01399_candidate-H.txt",
+    "error": ""
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02174",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Il verbo \"fatto\" indica un atto compiuto nel tempo, con il significato di \"avere fatto qualcosa\".",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "7dd5d51e6329f72a1cff649f028b4c68612ac03a6a5b08f2113e2c44b5a8173f"
+  },
+  "elapsed": 1.2529722239996772,
+  "error": ""
+}

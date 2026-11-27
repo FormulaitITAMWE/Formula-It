@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica formata da "avete", "un'" e "idea", utilizzata per esprimere un concetto o un pensiero.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: Nessuna

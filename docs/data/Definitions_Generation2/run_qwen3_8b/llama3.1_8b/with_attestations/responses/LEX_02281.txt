@@ -1,0 +1,4 @@
+DEFINITION: Farsi mantenere significa ricevere il sostegno economico o materiale da qualcuno.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: Nessuna

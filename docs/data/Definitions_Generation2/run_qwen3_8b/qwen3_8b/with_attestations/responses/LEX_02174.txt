@@ -1,0 +1,4 @@
+DEFINITION: espletare un periodo di tempo determinato
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

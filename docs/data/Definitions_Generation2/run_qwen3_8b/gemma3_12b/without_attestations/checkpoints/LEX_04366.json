@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04366",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Pubblicheranno nuove edizioni o aggiornamenti di un'opera o prodotto.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Combinazione di \"rilasciare\" (dare, fornire) e \"versioni\" (edizioni), indica l'atto di rendere disponibili diverse iterazioni.",
+    "response_hash": "5075be1c0ce279f60de87119896b74663f31f5498012fa7a0a8b7515f41bd8cd"
+  },
+  "elapsed": 111.97925962900626,
+  "error": ""
+}

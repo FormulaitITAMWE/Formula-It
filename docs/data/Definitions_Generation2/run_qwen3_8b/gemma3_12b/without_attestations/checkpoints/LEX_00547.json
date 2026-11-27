@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00547",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Raggiungere la fase finale di un'elezione, in cui si vota tra i due candidati più votati.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica il superamento di una soglia elettorale per accedere a una seconda votazione.",
+    "response_hash": "62442f5e674d33fe063ba2c4b10b28ffac282f4ee9ff1f588c2e7dc484554c5e"
+  },
+  "elapsed": 75.42025404300512,
+  "error": ""
+}

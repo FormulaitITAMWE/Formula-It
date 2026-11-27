@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04005",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Trascinare con sé, comportare come conseguenza o effetto negativo.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'attestazione mostra un significato di \"comportare\" un problema.",
+    "response_hash": "8f7c9bed88c6c48f5372beb92edff8d2141e0d54cbeb720d083d102ab77c0345"
+  },
+  "elapsed": 68.60506282200004,
+  "error": ""
+}

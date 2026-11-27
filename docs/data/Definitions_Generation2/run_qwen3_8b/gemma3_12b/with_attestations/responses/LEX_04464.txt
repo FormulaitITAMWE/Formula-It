@@ -1,0 +1,4 @@
+DEFINITION: Non rendersi conto di una situazione, spesso con implicazione di una presa di coscienza tardiva o di un errore di valutazione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Deriva dalla combinazione del pronome "si" e del verbo "accorgersi".

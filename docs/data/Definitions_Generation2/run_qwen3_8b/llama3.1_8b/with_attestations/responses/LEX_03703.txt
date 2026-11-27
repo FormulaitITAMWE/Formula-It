@@ -1,0 +1,4 @@
+DEFINITION: Spazio aperto.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: nessuna

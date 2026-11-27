@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 0
+REASON: La definizione è parzialmente corretta ma non esauriente, poiché non cattura l'idea di non dormire. L'attestazione conferma che si tratta di non dormire, non di non guardare.

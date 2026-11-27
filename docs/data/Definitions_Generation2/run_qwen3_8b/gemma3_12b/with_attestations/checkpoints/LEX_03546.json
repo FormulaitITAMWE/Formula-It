@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03546",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Espressione idiomatica che indica ignoranza o mancanza di conoscenza su un determinato argomento o persona.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è formata da elementi lessicali indipendenti che, combinati, assumono un significato specifico e non desumibile dalle loro singole accezioni.",
+    "response_hash": "216a08f3201e0a336f43314f3273c2bf3c76b5020fe4a1c5c12294725e756946"
+  },
+  "elapsed": 6.408297804999165,
+  "error": ""
+}

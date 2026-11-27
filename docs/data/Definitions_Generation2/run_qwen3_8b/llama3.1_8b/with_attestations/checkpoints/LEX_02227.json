@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02227",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Fattuire provocazioni forti.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "6f65dec3223a21aa9b627330f87b3bed1832424bb6f0a83bb6d33c46b668a031"
+  },
+  "elapsed": 0.7158998030026851,
+  "error": ""
+}

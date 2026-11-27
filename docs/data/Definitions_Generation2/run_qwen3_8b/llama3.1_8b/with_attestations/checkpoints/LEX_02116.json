@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02116",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Fornire informazioni chiare e precise su un argomento.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "f6cfe7713306e6ddc7550e51573105abec70d4adc7ca65d30dd5e4a6c27886a7"
+  },
+  "elapsed": 0.8385356870021496,
+  "error": ""
+}

@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 0
+REASON: La definizione introduce concetti non presenti nell'esempio, come "uscire in modo imprevisto o improvviso", che non sono rilevanti per la comprensione dell'espressione.

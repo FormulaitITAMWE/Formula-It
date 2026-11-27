@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03093",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Laureatosi vincitore è un aggettivo composto che indica un laureato che ha vinto un concorso o un premio.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "43a33feaf5fa1fb80f0bcb68144b9eca2251c6b8533aee3dec2267be2ac4c371"
+  },
+  "elapsed": 1.258118405003188,
+  "error": ""
+}

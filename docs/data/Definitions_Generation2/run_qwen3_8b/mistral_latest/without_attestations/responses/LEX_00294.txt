@@ -1,0 +1,5 @@
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Definizione basata sui componenti forniti.
+DEFINITION: Preposizione composta che indica una posizione o una direzione all'esterno di qualcosa.
+Esempio: "Al di fuori della stanza" (in una posizione all'esterno della stanza).

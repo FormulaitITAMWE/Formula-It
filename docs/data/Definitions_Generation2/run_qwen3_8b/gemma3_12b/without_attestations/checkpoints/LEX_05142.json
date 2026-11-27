@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05142",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Esortare qualcuno a riflettere o a comprendere una situazione.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'espressione combina un sostantivo (valle) con una preposizione e un verbo, creando un'espressione idiomatica.",
+    "response_hash": "3166c51d848913fd0d66a91ec857d1c5b85bdb4650c8b7bfcd8cdac295128993"
+  },
+  "elapsed": 5.510308687000361,
+  "error": ""
+}

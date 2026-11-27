@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04120",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere la presenza di difficoltà o inconvenienti.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "52c6710925a2ea2141ce79d557088e2fee93da0b3b9456a1857c6c420ee0469f"
+  },
+  "elapsed": 0.8125141840027936,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: "Si fare mantenere" significa mantenere qualcuno in una situazione o in una condizione, attraverso l'uso della forza o della manipolazione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è attestata nel testo "Accattone si fa mantenere da una prostituta, Maddalena, 'sottratta' ad un napoletano finito in carcere."

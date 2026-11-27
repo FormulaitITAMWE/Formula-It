@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03564",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica un periodo di veglia prolungata",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "6203cc8d4704ad754b9880fb7e1671f23865b078aff0d179c0ad9d8ad7ce7510"
+  },
+  "elapsed": 0.8716129999993427,
+  "error": ""
+}

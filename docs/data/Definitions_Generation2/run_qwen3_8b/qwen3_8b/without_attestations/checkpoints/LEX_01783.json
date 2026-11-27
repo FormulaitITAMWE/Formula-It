@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01783",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "eseguire le intercettazioni",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "761d20c4c08271b90acb348f3657362a5bb4e85612b4a33c701eae11c21428b9"
+  },
+  "elapsed": 0.8102510759999859,
+  "error": ""
+}

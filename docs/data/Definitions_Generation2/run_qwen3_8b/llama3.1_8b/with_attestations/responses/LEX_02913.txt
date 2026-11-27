@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica che indica un evento accidentale che ha causato un effetto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

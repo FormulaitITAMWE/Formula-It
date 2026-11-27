@@ -1,0 +1,4 @@
+DEFINITION: Avanzato rivendicazioni è l'azione di avanzare una rivendicazione territoriale, come dimostrato dall'esempio "Anche Stati Uniti e Russia hanno avanzato rivendicazioni territoriali".
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

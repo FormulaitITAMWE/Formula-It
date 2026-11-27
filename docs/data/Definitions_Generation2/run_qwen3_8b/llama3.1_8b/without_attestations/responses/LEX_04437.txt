@@ -1,0 +1,4 @@
+DEFINITION: Si rivolge significa rivolgere la parola a qualcuno, generalmente in un contesto formale o ufficiale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

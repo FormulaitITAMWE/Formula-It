@@ -1,0 +1,4 @@
+DEFINITION: Non sapere qualcosa; essere ignaro di una situazione o di un fatto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione deriva dalla metafora della mancanza di luce, associata all'ignoranza.

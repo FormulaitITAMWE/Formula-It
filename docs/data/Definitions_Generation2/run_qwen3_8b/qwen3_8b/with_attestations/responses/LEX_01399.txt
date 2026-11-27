@@ -1,0 +1,4 @@
+DEFINITION: dare esami è un'espressione che indica l'atto di proporre o condurre un esame.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

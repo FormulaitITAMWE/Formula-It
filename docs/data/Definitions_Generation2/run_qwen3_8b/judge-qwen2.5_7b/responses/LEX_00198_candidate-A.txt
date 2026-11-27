@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione è sostanzialmente corretta ma non specifica il concetto di "accompagnarsi" in modo sufficiente. L'esempio con l'anatra mandarina è meno rilevante per la definizione del verbo.

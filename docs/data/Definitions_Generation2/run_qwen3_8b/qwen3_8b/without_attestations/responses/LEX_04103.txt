@@ -1,0 +1,4 @@
+DEFINITION: prende vita è un verbo che indica l'acquisizione di esistenza o di attività da parte di qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione è parzialmente corretta ma limitata, non cattura completamente il significato dell'espressione "conquistato il titolo" che si riferisce specificamente a un titolo sportivo o di competizione, non solo a titoli onorifici, nobiliari o accademici.

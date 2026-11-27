@@ -1,0 +1,4 @@
+DEFINITION: attribuire a una città un nuovo riconoscimento ufficiale
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

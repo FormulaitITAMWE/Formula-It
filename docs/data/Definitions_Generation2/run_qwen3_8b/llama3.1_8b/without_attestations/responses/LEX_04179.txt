@@ -1,0 +1,4 @@
+DEFINITION: Subire un danno a causa di un'azione o un comportamento.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

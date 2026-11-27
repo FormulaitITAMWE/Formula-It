@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03053",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "azione di lanciare un oggetto o una persona verso una rete",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "36c1ae7854fdc3b9c75df87f2663bd4fae7e8db9a5868c4080d8a2561e482ee1"
+  },
+  "elapsed": 0.9599651860007725,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03348",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere un sentimento di preoccupazione lieve.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "Nessuna",
+    "response_hash": "86e72b52cc79f25c5249e239ac18a3520df3bdd1ec3f7f8ddbd7aca2c389be66"
+  },
+  "elapsed": 7.258099414000753,
+  "error": ""
+}

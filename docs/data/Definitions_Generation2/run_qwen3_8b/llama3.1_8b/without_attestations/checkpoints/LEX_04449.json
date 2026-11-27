@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04449",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione volgare per indicare disprezzo o rabbia.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "93875618c205b4575b3d52fbad688274a0b3cc5c84e72814b0133f8833f990c9"
+  },
+  "elapsed": 0.8968088120018365,
+  "error": ""
+}

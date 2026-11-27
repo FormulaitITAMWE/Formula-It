@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01256",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Continuare su una strada specifica, mantenendo la direzione scelta.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "6066f8330b261820bef557e7fe9c688611dd48b055265766ba7ee4e5f7fe53e3"
+  },
+  "elapsed": 1.0241632580000442,
+  "error": ""
+}

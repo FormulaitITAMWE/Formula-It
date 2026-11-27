@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 1
+REASON: La definizione è parziale e non cattura il significato specifico dell'espressione "dette soddisfatta".

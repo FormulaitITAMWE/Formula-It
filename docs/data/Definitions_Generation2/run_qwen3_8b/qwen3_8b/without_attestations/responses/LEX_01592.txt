@@ -1,0 +1,4 @@
+DEFINITION: espressione preposizionale che indica posizione di fronte a qualcosa
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

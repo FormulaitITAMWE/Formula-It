@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05149",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Comprendere appieno una situazione o un argomento, valutarne i dettagli in modo preciso.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione implica una valutazione attenta e una comprensione completa, non una semplice visione.",
+    "response_hash": "c3d2a5eb9b16d22aa751e3dfbe2f78eaaa869c922eeab5729f98291e9b10298f"
+  },
+  "elapsed": 5.307300584998302,
+  "error": ""
+}

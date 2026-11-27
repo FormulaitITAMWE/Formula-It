@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01659",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Trattare di qualcosa significa discutere o gestire una determinata materia.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "e150fe51bf53c60cd05e537a9b32804b479d7af92c665041b6d4aa530508894e"
+  },
+  "elapsed": 1.0103027590012061,
+  "error": ""
+}

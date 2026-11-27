@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04179",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Causare o reso possibile la produzione di danni.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Combinazione di \"provocare\" (nel senso di causare) e \"danni\".",
+    "response_hash": "92d3ca6703ddeb0b0d5d00f918dbad537ba3f693bf24dbf65efa3f463583469b"
+  },
+  "elapsed": 4.6861181240019505,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03397",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo che indica l'appartenenza a un gruppo o organizzazione militare.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "34660cb7869d9592f09a45e243c1d6fdba52a0e3a927892b7b930baef300c1c9"
+  },
+  "elapsed": 0.88648739600103,
+  "error": ""
+}

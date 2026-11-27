@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02658",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Il verbo \"suggerire\" indica l'azione di suggerire o proporre qualcosa, in particolare un'ipotesi.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "a590be8a931f62c8fcb9f54716caf7430c9857f9a1dad4e6474396d9ce239abe"
+  },
+  "elapsed": 1.254782707997947,
+  "error": ""
+}

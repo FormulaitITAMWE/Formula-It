@@ -1,0 +1,4 @@
+DEFINITION: Presentare o sostenere pretese o richieste in modo formale e deciso.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Combinazione di "avanzare" (presentare) e "rivendicazioni" (richieste).

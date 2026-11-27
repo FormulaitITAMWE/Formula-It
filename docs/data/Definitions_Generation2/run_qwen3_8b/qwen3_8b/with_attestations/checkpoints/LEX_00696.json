@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00696",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "indicare che un evento si è verificato in un determinato luogo",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "ed3204b88e4d4a6c8394d49cad9139bb47072f34dd6e044b4d07405971cc26f4"
+  },
+  "elapsed": 1.5154303470008017,
+  "error": ""
+}

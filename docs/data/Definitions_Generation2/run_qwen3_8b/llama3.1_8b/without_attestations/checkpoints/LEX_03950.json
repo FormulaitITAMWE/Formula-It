@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03950",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione linguistica composta da un sostantivo plurale e un aggettivo che indica una quantità o una grandezza.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "bb3a54a9fe4037a1eb479bbd6d3fdcbfe48322c42b057c35904b09b16098a0d1"
+  },
+  "elapsed": 1.1192054349994578,
+  "error": ""
+}

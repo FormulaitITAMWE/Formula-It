@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03460",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere un forte sentimento di stanchezza o frustrazione per l'accumulo di problemi o situazioni difficili.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "Nessuna",
+    "response_hash": "cdb2c50b583c140c6765cf8ddce37e8f560950ecf80bc903dce3a4351fff2d79"
+  },
+  "elapsed": 1.220566162999603,
+  "error": ""
+}

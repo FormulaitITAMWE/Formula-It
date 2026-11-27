@@ -1,0 +1,4 @@
+DEFINITION: Riconoscere ufficialmente e formalmente qualcosa, accettandone le implicazioni.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un'azione di accettazione formale, non necessariamente di approvazione.

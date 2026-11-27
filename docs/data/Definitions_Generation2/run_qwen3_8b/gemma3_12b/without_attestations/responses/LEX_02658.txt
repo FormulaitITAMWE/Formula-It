@@ -1,0 +1,4 @@
+DEFINITION: Esprimere una possibilità o un'indicazione, senza certezza.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'analisi lessicografica dei componenti suggerisce un'espressione che indica una congettura o una proposta.

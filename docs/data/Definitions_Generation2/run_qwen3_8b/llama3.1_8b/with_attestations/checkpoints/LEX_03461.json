@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03461",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere orgoglio o soddisfazione per qualcosa di negativo o imprevisto.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "Nessuna",
+    "response_hash": "8f7810162f08197046f04d2d6b5b6a1ad982372199049d0492a4441674519728"
+  },
+  "elapsed": 1.0471370439991006,
+  "error": ""
+}

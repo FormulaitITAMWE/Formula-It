@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04706",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo che indica l'atto di sottoporre qualcosa o qualcuno a qualcosa o qualcuno.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "6d0ae66af613b43646dc1780691517c5877e5a1025fab4f50d2ccd5eb3b61860"
+  },
+  "elapsed": 1.0612396220021765,
+  "error": ""
+}

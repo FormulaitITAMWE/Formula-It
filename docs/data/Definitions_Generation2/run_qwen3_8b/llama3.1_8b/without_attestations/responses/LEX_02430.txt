@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica una mancanza di relazione o di pertinenza con un argomento specifico.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

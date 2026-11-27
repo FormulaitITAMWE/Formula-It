@@ -1,0 +1,4 @@
+DEFINITION: "Stare stretti" significa "essere stretti o ristretto in un luogo o in una situazione."
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: "Stretto" è un aggettivo che descrive una condizione di stretta o ristrettezza, mentre "stare" è un verbo che indica una condizione o una situazione. Quando si combinano, "stare stretti" indica che qualcosa o qualcuno è in una condizione di stretta o ristrettezza.

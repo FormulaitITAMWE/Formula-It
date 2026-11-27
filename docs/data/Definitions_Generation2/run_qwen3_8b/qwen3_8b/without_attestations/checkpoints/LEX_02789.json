@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02789",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione preposizionale che introduce una posizione centrale o intermedia",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "e68281a717f2f31bde99a3a0d081f6a99226056cd238d72df5c7408c8d2357ce"
+  },
+  "elapsed": 0.9888721760034969,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01866",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Essere all'oscuro significa non avere conoscenza di qualcosa.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "0d052ae34560f0cbc73f1cf7f4dd49011f00956c169fc04e3487ca89889b0276"
+  },
+  "elapsed": 1.07286749999912,
+  "error": ""
+}

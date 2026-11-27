@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica un fine o un obiettivo che non dipende da altri scopi o risultati.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

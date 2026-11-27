@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica che un evento negativo, un incidente, ha causato o determinato una conseguenza.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione si basa sull'analisi delle attestazioni fornite e sulla relazione causale implicita tra "incidente" e "provocato".

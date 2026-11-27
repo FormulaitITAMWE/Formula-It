@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05126",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Verbo che indica l'azione di abbandonare o ritirarsi dalla scena, spesso usato per riferirsi alla fine della distribuzione di un formato di registrazione video.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "a3251cda4ab022207b9d8e634568013a2f4069f641db41c30b2c43483120e11f"
+  },
+  "elapsed": 1.4915965590007545,
+  "error": ""
+}

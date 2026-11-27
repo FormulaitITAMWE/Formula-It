@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02535",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione di apprezzamento o ringraziamento",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "b848e3b5c2702316cd669f732259b7e2ef6c63c3e90afda426285e6c5fb55dc8"
+  },
+  "elapsed": 0.8439186579998932,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Esprimere desiderio di chiarezza o di informazione prima di prendere una decisione.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

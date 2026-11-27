@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione è generica e non cattura specificamente il contesto di un contributo specifico o essenziale, come suggerito dall'esempio.

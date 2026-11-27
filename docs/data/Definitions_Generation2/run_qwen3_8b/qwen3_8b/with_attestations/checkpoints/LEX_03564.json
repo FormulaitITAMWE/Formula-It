@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03564",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica un'incapacità di dormire, rimanendo sveglio per tutta la notte",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "fe0da35dd4f121aeb100d0d6042e31fc0b29ec4746d47dfa4dc0cc619ad3fef7"
+  },
+  "elapsed": 1.6221512570009509,
+  "error": ""
+}

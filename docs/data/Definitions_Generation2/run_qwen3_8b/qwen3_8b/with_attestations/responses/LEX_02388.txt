@@ -1,0 +1,4 @@
+DEFINITION: dare un'importanza riconosciuta a un'opera o a un'idea
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

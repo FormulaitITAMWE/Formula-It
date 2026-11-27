@@ -1,0 +1,4 @@
+DEFINITION: coprire o oscurare in modo parziale e vago.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Deriva dalla combinazione del pronome riflessivo "se" con il verbo "adombrare".

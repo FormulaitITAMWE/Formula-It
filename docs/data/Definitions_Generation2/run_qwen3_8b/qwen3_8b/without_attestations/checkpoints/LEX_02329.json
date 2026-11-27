@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02329",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica un'azione o un comportamento privo di scopo pratico",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "21b4e79b2cfe58477ed0ce655932ca8d99838d68c4b74f35c5ecbc056790a014"
+  },
+  "elapsed": 1.0138354590017116,
+  "error": ""
+}

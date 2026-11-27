@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00195",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Prendere in considerazione e accettare una richiesta.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione deriva dalla combinazione del verbo \"accogliere\" e del sostantivo \"richiesta\", indicando l'atto di dare seguito a una domanda o istanza.",
+    "response_hash": "9e63ec8f1b616b1d50b49634004333f51b8100edfffe1a1e35dc4b04259c6c84"
+  },
+  "elapsed": 9.596387821999087,
+  "error": ""
+}

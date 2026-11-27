@@ -1,0 +1,5 @@
+SEMANTIC: 0
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 0
+REASON: La definizione è errata, poiché "milita in" si riferisce alla partecipazione a un campionato o a una competizione sportiva, non a un'organizzazione militare.

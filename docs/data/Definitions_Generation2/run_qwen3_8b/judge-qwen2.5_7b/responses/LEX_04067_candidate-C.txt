@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione è generale ma corretta, ma non cattura completamente il concetto di "prendere il nome" come assegnazione di un nome in base a un'altra cosa, come suggerito dalle attestazioni.

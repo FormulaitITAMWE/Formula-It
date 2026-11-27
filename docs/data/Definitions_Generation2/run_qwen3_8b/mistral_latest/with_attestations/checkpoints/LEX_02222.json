@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02222",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Fare politica\" significa condurre o gestire le attività politiche, in particolare la gestione di un partito politico o di un governo, con riferimento alla definizione di \"politica\" come sistema di regole e pratiche che regolano le relazioni tra le persone e le istituzioni in un determinato contesto.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna.",
+    "response_hash": "de7bd58a3d4f53b8d103814fcd118e4060eaa148e18d1b447d504dfbc94427f1"
+  },
+  "elapsed": 2.5644350299990037,
+  "error": ""
+}

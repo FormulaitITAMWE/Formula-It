@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03148",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica un prezzo basso o un costo ridotto",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "8afd7efa054d251d2259e77e2a6f736bb9b3e4c05d6a76fcdf847b2333cce15f"
+  },
+  "elapsed": 0.9497507560008671,
+  "error": ""
+}

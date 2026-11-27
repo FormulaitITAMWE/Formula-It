@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04366",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Pubblicheranno nuove edizioni o aggiornamenti di un prodotto software.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Si riferisce all'atto di rendere disponibili nuove versioni di software, come descritto nell'attestazione.",
+    "response_hash": "a4b39ddfd3748d5a80bc87aab085b4f6335697f1c1cd7692da009d9c17a8586d"
+  },
+  "elapsed": 6.113544886000454,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: "al di là" è un'espressione polirematica che indica un luogo o una situazione situata oltre un limite o un confine.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

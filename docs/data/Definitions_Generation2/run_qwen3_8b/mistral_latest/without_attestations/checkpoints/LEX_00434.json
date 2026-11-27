@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00434",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Andrà a indica il movimento verso un luogo specifico.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "f3644341424f033df84acec2167f27d8b0c956609746cf586e0fb651e3568875"
+  },
+  "elapsed": 0.8900587239986635,
+  "error": ""
+}

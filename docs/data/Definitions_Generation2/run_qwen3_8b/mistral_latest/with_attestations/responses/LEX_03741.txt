@@ -1,0 +1,4 @@
+DEFINITION: "Pagare il prezzo" significa "pagare una somma di denaro come compenso o restituzione per qualcosa."
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

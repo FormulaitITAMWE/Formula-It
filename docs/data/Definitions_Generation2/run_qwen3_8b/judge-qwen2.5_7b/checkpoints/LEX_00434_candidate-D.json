@@ -1,0 +1,28 @@
+{
+  "source_model": "qwen3:8b",
+  "source_condition": "with_attestations",
+  "definition_hash": "c2915e914c465000",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_00434",
+    "canonical_form": "andrà a",
+    "candidate": "D",
+    "definition": "espressione verbale che indica l'azione di recarsi in un luogo specifico",
+    "semantic_0_3": 3,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 3,
+    "supported_0_3": 3,
+    "total_score_0_12": 12,
+    "operational_A_R_N": "A",
+    "reason": "Definizione corretta, coerente con le attestazioni e chiara.",
+    "source_model": "qwen3:8b",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 0.9392,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_00434_candidate-D.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_00434_candidate-D.txt",
+    "error": ""
+  }
+}

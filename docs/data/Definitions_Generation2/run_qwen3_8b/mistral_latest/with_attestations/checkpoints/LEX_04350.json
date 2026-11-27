@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04350",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Ridurre i margini significa diminuire le dimensioni o il raggio d'azione di qualcosa, come la democrazia, in un contesto politico.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'attestazione fornita mostra che la frase \"ridurre i margini\" è usata per indicare una riduzione del raggio d'azione o delle dimensioni di qualcosa, in questo caso della democrazia.",
+    "response_hash": "536b4a22dce7b6ecd1e8a0f3e45822f2f64af24440e86ce9be23ccdf94efa0ba"
+  },
+  "elapsed": 2.3744075360009447,
+  "error": ""
+}

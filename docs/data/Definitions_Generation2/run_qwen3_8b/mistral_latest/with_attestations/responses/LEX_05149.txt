@@ -1,0 +1,4 @@
+DEFINITION: Vedereci chiaro è un'espressione polirematica che significa chiarire le intenzioni o i piani di qualcuno, in modo che sia compreso il suo scopo o il suo proposito.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è composta dai verbi vedere e ci, e dall'avverbio chiaro. Il verbo vedere indica l'azione di vedere, mentre ci indica una persona o un gruppo di persone. L'avverbio chiaro indica chiaramente. L'espressione è attestata nel testo "Ma prima di impegnarme voglio vederci chiaro, come tutti, e voglio capire se c'è spazio per le mie idee, per un pò di onestà e buon senso."

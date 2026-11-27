@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05124",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "uscire appena fuori da qualcosa.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "d8e2537f0c07abb4c40cd65124b8ce86055a04dd3f84d43ef9452468a457b889"
+  },
+  "elapsed": 0.7658336790009344,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01236",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "Ottenere un titolo attraverso un atto di conquista.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "81c3d72497f6186433ef3e763b97d00cc5188188555db2f3d8fbf9aeeb8565e7"
+  },
+  "elapsed": 0.876110733999667,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03840",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"per il resto\" è una locuzione polirematica che indica che ci si riferisce a tutto il resto di una situazione, di un argomento o di un discorso, senza specificare dettagli o particolari.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna.",
+    "response_hash": "c0fa43dab307e172009c077f5127c2cdf53bcbdebd0ca95571bd8cbe6a42be31"
+  },
+  "elapsed": 1.7590660659989226,
+  "error": ""
+}

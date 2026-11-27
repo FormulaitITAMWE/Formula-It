@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02535",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Formula di ringraziamento enfatico, equivalente a \"molte grazie\".",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'aggettivo \"mille\" intensifica l'avverbio \"grazie\".",
+    "response_hash": "0e6ee2f3e98e485d7077c70375b6dbd8ddda079e7c4414052066900ccc91ead3"
+  },
+  "elapsed": 59.79243034800311,
+  "error": ""
+}

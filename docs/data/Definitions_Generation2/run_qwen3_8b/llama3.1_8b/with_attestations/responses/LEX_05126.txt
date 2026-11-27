@@ -1,0 +1,4 @@
+DEFINITION: uscire definitivamente dalla produzione o dalla distribuzione di qualcosa, sostituito da un nuovo formato o tecnologia.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

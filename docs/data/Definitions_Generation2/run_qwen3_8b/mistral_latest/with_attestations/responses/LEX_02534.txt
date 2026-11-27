@@ -1,0 +1,4 @@
+DEFINITION: L'espressione "grazie ad" è un'espressione polirematica che indica la causa o la fonte di qualcosa, come ad esempio ringraziare qualcuno per qualcosa che ha fatto.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna. L'espressione è attestata nell'input fornito.

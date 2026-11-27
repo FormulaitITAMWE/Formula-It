@@ -1,0 +1,4 @@
+DEFINITION: espressione verbale che indica un progresso o un raggiungimento di un livello o di un risultato, spesso in modo estremo o inaspettato
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

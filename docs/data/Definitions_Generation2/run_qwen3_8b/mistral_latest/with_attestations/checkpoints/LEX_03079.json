@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03079",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Lasciando spazio\" implica creare un vuoto o un'apertura per qualcosa, in questo contesto, per l'invasione islamica.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "La definizione è basata sull'attestazione fornita.",
+    "response_hash": "490e602e7b6e32d46aa1884ce3d088fe61bcde777ca27a4fcfb179032be60413"
+  },
+  "elapsed": 1.5896002590015996,
+  "error": ""
+}

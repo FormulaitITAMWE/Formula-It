@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è parziale e non copre completamente il significato dell'espressione, che implica anche un'azione per mantenere qualcuno.

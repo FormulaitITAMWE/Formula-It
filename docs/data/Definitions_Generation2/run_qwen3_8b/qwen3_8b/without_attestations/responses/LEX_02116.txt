@@ -1,0 +1,4 @@
+DEFINITION: azionare per ottenere una situazione chiara e comprensibile
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

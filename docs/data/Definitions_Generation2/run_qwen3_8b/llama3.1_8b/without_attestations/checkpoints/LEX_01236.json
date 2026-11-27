@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01236",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo che indica l'aver ottenuto un titolo.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "nessuna",
+    "response_hash": "75feac517b9c2bef2de39a96ee0b8db541330b123db798e27516eac3141db364"
+  },
+  "elapsed": 0.7943890580027073,
+  "error": ""
+}

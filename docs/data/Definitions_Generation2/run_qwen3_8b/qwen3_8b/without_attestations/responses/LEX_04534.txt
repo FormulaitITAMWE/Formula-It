@@ -1,0 +1,4 @@
+DEFINITION: espressione condizionale che introduce un'ipotesi o un'azione potenziale
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

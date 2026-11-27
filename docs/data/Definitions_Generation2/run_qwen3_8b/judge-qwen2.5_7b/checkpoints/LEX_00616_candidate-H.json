@@ -1,0 +1,28 @@
+{
+  "source_model": "llama3.1:8b",
+  "source_condition": "without_attestations",
+  "definition_hash": "523e801c46257a5e",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_00616",
+    "canonical_form": "ha al suo attivo",
+    "candidate": "H",
+    "definition": "avere un attivo significa avere un'attività o un'azienda in funzione.",
+    "semantic_0_3": 1,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 1,
+    "supported_0_3": 1,
+    "total_score_0_12": 5,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è parzialmente corretta ma non cattura il significato specifico dell'espressione \"ha al suo attivo\". L'espressione si riferisce a un'azione o un fatto positivo o significativo, non necessariamente a un'attività o un'azienda in funzione.",
+    "source_model": "llama3.1:8b",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.8725,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_00616_candidate-H.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_00616_candidate-H.txt",
+    "error": ""
+  }
+}

@@ -1,0 +1,4 @@
+DEFINITION: In un contesto specifico, indica gli elementi che sono inclusi in un insieme o gruppo, in contrapposizione ad altri.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione si riferisce all'inclusione di elementi in una categoria, come si evince dall'attestazione fornita.

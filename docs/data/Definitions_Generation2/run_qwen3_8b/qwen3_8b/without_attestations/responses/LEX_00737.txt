@@ -1,0 +1,4 @@
+DEFINITION: espressione che introduce un'idea come proposta o suggestione
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

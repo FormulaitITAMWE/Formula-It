@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02116",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "azionare per ottenere una situazione chiara e comprensibile",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "feba4c42e67cbfa8268e89db5e83f94cea6df189469e92a9782cb419572f4c56"
+  },
+  "elapsed": 0.9541269539986388,
+  "error": ""
+}

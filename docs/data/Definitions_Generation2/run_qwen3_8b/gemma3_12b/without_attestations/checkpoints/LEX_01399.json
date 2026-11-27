@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01399",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Sottoporsi a valutazioni formali per accertare conoscenze o competenze.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione si riferisce all'atto di essere valutati tramite esami.",
+    "response_hash": "00bb18eeac0a84a0a52e7a21ecd69f7c45172b39f7f9982b819589e311c567b1"
+  },
+  "elapsed": 4.872223285994551,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+STATUS: generated
+DEFINITION: Dare al status significa assegnare un nuovo stato a qualcosa.
+CONFIDENCE: 1.00
+NOTES: Nessuna

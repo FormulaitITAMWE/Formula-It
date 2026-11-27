@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 1
+REASON: La definizione è parzialmente corretta ma incoerente con l'attestazione. L'attestazione indica l'uso dell'espressione in un contesto numerico, mentre la definizione parla di un'azione generale di tirare.

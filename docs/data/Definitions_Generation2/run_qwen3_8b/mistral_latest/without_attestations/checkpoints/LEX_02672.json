@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02672",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Impegnare si riferisce a prendere un impegno o un compromesso, impegnandosi a fare qualcosa.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "8dfb5547f101e8ef87fddc8348e430ba0bf0084fc9d05b1daf09e61381d6fa27"
+  },
+  "elapsed": 1.1687614370021038,
+  "error": ""
+}

@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 2
+REASON: La definizione è troppo astratta e non cattura il significato pratico e interazionale dell'espressione.

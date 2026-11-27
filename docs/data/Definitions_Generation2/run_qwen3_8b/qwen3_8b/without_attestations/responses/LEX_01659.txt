@@ -1,0 +1,4 @@
+DEFINITION: espressione verbale che indica l'oggetto di un'azione in atto
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

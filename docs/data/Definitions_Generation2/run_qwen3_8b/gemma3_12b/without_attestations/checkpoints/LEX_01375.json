@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01375",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Iniziare, far cominciare qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Espressione polirematica formata da \"dare\" e \"avvio\", con significato di \"iniziare\".",
+    "response_hash": "68ac5d898a5e87e0a0d53308ca5c96bfbfe0b2cd2e6e079fea2da943cf3019a6"
+  },
+  "elapsed": 4.730313845997443,
+  "error": ""
+}

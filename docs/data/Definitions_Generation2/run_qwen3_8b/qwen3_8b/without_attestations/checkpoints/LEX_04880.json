@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04880",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "azione di tagliare le gambe",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "8896eff720a92bc443f3d530c13a82c243e17ce551e02c1f103ce22e360c416c"
+  },
+  "elapsed": 0.7639416710007936,
+  "error": ""
+}

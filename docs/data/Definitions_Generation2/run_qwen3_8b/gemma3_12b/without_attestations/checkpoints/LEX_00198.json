@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00198",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Avere compagnia o scorta durante un percorso o un'attività.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Descrive l'azione espressa dal verbo composto.",
+    "response_hash": "b81fce1da34a85c6766a7299c834efc2f58ce253f33fcb9b3704820f5a02e278"
+  },
+  "elapsed": 4.473704165000527,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Dare o offrire qualcosa, in particolare risorse o aiuto, per uno scopo specifico.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione polirematica combina l'azione di "fornire" con l'oggetto "contributo".

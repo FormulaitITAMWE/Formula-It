@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01089",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere impegno o entusiasmo per un'attività o un progetto.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "409f53f12937cb7f86feb9ff690b2a523828989277e1e54cb0ecd54c98b67b73"
+  },
+  "elapsed": 0.9402404639986344,
+  "error": ""
+}

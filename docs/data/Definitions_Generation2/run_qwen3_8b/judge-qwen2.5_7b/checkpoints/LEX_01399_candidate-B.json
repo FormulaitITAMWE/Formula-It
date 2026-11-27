@@ -1,0 +1,28 @@
+{
+  "source_model": "llama3.1:8b",
+  "source_condition": "with_attestations",
+  "definition_hash": "ae0fdde1b1af0a81",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_01399",
+    "canonical_form": "dare esami",
+    "candidate": "B",
+    "definition": "Esprimere un giudizio o una valutazione su qualcuno o qualcosa attraverso un esame.",
+    "semantic_0_3": 0,
+    "attestation_0_3": 0,
+    "lexicographic_0_3": 0,
+    "supported_0_3": 0,
+    "total_score_0_12": 0,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è errata e circolare, non corrisponde all'uso attuale dell'espressione.",
+    "source_model": "llama3.1:8b",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.1117,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_01399_candidate-B.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_01399_candidate-B.txt",
+    "error": ""
+  }
+}

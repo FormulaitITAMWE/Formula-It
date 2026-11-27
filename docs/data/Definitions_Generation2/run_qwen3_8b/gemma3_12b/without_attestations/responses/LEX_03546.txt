@@ -1,0 +1,4 @@
+DEFINITION: Esprime ignoranza o mancanza di conoscenza riguardo a qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è formata da "non", "avere" e "idea", e il suo significato complessivo è di incertezza.

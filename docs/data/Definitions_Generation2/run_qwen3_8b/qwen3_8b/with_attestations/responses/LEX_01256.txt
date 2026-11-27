@@ -1,0 +1,4 @@
+DEFINITION: proseguire in un percorso o direzione già intrapreso
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

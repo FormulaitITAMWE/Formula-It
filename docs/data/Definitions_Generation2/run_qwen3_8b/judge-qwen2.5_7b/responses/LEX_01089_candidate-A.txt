@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è sostanzialmente corretta ma potrebbe essere più precisa. L'espressione si riferisce a mettersi in una situazione di rischio o scommessa, non solo a un'azione di impegno.

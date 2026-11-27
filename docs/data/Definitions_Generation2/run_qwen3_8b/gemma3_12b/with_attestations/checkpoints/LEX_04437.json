@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04437",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Rivolgersi indica l'atto di chiedere aiuto, consiglio o informazioni a qualcuno, oppure di indirizzare un'azione o un'espressione a una persona o ente.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'analisi delle attestazioni mostra un uso variegato, ma coerente con l'idea di \"indirizzare\" una richiesta o un'azione.",
+    "response_hash": "adf2622f893c3a554da38ca3b41ed698d87c8ddbd9b7b38ad4d588f4a54f2a35"
+  },
+  "elapsed": 95.19360873299956,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01973",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "indicare che una moneta è in circolazione",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "1f737f9e3ca3d36b669b9a2086a0501e18cd002bf14b49b1072bbf02e5835171"
+  },
+  "elapsed": 0.9052226660023734,
+  "error": ""
+}

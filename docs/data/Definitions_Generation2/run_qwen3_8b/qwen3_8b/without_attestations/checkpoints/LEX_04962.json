@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04962",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica una situazione casuale o imprevista",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "89c750b636d0dbc415cd69ba7dd65321a81fd82a9e9f4ac2dc38a7e0b4721519"
+  },
+  "elapsed": 0.8717050000013842,
+  "error": ""
+}

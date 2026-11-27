@@ -1,0 +1,4 @@
+DEFINITION: Esprimere orgoglio o soddisfazione per qualcosa.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

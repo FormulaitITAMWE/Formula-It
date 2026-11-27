@@ -1,0 +1,4 @@
+DEFINITION: Sottintendendo l'atto di corrispondere la somma dovuta.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Si riferisce all'azione di saldare un importo.

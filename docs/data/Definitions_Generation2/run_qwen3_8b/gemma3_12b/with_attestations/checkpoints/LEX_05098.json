@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05098",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "espressione idiomatica che indica una quantità considerevole o un numero elevato.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione assume un valore quantitativo, non letterale, come si evince dalle attestazioni.",
+    "response_hash": "fa029c71da67a5a14dc4055275e583d6bd3e587c9351bba7e9d5d667a1d546f7"
+  },
+  "elapsed": 97.55212061099883,
+  "error": ""
+}

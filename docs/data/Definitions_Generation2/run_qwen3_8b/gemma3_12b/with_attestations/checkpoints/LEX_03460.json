@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03460",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Subire esperienze spiacevoli e variegate.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'espressione si riferisce a una sequenza di eventi negativi, implicando una varietà di difficoltà.",
+    "response_hash": "5c3a0c1582ed9c09b8b7bfa25158e20d5b4b518ce24959b0d89b84be572e6134"
+  },
+  "elapsed": 71.35900776199924,
+  "error": ""
+}

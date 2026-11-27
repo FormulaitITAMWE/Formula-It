@@ -1,0 +1,4 @@
+DEFINITION: evento imprevisto che ha causato un effetto negativo
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

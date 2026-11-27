@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04366",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "azione di pubblicare diverse versioni di un prodotto",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "182ca656cea644965b43510ffa62d0410cbd4ff0f60d54d24e68535061d8a480"
+  },
+  "elapsed": 0.8494901140002185,
+  "error": ""
+}

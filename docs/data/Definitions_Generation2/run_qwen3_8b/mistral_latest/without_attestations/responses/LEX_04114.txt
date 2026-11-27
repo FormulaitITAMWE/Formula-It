@@ -1,0 +1,4 @@
+DEFINITION: Si preoccupa significa prendere in considerazione o occuparsi di qualcosa con preoccupazione o attenzione particolare.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Provocare emozioni o sentimenti in qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

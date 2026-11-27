@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05124",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "uscire di poco significa allontanarsi da qualcosa in misura minima.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "2c9a33e91b70b14e12c6bbd8e3bcd249821b8016491d1530e10d75575028878d"
+  },
+  "elapsed": 0.9218701369973132,
+  "error": ""
+}

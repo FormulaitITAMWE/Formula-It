@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01090",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Pronomi riflessivi che indicano l'azione di agire su se stessi.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "5e32625f31dc8c6dc0c108f75bb45b3ba807534299a1a9433b9fbf24d2e0547c"
+  },
+  "elapsed": 1.2991119910002453,
+  "error": ""
+}

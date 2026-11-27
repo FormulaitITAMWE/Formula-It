@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04464",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Si rendere conto di qualcosa, di non essere al centro delle cose, ma di essere in una posizione subordinata.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "ac5d7a419408a8c976a5af429fdb1c248bdbd3770ff72922c4ba1b79ad5d28a6"
+  },
+  "elapsed": 1.7858540790002735,
+  "error": ""
+}

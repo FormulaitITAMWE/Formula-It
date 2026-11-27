@@ -1,0 +1,28 @@
+{
+  "source_model": "gemma3:12b",
+  "source_condition": "without_attestations",
+  "definition_hash": "48f603b01ddb5314",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_02388",
+    "canonical_form": "fornire il contributo",
+    "candidate": "H",
+    "definition": "Dare o offrire qualcosa, in particolare risorse o aiuto, per uno scopo specifico.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 3,
+    "total_score_0_12": 9,
+    "operational_A_R_N": "R",
+    "reason": "La definizione è generica e non cattura specificamente il contesto di un contributo specifico o essenziale, come suggerito dall'esempio.",
+    "source_model": "gemma3:12b",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.3137,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_02388_candidate-H.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_02388_candidate-H.txt",
+    "error": ""
+  }
+}

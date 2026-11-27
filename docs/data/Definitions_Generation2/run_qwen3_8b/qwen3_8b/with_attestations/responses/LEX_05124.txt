@@ -1,0 +1,4 @@
+DEFINITION: indicare che qualcosa esce appena, senza raggiungere un obiettivo
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

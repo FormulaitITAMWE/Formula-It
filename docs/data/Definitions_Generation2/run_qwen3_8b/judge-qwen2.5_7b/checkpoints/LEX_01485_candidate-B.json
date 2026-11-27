@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "without_attestations",
+  "definition_hash": "838ef49274e0c038",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_01485",
+    "canonical_form": "dare alla città questo nuovo status",
+    "candidate": "B",
+    "definition": "Dare al status significa assegnare un nuovo stato a qualcosa.",
+    "semantic_0_3": 1,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 1,
+    "supported_0_3": 0,
+    "total_score_0_12": 4,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è circolare e non corrisponde al significato dell'espressione, che si riferisce a conferire un rango o un livello sociale/politico a una città.",
+    "source_model": "mistral:latest",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.4263,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_01485_candidate-B.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_01485_candidate-B.txt",
+    "error": ""
+  }
+}

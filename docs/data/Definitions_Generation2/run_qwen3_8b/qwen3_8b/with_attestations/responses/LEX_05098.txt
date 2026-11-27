@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica una grande quantità di qualcosa
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

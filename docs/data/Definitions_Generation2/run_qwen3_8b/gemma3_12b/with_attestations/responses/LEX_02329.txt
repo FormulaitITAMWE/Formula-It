@@ -1,0 +1,4 @@
+DEFINITION: Ragionamento o discorso che si concentra su sé stesso, senza mirare a un obiettivo esterno o a un risultato pratico.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'attestazione mostra un ragionamento che si auto-riferisce, mancando di un collegamento con elementi esterni.

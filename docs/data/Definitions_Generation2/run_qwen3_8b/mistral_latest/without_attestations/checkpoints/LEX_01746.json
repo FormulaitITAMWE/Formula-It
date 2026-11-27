@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01746",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Adverbio che indica il tempo successivo a qualcosa. Esempio: Ho letto il libro dopo di che ho dormito. In questo esempio, \"dopo\" indica il tempo successivo alla lettura del libro, ovvero il tempo in cui si dormì.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "La definizione è basata sulla conoscenza linguistica interna e sulle informazioni fornite nell'input. DEFINITION: Adverbio che indica il tempo successivo a qualcosa. Esempio: Ho letto il libro dopo di che ho dormito. In questo esempio, \"dopo\" indica il tempo successivo alla lettura del libro, ovvero il tempo in cui si dormì.",
+    "response_hash": "cb6929d2e6665862e04c90e8c34399622bf753f45b207d01f2ce6307962bc21b"
+  },
+  "elapsed": 2.3043377150024753,
+  "error": ""
+}

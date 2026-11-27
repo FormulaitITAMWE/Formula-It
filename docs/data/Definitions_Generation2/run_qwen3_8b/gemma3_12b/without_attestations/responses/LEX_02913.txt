@@ -1,0 +1,4 @@
+DEFINITION: Causa o conseguenza di un evento inatteso.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Descrive il rapporto causale implicito nell'espressione.

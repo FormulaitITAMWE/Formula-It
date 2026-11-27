@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04103",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "prende vita è un verbo che indica l'acquisizione di esistenza o di attività da parte di qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "1957d5e340dc72b815a1eb4242192bc6f95e66e4159c8946b9dfc351563e865a"
+  },
+  "elapsed": 1.1590012670021679,
+  "error": ""
+}

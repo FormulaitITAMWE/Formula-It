@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03460",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica l'uso di una grande varietà di colori",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "8fdf2ce7312f2347377568bb21f2ec7c7256343b5eeef151789ddd8c528625e3"
+  },
+  "elapsed": 1.3788277550011117,
+  "error": ""
+}

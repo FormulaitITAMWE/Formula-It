@@ -1,0 +1,4 @@
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione è basata sulla composizione semantica delle parole.
+DEFINITION: Continuare su questa strada significa proseguire lungo la stessa via.

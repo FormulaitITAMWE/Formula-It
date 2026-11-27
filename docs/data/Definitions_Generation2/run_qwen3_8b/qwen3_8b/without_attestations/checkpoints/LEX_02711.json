@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02711",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione preposizionale che introduce un complemento di modo",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "0a98b0e463090d4a180dbb873cabe31d298a1d1b995f71aa74eace28cc559c8c"
+  },
+  "elapsed": 0.9312680949988135,
+  "error": ""
+}

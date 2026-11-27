@@ -1,0 +1,4 @@
+DEFINITION: esprimere che un elemento è incluso in un insieme o contesto specifico
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

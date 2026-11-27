@@ -1,0 +1,4 @@
+DEFINITION: esprimere volontà di non interrompere un'azione o un processo
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

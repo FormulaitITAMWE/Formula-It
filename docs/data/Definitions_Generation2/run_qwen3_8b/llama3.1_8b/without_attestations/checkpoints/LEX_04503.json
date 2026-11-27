@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04503",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Fare in fretta e con facilità qualcosa, risolvere un problema o affrontare una situazione in modo rapido e semplice.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "9b0fd1a7bf51471bc2990f03809f4ff80250b5ffe2462470775aab28c77d9396"
+  },
+  "elapsed": 1.148028401999909,
+  "error": ""
+}

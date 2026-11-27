@@ -1,0 +1,4 @@
+DEFINITION: Rilasciare versioni significa distribuire aggiornamenti o nuove edizioni di un software.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

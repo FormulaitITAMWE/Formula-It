@@ -1,0 +1,45 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: continuerò su questa strada
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-VID
+FONTI: PARSEME
+
+COMPONENTI:
+1. lemma=continuare; forma=continuerò; POS=lexinfo:verb
+2. lemma=su; forma=su; POS=lexinfo:adposition
+3. lemma=questo; forma=questa; POS=lexinfo:determiner
+4. lemma=strada; forma=strada; POS=lexinfo:noun
+
+ATTESTAZIONI:
+- [7000687_4_MWE1] Ora io capisco che possa non starti simpatico ma ricordati che le elezioni sono finite e comunque ci sono oltre 5000 che lo hanno sostenuto (e tra questi molti pensano che l incapace sia Bobo) per cui continuare su questa strada non serve a molto.
+- [7000405_8_MWE2] Del resto io con la mia personalità mi sono sempre fatta sentire e continuerò su questa strada.
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

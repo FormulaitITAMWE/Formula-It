@@ -1,0 +1,4 @@
+DEFINITION: (v.) Stabilire una differenza o una separazione tra elementi diversi.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica l'atto di differenziare, reso evidente dall'attestazione fornita.

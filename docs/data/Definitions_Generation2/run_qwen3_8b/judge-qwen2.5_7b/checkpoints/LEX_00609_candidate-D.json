@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "with_attestations",
+  "definition_hash": "8602c9e9c0f99861",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_00609",
+    "canonical_form": "avanzato rivendicazioni",
+    "candidate": "D",
+    "definition": "Avanzato rivendicazioni è l'azione di avanzare una rivendicazione territoriale, come dimostrato dall'esempio \"Anche Stati Uniti e Russia hanno avanzato rivendicazioni territoriali\".",
+    "semantic_0_3": 2,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 3,
+    "total_score_0_12": 10,
+    "operational_A_R_N": "A",
+    "reason": "La definizione è chiara ma presenta una piccola circolarità, definendo \"avanzato rivendicazioni\" con un'espressione che include la parola \"rivendicazioni\".",
+    "source_model": "mistral:latest",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.4177,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_00609_candidate-D.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_00609_candidate-D.txt",
+    "error": ""
+  }
+}

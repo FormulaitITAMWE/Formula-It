@@ -1,0 +1,4 @@
+DEFINITION: espressione verbale che indica un'azione che va oltre un limite o un'aspettativa
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

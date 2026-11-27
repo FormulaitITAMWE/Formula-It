@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica un desiderio di parlare senza filtri o censure
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

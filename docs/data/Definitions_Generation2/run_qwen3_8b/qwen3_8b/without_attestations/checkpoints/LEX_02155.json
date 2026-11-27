@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02155",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "agire in modo da far credere a qualcosa che non è vero",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "bd80b8ee3dc5c4f02fdad6107db669211509f2590d07248a663a8a00e3ee71b2"
+  },
+  "elapsed": 0.884607727999537,
+  "error": ""
+}

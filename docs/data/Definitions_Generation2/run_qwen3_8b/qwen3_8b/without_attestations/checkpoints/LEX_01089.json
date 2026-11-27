@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01089",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere volontà di impegnarsi o rischiare in una situazione",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "aa2b83c39f96429556aebbc36d77c4c95fcf2867fe23a03cab059a5b93c88a43"
+  },
+  "elapsed": 0.9786318650003523,
+  "error": ""
+}

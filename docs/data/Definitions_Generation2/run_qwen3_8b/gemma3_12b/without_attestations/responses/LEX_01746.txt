@@ -1,0 +1,4 @@
+DEFINITION: Congiunzione subordinativa che indica una sequenza temporale o una conseguenza.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione si basa sull'analisi dei componenti lessicali e sulla loro funzione connettiva.

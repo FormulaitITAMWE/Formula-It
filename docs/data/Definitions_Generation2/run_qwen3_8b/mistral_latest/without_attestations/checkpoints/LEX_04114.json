@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04114",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Si preoccupa significa prendere in considerazione o occuparsi di qualcosa con preoccupazione o attenzione particolare.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "a1ce7872d2e6c41574c28060dfa80c70fb3d488bb3bf4c221351bc964930bc4a"
+  },
+  "elapsed": 1.1610319739993429,
+  "error": ""
+}

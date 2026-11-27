@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 0
+LEXICOGRAPHIC: 2
+SUPPORTED: 0
+REASON: La definizione è parziale e non cattura il significato specifico dell'espressione, che si riferisce a una ripresa di una vittoria precedente. L'attestazione, invece, utilizza l'espressione stessa nel contesto, rendendo la definizione incoerente.

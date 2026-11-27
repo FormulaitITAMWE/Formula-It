@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04350",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Diminuire l'ampiezza o l'estensione dei margini.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'attestazione mostra l'uso in riferimento a margini di manovra o di spazio, in un contesto politico.",
+    "response_hash": "18c75a76c57254b6000507b8c86a8aa8122c7d61ee38f133238ccc703f31323d"
+  },
+  "elapsed": 8.634572152001056,
+  "error": ""
+}

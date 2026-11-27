@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04966",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Verbo che indica l'azione di spingere o tirare a sinistra.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "ff7e6587437ed68452d78f8f446ac8aab0415ac029e54952ea1e8b9e1f30ef15"
+  },
+  "elapsed": 1.0114889329997823,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Impedire che si verifichi una situazione imbarazzante o disonorevole.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione polirematica implica un'azione volta a scongiurare un evento che causerebbe vergogna.

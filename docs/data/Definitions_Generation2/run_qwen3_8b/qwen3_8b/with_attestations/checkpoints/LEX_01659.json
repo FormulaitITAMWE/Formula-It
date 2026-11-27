@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01659",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che introduce un argomento o un soggetto di discussione",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "0b9841df347ff362e2234b5af384ad1d4ce75b49212a50c8f88c0e81deef7b2b"
+  },
+  "elapsed": 1.3155736579974473,
+  "error": ""
+}

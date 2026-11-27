@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04112",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "comportarsi in modo eccessivamente serio e convinto di sé",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "61f4e1ab6c21f5ae2f967c050eecc2979d944c492b4c5f2a7f32d778beb19d19"
+  },
+  "elapsed": 1.3318649089997052,
+  "error": ""
+}

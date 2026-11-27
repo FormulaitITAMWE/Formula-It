@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04067",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Prendere il nome significa assumere un ruolo o un titolo.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "75e03f63754c084c3b6d72f5f87c3f5fee72bd6f0adc25d44a16255a637561fd"
+  },
+  "elapsed": 0.9336088609998114,
+  "error": ""
+}

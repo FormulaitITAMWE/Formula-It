@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02281",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere che qualcosa è fatto in modo da essere mantenuto",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "7a340c6bf31415cbe1cc6184df8041cef0190dc746511617920379319b39f3a0"
+  },
+  "elapsed": 0.9156431740011612,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03550",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Esprimere assenza di preoccupazioni o pericoli imminenti.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica una condizione di sicurezza e tranquillità.",
+    "response_hash": "329998807b8f045e9b5d09152c6c64a493a77a62854d9842c71cc4b152c576af"
+  },
+  "elapsed": 4.365679181995802,
+  "error": ""
+}

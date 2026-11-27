@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03550",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Non avere nulla da temere significa essere in una situazione di sicurezza e tranquillità.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "504f3ad5bde9446f9934847d51ae1afe514b7d7acd1892fdfbdf12613c529109"
+  },
+  "elapsed": 0.9502545709983679,
+  "error": ""
+}

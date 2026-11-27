@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04366",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Rilasciare versioni significa pubblicare o rendere disponibili diverse versioni di qualcosa, come un prodotto, un software o un documento.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "4918b726ee5ea87e4f4c0696e889d33ead984fc3a2c683a25eb5c05d3af01c99"
+  },
+  "elapsed": 1.2948425040012808,
+  "error": ""
+}

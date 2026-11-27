@@ -1,0 +1,4 @@
+DEFINITION: Attività di governo o partecipazione a un'istituzione politica.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

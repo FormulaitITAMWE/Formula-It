@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01399",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "dare esami è un'espressione che indica l'atto di proporre o condurre un esame.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "a76fee99436c1369851e45d4c9dc9a9939901e566e781a8777c314ca26bbcf22"
+  },
+  "elapsed": 1.1189602869999362,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Affermare che qualcosa è illusorio o irrealizzabile.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Si basa sulla connotazione metaforica di "chimera" come qualcosa di inafferrabile.

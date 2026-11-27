@@ -1,0 +1,4 @@
+DEFINITION: esprimere un piano d'azione attraverso un'idea o un progetto
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

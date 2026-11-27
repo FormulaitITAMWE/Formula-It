@@ -1,0 +1,4 @@
+DEFINITION: Inizia ad esistere, svilupparsi o manifestarsi.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Espressione polirematica che combina il verbo "prendere" nel senso di "iniziare ad avere" con il sostantivo "vita".

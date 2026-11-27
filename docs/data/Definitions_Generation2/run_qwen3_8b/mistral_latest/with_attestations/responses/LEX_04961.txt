@@ -1,0 +1,4 @@
+DEFINITION: Tirare corda è un'espressione polirematica che indica l'azione di agire o intervenire in modo indipendente e autonomo, spesso in contesti in cui si cerca di risolvere un problema o raggiungere un obiettivo comune.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è attestata nel testo "Finiscono, come spesso ho visto, nel cestino e sai perché?. perché quando sono lassù, meglio qua giù ognuno tirala corda dalla sua parte e si finisce per fare poco o nulla." dove viene usata per indicare l'azione di agire in modo autonomo e indipendente.

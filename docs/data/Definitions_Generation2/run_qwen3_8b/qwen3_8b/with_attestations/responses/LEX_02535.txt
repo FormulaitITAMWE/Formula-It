@@ -1,0 +1,4 @@
+DEFINITION: espressione di gratitudine intensificata
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

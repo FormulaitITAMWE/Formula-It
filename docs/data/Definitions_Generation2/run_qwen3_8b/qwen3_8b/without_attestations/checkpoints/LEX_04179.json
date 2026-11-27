@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04179",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "causare danni",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "1d52ddf2a5e8ae2037f9993effb60f4af6edad6c1481ccfb13866d9264437dd7"
+  },
+  "elapsed": 0.6787288199993782,
+  "error": ""
+}

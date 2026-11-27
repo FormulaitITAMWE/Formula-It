@@ -1,0 +1,4 @@
+DEFINITION: esprimere mancanza di interesse o preoccupazione per qualcosa
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

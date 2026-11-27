@@ -1,0 +1,4 @@
+DEFINITION: Esprimere orgoglio o soddisfazione per qualcosa, spesso in risposta a critiche o inaspettate circostanze.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un sentimento positivo nonostante un contesto potenzialmente negativo.

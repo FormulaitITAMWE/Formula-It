@@ -1,0 +1,4 @@
+DEFINITION: esprimere un'idea di preoccupazione o tensione causata da una situazione
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

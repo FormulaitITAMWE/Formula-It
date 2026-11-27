@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02672",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "impegnarsi con qualcuno in modo personale o emotivo",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "ccd69ee60f6207f707867146d5edcefdc48297858be115d080e3b8c8c5555856"
+  },
+  "elapsed": 12.179748071997892,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Sarà moneta corrente significa "essere moneta in circolazione attuale".
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

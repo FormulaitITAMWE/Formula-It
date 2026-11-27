@@ -1,0 +1,4 @@
+DEFINITION: Fare come se non si facesse nulla, fingere di non essere interessati o di non fare nulla.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

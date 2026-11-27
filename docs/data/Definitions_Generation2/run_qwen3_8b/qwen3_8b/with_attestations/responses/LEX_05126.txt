@@ -1,0 +1,4 @@
+DEFINITION: uscire di scena significa abbandonare definitivamente un ambito o un ruolo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

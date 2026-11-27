@@ -1,0 +1,4 @@
+DEFINITION: espressione preposizionale che introduce una causa o un motivo
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

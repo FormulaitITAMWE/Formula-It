@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04841",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "essere soggetti a una sanzione per un comportamento scorretto",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "03623b5af80b322b046ad5138fd1777f38bf33d8a43e7639aa58d3c217c79bab"
+  },
+  "elapsed": 0.9373096519993851,
+  "error": ""
+}

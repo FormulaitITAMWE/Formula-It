@@ -1,0 +1,4 @@
+DEFINITION: Portare dietro significa condurre qualcosa dietro di sé.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

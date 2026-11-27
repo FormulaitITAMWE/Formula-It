@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05126",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Abbandonare una situazione, un ruolo o un'attività, spesso in modo improvviso o definitivo.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione combina il verbo \"uscire\" con la metafora della \"scena\" teatrale.",
+    "response_hash": "47cafcad128d586f76085bf678cb71ff5cc9c3898bfd2dad61a95b2c58c0068f"
+  },
+  "elapsed": 5.506508225997095,
+  "error": ""
+}

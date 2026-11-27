@@ -1,0 +1,4 @@
+DEFINITION: Area di lavoro caratterizzata da ampiezza e assenza di pareti divisorie, destinata a ospitare più persone.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'analisi dei componenti suggerisce una composizione aggettivale-verbale, ma il significato complessivo è idiomatico e richiede una definizione contestuale.

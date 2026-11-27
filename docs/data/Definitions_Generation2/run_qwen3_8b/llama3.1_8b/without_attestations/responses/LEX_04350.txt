@@ -1,0 +1,4 @@
+DEFINITION: Ridurre i margini significa ridurre la larghezza o l'ampiezza di qualcosa che si trova ai bordi o ai limiti di qualcosa else.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

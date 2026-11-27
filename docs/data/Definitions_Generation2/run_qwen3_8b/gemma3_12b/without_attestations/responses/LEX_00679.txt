@@ -1,0 +1,4 @@
+DEFINITION: Causare effetti minimi o limitati.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è composta da un verbo e un nome, con un significato unitario.

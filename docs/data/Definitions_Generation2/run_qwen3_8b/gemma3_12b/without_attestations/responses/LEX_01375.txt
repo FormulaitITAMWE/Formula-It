@@ -1,0 +1,4 @@
+DEFINITION: Iniziare, far cominciare qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Espressione polirematica formata da "dare" e "avvio", con significato di "iniziare".

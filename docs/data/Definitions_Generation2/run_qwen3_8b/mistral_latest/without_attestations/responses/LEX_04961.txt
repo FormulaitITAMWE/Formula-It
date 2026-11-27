@@ -1,0 +1,4 @@
+DEFINITION: "Tirala corda" è un'espressione polirematica che significa "prendere in giro, deridere".
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: L'espressione è composta da due parole: "tirala" (da "tirare" con il significato di "prendere in giro") e "corda" (da "corde" con il significato di "derisione").

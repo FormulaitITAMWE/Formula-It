@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05149",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "comprendere bene una situazione o un fatto",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "2e96075286fdc959a5cf7a818d5d410fefa109682b22e2e021e4fa12f2f9c206"
+  },
+  "elapsed": 0.8684339979990909,
+  "error": ""
+}

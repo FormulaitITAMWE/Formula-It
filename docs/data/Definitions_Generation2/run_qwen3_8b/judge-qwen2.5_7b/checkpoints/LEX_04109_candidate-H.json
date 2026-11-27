@@ -1,0 +1,28 @@
+{
+  "source_model": "qwen3:8b",
+  "source_condition": "with_attestations",
+  "definition_hash": "ea6af67115843bc7",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04109",
+    "canonical_form": "Si prese la rivincita",
+    "candidate": "H",
+    "definition": "azione di prendere una rivincita in modo determinato",
+    "semantic_0_3": 2,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 2,
+    "total_score_0_12": 8,
+    "operational_A_R_N": "R",
+    "reason": "La definizione è sostanzialmente corretta ma manca la specificità del contesto sportivo. Le attestazioni indicano un uso specifico nel contesto della Nazionale ciclistica, che non è menzionato nella definizione.",
+    "source_model": "qwen3:8b",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.5858,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04109_candidate-H.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04109_candidate-H.txt",
+    "error": ""
+  }
+}

@@ -1,0 +1,4 @@
+DEFINITION: Affermarsi con un margine minimo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un'uscita appena percepibile, un'eccedenza minima.

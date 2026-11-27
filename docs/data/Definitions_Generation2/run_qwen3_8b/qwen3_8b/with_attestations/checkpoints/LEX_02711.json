@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02711",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione preposizionale che indica una parte significativa o prevalente di qualcosa",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "09f9d0a6a94844e7fb5fcda9e5a191529ce54efa5004dffd3ea6d66d28e4451f"
+  },
+  "elapsed": 1.6410440360014036,
+  "error": ""
+}

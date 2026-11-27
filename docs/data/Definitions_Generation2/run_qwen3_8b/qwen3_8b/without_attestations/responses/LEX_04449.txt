@@ -1,0 +1,4 @@
+DEFINITION: espressione colloquiale per esprimere irritazione o frustrazione verso un comportamento fastidioso
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

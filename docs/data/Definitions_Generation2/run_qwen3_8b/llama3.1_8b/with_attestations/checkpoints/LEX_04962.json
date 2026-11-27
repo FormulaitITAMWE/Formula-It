@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04962",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione usata per indicare che qualcosa è stato selezionato in modo casuale.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "Nessuna",
+    "response_hash": "f9697b22dde84e9257d9b97356ff75b93d50585b3acb18b265d637d21f3434d3"
+  },
+  "elapsed": 0.9817405099965981,
+  "error": ""
+}

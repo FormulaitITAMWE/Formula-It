@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02281",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Farsi mantenere significa essere sostenuto o sorretto da qualcuno o qualcosa.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "e9ccdaeb1871b49bc85832392de80fa179d5c51f8b0e59bd280b0dac45dc4cda"
+  },
+  "elapsed": 0.939849767000851,
+  "error": ""
+}

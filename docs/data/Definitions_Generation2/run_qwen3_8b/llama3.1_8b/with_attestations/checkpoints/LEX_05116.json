@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05116",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Urtare la sensibilità significa offendere o ferire i sentimenti di qualcuno.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "23dd6be3613b1cc9058c9ad18320a1d6ce05c6ac1e4830ef34fdc03f8b952c4e"
+  },
+  "elapsed": 1.005262844999379,
+  "error": ""
+}

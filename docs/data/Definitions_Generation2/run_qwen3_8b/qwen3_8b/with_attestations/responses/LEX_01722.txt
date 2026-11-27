@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica l'indifferenza o l'ignoranza verso un argomento o una situazione
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,4 @@
+DEFINITION: espressione verbale che indica una situazione irraggiungibile o illusoria
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

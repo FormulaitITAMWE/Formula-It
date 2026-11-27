@@ -1,0 +1,4 @@
+DEFINITION: Provocare un sentimento di offesa o disagio in qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione si riferisce all'azione di offendere o ferire emotivamente qualcuno.

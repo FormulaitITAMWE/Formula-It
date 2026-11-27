@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03703",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Area di lavoro caratterizzata da ampiezza e assenza di pareti divisorie, destinata a ospitare più persone.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'analisi dei componenti suggerisce una composizione aggettivale-verbale, ma il significato complessivo è idiomatico e richiede una definizione contestuale.",
+    "response_hash": "dee80e64f0ae649ceba76b806a1b9981c2cdb62b233d43c9cac11fac12979557"
+  },
+  "elapsed": 6.652743212005589,
+  "error": ""
+}

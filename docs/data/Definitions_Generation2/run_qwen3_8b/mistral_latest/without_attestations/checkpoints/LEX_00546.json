@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00546",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Arriva perfino a significa arrivare fino a un punto o stato estremo, anche se ciò richiede sforzi o impegni particolari.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "c490e5ec4b0c7b1d315d5e12101e0d98307b2673664fc389b3932d092a73481c"
+  },
+  "elapsed": 1.2774040280019108,
+  "error": ""
+}

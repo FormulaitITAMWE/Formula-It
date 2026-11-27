@@ -1,0 +1,4 @@
+DEFINITION: Sparare a zero significa distruggere completamente qualcosa, senza alcuna considerazione o attenzione.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

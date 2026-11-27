@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica il residuo di qualcosa.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

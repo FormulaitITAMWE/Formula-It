@@ -1,0 +1,4 @@
+DEFINITION: Espressione con cui si indica che un discorso o un ragionamento si discosta dall'argomento principale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione è ricavata dall'unica attestazione fornita e dalla comprensione del significato dei componenti.

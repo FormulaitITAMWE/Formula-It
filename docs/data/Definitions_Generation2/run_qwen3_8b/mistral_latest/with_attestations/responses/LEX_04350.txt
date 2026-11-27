@@ -1,0 +1,4 @@
+DEFINITION: Ridurre i margini significa diminuire le dimensioni o il raggio d'azione di qualcosa, come la democrazia, in un contesto politico.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione fornita mostra che la frase "ridurre i margini" è usata per indicare una riduzione del raggio d'azione o delle dimensioni di qualcosa, in questo caso della democrazia.

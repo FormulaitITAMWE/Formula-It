@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04772",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere una situazione di sovraffollamento o di limitata spazialità",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "a8612949ff32878b9150b367cd4a9ab3fd59b676a1aade10a67e2c84f2ec9092"
+  },
+  "elapsed": 1.290483081000275,
+  "error": ""
+}

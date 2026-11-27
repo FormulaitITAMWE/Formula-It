@@ -1,0 +1,4 @@
+DEFINITION: Prendere il nome significa assegnare un nome a qualcuno o qualcosa.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04507",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo che indica l'atto di liberare un'energia o un'azione trattenuta.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "ae717cfd111d29a873484c06c2cc9fa37e69f273b03d18515a4e36467a7e01f2"
+  },
+  "elapsed": 0.9795810859977792,
+  "error": ""
+}

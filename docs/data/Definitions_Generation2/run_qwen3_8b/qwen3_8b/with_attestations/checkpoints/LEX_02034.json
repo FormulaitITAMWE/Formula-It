@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02034",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione verbale che indica una situazione irraggiungibile o illusoria",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "1ba735de15f4ed870a054ff3120b0b5e3427d0f76782e1b4eafb3259efa95968"
+  },
+  "elapsed": 1.3436518470007286,
+  "error": ""
+}

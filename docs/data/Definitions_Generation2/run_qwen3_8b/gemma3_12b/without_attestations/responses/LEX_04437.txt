@@ -1,0 +1,4 @@
+DEFINITION: Dire qualcosa o fare qualcosa indirizzato a una persona o a un gruppo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Descrive l'azione espressa dalla combinazione dei due elementi lessicali.

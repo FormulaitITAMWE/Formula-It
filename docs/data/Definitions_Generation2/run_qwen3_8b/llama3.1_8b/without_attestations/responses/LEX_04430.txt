@@ -1,0 +1,4 @@
+DEFINITION: Ritrovarsi significa incontrarsi casualmente o per caso con qualcuno o qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

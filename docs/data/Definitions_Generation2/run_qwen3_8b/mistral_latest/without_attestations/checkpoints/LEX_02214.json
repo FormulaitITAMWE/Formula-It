@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02214",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Fanno invece parte è una espressione polirematica che indica che le persone o gli oggetti indicati da \"fanno\" e \"parte\" sono parte di un insieme o di un processo comune.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "f56de2b4933d0941c46dc377ca147c91a38cac91d3fc7891d2015194e5a68ede"
+  },
+  "elapsed": 1.578606603998196,
+  "error": ""
+}

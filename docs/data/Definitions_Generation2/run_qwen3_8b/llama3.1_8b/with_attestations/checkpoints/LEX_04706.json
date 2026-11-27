@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04706",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo che esprime l'azione di sottoporsi a qualcosa, in particolare a un trattamento o a un'attività.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "604e281852b8f7ec51528caf2acb166b2425b4d8e47cbe345689be5fea559251"
+  },
+  "elapsed": 1.2017902660008986,
+  "error": ""
+}

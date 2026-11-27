@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02388",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Contribuire con il proprio contributo.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "6ec9ab33236939f1db0b741c617d26787dfaab133c494a65053abcc3bb71f20f"
+  },
+  "elapsed": 0.6745215619994269,
+  "error": ""
+}

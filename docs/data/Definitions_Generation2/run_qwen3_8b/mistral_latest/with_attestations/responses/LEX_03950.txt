@@ -1,0 +1,4 @@
+DEFINITION: Pluralia tantum è un tipo di parola italiana che esiste solo al plurale e non ha forma singolare.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

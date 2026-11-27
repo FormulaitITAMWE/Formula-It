@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01375",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Iniziare o dare inizio a qualcosa, come una nuova attività o un processo.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "8d4c84e6ad06e1c088a16bdffe16544383f3993a9192687e63f5782209b539ec"
+  },
+  "elapsed": 1.1725153400002455,
+  "error": ""
+}

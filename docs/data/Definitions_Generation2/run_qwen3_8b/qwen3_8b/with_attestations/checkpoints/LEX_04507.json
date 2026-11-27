@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04507",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere un'emozione intensa o un'azione vigorosa in modo improvviso e forte",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "222521ebb6cf7e64aeeba0c41663b1d5095c058a45b15a7a54f6bf5327546c2e"
+  },
+  "elapsed": 5.850499440999556,
+  "error": ""
+}

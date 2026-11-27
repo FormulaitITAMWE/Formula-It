@@ -1,0 +1,4 @@
+DEFINITION: esprimere una giustificazione per un proprio comportamento o azione
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

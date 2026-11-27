@@ -1,0 +1,4 @@
+DEFINITION: essere soggetto a una sanzione o a una conseguenza negativa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione si riferisce all'azione di "subire" qualcosa di negativo, in questo caso una "penalità".

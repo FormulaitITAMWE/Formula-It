@@ -1,0 +1,4 @@
+DEFINITION: Si arenare significa "fallire o andare in bancarotta" in un progetto, come implicato nel contesto della citazione fornita.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna.

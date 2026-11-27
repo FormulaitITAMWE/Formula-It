@@ -1,0 +1,4 @@
+DEFINITION: esporre se stessi a una situazione o a un trattamento
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

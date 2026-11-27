@@ -1,0 +1,28 @@
+{
+  "source_model": "llama3.1:8b",
+  "source_condition": "without_attestations",
+  "definition_hash": "983a5a27f91c46b0",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04914",
+    "canonical_form": "tempo perso",
+    "candidate": "H",
+    "definition": "Tempo perso è un'azione di perdita di tempo.",
+    "semantic_0_3": 1,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 1,
+    "supported_0_3": 2,
+    "total_score_0_12": 6,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è parziale e circolare, non fornisce informazioni utili oltre a ripetere parzialmente l'espressione.",
+    "source_model": "llama3.1:8b",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.2513,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04914_candidate-H.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04914_candidate-H.txt",
+    "error": ""
+  }
+}

@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica un costo o conseguenza da sostenere per un'azione
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

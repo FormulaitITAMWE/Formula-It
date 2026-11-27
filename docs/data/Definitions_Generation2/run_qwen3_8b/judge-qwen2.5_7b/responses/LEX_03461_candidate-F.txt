@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è sostanzialmente corretta ma semplifica troppo l'espressione, che si riferisce a un orgoglio o soddisfazione per qualcosa di negativo o imprevisto, non solo a un qualcosa di negativo.

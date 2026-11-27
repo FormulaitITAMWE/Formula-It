@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04961",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica la divisione di un compito tra più persone",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "6013df47c22730ef84f42f0def87dabce38cb4ac20c54c16c90e983795f8b3b3"
+  },
+  "elapsed": 110.06085437100046,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Persona che ha ottenuto la laurea e ha vinto un concorso o un premio.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: nessuna

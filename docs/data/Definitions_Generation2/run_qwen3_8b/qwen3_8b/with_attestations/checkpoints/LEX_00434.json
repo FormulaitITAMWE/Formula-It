@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00434",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione verbale che indica l'azione di recarsi in un luogo specifico",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "7c219b608a36f090b709165f24c783ba76129a602e8517c4df321c15ce798c93"
+  },
+  "elapsed": 1.1560816940000223,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01399",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "dare esami è un'espressione che indica l'atto di somministrare prove o verifiche a studenti.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "f77b28fa0fc11b7b9efc1b7f9febc4fa0474dc149cf1034eaffe3ebf87b6abca"
+  },
+  "elapsed": 1.1354586649977136,
+  "error": ""
+}

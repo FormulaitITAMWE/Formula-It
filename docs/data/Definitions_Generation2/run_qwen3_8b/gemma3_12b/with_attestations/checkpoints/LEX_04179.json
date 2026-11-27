@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04179",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Causare danni materiali o economici.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione si costruisce con il verbo \"provocare\" e un sostantivo al plurale \"danni\".",
+    "response_hash": "e6fcc20f44afa5c9efbab1619332aa1ab1982ef1ce928948e85bb6ab48d744df"
+  },
+  "elapsed": 62.29512511400026,
+  "error": ""
+}

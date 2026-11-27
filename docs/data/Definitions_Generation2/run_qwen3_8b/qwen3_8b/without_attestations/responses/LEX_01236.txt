@@ -1,0 +1,4 @@
+DEFINITION: Ottenere un titolo attraverso un atto di conquista.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

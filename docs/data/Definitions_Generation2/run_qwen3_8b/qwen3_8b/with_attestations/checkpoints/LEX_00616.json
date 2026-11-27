@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00616",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "indicare il possesso di un record o di un risultato ottenuto",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "a33d87c7073ae4eb2e3a9c42ad57ca6ebd7d8a479a1287c88d717ea9cab94acd"
+  },
+  "elapsed": 1.5064461580004718,
+  "error": ""
+}

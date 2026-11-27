@@ -1,0 +1,4 @@
+DEFINITION: Pagare il prezzo significa sostenere le conseguenze negative di una decisione o azione.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

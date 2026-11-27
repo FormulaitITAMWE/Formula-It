@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04087",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "prendere la parola è un'espressione verbale che indica l'atto di assumere la parola, di intervenire o di parlare in un contesto formale o informale.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "62ca76554e52d2e8c5cec8560522274e91761f3e9d528960ced6f1b36a8afd80"
+  },
+  "elapsed": 1.4751692460013146,
+  "error": ""
+}

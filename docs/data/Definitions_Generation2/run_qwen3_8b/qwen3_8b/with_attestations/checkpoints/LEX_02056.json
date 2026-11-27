@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02056",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "azione di prevenire un'umiliazione o un imbarazzo sociale",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "f1b4221d0f9befc0c5e8e597ce7cd8476323cc69d1a846ddee79375800bac7e0"
+  },
+  "elapsed": 1.018512163998821,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02034",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Una chimera è un'illusione, una cosa immaginaria o irrealizzabile, come un posto fisso sconosciuto e inaccessibile per i giovani italiani dopo aver terminato gli studi.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'attestazione fornita mostra che la parola \"chimera\" è usata per riferirsi a qualcosa di irrealizzabile o immaginario, in questo caso un posto fisso.",
+    "response_hash": "06afe6c34beeb0dd036f4954cb78afab81ecf587d77a7b2e6a0b5bfb137f194c"
+  },
+  "elapsed": 2.4747795639996184,
+  "error": ""
+}

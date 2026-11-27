@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01399",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere un giudizio o un parere su qualcuno o qualcosa attraverso un esame.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "776359ad29d4eecd36ce8dbdafb3f35e83e9bec1587a5496487577a69ee08c40"
+  },
+  "elapsed": 1.2492477970008622,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica che indica una posizione o un ambito esterno o diverso da un contesto specifico.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

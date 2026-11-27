@@ -1,0 +1,4 @@
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Definizione basata sui componenti forniti.
+DEFINITION: Sbrigarsela è un'espressione polirematica che indica l'azione di risolvere o concludere rapidamente un problema o un compito, utilizzando il verbo sbrigare e i pronomi se e la.

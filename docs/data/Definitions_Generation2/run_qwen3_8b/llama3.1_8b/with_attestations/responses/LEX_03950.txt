@@ -1,0 +1,4 @@
+DEFINITION: Espressione linguistica che designa un concetto astratto o un oggetto invariabile, con forma plurale.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04103",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Inizia ad esistere, svilupparsi o manifestarsi.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Espressione polirematica che combina il verbo \"prendere\" nel senso di \"iniziare ad avere\" con il sostantivo \"vita\".",
+    "response_hash": "2a9b11a5d302347f863c106c3dfdd4f8d10bd636eaa2c4c70503e9f4fc558825"
+  },
+  "elapsed": 85.06029727400164,
+  "error": ""
+}

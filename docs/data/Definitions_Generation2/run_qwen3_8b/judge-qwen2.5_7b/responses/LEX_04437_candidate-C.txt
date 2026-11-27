@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione è sostanzialmente corretta ma non specifica che "si rivolge" indica l'azione di rivolgere la propria attenzione, parola o pensiero a una persona o entità specifica.

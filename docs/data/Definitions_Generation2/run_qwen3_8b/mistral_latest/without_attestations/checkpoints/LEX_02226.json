@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02226",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Programma\" è un termine che indica un insieme di istruzioni scritte in un linguaggio di programmazione, che vengono eseguite da un computer per realizzare un determinato compito.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "b632012de67659c32176264815e213a6416011a43947a3b7338ab2c41c01013d"
+  },
+  "elapsed": 1.576029143998312,
+  "error": ""
+}

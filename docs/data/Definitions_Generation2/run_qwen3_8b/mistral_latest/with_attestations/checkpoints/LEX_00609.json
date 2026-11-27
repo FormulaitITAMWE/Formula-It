@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00609",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Avanzato rivendicazioni è l'azione di avanzare una rivendicazione territoriale, come dimostrato dall'esempio \"Anche Stati Uniti e Russia hanno avanzato rivendicazioni territoriali\".",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "6cf9aa20eab684e20438d48e89c5fcc8af4722382312bff21a3d21e5a3983476"
+  },
+  "elapsed": 1.6600556539997342,
+  "error": ""
+}

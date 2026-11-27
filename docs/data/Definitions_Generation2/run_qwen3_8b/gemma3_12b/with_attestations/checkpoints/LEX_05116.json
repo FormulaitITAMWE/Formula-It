@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05116",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Provocare un sentimento di offesa o disagio in qualcuno.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione si riferisce all'azione di offendere o ferire emotivamente qualcuno.",
+    "response_hash": "f7c85007e4f7f606f217e2554e3b0e5f1b759c514fa2bf34a8496b8ad16ddbec"
+  },
+  "elapsed": 4.846753612000612,
+  "error": ""
+}

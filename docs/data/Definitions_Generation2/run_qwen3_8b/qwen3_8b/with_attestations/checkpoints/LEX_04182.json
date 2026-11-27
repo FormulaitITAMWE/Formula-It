@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04182",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "causare la dimissione di una persona",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "352bfe848022f51f8277b33b734240847a41afbd84266364c52c25239d6163c7"
+  },
+  "elapsed": 1.1237549479992595,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Costruzione verbale che indica il raggiungimento di un punto estremo, un limite o una conseguenza, spesso inaspettata o indesiderata.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un'azione che si protrae fino a un punto limite, come evidenziato dalle attestazioni.

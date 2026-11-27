@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02535",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione di gratitudine intensificata",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "5ea1f5260aede4a27290e179f78e1799b55a22abb7bddbac981c2801bce096cf"
+  },
+  "elapsed": 0.8540482349999365,
+  "error": ""
+}

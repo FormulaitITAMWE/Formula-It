@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "without_attestations",
+  "definition_hash": "51dc991a1184c16e",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_01475",
+    "canonical_form": "dare il senso",
+    "candidate": "H",
+    "definition": "Donare qualcosa a qualcuno",
+    "semantic_0_3": 1,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 1,
+    "supported_0_3": 2,
+    "total_score_0_12": 6,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è parziale e non cattura il significato specifico di \"dare il senso\" come usato nelle attestazioni.",
+    "source_model": "mistral:latest",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.2233,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_01475_candidate-H.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_01475_candidate-H.txt",
+    "error": ""
+  }
+}

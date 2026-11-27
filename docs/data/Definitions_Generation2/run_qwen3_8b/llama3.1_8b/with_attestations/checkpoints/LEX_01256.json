@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01256",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere l'intenzione di proseguire in una direzione o comportamento già intrapreso.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "f652ed465898fa972a4870bfe4b9eb7f617146ecd293340035c5f25dfd36a30d"
+  },
+  "elapsed": 4.571912180999789,
+  "error": ""
+}

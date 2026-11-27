@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02281",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere che qualcuno è sostenuto economicamente da un altro",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "ff22fa7d245057a7f543bb009a834eb1286a83374629955d3cdbb0d641da22ed"
+  },
+  "elapsed": 1.2927212530012184,
+  "error": ""
+}

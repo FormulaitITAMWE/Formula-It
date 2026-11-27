@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03378",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"mi faccio vivo\" è un'espressione polirematica che significa \"mi faccio apparire vivente, attivo o presente\".",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è attestata nella fonte MWE_Annotation_ITA e implica l'azione di \"fare\" e lo stato di \"vivo\".",
+    "response_hash": "c078c5f1cd36c4a3202d96d78cbdfa1ab39d82522f295f8bd13df6dec82021ad"
+  },
+  "elapsed": 1.866620236000017,
+  "error": ""
+}

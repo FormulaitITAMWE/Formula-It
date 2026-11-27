@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02222",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "agire in modo da influenzare decisioni pubbliche o politiche",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "20442d88a5304ef595fdee21c3989f5954e9850a1504758d32e6414a53ec5c62"
+  },
+  "elapsed": 0.8888171889993828,
+  "error": ""
+}

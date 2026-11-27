@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01474",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Dare sensazioni significa provocare o creare sensazioni in qualcuno.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "1d2189da2adb842512e8f6a85c2f2b3b01346937ec662211e46d0a1e3a793d41"
+  },
+  "elapsed": 0.8952968009980395,
+  "error": ""
+}

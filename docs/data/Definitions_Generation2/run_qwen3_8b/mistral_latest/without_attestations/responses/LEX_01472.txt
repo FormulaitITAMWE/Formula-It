@@ -1,0 +1,4 @@
+DEFINITION: Segnale che indica l'azione di dare qualcosa.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

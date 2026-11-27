@@ -1,0 +1,4 @@
+DEFINITION: Se adombrava indica una forma verbale implicativa che esprime una condizione ipotetica o una possibilità, con una connotazione di incertezza o di circostanza.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna.

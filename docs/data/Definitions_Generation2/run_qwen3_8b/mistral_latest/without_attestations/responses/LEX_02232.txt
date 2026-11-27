@@ -1,0 +1,4 @@
+DEFINITION: Acquistare o ottenere carburante, materiali o provviste necessarie per riempire o rifornire qualcosa.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

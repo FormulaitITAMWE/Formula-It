@@ -1,0 +1,4 @@
+DEFINITION: Comportarsi in modo da simulare una situazione o un'emozione, fingendo che qualcosa sia vero.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è formata da un verbo e un nome che insieme esprimono l'azione di simulazione.

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00624",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere la mancanza di opportunità o di circostanze favorevoli per fare qualcosa",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "c2c80eb5cebc4cec1b3d8250e5924366f2338039edcf38242c6c2ad4067e71af"
+  },
+  "elapsed": 1.4050561110016133,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03378",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Manifestarsi, comunicare la propria presenza o disponibilità.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'espressione implica un'azione di rendere nota la propria esistenza o partecipazione.",
+    "response_hash": "6758aeb9e3cbcacbc669d4a8517d3a7f13f9dc7a92db741715c4a654ac01b1b3"
+  },
+  "elapsed": 4.711764177001896,
+  "error": ""
+}

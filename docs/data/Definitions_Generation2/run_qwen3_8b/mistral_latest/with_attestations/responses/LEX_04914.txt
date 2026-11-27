@@ -1,0 +1,4 @@
+DEFINITION: Il tempo perso è la perdita di tempo che un lavoratore può avere durante l'esecuzione di diverse attività a causa della divisione del lavoro.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

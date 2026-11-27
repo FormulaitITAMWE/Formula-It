@@ -1,0 +1,4 @@
+DEFINITION: Predisporre un insieme di istruzioni per un dispositivo elettronico.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione si riferisce alla creazione di software.

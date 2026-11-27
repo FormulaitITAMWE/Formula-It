@@ -1,0 +1,4 @@
+DEFINITION: Provocare o suscitare determinate percezioni o emozioni.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione combina il verbo "dare" con il sostantivo "sensazioni", indicando l'atto di suscitare tali percezioni.

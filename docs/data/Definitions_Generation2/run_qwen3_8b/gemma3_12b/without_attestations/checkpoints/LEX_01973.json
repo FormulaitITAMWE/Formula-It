@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01973",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Esprimere che qualcosa è ampiamente accettato o diffuso.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica qualcosa di usuale e in voga.",
+    "response_hash": "f3e2ad334ceefd0bd67a16d05545171aa0039f44f027d857a87451fa6be178a4"
+  },
+  "elapsed": 5.553318770005717,
+  "error": ""
+}

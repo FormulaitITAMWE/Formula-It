@@ -1,0 +1,4 @@
+DEFINITION: Il resto, in italiano, è un sostantivo comune che indica ciò che rimane dopo la divisione o la separazione di qualcosa.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

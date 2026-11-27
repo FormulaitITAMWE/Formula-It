@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 2
+REASON: La definizione è parziale e non cattura completamente il significato dell'espressione, che si riferisce all'azione di avvicinarsi di qualcosa o qualcuno, non solo a un concetto di "rendere più vicino".

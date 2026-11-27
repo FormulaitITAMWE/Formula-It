@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03148",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Low cost\" è un aggettivo che indica un prezzo o un costo basso, spesso usato per descrivere aziende o servizi che offrono prodotti o servizi a prezzi più bassi rispetto alla concorrenza.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'attestazione fornita indica che \"low cost\" è usato per descrivere una compagnia di autobus a prezzi bassi.",
+    "response_hash": "649c6ca45f9f986928b96ccaeae5a9d97a0f39988918a5ed128938533cbed8e5"
+  },
+  "elapsed": 2.388087796000036,
+  "error": ""
+}

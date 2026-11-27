@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04914",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Tempo perso che si riduce grazie all'uso di macchine che facilitano e semplificano il lavoro.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "8c17d9071fff6fc2001472db5b7a442f4faedcfec5ad702773d1ebec2400bd04"
+  },
+  "elapsed": 1.16316811499928,
+  "error": ""
+}

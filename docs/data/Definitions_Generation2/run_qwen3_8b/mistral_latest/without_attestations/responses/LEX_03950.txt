@@ -1,0 +1,4 @@
+DEFINITION: Nessuna definizione autonoma e breve possibile per il termine "pluralia tantum" in italiano, poiché si riferisce a una categoria grammaticale di parole che non hanno forma singolare.
+STATUS: needs_review
+CONFIDENCE: 0.00
+NOTES: La definizione richiede un approccio differente rispetto ai termini singoli.

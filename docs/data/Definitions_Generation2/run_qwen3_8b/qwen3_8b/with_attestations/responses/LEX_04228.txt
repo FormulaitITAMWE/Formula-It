@@ -1,0 +1,4 @@
+DEFINITION: raccolta di firme effettuata da un gruppo o un'organizzazione per raccogliere supporto o adesioni
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

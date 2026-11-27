@@ -1,0 +1,4 @@
+DEFINITION: Il tempo perso è un noun (tempo) che indica un stato o una situazione in cui si perde il tempo (perdere).
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

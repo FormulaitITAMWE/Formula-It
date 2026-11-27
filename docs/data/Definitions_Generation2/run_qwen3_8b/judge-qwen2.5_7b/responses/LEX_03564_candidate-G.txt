@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione è sostanzialmente corretta ma non è altrettanto precisa come l'espressione originale, che suggerisce un sonno interrotto piuttosto che assoluto.

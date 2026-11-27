@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "without_attestations",
+  "definition_hash": "34861b48a42c8a05",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_05126",
+    "canonical_form": "uscire di scena",
+    "candidate": "B",
+    "definition": "Esce di scena significa uscire dalla rappresentazione teatrale o cinematografica, lasciando il palcoscenico o la macchina da presa.",
+    "semantic_0_3": 1,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 2,
+    "total_score_0_12": 7,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è parziale e limitata a un contesto specifico (rappresentazione teatrale/cinematografica), mentre l'espressiono si usa anche nel senso più ampio di \"cessare di essere rilevante o di uscire dal campo di attività\".",
+    "source_model": "mistral:latest",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.8251,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_05126_candidate-B.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_05126_candidate-B.txt",
+    "error": ""
+  }
+}

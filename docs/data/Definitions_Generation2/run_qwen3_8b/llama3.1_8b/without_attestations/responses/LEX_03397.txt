@@ -1,0 +1,4 @@
+DEFINITION: Verbo che indica l'appartenenza a un gruppo o organizzazione militare.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

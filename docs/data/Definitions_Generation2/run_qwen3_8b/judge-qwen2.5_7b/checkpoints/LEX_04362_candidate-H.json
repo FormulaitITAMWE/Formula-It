@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "without_attestations",
+  "definition_hash": "c2855c6cef13c235",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04362",
+    "canonical_form": "rifutarsi",
+    "candidate": "H",
+    "definition": "Negare o respingere una affermazione o una proposta.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 3,
+    "total_score_0_12": 10,
+    "operational_A_R_N": "A",
+    "reason": "La definizione è sostanzialmente corretta ma non specifica completamente il concetto di \"rifutarsi\", che implica una negazione personale o volontaria.",
+    "source_model": "mistral:latest",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.3161,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04362_candidate-H.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04362_candidate-H.txt",
+    "error": ""
+  }
+}

@@ -1,0 +1,46 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: prendersi troppo sul serio
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-VID
+FONTI: PARSEME
+
+COMPONENTI:
+1. lemma=prendere; forma=prender; POS=lexinfo:verb
+2. lemma=si; forma=si; POS=lexinfo:pronoun
+3. lemma=su; forma=su; POS=lexinfo:adposition
+4. lemma=il; forma=il; POS=lexinfo:determiner
+5. lemma=serio; forma=serio; POS=lexinfo:adjective
+
+ATTESTAZIONI:
+- [7000614_2_MWE2] Chi si prende troppo sul serio, in ogni circostanza è alla fine "un povero diavolo", come si dice dalle nostre parti, incapace di confrontarsicon gli altri, Tuttologi di professione, impettiti, convinti di tutto bene fare e di tutto sapere!
+- [7000567_7_MWE2] Se volete saperlo, ma anche se non volete, in questo periodo della mia vita mi trovo ad essere abbastanza arrabbiato con tutte le convenzioni della nostra società. vorrei tanto che molti, iniziassero a non prendersi troppo sul serio, perchè poi si cade nel ridicolo.
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

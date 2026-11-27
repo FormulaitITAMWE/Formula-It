@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01236",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Acquistare il titolo significa aver ottenuto il riconoscimento di un titolo, come ad esempio un titolo onorifico, un titolo nobiliare o un titolo accademico.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "2c5aa9ef002fd4fbdbfa6bc4221feca9dd6c2d4e96449e825f34c85735758d10"
+  },
+  "elapsed": 1.410998342998937,
+  "error": ""
+}

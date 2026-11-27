@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica che significa esprimere un'opinione sincera e totale.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

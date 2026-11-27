@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02155",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Comportarsi in modo da simulare una situazione o un'emozione, fingendo che qualcosa sia vero.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è formata da un verbo e un nome che insieme esprimono l'azione di simulazione.",
+    "response_hash": "b2e6e527b937013a1fbe11156865e611a5bee1d352b07088a9841cd071669457"
+  },
+  "elapsed": 8.14029265499994,
+  "error": ""
+}

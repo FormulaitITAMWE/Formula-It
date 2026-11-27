@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02788",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Locuzione prepositiva che indica una posizione intermedia o una situazione di coinvolgimento.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'attestazione mostra un uso informale e riferito a una \"cosa\" indeterminata.",
+    "response_hash": "7ae986cc6c67cbebdc29a675a0092c5f65c956a113b58f340d5caee35cd30afb"
+  },
+  "elapsed": 16.99801280400061,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04772",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere un senso di stretta o difficoltà in una situazione.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "34ad1382cf62fe4dbb928056f9b7b6b05b84bc3d192b71ccd8cae28446260234"
+  },
+  "elapsed": 0.9116648500021256,
+  "error": ""
+}

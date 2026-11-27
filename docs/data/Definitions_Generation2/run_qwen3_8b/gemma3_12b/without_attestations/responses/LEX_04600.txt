@@ -1,0 +1,4 @@
+DEFINITION: Provare un senso di appartenenza a un gruppo o a un'entità.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione combina il verbo "sentire" con il pronome riflessivo e il sostantivo "parte", indicando un'esperienza soggettiva di inclusione.

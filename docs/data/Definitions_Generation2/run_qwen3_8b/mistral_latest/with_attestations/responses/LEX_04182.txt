@@ -1,0 +1,4 @@
+DEFINITION: Provocare le dimissioni significa far dimettere qualcuno, solitamente attraverso azioni o parole che causano una reazione negativa e portano alla rinuncia di un incarico o di un ruolo.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

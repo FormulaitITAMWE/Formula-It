@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione è parziale e non cattura completamente il significato dell'espressione, che si riferisce alla considerazione o al trattamento di una persona o di un oggetto, piuttosto che a un modo di considerare o trattare qualcosa.

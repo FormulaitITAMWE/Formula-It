@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04503",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Fare ciò che è necessario per rispettare la legge.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "940574c27e3f9dc4042b25425ace1587075bafa2d041f2b7bfdf2e3b71860dc9"
+  },
+  "elapsed": 0.8865816990000894,
+  "error": ""
+}

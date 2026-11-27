@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04228",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Raccolta firme è un'azione collettiva che consiste nella raccolta di documenti firmati da una determinata quantità di persone, solitamente per promuovere una causa o una petizione.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "a2edd35340b7bc31eb303a6f9a06804de217b430f70a7cb08ef57376f4624744"
+  },
+  "elapsed": 1.5707533860004332,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00679",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere un'azione o un evento con un effetto minimamente disturbante o dannoso.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "Nessuna",
+    "response_hash": "0ae4b55892be1679c46cda12a9a6e5f6a65af058d0904f4bd2acd2fc0736dd47"
+  },
+  "elapsed": 1.077106062999519,
+  "error": ""
+}

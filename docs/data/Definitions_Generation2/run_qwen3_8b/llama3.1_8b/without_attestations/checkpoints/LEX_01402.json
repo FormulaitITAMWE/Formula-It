@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01402",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Dare fama significa rendere famoso qualcuno o qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "9abfa3e739fddb979a9518f16797a9c358772289af1125800780967bf42f08c5"
+  },
+  "elapsed": 0.8079909399966709,
+  "error": ""
+}

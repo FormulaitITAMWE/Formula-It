@@ -1,0 +1,4 @@
+DEFINITION: Riconoscere ufficialmente una situazione o un fatto, accettandolo come base per ulteriori decisioni o azioni.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un'azione di accettazione formale, come si evince dal contesto dell'attestazione fornita.

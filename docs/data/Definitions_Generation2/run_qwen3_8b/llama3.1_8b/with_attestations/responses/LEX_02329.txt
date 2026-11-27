@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica un ragionamento o un discorso privo di relazione con la realtà o con gli altri aspetti considerati.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: Nessuna

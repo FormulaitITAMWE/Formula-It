@@ -1,0 +1,4 @@
+DEFINITION: indicare che un periodo di tempo è stato speso inutilmente
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

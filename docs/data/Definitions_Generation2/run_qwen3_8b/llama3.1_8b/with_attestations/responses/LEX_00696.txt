@@ -1,0 +1,4 @@
+DEFINITION: Verbo che indica l'occasione o il momento in cui qualcosa si verifica o si svolge.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

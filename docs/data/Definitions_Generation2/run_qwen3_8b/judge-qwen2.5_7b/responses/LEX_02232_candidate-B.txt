@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione è sostanzialmente corretta ma non specifica completamente l'ambito del termine "fare rifornimento", che si riferisce specificamente al processo di riempimento del tanfo di un veicolo.

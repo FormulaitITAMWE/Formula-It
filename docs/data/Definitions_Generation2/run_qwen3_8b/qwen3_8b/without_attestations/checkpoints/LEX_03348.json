@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03348",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "Esprime un'incertezza o un timore leggero causato da una situazione imprevedibile.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "b805990cadcddb93f665ddab5221ad43801fb29fdecaa4287ecdaac7f7e64759"
+  },
+  "elapsed": 1.1531625489988073,
+  "error": ""
+}

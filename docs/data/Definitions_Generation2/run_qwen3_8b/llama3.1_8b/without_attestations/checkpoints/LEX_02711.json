@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02711",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione che indica una parte di qualcosa che è considerata di buona qualità.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "3e935df347a56bd09a9a5ffdfe52d4f90c2bbd2692cf6841118858b8d2481e04"
+  },
+  "elapsed": 0.9541785509973124,
+  "error": ""
+}

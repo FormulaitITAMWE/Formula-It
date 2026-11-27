@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00547",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo che indica l'azione di raggiungere il secondo turno di elezioni.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "Nessuna",
+    "response_hash": "f297d39804a3694d9e0f465df959b4820c15de37b75b89c2f0e3d1e1af1ec56c"
+  },
+  "elapsed": 6.669451722998929,
+  "error": ""
+}

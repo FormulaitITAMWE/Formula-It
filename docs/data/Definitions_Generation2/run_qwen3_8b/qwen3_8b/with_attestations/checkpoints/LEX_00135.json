@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00135",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esame che l'utente può scegliere di sostenere",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "19af7a8fa3aadeab7041530ec1fcb997dffc5b1a3b9e700162014672d7dec75a"
+  },
+  "elapsed": 1.3706309820008755,
+  "error": ""
+}

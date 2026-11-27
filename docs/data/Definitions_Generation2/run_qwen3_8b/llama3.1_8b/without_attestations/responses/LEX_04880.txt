@@ -1,0 +1,4 @@
+DEFINITION: Esprimere la volontà di amputare le gambe di qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

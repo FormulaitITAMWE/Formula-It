@@ -1,0 +1,4 @@
+DEFINITION: Acquistare o prendere una parola, cioè un oggetto linguistico costituito da una successione di suoni o di caratteri che ha un significato specifico nella lingua italiana.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

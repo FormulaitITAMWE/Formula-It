@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04547",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione polirematica formata da \"se\" e \"stesso\" utilizzata per indicare un riferimento a se stesso.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "nessuna",
+    "response_hash": "54cbcb6f7098456d377fd0f957e29f4a3f8bf8a307c9a4b2d6911202a9f80423"
+  },
+  "elapsed": 1.176762242001132,
+  "error": ""
+}

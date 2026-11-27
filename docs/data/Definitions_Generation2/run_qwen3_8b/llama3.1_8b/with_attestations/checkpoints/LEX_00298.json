@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00298",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione polirematica che indica un luogo o una situazione lontana o al di fuori di qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "f7ac891e80e132fa1eba5571a2e7f87e020cf2356be9373bbe941340409c526e"
+  },
+  "elapsed": 1.1648875829996541,
+  "error": ""
+}

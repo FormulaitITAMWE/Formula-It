@@ -1,0 +1,4 @@
+DEFINITION: esprimere un'emozione intensa o un'azione vigorosa in modo improvviso e forte
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

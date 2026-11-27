@@ -1,0 +1,28 @@
+{
+  "source_model": "qwen3:8b",
+  "source_condition": "with_attestations",
+  "definition_hash": "38fd6612ccd5893d",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_00198",
+    "canonical_form": "si accompagna",
+    "candidate": "F",
+    "definition": "espressione che indica un'azione reciproca e costante tra due entità",
+    "semantic_0_3": 2,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 3,
+    "total_score_0_12": 9,
+    "operational_A_R_N": "R",
+    "reason": "La definizione è corretta ma generica. L'attestazione per l'anatra mandarina è meno rilevante per il significato lessicale dell'espressione.",
+    "source_model": "qwen3:8b",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.3708,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_00198_candidate-F.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_00198_candidate-F.txt",
+    "error": ""
+  }
+}

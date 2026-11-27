@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00616",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Espressione idiomatica che indica una serie di risultati, esperienze o successi conseguiti da una persona o entità.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è polirematica e il significato non è desumibile dalla somma dei significati dei singoli componenti.",
+    "response_hash": "055e95f2fe0145eb0d22a9578a8a6ac14190a6d608e3083d7124a47a2c1d6f84"
+  },
+  "elapsed": 7.794092455998907,
+  "error": ""
+}

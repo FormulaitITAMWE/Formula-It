@@ -1,0 +1,4 @@
+DEFINITION: Recupero di un vantaggio o di un risultato precedente.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

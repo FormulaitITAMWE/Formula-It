@@ -1,0 +1,4 @@
+DEFINITION: si sottoponeva a una richiesta o a un'azione da parte di qualcun altro
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

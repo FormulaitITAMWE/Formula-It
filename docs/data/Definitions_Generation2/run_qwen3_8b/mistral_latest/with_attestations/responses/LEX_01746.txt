@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica che indica il tempo successivo a un evento o azione precedente.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione "dopo di che" è una forma contratta di "dopo che", che indica il tempo successivo a un evento o azione precedente.

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04109",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Prendere la rivincita in un contesto sportivo.",
+    "status": "generated",
+    "confidence": 0.8,
+    "notes": "nessuna",
+    "response_hash": "b99cbafdc1f9eb3713532b9929922ce2548408d09292884b997014741a91d359"
+  },
+  "elapsed": 0.8484363330026099,
+  "error": ""
+}

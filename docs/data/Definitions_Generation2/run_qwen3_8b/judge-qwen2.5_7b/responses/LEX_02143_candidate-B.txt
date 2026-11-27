@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione introduce un'idea di scelta tra due opzioni non presente nell'esempio, che è più ampio e non implica necessariamente una scelta.

@@ -1,0 +1,4 @@
+DEFINITION: Espressione usata per indicare che qualcosa è stato selezionato in modo casuale.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: Nessuna

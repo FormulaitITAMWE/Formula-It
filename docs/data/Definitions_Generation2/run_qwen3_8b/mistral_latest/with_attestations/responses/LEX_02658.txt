@@ -1,0 +1,4 @@
+DEFINITION: Il verbo "suggerire" indica l'azione di proporre una possibile soluzione o ipotesi, come suggerisce il Cremlino in riferimento all'esplosione avvenuta in Ossezia del Nord.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

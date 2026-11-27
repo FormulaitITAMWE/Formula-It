@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04005",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Portare qualcosa dietro significa trasportare o accompagnare qualcosa o qualcuno in un luogo successivo.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "a59e45bb9845355d837c76d5f65384a737c070f7839adc4dee480083fbe96d83"
+  },
+  "elapsed": 1.0986520100013877,
+  "error": ""
+}

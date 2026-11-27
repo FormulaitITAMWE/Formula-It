@@ -1,0 +1,4 @@
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Definizione basata sui componenti forniti.
+DEFINITION: Si lancia a rete significa "si getta nella rete" o "si connette alla rete".

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03888",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Perdere tempo significa dedicare tempo inutilmente o senza scopo a qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "ae537c53b6c4efc6ce6563964dfd08a3778ff5c52300ab48c69a0ba3f060fd12"
+  },
+  "elapsed": 1.1143223510007374,
+  "error": ""
+}

@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è parziale e non cattura completamente il significato di "avere modo", che si riferisce più specificamente all'avere l'opportunità o il tempo per fare qualcosa, piuttosto che semplicemente possedere la capacità.

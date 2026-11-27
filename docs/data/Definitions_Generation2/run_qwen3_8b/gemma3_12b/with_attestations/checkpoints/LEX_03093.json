@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03093",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Modo indefinito in cui si riferisce a una persona che ha conseguito un titolo accademico vincendo un premio o una competizione.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'espressione descrive un soggetto che ha ottenuto un titolo accademico in concomitanza con una vittoria.",
+    "response_hash": "bb236efe95981ce83b62271889c0e899aabcb36667749f4b0aa5fe7d1f7fa078"
+  },
+  "elapsed": 25.346618188999855,
+  "error": ""
+}

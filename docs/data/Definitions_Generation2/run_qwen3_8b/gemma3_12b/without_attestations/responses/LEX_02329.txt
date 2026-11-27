@@ -1,0 +1,4 @@
+DEFINITION: Risultato o conclusione che non dipende da altri fattori o obiettivi esterni.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione descrive un esito autonomo, indipendente da ulteriori finalità.

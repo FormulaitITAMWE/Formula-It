@@ -1,0 +1,4 @@
+DEFINITION: Trascinare con sé, comportare come conseguenza o effetto negativo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione mostra un significato di "comportare" un problema.

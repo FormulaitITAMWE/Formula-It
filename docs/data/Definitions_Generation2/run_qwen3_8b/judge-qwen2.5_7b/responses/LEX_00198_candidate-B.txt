@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione è corretta ma generica. L'attestazione con l'anatra mandarina è poco rilevante per il significato lessicale.

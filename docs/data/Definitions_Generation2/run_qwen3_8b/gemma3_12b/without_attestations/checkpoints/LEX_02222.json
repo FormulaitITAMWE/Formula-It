@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02222",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Agire con l'intento di influenzare o partecipare alla gestione degli affari pubblici.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione si basa sul significato combinato dei due elementi, evitando riferimenti circolari.",
+    "response_hash": "3d548f97f79f2e108b120197af7132c6f8aa5408189b8fd450dbbac7fedca69f"
+  },
+  "elapsed": 73.97657556199556,
+  "error": ""
+}

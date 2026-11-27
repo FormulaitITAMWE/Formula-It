@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04464",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione verbale in cui un pronome personale precede un verbo riflessivo indicante l'acquisizione di una conoscenza",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "08a3750375f475f62a454771be3bbe5bf54396ac3fb962da291e7519cf2861e5"
+  },
+  "elapsed": 1.2419776120004826,
+  "error": ""
+}

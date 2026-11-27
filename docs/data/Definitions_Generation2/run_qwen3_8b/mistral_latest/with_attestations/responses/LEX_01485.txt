@@ -1,0 +1,4 @@
+DEFINITION: Dare alla città questo nuovo status significa conferire a essa un determinato stato o rango.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

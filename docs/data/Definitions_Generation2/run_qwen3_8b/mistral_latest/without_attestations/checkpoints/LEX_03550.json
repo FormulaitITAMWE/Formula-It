@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03550",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Non hanno nulla da temere\" significa \"non c'è nulla da temere\" o \"non ci sono motivi per temere\".",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "L'espressione è composta da un verbo ausiliare \"avere\" (hanno) seguito dal verbo \"temere\" (temere), con l'avverbio \"non\" (non) che nega l'affermazione e il pronome \"nulla\" (nulla) che indica l'assenza di qualcosa da temere.",
+    "response_hash": "323d55d6945b63826e1e3b3b1d7cc9c09d2818c3d95d991456dc708bdd9432e0"
+  },
+  "elapsed": 2.6479314470016106,
+  "error": ""
+}

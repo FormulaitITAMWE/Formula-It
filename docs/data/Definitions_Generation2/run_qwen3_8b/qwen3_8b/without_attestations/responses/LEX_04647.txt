@@ -1,0 +1,4 @@
+DEFINITION: espressione verbale che indica l'azione di mettere in evidenza qualcosa
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

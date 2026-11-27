@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05142",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere frustrazione o sconcerto per un'azione o decisione incomprensibile",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "8a9095ca4305cbf75691dfb3ce2cca161c4b2befb7baeabd38b3b878f695c670"
+  },
+  "elapsed": 1.190333908998582,
+  "error": ""
+}

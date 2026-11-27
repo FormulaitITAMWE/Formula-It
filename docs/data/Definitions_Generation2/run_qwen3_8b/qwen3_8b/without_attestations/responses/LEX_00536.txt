@@ -1,0 +1,4 @@
+DEFINITION: espressione riflessiva che indica un'azione ipotetica o desiderata
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

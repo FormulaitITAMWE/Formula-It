@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02388",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Presentare o offrire qualcosa come aiuto o partecipazione a un'attività o progetto.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione polirematica combina il verbo \"fornire\" con il sostantivo \"contributo\", indicando l'azione di offrire un contributo.",
+    "response_hash": "ad3a92db4cf64da9ae54060751e05088782bf92a29473cf428a8234b4842c3ac"
+  },
+  "elapsed": 6.612940639999579,
+  "error": ""
+}

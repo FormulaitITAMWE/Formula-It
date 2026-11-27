@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03053",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo composto che significa lanciarsi in rete per segnare un gol.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "6eee0fcc9222d98bd25f42d1b218afe46a12cd90a053d0a0dd2dc0ce396f2b90"
+  },
+  "elapsed": 1.284860239000409,
+  "error": ""
+}

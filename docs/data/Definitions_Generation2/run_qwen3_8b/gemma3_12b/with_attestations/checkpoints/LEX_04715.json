@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04715",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Criticare aspramente e senza ritegno, attaccando in modo mirato e distruttivo.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione si riferisce a un'azione di critica intensa e mirata, come se si sparasse a un bersaglio.",
+    "response_hash": "d58a4af9baf4e7826f059bb80742f6ff74a1c57c1868210f8c7418dc80f4880e"
+  },
+  "elapsed": 6.38787219599908,
+  "error": ""
+}

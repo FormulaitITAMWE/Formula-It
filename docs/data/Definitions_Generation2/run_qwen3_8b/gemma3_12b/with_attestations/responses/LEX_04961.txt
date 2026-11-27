@@ -1,0 +1,4 @@
+DEFINITION: Impegno individuale per risolvere una situazione problematica, spesso in un contesto di collaborazione o competizione.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'espressione indica un'azione personale per superare una difficoltà, come suggerito dal contesto dell'attestazione.

@@ -1,0 +1,4 @@
+DEFINITION: Si disinteressano significa non mostrare interesse o preoccuparsi per qualcosa.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

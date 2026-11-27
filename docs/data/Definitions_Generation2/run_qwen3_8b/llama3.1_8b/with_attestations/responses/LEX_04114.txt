@@ -1,0 +1,4 @@
+DEFINITION: Verbo composto da "si" (pronome) e "preoccupa" (verbare), che indica l'atto di preoccuparsi per qualcuno o qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

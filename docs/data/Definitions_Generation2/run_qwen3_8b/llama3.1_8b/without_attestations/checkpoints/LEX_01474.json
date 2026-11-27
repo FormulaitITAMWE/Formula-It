@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01474",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Provocare emozioni o sentimenti in qualcuno.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "7e2a9ee09652cd9da63e9a86fc0ce052974a602d71047b0efa77b93144426663"
+  },
+  "elapsed": 0.7947455089997675,
+  "error": ""
+}

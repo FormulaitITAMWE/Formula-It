@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04087",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Prendere la parola\" significa assumere il controllo della conversazione o della discussione, prendendo l'iniziativa per parlare o per rispondere a qualcuno.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "nessuna",
+    "response_hash": "043d1f5c69c849b3b5ca633c3590f7564e15a5dab0e02a6eb177622ef6dc3c6e"
+  },
+  "elapsed": 1.6145000790020276,
+  "error": ""
+}

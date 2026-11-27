@@ -1,0 +1,4 @@
+DEFINITION: "Sentirsi parte" significa sentirsi partecipe o coinvolto in qualcosa.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: L'espressione è attestata in "E ogni uomo ha bisogno di sentirsi parte di qualcosa."

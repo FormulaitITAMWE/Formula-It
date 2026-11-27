@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02056",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Evitare la vergogna significa prendere misure per non subire o apparire umiliato o svergognato.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "768ec5e22e7b673db8e86ae5567ed5048699149924e197819594aa9e7923929b"
+  },
+  "elapsed": 1.2109124380003777,
+  "error": ""
+}

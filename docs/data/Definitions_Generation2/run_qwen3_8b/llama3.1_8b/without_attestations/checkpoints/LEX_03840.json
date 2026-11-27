@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03840",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione che indica il residuo di qualcosa.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "f1899305a1aebc248a956ec699aacef2ced9dbc65e357a6cf204259e8b79e502"
+  },
+  "elapsed": 6.975876046999474,
+  "error": ""
+}

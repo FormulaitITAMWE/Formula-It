@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02430",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Espressione con cui si indica che un discorso o un ragionamento si discosta dall'argomento principale.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione è ricavata dall'unica attestazione fornita e dalla comprensione del significato dei componenti.",
+    "response_hash": "af8a93831ccf20e30bbcc82c7de66e7156b809fe5f8920e63bdcf9c32cc72352"
+  },
+  "elapsed": 5.435682851999445,
+  "error": ""
+}

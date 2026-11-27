@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05124",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Esce di poco significa uscire in modo imprevisto o improvviso, in modo che sembra essere uscito troppo presto o troppo prematuramente.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "f2d0cb223f1377f9c6abd4284b222f59ac0b2dbcd887a2ceef4795a42c69e322"
+  },
+  "elapsed": 1.4102191970014246,
+  "error": ""
+}

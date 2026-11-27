@@ -1,0 +1,4 @@
+DEFINITION: Quantità considerevole o abbondante di qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è idiomatica e il significato non deriva direttamente dalla somma dei significati dei singoli componenti.

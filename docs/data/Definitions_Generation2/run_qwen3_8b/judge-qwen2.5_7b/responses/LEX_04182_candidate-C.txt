@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è chiara ma non specifica che le dimissioni si riferiscono a un'azione che porta a una rinuncia al proprio incarico, mentre l'esempio menziona solo un crollo.

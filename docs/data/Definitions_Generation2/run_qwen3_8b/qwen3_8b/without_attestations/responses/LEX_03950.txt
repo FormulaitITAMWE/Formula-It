@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica una pluralità di entità non specificate
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

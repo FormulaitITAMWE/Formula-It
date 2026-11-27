@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00696",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Succedere, verificarsi in un determinato posto o momento.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione combina il verbo \"avere\" con il sostantivo \"luogo\" per indicare la localizzazione di un evento.",
+    "response_hash": "a806cea48c833cb433683fe91f5e41d03b194c4ba6f81d10b4aeea2556297789"
+  },
+  "elapsed": 5.527732142996683,
+  "error": ""
+}

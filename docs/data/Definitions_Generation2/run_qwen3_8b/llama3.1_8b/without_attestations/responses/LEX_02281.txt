@@ -1,0 +1,4 @@
+DEFINITION: Farsi mantenere significa essere sostenuto o sorretto da qualcuno o qualcosa.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

@@ -1,0 +1,4 @@
+DEFINITION: espressione preposizionale che indica una posizione o un luogo oltre un punto specifico
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02535",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Grazie mille\" è un'espressione polirematica italiana di ringraziamento profondo e cordiale.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "64872a5f1985b34f0dcaf3c44877e49cb8411a98f3380a752e3dd978f972ea69"
+  },
+  "elapsed": 1.264405148998776,
+  "error": ""
+}

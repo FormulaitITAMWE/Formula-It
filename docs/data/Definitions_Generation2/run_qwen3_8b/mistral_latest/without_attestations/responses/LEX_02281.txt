@@ -1,0 +1,4 @@
+DEFINITION: "Si fa mantenere" significa "si mantiene" o "si tiene a mantenere qualcosa".
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: "Si" è un pronomime di terza persona singolare che può fungere da soggetto, mentre "fare" è un verbo ausiliare che serve a formare il coniugato del verbo "mantenere". "Mantenere" è un verbo transitivo che significa "tenere qualcosa in vita, in funzione, in condizioni desiderate".

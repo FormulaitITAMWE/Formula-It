@@ -1,0 +1,4 @@
+DEFINITION: Esprimere il concetto di aver afferrato o compreso qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

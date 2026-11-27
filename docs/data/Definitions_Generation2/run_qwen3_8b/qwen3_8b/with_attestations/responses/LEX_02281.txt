@@ -1,0 +1,4 @@
+DEFINITION: esprimere che qualcuno è sostenuto economicamente da un altro
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

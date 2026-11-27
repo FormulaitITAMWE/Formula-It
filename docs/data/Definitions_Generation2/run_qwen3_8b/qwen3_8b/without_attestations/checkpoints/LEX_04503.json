@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04503",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "uscire da una situazione con agilità o prontezza",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "19112a9f0c9663bc9c19f299bc21aa22cec5886b3cc18aec40b8513ee54eb67f"
+  },
+  "elapsed": 10.769099968001683,
+  "error": ""
+}

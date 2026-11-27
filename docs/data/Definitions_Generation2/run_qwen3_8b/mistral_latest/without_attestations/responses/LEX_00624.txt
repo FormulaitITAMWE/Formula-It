@@ -1,0 +1,4 @@
+DEFINITION: Modo è un modo di avere qualcosa o di fare qualcosa.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

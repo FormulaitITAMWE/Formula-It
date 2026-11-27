@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04914",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Il tempo perso è un noun (tempo) che indica un stato o una situazione in cui si perde il tempo (perdere).",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "f401589f0572d95d9601df13595bf9308631db3ecd4c87af51b7e02337cc7714"
+  },
+  "elapsed": 1.2471090460021514,
+  "error": ""
+}

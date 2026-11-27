@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica l'aggiunta di una nuova persona o entità a un gruppo o situazione già esistente.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

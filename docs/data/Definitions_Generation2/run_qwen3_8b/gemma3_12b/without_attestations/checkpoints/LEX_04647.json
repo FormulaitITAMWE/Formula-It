@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04647",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Venire a galla, rendersi visibili o noti.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'espressione implica una rivelazione o una manifestazione che prima era nascosta.",
+    "response_hash": "c74b3822a1970d79ff9ee5dc7f10670f4c649fc4d048e72c98d71d9e8dfd07a2"
+  },
+  "elapsed": 4.722039518004749,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01090",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica l'aggiunta di una nuova persona o entità a un gruppo o situazione già esistente.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "d0cab46ebaee3f7b1c377a53816cf6bba8d27c0a0ddaf7fee1f3e1b9c4bcd2b8"
+  },
+  "elapsed": 1.5252065319982648,
+  "error": ""
+}

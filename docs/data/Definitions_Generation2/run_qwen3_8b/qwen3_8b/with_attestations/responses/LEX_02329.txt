@@ -1,0 +1,4 @@
+DEFINITION: azione o ragionamento privo di scopo pratico o utile
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

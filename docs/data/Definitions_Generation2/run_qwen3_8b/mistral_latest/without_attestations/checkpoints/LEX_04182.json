@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04182",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Provocare le dimissioni significa far in modo che qualcuno si dimetti, solitamente in seguito ad una provocazione o una pressione.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "2b221aab44a0285f2870cc6ae96b0923861beb5692a84adb064cf615e387c0d2"
+  },
+  "elapsed": 1.2869560170001932,
+  "error": ""
+}

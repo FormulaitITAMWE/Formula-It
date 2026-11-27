@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01592",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica la posizione reciproca di due entità in direzione opposta",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "cffe012eee34087a473c8e2a9b4f90e3f03cb5ad3c52917a36cd4e896d1ae465"
+  },
+  "elapsed": 1.4342832119982631,
+  "error": ""
+}

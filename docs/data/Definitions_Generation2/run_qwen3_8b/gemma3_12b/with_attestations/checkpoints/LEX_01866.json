@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01866",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Non sapere o non essere informati su qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione si riferisce a una condizione di ignoranza o mancanza di conoscenza.",
+    "response_hash": "9b61de3671462e98f94ee5faa3c621764f21e4b5cc446df785667ba94a69a4b7"
+  },
+  "elapsed": 140.70111409799938,
+  "error": ""
+}

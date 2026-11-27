@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "with_attestations",
+  "definition_hash": "46824107e0cb3ed5",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_02034",
+    "canonical_form": "è una chimera",
+    "candidate": "A",
+    "definition": "Una chimera è un'illusione, una cosa immaginaria o irrealizzabile, come un posto fisso sconosciuto e inaccessibile per i giovani italiani dopo aver terminato gli studi.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 2,
+    "total_score_0_12": 8,
+    "operational_A_R_N": "R",
+    "reason": "La definizione è sostanzialmente corretta ma troppo lunga e complessa. L'attestazione è coerente ma il contesto è specifico.",
+    "source_model": "mistral:latest",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.3661,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_02034_candidate-A.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_02034_candidate-A.txt",
+    "error": ""
+  }
+}

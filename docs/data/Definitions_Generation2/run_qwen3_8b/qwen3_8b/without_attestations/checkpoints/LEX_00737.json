@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00737",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che introduce un'idea come proposta o suggestione",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "755d1c84ab9d15b6c5a6e589c06af98212ad7375c33ecb120d331dc9c5e4f897"
+  },
+  "elapsed": 0.8910657450032886,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01592",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "La locuzione \"di fronte\" indica la posizione di qualcosa di fronte a qualcosa o di fronte a qualcuno.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "3ea7aa2a3f560805ccef6506d9c03a4074c0e502d743fd7b0513af2297d08cc0"
+  },
+  "elapsed": 1.1874967440016917,
+  "error": ""
+}

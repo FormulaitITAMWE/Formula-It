@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04841",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Sostenere un risarcimento o una punizione.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "Nessuna",
+    "response_hash": "e966ca2b079c37ce78c9815189a0be684fafd92f49874debd0e8d6a9517aef3a"
+  },
+  "elapsed": 0.8043604439990304,
+  "error": ""
+}

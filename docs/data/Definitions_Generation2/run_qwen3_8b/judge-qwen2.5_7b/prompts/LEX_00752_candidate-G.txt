@@ -1,0 +1,53 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente e severo.
+
+Valuti UNA sola definizione di un'espressione polirematica italiana, confrontandola con la forma e con le attestazioni fornite. Non confrontare altre candidate e non citare fonti esterne.
+
+Assegna un intero da 0 a 3 a ciascun criterio, secondo questa scala.
+
+SEMANTIC (correttezza semantica)
+0 = errata; 1 = parzialmente corretta; 2 = sostanzialmente corretta; 3 = corretta.
+
+ATTESTATION (coerenza con le attestazioni)
+0 = contraddice i contesti; 1 = aderenza debole; 2 = coerente; 3 = pienamente coerente con tutti i contesti.
+
+LEXICOGRAPHIC (qualità lessicografica)
+0 = inutilizzabile; 1 = debole; 2 = adeguata; 3 = chiara, autonoma e non circolare.
+Una definizione circolare, che spiega l'espressione ripetendone la parola principale o il lemma (per esempio «mangiare» definito come «azione di mangiare»), riceve al massimo 1.
+
+SUPPORTED (assenza di informazioni non supportate)
+0 = aggiunte gravi; 1 = aggiunte problematiche; 2 = aggiunte minime; 3 = nessuna informazione non supportata dalle attestazioni.
+
+Usa tutta la scala. Il punteggio 3 è riservato a definizioni senza difetti rilevabili: nel dubbio assegna 2. Non dare lo stesso punteggio a tutti i criteri per inerzia.
+
+Rispondi soltanto nei cinque campi richiesti.
+
+USER PROMPT
+===========
+FORMA: avvicinarsi
+
+ATTESTAZIONI:
+- [7000506_17_MWE2] Un giorno, un brutto giorno per il fiore forse presuntuoso ma buono e sincero, fecero la loro comparsa nel giardino un paio di forbici: si avvicinarono sornione e recisero il lungo stelo di cui il fiore era molto orgoglioso.
+- [0000407_15_MWE2] Il film avrebbe dovuto essere prodotto da Federico Fellini, che tuttavia si tira indietro all'ultimo momento preoccupato dall'imperizia di Pasolini con le tecnicità del mezzo, a cui si avvicina per la prima volta con questo progetto.
+- [6001376_10_MWE1] Queste dispute riguardavano, fra le altre cose, il disaccordo sulla velocità della macchina nel suo avvicinarsi al posto di blocco, e se i soldati americani fossero stati avvertiti o meno che la macchina e i suoi passeggeri sarebbero passati durante quel giorno.
+- [7000485_10_MWE1] Punto quarto Le mie idee non sono esclusivamente di destra, ma si avvicinano sia al pensiero di sinistra che a quello della Lega, come anche al pensiero del centro.
+- [0000298_59_MWE1] Se si escludono gli Anellidi e i Vermi parassiti la definizione aristotelica di Entoma si avvicina molto a quella contemporanea degli Artropodi.
+- [0000386_319_MWE1] È uno dei pochi al mondo, l'unico in Italia, che permette anche ai non vedenti di avvicinarsi all'arte facendo toccare calchi in gesso a grandezza naturale di famose opere scultoree, modellini architettonici di celebri monumenti, ma anche reperti archeologici e sculture di artisti contemporanei originali.
+
+DEFINIZIONE:
+muoversi verso qualcosa o qualcuno
+
+Compila esattamente questi cinque campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- REASON deve indicare il difetto principale (oppure "nessun difetto"), massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

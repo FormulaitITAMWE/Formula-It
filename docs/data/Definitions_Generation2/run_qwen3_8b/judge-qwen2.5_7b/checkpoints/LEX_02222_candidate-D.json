@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "with_attestations",
+  "definition_hash": "07ab13a4a22be064",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_02222",
+    "canonical_form": "fare politica",
+    "candidate": "D",
+    "definition": "\"Fare politica\" significa condurre o gestire le attività politiche, in particolare la gestione di un partito politico o di un governo, con riferimento alla definizione di \"politica\" come sistema di regole e pratiche che regolano le relazioni tra le persone e le istituzioni in un determinato contesto.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 2,
+    "total_score_0_12": 8,
+    "operational_A_R_N": "R",
+    "reason": "La definizione è chiara ma troppo ampia, non cattura l'idea specifica di \"fare politica\" come实践活动或管理政治活动，特别是指管理政党或政府。同时，它缺乏对具体语境的敏感性。",
+    "source_model": "mistral:latest",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.6547,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_02222_candidate-D.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_02222_candidate-D.txt",
+    "error": ""
+  }
+}

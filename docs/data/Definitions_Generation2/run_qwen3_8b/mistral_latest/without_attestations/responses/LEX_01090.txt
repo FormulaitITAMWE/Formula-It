@@ -1,0 +1,4 @@
+DEFINITION: Pronomi riflessivi che indicano l'azione di agire su se stessi.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

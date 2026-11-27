@@ -1,0 +1,4 @@
+DEFINITION: Verbo che indica l'atto di presentare qualcosa che comporta difficoltà o inconvenienti.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

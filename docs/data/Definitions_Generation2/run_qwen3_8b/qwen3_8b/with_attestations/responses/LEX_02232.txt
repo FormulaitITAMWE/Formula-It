@@ -1,0 +1,4 @@
+DEFINITION: effettuare un rifornimento di carburante durante una gara automobilistica
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

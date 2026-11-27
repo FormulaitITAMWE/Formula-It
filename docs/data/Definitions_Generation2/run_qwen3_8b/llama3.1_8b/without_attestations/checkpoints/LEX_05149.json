@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05149",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Capire qualcosa con chiarezza, distinguendo il vero dal falso.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "05ddf007610096e56d1ff53831026c0eb8229fd883b1fa04302bc7a73757ab11"
+  },
+  "elapsed": 0.8365627359999053,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Esprimere un senso di unità o solidarietà con qualcuno o qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

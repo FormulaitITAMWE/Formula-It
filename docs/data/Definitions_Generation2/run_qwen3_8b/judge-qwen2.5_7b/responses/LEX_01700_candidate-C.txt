@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 0
+REASON: La definizione è circolare, definendo "dettato soddisfatta" come un verbo che indica l'atto di soddisfare qualcosa, mentre l'espressione indica semplicemente che una persona o un gruppo si è espresso in modo positivo su una situazione.

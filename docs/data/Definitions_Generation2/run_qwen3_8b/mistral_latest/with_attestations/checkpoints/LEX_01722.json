@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01722",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Si disinteressare significa perdere interesse o attenzione verso qualcosa, come mostrato nei testi forniti.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "b96cefe0504323c37e23c7e1abccf9eafab6feb50af763a0b4b782a5f2aba493"
+  },
+  "elapsed": 1.413299615996948,
+  "error": ""
+}

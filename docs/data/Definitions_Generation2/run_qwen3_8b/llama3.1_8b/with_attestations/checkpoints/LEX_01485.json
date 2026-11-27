@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01485",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Conferire un nuovo status a una città.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "ff5a9fba344883f4321e9b81f8e5b28d3905b3e3a581169534c0df90fd645895"
+  },
+  "elapsed": 0.8103864449985849,
+  "error": ""
+}

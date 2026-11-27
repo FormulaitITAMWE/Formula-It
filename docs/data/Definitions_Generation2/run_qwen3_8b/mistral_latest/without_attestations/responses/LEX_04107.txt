@@ -1,0 +1,4 @@
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: nessuna
+DEFINITION: prendersi cura = prendere responsabilità per qualcosa o qualcuno, proteggerlo o aiutarlo.

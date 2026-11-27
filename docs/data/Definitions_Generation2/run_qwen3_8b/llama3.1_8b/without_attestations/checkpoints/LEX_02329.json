@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02329",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione che indica un fine o un obiettivo che non dipende da altri scopi o risultati.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "057b1989cda3ed33a0e182c724d4f71d0759c70aaf2812ce598f51f7a1d3fffc"
+  },
+  "elapsed": 1.066489142998762,
+  "error": ""
+}

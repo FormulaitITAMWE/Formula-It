@@ -1,0 +1,4 @@
+DEFINITION: Andrà a indica l'azione di recarsi a un luogo specifico o di andare a fare qualcosa.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

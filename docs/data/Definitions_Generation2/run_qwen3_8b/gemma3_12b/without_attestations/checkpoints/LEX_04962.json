@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04962",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Agire o comportarsi in modo impulsivo e imprevedibile.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "Deriva dall'accostamento di \"tirare\" (agire con forza) e \"caso\" (evento fortuito), suggerendo un'azione non ponderata.",
+    "response_hash": "557d5efb87a7f3c687dcb6c20669916a443bc8051cb3c42bcc4dbd48fcb3dbc5"
+  },
+  "elapsed": 6.79052569999476,
+  "error": ""
+}

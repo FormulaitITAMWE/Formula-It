@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05126",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "uscire di scena significa abbandonare definitivamente un ambito o un ruolo.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "805a2c2a8e06e38b00c4b7cbd9ebac0bc9a81184ce1d59fe7fdd641b4e1d34dc"
+  },
+  "elapsed": 1.4846045019985468,
+  "error": ""
+}

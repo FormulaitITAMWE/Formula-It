@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01475",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "indicare il significato di una parola o espressione",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "0c41b1be18e0a9c6f1e7be8a0801df60c992f231a74a68fcb0e4fc59f2cf5853"
+  },
+  "elapsed": 0.8690828719991259,
+  "error": ""
+}

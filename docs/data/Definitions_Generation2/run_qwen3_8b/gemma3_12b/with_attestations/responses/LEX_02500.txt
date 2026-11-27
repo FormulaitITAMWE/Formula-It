@@ -1,0 +1,4 @@
+DEFINITION: Cercare di dare una spiegazione o una ragione per le proprie azioni o decisioni, spesso in risposta a critiche o accuse.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un'azione volta a difendersi o a rendere accettabili comportamenti o scelte.

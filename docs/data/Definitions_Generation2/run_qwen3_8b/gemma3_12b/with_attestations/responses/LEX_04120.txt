@@ -1,0 +1,4 @@
+DEFINITION: Esprimere la presenza di difficoltà o inconvenienti significativi.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione si riferisce a una situazione che manifesta difficoltà rilevanti, come indicato dalle attestazioni.

@@ -1,0 +1,4 @@
+DEFINITION: Insieme di esami o opzioni tra cui il destinatario può scegliere.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un gruppo di opzioni selezionabili, come esami da sostenere.

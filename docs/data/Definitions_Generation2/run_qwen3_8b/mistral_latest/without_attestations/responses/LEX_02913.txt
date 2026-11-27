@@ -1,0 +1,4 @@
+DEFINITION: L'incidente ha provocato significa che un evento imprevisto e avverso ha causato qualcosa.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

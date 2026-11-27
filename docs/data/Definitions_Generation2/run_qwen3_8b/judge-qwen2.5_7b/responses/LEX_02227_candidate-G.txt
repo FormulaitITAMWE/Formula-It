@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione introduce un verbo che non è presente nelle attestazioni e non è chiaro se "facendo forti provocazioni" sia un'unica espressione o una frase composta.

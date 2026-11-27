@@ -1,0 +1,4 @@
+DEFINITION: Fare chiarezza significa rendere chiaro o comprensibile qualcosa, spiegare o chiarire una situazione o un argomento.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

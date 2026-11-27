@@ -1,0 +1,4 @@
+DEFINITION: Espressione volgare che indica qualcosa di fastidioso o irritante.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: Il significato è deducibile dal contesto dell'attestazione e dalla connotazione negativa del termine "cazzo".

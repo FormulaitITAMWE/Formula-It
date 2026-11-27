@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04715",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere un giudizio negativo estremo su qualcosa",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "1ef63da1d6caa56c97ba6124d17c39c5ed6733b5a3ef8a074345a60fdb12590f"
+  },
+  "elapsed": 0.88858266799798,
+  "error": ""
+}

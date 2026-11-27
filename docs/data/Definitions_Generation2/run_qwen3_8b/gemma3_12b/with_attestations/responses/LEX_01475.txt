@@ -1,0 +1,4 @@
+DEFINITION: Attribuire significato o interpretazione a qualcosa, comprendere il significato intrinseco.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione si riferisce all'atto di interpretare e comprendere qualcosa, come si evince dalle attestazioni.

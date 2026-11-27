@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01866",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere di non conoscere o di non essere informato su qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "23f190a41bbe7a3eefcf339e884ee84a8fe00a1c14e64ae2d78366466321a561"
+  },
+  "elapsed": 0.904686957001104,
+  "error": ""
+}

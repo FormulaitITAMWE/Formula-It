@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03348",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "espressione idiomatica che indica una sensazione di preoccupazione o turbamento lieve.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'espressione descrive una reazione emotiva, non un'azione letterale.",
+    "response_hash": "e69b884a3068d31a26f1315597369ccc397732394771953d176ad7103e255480"
+  },
+  "elapsed": 5.29233044600187,
+  "error": ""
+}

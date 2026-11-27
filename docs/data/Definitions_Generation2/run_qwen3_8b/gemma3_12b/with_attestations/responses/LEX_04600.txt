@@ -1,0 +1,4 @@
+DEFINITION: Provare l'appartenenza a un gruppo, a un'organizzazione o a un contesto più ampio.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione fornita suggerisce un senso di inclusione e appartenenza.

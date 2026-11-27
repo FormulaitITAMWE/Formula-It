@@ -1,0 +1,914 @@
+@prefix formulait: <https://w3id.org/formulait/resource/> .
+@prefix formulait-enr: <https://w3id.org/formulait/enrichment/> .
+@prefix formulait-ont: <https://w3id.org/formulait/ontology/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+formulait-ont:definitionConfidence a rdf:Property .
+
+formulait-ont:definitionNotes a rdf:Property .
+
+formulait-ont:definitionStatus a rdf:Property .
+
+formulait-ont:executionMode a rdf:Property .
+
+formulait-ont:modelName a rdf:Property .
+
+formulait-ont:needsReview a skos:Concept .
+
+formulait-ont:promptVersion a rdf:Property .
+
+formulait-ont:responseHash a rdf:Property .
+
+formulait-ont:seed a rdf:Property .
+
+formulait-ont:temperature a rdf:Property .
+
+formulait:LEX_00135_sense skos:definition "Espressione che indica la possibilità di selezionare tra diverse opzioni."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Combinazione di preposizione e nome, con significato unitario."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "afef37f5b06e13f8e9a56eab1043ff143360685f2cfe1269906d17283c26e13f" .
+
+formulait:LEX_00195_sense skos:definition "Prendere in considerazione e dare seguito a una richiesta."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Descrive l'azione espressa dall'espressione polirematica."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "a864119850b4248c45ba37be9e12c491ce9fc924fd0e7d0dce42317e4c16c69d" .
+
+formulait:LEX_00198_sense skos:definition "Avere compagnia o scorta durante un percorso o un'attività."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Descrive l'azione espressa dal verbo composto."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "b81fce1da34a85c6766a7299c834efc2f58ce253f33fcb9b3704820f5a02e278" .
+
+formulait:LEX_00294_sense skos:definition "In una posizione o condizione che non rientra in un determinato ambito o limite."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "La definizione si basa sull'analisi dei componenti lessicali e sulla loro combinazione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "443b2fe0126e929a64821912d177a9bd278b67a07a569b7732738905398f42ab" .
+
+formulait:LEX_00298_sense skos:definition "Espressione che indica superamento di un limite o di una condizione, sia in senso figurato che letterale."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "La definizione si basa sulla combinazione dei tre elementi lessicali e sul loro significato complessivo."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "175bedaae0c9e61234911d88de57df880f02e6adad1a86d3b8b109e302f96ede" .
+
+formulait:LEX_00434_sense skos:definition "Indica un movimento verso un luogo o una destinazione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Espressione polirematica formata da un verbo e una preposizione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "6e106eb91bb9df7c09fe605a9ebd2d8a173af34091b6b6bcdb3487c3ad1398aa" .
+
+formulait:LEX_00515_sense skos:definition "Iniziare a fare qualcosa, spesso un'attività o un processo."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica l'inizio di un'azione, implicando un'apertura o introduzione a essa."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "9953a7fb5d75d94b89e8eb0254b84534fa6eb5a3886a6e25b090546e4beed880" .
+
+formulait:LEX_00536_sense skos:definition "Forma verbale congiuntiva terza persona singolare del verbo \"arenare\", preceduta dal pronome riflessivo \"si\"."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 1.0 ;
+    formulait-ont:definitionNotes "Descrizione basata sui componenti lessicali e sulla forma verbale forniti."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "914ca29056578f0967b2cfbed7883de98f05b8566451ec0b45fdca37307272c4" .
+
+formulait:LEX_00546_sense skos:definition "Esprime il raggiungimento di un limite o di una situazione estrema."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica un'azione che si protrae fino a un punto limite."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "cd066c4e3029804884d4929cd4338ce59dfb8a816dfc5170d3f67b2d44c7fcf7" .
+
+formulait:LEX_00547_sense skos:definition "Raggiungere la fase finale di un'elezione, in cui si vota tra i due candidati più votati."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica il superamento di una soglia elettorale per accedere a una seconda votazione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "62442f5e674d33fe063ba2c4b10b28ffac282f4ee9ff1f588c2e7dc484554c5e" .
+
+formulait:LEX_00609_sense skos:definition "Presentare o sostenere pretese o richieste in modo formale e deciso."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Combinazione di \"avanzare\" (presentare) e \"rivendicazioni\" (richieste)."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "71b70da7ece90badc9e5a37eab643f091be24ddd7ec0dc1642afa892c5ce7ec5" .
+
+formulait:LEX_00616_sense skos:definition "Possedere o aver conseguito risultati significativi."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica un bilancio positivo di risultati ottenuti."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "61ab0bd8e60fd9959fb6d272767af31cb52084f32a84c77c75bb7369625b5f70" .
+
+formulait:LEX_00624_sense skos:definition "Possedere la capacità o l'opportunità di fare qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è formata da un verbo e un nome, con il verbo che assume diverse forme."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "a29377fcf2319920efb05004988ca53995e23aea08e13e67bb2a39e9b1fb8394" .
+
+formulait:LEX_00650_sense skos:definition "Esprimere la legittima possibilità di ottenere o rivendicare qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica una facoltà o un titolo a qualcosa."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "4bb5d3503a5d7441f63664ad794fab58995fe654bb6b0adb68628587314214bc" .
+
+formulait:LEX_00679_sense skos:definition "Causare effetti minimi o limitati."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è composta da un verbo e un nome, con un significato unitario."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "9eb91624cd829a70626adc0157ed65766772f6dbc292730e9be734f7df76f713" .
+
+formulait:LEX_00696_sense skos:definition "Succedere, verificarsi in un determinato posto o momento."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione combina il verbo \"avere\" con il sostantivo \"luogo\" per indicare la localizzazione di un evento."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "a806cea48c833cb433683fe91f5e41d03b194c4ba6f81d10b4aeea2556297789" .
+
+formulait:LEX_00711_sense skos:definition "Riconoscere ufficialmente e formalmente qualcosa, accettandone le implicazioni."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica un'azione di accettazione formale, non necessariamente di approvazione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e2a9045f0aa76a8c7943952bae5796472682e952e6892638d39e6714e7690960" .
+
+formulait:LEX_00737_sense skos:definition "Esprimere il possesso di un concetto o suggerimento."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è idiomatica e non può essere interpretata letteralmente."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "ff966dc2746a26b7f7d51673cfa0b1804cc52e5bd3b652e0975e494ccfefada6" .
+
+formulait:LEX_00752_sense skos:definition "Verbo riflessivo che indica l'azione di rendere qualcosa o qualcuno più vicino."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "La definizione si basa sui lemmi e sulla natura riflessiva del verbo."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "175465ec230f95732a4e789003d7e8e8d12f8ee4ef55c4cfb76d8dbc4ac3c168" .
+
+formulait:LEX_01054_sense skos:definition "Esprimere rammarico o pentimento per un'azione compiuta, spesso accompagnato da una richiesta di perdono."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione combina il verbo \"chiedere\" con \"scusare\", indicando una richiesta di perdono."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "fa641aa5a439d236fb03816c494345353059191307009f7c3c57e05693e37052" .
+
+formulait:LEX_01089_sense skos:definition "Espressione idiomatica che indica l'assunzione di un rischio, di una responsabilità o di una sfida personale."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Il significato complessivo non è desumibile dalla somma dei significati dei singoli componenti."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "faeb1cef72b619b37e4903a949198213d0751e4fc8a02ffea60943409b9f1725" .
+
+formulait:LEX_01090_sense skos:definition "Forma pronominale impersonale che indica l'azione di impegnarsi o partecipare a qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'analisi dei componenti permette di identificare una costruzione pronominale impersonale con verbo all'infinito."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "8597be24cd992f514cce22fd3f445f0e734110514090029df41f437856a8f5d9" .
+
+formulait:LEX_01236_sense skos:definition "Ottenere ufficialmente un titolo, riconoscimento o posizione di rilievo."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione polirematica descrive l'atto di acquisire un titolo formale."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "6cbe0d70d3985901750fd474bba63b3b2ec9f5e06309e1f24a191fe01255e5dc" .
+
+formulait:LEX_01256_sense skos:definition "Esprimere l'intenzione di mantenere un comportamento o un percorso precedentemente intrapreso."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica perseveranza in un'azione o direzione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "6d889840d817407d37d89aca343f3931d9c836e7a4e57652c20e4540ee28c98f" .
+
+formulait:LEX_01290_sense skos:definition "Formarsi o crearsi, spesso in riferimento a un'organizzazione o a un gruppo."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Descrive il processo di formazione implicito nella forma verbale."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "ed5e7b66b14e697a4b9abbd8b71b104f6255bcc29e4157daf68f0697cb1a48ed" .
+
+formulait:LEX_01375_sense skos:definition "Iniziare, far cominciare qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Espressione polirematica formata da \"dare\" e \"avvio\", con significato di \"iniziare\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "68ac5d898a5e87e0a0d53308ca5c96bfbfe0b2cd2e6e079fea2da943cf3019a6" .
+
+formulait:LEX_01399_sense skos:definition "Sottoporsi a valutazioni formali per accertare conoscenze o competenze."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione si riferisce all'atto di essere valutati tramite esami."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "00bb18eeac0a84a0a52e7a21ecd69f7c45172b39f7f9982b819589e311c567b1" .
+
+formulait:LEX_01402_sense skos:definition "Far acquisire notorietà o reputazione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica l'azione di rendere qualcuno o qualcosa famoso."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "63bf655e44b75db583796a05dde696febcf82f76d117f3098113742e783c2996" .
+
+formulait:LEX_01472_sense skos:definition "Trasmettere qualcosa, come un avviso o un'istruzione, attraverso un segnale."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione polirematica combina l'azione di \"dare\" con l'oggetto \"segnale\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "bc88df15073fa657bf3568b234e35ca86220c703221c917df2fd23e49e862460" .
+
+formulait:LEX_01474_sense skos:definition "Trasmettere o provocare determinate emozioni o percezioni."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione combina il verbo \"dare\" con il sostantivo \"sensazioni\", indicando un'azione che produce un effetto emotivo o percettivo."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "96c18d8244249e930025d48078f6fabce0781d9704bbbd3017b207e2b838e149" .
+
+formulait:LEX_01475_sense skos:definition "Trasmettere o comunicare un'idea, un'emozione o un'informazione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione \"dare il senso\" implica un atto di comunicazione o interpretazione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "23ac492449d99241c5107832d8bd0be2a63f6b6b6768a3d9b88837b8c40ab965" .
+
+formulait:LEX_01485_sense skos:definition "Attribuire ufficialmente una posizione o condizione a un centro urbano."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione si riferisce all'atto di conferire una qualifica o riconoscimento formale a una città."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "4a8a7d2ec4bd7b901190e4e39d156f56d4087e351286fb5788ed8b16486b79c7" .
+
+formulait:LEX_01592_sense skos:definition "Avverbiale derivante dalla preposizione \"di\" e dal sostantivo \"fronte\", indica una posizione opposta a quella da cui si guarda o si parte."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "La definizione si basa sulla combinazione dei due elementi lessicali e sul loro significato contestuale."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "db21000f992e69135257d05deb2012da4a27b9246b07b59f786e9a042810503d" .
+
+formulait:LEX_01659_sense skos:definition "Modo in cui una persona veniva considerata o trattata."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Deriva dall'unione della preposizione \"di\" con il pronome riflessivo \"si\" e il verbo \"trattare\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "79e02a91d2678f8f0680d5ce39f15384267270c056f54fefcebd1d7e56b30c95" .
+
+formulait:LEX_01700_sense skos:definition "Esprimere qualcosa comunicandolo in modo che soddisfi una richiesta o un'aspettativa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.9 ;
+    formulait-ont:definitionNotes "Combinazione di \"dire\" e \"soddisfatto\" indica un'espressione che porta a una condizione di soddisfazione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "a2f402e417d6f60068e5c15c21fc768025893595a2d20353211164990f747a80" .
+
+formulait:LEX_01722_sense skos:definition "Evitare di prendere parte o mostrare interesse per qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Descrive l'azione espressa dal verbo composto, riferita a soggetti plurali."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "f7ec4bffc36cea4ced966fca4cf5a50a691f6a739c4d9da34f0694227c5abc80" .
+
+formulait:LEX_01746_sense skos:definition "Congiunzione subordinativa che indica una sequenza temporale o una conseguenza."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "La definizione si basa sull'analisi dei componenti lessicali e sulla loro funzione connettiva."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "22f38e8bc5af6d9234c12ff0925c153e8e0f773663d9c1d8432d07052654528a" .
+
+formulait:LEX_01783_sense skos:definition "Azione di captare o registrare comunicazioni senza autorizzazione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Deriva dall'azione di \"effettuare\" delle \"intercettazioni\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "2ad323bbaa26029d3f050efe4eec43befb7c79dc7bdeb4dc7c9560e36de03688" .
+
+formulait:LEX_01866_sense skos:definition "Non sapere qualcosa; essere ignaro di una situazione o di un fatto."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione deriva dalla metafora della mancanza di luce, associata all'ignoranza."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "ccb308f4f826a4550b82be25c536bc27cf0d5c6c4f89e4d2dba41a9585212a8a" .
+
+formulait:LEX_01973_sense skos:definition "Esprimere che qualcosa è ampiamente accettato o diffuso."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica qualcosa di usuale e in voga."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "f3e2ad334ceefd0bd67a16d05545171aa0039f44f027d857a87451fa6be178a4" .
+
+formulait:LEX_02034_sense skos:definition "Affermare che qualcosa è illusorio o irrealizzabile."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Si basa sulla connotazione metaforica di \"chimera\" come qualcosa di inafferrabile."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "a452883723833629586b793e4fd7f5e0b3a7bc46f563a7b603b8028bd4d05b61" .
+
+formulait:LEX_02056_sense skos:definition "Impedire che si verifichi una situazione imbarazzante o disonorevole."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione polirematica implica un'azione volta a scongiurare un evento che causerebbe vergogna."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "baef173efaa617dcac9767bf8ae8f1b6d749fecf0967e64acdf4ad8ff7d5f3ad" .
+
+formulait:LEX_02116_sense skos:definition "Spiegare in modo comprensibile e dettagliato una situazione o un argomento, eliminando ambiguità o incertezze."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione combina il verbo \"fare\" con il sostantivo \"chiarezza\", indicando l'azione di rendere qualcosa chiaro."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "bb7595ac335c703783d681fdab0e87079c51cc7f6db0e96b5430354705903535" .
+
+formulait:LEX_02143_sense skos:definition "Effettuare una separazione o una differenziazione tra elementi."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Deriva dall'unione del verbo \"fare\" al sostantivo \"distinzione\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "0d0d3708bab8e1ec6a00f04ac6df10af5efecfd35c5744630da59c0ab24ced85" .
+
+formulait:LEX_02155_sense skos:definition "Comportarsi in modo da simulare una situazione o un'emozione, fingendo che qualcosa sia vero."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è formata da un verbo e un nome che insieme esprimono l'azione di simulazione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "b2e6e527b937013a1fbe11156865e611a5bee1d352b07088a9841cd071669457" .
+
+formulait:LEX_02174_sense skos:definition "Aver concluso un periodo di lavoro o di attività."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica la conclusione di un'azione o di un'attività, implicando un'idea di completamento."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "1b13988fea572a1ff0bb4674afaaaea0ceb30a0655dc2c157e2521c0f9066c54" .
+
+formulait:LEX_02214_sense skos:definition "Agiscono in modo diverso rispetto a quanto previsto o usuale."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'espressione indica un'azione che si discosta dalla norma, implicando una sostituzione o un'alternativa."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "95b7d28f84d540a715432a8b32cf8ce055054fe1ad00920ed0d909457fd938e4" .
+
+formulait:LEX_02222_sense skos:definition "Agire con l'intento di influenzare o partecipare alla gestione degli affari pubblici."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "La definizione si basa sul significato combinato dei due elementi, evitando riferimenti circolari."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "3d548f97f79f2e108b120197af7132c6f8aa5408189b8fd450dbbac7fedca69f" .
+
+formulait:LEX_02226_sense skos:definition "Predisporre un insieme di istruzioni per un dispositivo elettronico."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione si riferisce alla creazione di software."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "96e4c02e6befc0260918ea6cba16051393fc8af357dee93c2c708dc8ed732233" .
+
+formulait:LEX_02227_sense skos:definition "Agendo in modo da suscitare reazioni o risposte aggressive."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Deriva dall'accostamento di \"fare\" e \"provocazioni\", indicando un'azione volta a provocare."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "3abe8b753f7ae41abfd819d244ef3dd7194e79541b3f81e43d65a774a5af4f14" .
+
+formulait:LEX_02232_sense skos:definition "Assicurarsi provviste, in particolare di carburante o beni necessari."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica un'azione che implica l'ottenimento di qualcosa di richiesto."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "a491999ce58b8c1763cbf18d37207ae6464ddccc2956fc5113e00f4efc9342a6" .
+
+formulait:LEX_02281_sense skos:definition "Causare che qualcosa o qualcuno sia mantenuto."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica l'azione di provvedere al mantenimento di qualcosa o qualcuno, spesso a carico di un'altra persona."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "0961fbb1acdd7abedf25a8937933695c71908cdaf80cc7de000f69df939edd54" .
+
+formulait:LEX_02329_sense skos:definition "Risultato o conclusione che non dipende da altri fattori o obiettivi esterni."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione descrive un esito autonomo, indipendente da ulteriori finalità."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "a19800b54befab86be605996d010e9d791c9e05d750fc7d3f57771ea7bec186a" .
+
+formulait:LEX_02388_sense skos:definition "Dare o offrire qualcosa, in particolare risorse o aiuto, per uno scopo specifico."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione polirematica combina l'azione di \"fornire\" con l'oggetto \"contributo\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "5f8537be032b2f653f997778c21380ab99fad7263a710f93122ef898bb756bd3" .
+
+formulait:LEX_02430_sense skos:definition "Espressione che indica una digressione o un'osservazione che non è pertinente all'argomento in discussione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "La definizione si basa sulla combinazione dei due elementi lessicali e sul loro significato contestuale."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "c77b17e7a7a1d6077be88bcdef5d461115c6bea7ac7d7eadb1e86de93cab18ac" .
+
+formulait:LEX_02500_sense skos:definition "Rendere una decisione o un'azione logicamente fondata e accettabile."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Nessuna."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "2fcc052fa7afe61176b265b5368892a16df391c9c9c91e3ea8285bcb7747d511" .
+
+formulait:LEX_02534_sense skos:definition "Avverbiale che esprime gratitudine o cortesia, introdotto dalla preposizione \"ad\"."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'analisi dei componenti permette di identificare una costruzione avverbiale idiomatica."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "0494037e032c2c258a0433d8aa367d616365d16f5dc0b7719a22a619ba9e09d9" .
+
+formulait:LEX_02535_sense skos:definition "Formula di ringraziamento enfatico, equivalente a \"molte grazie\"."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'aggettivo \"mille\" intensifica l'avverbio \"grazie\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "0e6ee2f3e98e485d7077c70375b6dbd8ddda079e7c4414052066900ccc91ead3" .
+
+formulait:LEX_02658_sense skos:definition "Esprimere una possibilità o un'indicazione, senza certezza."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'analisi lessicografica dei componenti suggerisce un'espressione che indica una congettura o una proposta."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "1003a9cfa712cb21f55040dde6ac9ca5f83c31c4a401974462ba02c59706856f" .
+
+formulait:LEX_02672_sense skos:definition "Assumere un obbligo o una responsabilità nei confronti di qualcuno o qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Il verbo è formato da \"impegnare\" e il pronome personale \"me\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "6cb7b6e109ccc54ed3eb44b333c932ada09e80729e436a9de1ff46d4db5cf40d" .
+
+formulait:LEX_02711_sense skos:definition "In misura considerevole; in gran parte."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica una proporzione significativa, ma non totale."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "80cf5b0a7f42f0563461a4c4f1c4f2f0b99c9966ddf76b194f7139d14bba74fa" .
+
+formulait:LEX_02788_sense skos:definition "Espressione che indica una posizione intermedia tra due elementi o punti."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "La definizione si basa sulla combinazione dei lemmi e sulla loro funzione posizionale."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "b40a055665912ee81a234adc7b02ff22e45002ff0e8b5c9eb4cc1c7c7ec85853" .
+
+formulait:LEX_02789_sense skos:definition "Espressione idiomatica che indica una posizione centrale o intermedia."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "La fusione preposizionale e l'ordine degli elementi suggeriscono un'espressione fissa."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "ef48243b50fa32cc1e6cc23076c81dad3605619f7a371d8ddc2e1461f9d3618b" .
+
+formulait:LEX_02913_sense skos:definition "Causa o conseguenza di un evento inatteso."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Descrive il rapporto causale implicito nell'espressione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e8c3974da6cff956ec0f57893e5e14bda3c45b3ae3e8323348683a67fc34a996" .
+
+formulait:LEX_03053_sense skos:definition "Afferrare o catturare qualcuno in modo improvviso e inaspettato, spesso con l'intento di ingannarlo o sfruttarlo."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione metaforicamente richiama l'azione di pescare con una rete."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "f4b781d423755ea5894b4a9754f704198ad027d996daab353008afd5e1ebe7d3" .
+
+formulait:LEX_03079_sense skos:definition "Agendo in modo da permettere o creare disponibilità di spazio."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Deriva dalla combinazione di \"lasciare\" e \"spazio\", riflettendo l'azione di non occupare o di rendere disponibile un'area."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "9d31920ea69695ca9c01b6e40426d8eb80d3d36379c5b4e630c89e3e9c7503ef" .
+
+formulait:LEX_03093_sense skos:definition "Aver conseguito una laurea con il massimo dei voti e riconoscimenti."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione descrive un risultato accademico di eccellenza."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "88a9e6377042db09b842671374cbc5590aeace73fc5cf9533c16a179e73d1781" .
+
+formulait:LEX_03148_sense skos:definition "Espressione anglicismo che indica qualcosa offerto a un prezzo contenuto o inferiore alla media."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "Deriva dall'unione di \"low\" (basso) e \"cost\" (costo), indicando un costo ridotto."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "b23f824c3c1bded9269890c9b47276df1647f627fc88a1e77d21ea6a27e86094" .
+
+formulait:LEX_03348_sense skos:definition "Provoca o suscita un sentimento di ansia."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'espressione polirematica descrive un'azione che produce ansia."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "9c1daf798967e2ea406cc5edc51ae18d16f49c371cc40f8ab963efb2077bd13e" .
+
+formulait:LEX_03378_sense skos:definition "Manifestarsi, comunicare la propria presenza o disponibilità."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'espressione implica un'azione di rendere nota la propria esistenza o partecipazione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "6758aeb9e3cbcacbc669d4a8517d3a7f13f9dc7a92db741715c4a654ac01b1b3" .
+
+formulait:LEX_03397_sense skos:definition "Fa parte di un'organizzazione militare."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica l'appartenenza a un corpo militare."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "1cb75b6fdaa03378a82c92319df824dc622193f321739727a28266c343f39459" .
+
+formulait:LEX_03460_sense skos:definition "Subire esperienze molto variegate, spesso spiacevoli o difficili."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'espressione implica una sequenza di eventi negativi, paragonati a una gamma di colori diversi."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "d08aa23cc04ac1ede29904e4d44c17537f1c99b17f6c4ec549fee02b65c3c348" .
+
+formulait:LEX_03461_sense skos:definition "Esprimere orgoglio per qualcosa, manifestando soddisfazione e piacere."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione deriva dall'atto di \"andare\" in una condizione di \"fierezza\" e sottolinea la volontà di esibirla."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e30186d268e3f18ddcc8450d72d50f70c1cad72ec4263271a10d94cc73f7dd97" .
+
+formulait:LEX_03546_sense skos:definition "Esprime ignoranza o mancanza di conoscenza riguardo a qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è formata da \"non\", \"avere\" e \"idea\", e il suo significato complessivo è di incertezza."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "c479026faf7895100ff88e7b28ccad5b15f257601c3039a59279dbb73c7e1289" .
+
+formulait:LEX_03550_sense skos:definition "Esprimere assenza di preoccupazioni o pericoli imminenti."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica una condizione di sicurezza e tranquillità."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "329998807b8f045e9b5d09152c6c64a493a77a62854d9842c71cc4b152c576af" .
+
+formulait:LEX_03564_sense skos:definition "Evitare di addormentarsi o di perdere di vista qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica una vigilanza costante."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "b7f0c525bd9ac8c95ba932117f8ec33a9fbbc1eb72995350e9a3043be4d35fec" .
+
+formulait:LEX_03703_sense skos:definition "Area di lavoro caratterizzata da ampiezza e assenza di pareti divisorie, destinata a ospitare più persone."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'analisi dei componenti suggerisce una composizione aggettivale-verbale, ma il significato complessivo è idiomatico e richiede una definizione contestuale."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "dee80e64f0ae649ceba76b806a1b9981c2cdb62b233d43c9cac11fac12979557" .
+
+formulait:LEX_03741_sense skos:definition "Sottintendendo l'atto di corrispondere la somma dovuta."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Si riferisce all'azione di saldare un importo."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "5eb97892a3779bda435bbcecc8578bafacaf4ea567d6c1c0c40a1ad0c38a9585" .
+
+formulait:LEX_03840_sense skos:definition "Per indicare la parte rimanente o ciò che non è stato specificato."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'analisi dei componenti lessicali permette di ricostruire il significato dell'espressione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "d8e48ee8bb5a1eaec6832fcb7a8b861810795eb7e3abc4bed3b242cc0f1ef27b" .
+
+formulait:LEX_03888_sense skos:definition "Sprecare o far passare il tempo in attività improduttive o non necessarie."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "La definizione si basa sul significato dei due componenti lessicali e sulla loro combinazione idiomatica."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "7f514f87a4a276197d2137c4bf70154d88f58d7c89671ecf228aa2956bddf745" .
+
+formulait:LEX_03950_sense skos:definition "Formula espressiva che indica una quantità considerata come plurale, pur riferendosi a un singolo elemento."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'analisi dei componenti suggerisce una costruzione complessa, ma il significato può essere desunto dalla combinazione dei termini."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "d946fc8194dfc64d615823349d3f83d93320fd2426df307a183e7aa686216863" .
+
+formulait:LEX_04005_sense skos:definition "Trascinare o condurre qualcosa o qualcuno con sé, mantenendolo in una posizione arretrata rispetto a chi agisce."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica un movimento in cui un elemento segue un altro, implicando una relazione di dipendenza o controllo."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "6294f24d83eb31bc8df3d4aa320f9ffed2e7d53ff10c9450d09931a795ea8462" .
+
+formulait:LEX_04067_sense skos:definition "Attribuire un nome a qualcosa o qualcuno."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica l'atto di dare una denominazione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "f9e4c08323f25e53f5ef841fffaa90de47540751d19a2165c7c8d7bfa46a5ecb" .
+
+formulait:LEX_04087_sense skos:definition "Afferrare o cogliere una parola, spesso in senso figurato, per comprenderla o ricordarla."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Si basa sulla combinazione dei verbi \"prendere\" e del sostantivo \"parola\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "9cce90906b7c7621a7a5b03eca3b01dd8beea04260a483db824244080e5f57d0" .
+
+formulait:LEX_04103_sense skos:definition "Inizia ad esistere, svilupparsi o manifestarsi."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Espressione polirematica che combina il verbo \"prendere\" nel senso di \"iniziare ad avere\" con il sostantivo \"vita\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "2a9b11a5d302347f863c106c3dfdd4f8d10bd636eaa2c4c70503e9f4fc558825" .
+
+formulait:LEX_04107_sense skos:definition "Assumere la responsabilità e l'impegno di garantire il benessere e la salute di qualcuno o qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è formata da un verbo e un pronome riflessivo che implicano un'azione volta a provvedere a qualcuno o qualcosa."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "2c62d0c19afb46f4c475034e957073decfa23c7cd24000ebd18fc91472b25536" .
+
+formulait:LEX_04109_sense skos:definition "Ottenere un successo o un vantaggio dopo essere stati sconfitti o svantaggiati."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione implica un'azione volta a compensare un precedente torto o fallimento."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "674e8cf7018edfcef342db546c6df20c540806b42b4ddeefc669eb4aeb385693" .
+
+formulait:LEX_04110_sense skos:definition "Assumersi l'onere o la colpa di qualcosa, accettando le conseguenze delle proprie azioni o decisioni."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione implica un atto di accettazione e impegno."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "b88a22ac7cfec032ed3438afeb90ba64513040982d97a68d9702966e22e9c8bd" .
+
+formulait:LEX_04112_sense skos:definition "Assumere un atteggiamento eccessivamente formale e pomposo, attribuendo grande importanza a sé stessi o alle proprie azioni."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica un'eccessiva serietà e mancanza di umorismo."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "00a855bb0d49f116856fcc7c86715914f2586c13811922a302b0e68e5330a412" .
+
+formulait:LEX_04114_sense skos:definition "Riflettere con ansia o apprensione su qualcosa o qualcuno."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Deriva dalla combinazione del pronome riflessivo \"si\" e del verbo \"preoccupare\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "2bf5777710537b00811466f9d6d5c3b8b0ddc3abacbda66e56d71e70d4962f7d" .
+
+formulait:LEX_04118_sense skos:definition "Formalmente comunicato l'intenzione di lasciare un incarico o una posizione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Espressione polirematica che indica l'atto di rassegnare le dimissioni."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "ff6ad8933ba2e005d7eb908d677e5b5b1714cffc9b5126d062ff58479ec7d6e1" .
+
+formulait:LEX_04120_sense skos:definition "Mostrava o evidenziava difficoltà o inconvenienti significativi."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Si basa sulla combinazione di \"presentare\" (nel senso di mostrare) e \"problemi\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "4a97bb2098a44f618f3a7e856137ac689c972400e06402c41dcfeb05fa6f19bb" .
+
+formulait:LEX_04123_sense skos:definition "Venire a trovarsi in un luogo o in una situazione, spesso in modo spontaneo o inatteso."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è formata da un verbo e un pronome riflessivo, con un significato che va oltre la semplice presentazione formale."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "d457b8b0a782c0c645391779421affd7e254e46b5dcebc7443f1969906a19708" .
+
+formulait:LEX_04179_sense skos:definition "Causare o reso possibile la produzione di danni."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Combinazione di \"provocare\" (nel senso di causare) e \"danni\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "92d3ca6703ddeb0b0d5d00f918dbad537ba3f693bf24dbf65efa3f463583469b" .
+
+formulait:LEX_04182_sense skos:definition "Causare formalmente il congedo di una persona dalla carica che ricopre."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica un'azione che porta direttamente alla cessazione del mandato di qualcuno."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "2ff5877e147904d241e631045f8f32b0fab6250e2e150e6d1f9e10ac20ee0540" .
+
+formulait:LEX_04228_sense skos:definition "Insieme di firme raccolte."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Descrizione basata sui componenti lessicali."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "41f255b906296dc66cefc5abdfe8f51685fa1bd4a5b1875b38107a425a9d3ac0" .
+
+formulait:LEX_04350_sense skos:definition "Diminuire l'ampiezza dei margini."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è interpretabile come un'azione diretta su \"margini\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "319eb812e0319f521ed0c180f4e435b46956a2ae36001cc5b823478550c7be2a" .
+
+formulait:LEX_04362_sense skos:definition "Rifiutarsi di fare qualcosa o di accettare qualcosa, opporvisi attivamente."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Il verbo esprime un'azione di rifiuto intenzionale e spesso con una componente di opposizione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "943af55527e3009206f6f9f41ae2c124acac3172aebc8407c11f38fedb2253fe" .
+
+formulait:LEX_04366_sense skos:definition "Pubblicheranno nuove edizioni o aggiornamenti di un'opera o prodotto."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Combinazione di \"rilasciare\" (dare, fornire) e \"versioni\" (edizioni), indica l'atto di rendere disponibili diverse iterazioni."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "5075be1c0ce279f60de87119896b74663f31f5498012fa7a0a8b7515f41bd8cd" .
+
+formulait:LEX_04430_sense skos:definition "Trovare nuovamente qualcosa o qualcuno che era smarrito o perduto."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Descrive l'azione espressa dal verbo composto, basandosi sui lemmi dei componenti."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "db58120054429046cc7202df27c0d523e9e0ac265cfac7ad32636ff54e91b9dd" .
+
+formulait:LEX_04437_sense skos:definition "Dire qualcosa o fare qualcosa indirizzato a una persona o a un gruppo."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Descrive l'azione espressa dalla combinazione dei due elementi lessicali."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "92131b366504ab4c594d8f97ed2d34d6b9632f0d9f4348cfecc260211fdb4d61" .
+
+formulait:LEX_04449_sense skos:definition "Espressione volgare e offensiva che indica forte fastidio o irritazione causata da qualcosa o qualcuno."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'analisi dei componenti e la conoscenza della lingua suggeriscono un significato di forte disappunto."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e5f2bc812ac30a5fef99e6330d84cad0cb2d135b3dc01cfc9301cd8d0d0ca6f4" .
+
+formulait:LEX_04464_sense skos:definition "Verbo riflessivo che indica l'azione di rendersi conto di qualcosa o qualcuno."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Deriva dalla combinazione del pronome riflessivo \"si\" e del verbo \"accorgersi\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "8143864e84462e85a80defce99badbc6366c3996d6835e4b49968cc0754483a2" .
+
+formulait:LEX_04503_sense skos:definition "Risolvere una situazione o un problema con risorse limitate o in modo rapido e autonomo."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.9 ;
+    formulait-ont:definitionNotes "L'espressione implica un'azione di \"sbrigare\" qualcosa, con l'ausilio di \"se\" (riflessivo) e \"la\" (complemento oggetto)."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "8dc23b273d2f0152c16d08123c24947dab23c279db6d2916f02920e6d2649f14" .
+
+formulait:LEX_04507_sense skos:definition "Inizia improvvisamente e con forza, liberando energia o movimento represso."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Descrive l'azione espressa dal verbo composto, tenendo conto del pronome riflessivo."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "4d48040c143452a7fac384056517a4777d176f82ac38766cb79703ce82d0fba5" .
+
+formulait:LEX_04534_sense skos:definition "coprire o oscurare in modo parziale e vago."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Deriva dalla combinazione del pronome riflessivo \"se\" con il verbo \"adombrare\"."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "8a0c0df23d923173064c38e621332a324397b207d00820c521979c09d1204ae7" .
+
+formulait:LEX_04547_sense skos:definition "Pronome riflessivo e aggettivo dimostrativo uniti per intensificare il riferimento a una persona o cosa precedentemente menzionata."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "La combinazione \"se stesso\" indica un'azione compiuta dal soggetto su se stesso, o un riferimento enfatico a se stesso."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "71fabebaee57912a9b85d4a959c43e4548beefb15e64d0dcee04f2fba0b33e30" .
+
+formulait:LEX_04600_sense skos:definition "Provare un senso di appartenenza a un gruppo o a un'entità."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione combina il verbo \"sentire\" con il pronome riflessivo e il sostantivo \"parte\", indicando un'esperienza soggettiva di inclusione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "14c3d6b1dcd4d11b7b4e53fdd8731db14eacbaf2c3229b59c8dfeb45439395ab" .
+
+formulait:LEX_04647_sense skos:definition "Venire a galla, rendersi visibili o noti."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'espressione implica una rivelazione o una manifestazione che prima era nascosta."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "c74b3822a1970d79ff9ee5dc7f10670f4c649fc4d048e72c98d71d9e8dfd07a2" .
+
+formulait:LEX_04706_sense skos:definition "Forma verbale di terza persona singolare dell'indicativo presente del verbo sottoporre, preceduta dal pronome riflessivo si."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Descrizione basata sui componenti lessicali e sulla loro combinazione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e360aaad2e04d4a456f2ff11370d10b880f728ab4436b40a25f9dd0ac14541fe" .
+
+formulait:LEX_04715_sense skos:definition "Attaccare verbalmente o criticare aspramente qualcuno, senza ritegno."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione combina l'azione di \"sparare\" con il termine \"zero\" per indicare un attacco diretto e indiscriminato."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "e0d05a8cdf7d399372b000b20e8672e754c6d6e1ed67e7f24a5f2b3c6793061f" .
+
+formulait:LEX_04772_sense skos:definition "Trovare o essere in una condizione di spazio limitato o mancanza di libertà di movimento."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Descrive il significato complessivo dell'espressione polirematica, basandosi sui lemmi e sulla loro combinazione."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "9075a9f774cd4e643699781e01781c2cbd4bdc8b93ece28b780e255e51fc1fbe" .
+
+formulait:LEX_04841_sense skos:definition "Essere soggetto a una sanzione o svantaggio."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica l'azione di ricevere una penalità."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "6270765fe443cab22140172317851fbd1622cb4ac006134b075c5cf3f9f41ba1" .
+
+formulait:LEX_04880_sense skos:definition "Impedire a qualcuno di progredire o di avere successo, neutralizzandone le risorse o le capacità."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'espressione è metaforica e si basa sull'immagine di privare qualcuno della capacità di sostenersi."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "abdf05924035cd1cb9c5191def512c484d9c22798905dbf9af780052ebb17f12" .
+
+formulait:LEX_04914_sense skos:definition "Periodo di tempo impiegato in attività improduttive o inutili."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "Combinazione di \"tempo\" (sostantivo) e il participio passato di \"perdere\", che indica un'azione compiuta sul tempo."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "31e4ccb9e97039bb460d3f14180f734b4c42295f70cb029f307de3969ac5c9a2" .
+
+formulait:LEX_04961_sense skos:definition "Azione di strattonare o tirare una corda."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'analisi dei componenti indica una locuzione verbale composta da una preposizione e un nome."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "f6a3826f7f54848430ea6dde85e695449ca3c2a6d6bcd1bf37a7a158f0fd47e2" .
+
+formulait:LEX_04962_sense skos:definition "Agire o comportarsi in modo impulsivo e imprevedibile."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "Deriva dall'accostamento di \"tirare\" (agire con forza) e \"caso\" (evento fortuito), suggerendo un'azione non ponderata."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "557d5efb87a7f3c687dcb6c20669916a443bc8051cb3c42bcc4dbd48fcb3dbc5" .
+
+formulait:LEX_04966_sense skos:definition "Agire in modo inaspettato o contrario alle convenzioni, spesso con l'intento di sorprendere o destabilizzare."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'espressione si riferisce a un'azione che si discosta dalla norma, paragonata al gesto di tirare con la mano sinistra, meno comune e quindi inattesa."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "d36cdb772a6cc52cd8b5599b0a8cfce832e3a336f57d2e698d62cbddc731d03d" .
+
+formulait:LEX_05098_sense skos:definition "Quantità considerevole o abbondante di qualcosa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è idiomatica e il significato non deriva direttamente dalla somma dei significati dei singoli componenti."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "0b60fa6c34dc5eef5900bea14b685a6e52cd1dced4c0dcde9a36c9c4f4b5ef31" .
+
+formulait:LEX_05116_sense skos:definition "Offendere o ferire i sentimenti di qualcuno."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione è formata da un verbo (\"urtare\") e un sostantivo (\"sensibilità\"), e il significato complessivo si riferisce a un'azione che provoca sofferenza emotiva."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "26760119ab73482e02b8d1a48d4213eff1a8ea3baa62ef2abf518eeee2f2c5dc" .
+
+formulait:LEX_05124_sense skos:definition "Affermarsi con un margine minimo."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione indica un'uscita appena percepibile, un'eccedenza minima."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "69224aa5d08543961c9ee67b4763de4559e05e98819ac147e9eb906fb5222a7c" .
+
+formulait:LEX_05126_sense skos:definition "Abbandonare una situazione, un ruolo o un'attività, spesso in modo improvviso o definitivo."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione combina il verbo \"uscire\" con la metafora della \"scena\" teatrale."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "47cafcad128d586f76085bf678cb71ff5cc9c3898bfd2dad61a95b2c58c0068f" .
+
+formulait:LEX_05142_sense skos:definition "Esortare qualcuno a riflettere o a comprendere una situazione."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'espressione combina un sostantivo (valle) con una preposizione e un verbo, creando un'espressione idiomatica."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "3166c51d848913fd0d66a91ec857d1c5b85bdb4650c8b7bfcd8cdac295128993" .
+
+formulait:LEX_05149_sense skos:definition "Comprendere appieno una situazione o un problema, avere una visione lucida e completa."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.95 ;
+    formulait-ont:definitionNotes "L'espressione combina il verbo \"vedere\" con un complemento di luogo e un avverbio che ne specifica la qualità."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "1e3fcc6d66517bc573b68724947663341995de33a54385c01965c29888e045a0" .
+
+formulait:LEX_05239_sense skos:definition "Esprimere ogni dettaglio, senza omissioni o riserve."@it ;
+    prov:wasGeneratedBy formulait-enr:definition-generation-gemma3_12b-without_attestations ;
+    formulait-ont:definitionConfidence 0.85 ;
+    formulait-ont:definitionNotes "L'espressione implica una comunicazione completa e onesta."@it ;
+    formulait-ont:definitionStatus formulait-ont:generatedDefinition ;
+    formulait-ont:responseHash "b00372ee50a8d4b0f2add960bae00c4363e2565b280c5fd6d10aa94817818eb1" .
+
+formulait-enr:definition-generation-gemma3_12b-without_attestations a prov:Activity ;
+    prov:endedAtTime "2026-11-23T22:20:54.782957+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-23T20:33:10.306552+00:00"^^xsd:dateTime ;
+    formulait-ont:executionMode "test" ;
+    formulait-ont:modelName "gemma3:12b" ;
+    formulait-ont:promptVersion "plain-definition-v3" ;
+    formulait-ont:seed 42 ;
+    formulait-ont:temperature 0.1 .
+
+formulait-ont:generatedDefinition a skos:Concept .
+

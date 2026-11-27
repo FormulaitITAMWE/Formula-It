@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05239",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica un'intenzione di parlare senza filtri o con sincerità",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "462de353fe449029156854f340bcf41daebe664678718c9c0cbd5289d564f8cd"
+  },
+  "elapsed": 1.375666440002533,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03148",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Aggettivo che indica qualcosa offerto a un prezzo inferiore rispetto alla media.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "Deriva dall'inglese e si riferisce a un modello di business basato sulla riduzione dei costi.",
+    "response_hash": "d2480941cd385107a65a06825028e3f55fca8910663811aa04362ee105a92a63"
+  },
+  "elapsed": 164.1752433909969,
+  "error": ""
+}

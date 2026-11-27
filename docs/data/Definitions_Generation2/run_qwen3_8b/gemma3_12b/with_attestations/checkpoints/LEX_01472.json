@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01472",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Esprimere un sostegno o un avvertimento attraverso un gesto o un'azione.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica un'azione volta a comunicare qualcosa in modo chiaro e deciso.",
+    "response_hash": "ab38b717d316725650ea86441c8e0a31d68591887c12ccf095534c894ff1d2d8"
+  },
+  "elapsed": 5.054882170999917,
+  "error": ""
+}

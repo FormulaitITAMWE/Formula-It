@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è parziale e non cattura il significato dell'espressione "chimera" come metafora per un'illusione o un'aspirazione irrealizzabile. L'espressione non si riferisce a un essere immaginario, ma a un concetto astratto.

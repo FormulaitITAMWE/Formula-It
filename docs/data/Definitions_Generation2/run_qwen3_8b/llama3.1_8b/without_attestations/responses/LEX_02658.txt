@@ -1,0 +1,4 @@
+DEFINITION: Suggestere un'ipotesi riguardante il Cremlino.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

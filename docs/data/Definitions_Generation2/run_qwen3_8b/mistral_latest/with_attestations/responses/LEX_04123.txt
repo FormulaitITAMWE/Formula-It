@@ -1,0 +1,4 @@
+DEFINITION: Presentarsi indica l'atto di comparire o apparire in un luogo o in un'occasione specifica, solitamente per presentare qualcosa o qualcuno.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

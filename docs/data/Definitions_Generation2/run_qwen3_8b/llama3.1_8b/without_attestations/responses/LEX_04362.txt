@@ -1,0 +1,4 @@
+DEFINITION: Rifiutarsi di qualcosa significa rifiutare o declinare qualcosa, come un'offerta, un invito o un impegno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

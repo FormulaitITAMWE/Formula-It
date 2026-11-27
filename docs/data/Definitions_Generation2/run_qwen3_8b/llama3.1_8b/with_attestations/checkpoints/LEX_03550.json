@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03550",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere assenza di preoccupazioni o timori per qualcosa.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "Nessuna",
+    "response_hash": "8b2a0ead7389e50c0cd5853221fc56eeafc48aa65d8c274216d4ad3265087925"
+  },
+  "elapsed": 0.9774256889977551,
+  "error": ""
+}

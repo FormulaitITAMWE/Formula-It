@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02658",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Esprimere un'ipotesi come possibile spiegazione, attribuendola a una fonte specifica, in questo caso il Cremlino.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione polirematica si focalizza sull'atto di suggerire un'ipotesi, identificando la fonte di tale suggerimento.",
+    "response_hash": "8ab6dadab3f46252865152d82b9a6d588ff1ae74968f7db4169aa23a6ab76e4c"
+  },
+  "elapsed": 98.40088722700239,
+  "error": ""
+}

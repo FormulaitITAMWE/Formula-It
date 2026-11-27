@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04841",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Sostenere un risarcimento o un'ammenda per un comportamento scorretto.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "7e319692825defe5481d78ab99d5d2166c97ddffb288567732576eb9d45a2617"
+  },
+  "elapsed": 0.9138921330013545,
+  "error": ""
+}

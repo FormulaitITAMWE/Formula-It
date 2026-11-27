@@ -1,0 +1,4 @@
+DEFINITION: Trovare nuovamente qualcosa o qualcuno che era smarrito o perduto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Descrive l'azione espressa dal verbo composto, basandosi sui lemmi dei componenti.

@@ -1,0 +1,4 @@
+DEFINITION: terminare una rappresentazione teatrale o un'azione simbolica.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

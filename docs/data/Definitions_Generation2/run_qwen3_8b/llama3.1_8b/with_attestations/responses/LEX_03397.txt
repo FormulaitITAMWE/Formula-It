@@ -1,0 +1,4 @@
+DEFINITION: Esprimere la partecipazione di un gruppo o squadra a un campionato o torneo sportivo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è sostanzialmente corretta ma non specifica completamente il significato originale dell'espressione. L'attestazione mostra un uso diverso, più vicino a "impegnarsi" nel senso di "prendere una decisione".

@@ -1,0 +1,4 @@
+DEFINITION: Il verbo "avere luogo" indica che un evento, un'azione o un processo è avvenuto o si è svolto.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è sostanzialmente corretta ma non copre completamente il significato specifico dell'espressione, che si riferisce a un recupero di un vantaggio o di un risultato in un contesto competitivo.

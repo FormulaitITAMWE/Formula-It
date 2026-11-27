@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "without_attestations",
+  "definition_hash": "c674367ee09dca0e",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04961",
+    "canonical_form": "tirala corda",
+    "candidate": "D",
+    "definition": "\"Tirala corda\" è un'espressione polirematica che significa \"prendere in giro, deridere\".",
+    "semantic_0_3": 0,
+    "attestation_0_3": 0,
+    "lexicographic_0_3": 0,
+    "supported_0_3": 0,
+    "total_score_0_12": 0,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è errata e circolare, non c'è alcuna attestazione che supporti questa interpretazione.",
+    "source_model": "mistral:latest",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.1407,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04961_candidate-D.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04961_candidate-D.txt",
+    "error": ""
+  }
+}

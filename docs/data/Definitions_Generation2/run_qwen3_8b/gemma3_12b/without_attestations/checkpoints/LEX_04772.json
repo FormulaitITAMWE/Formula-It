@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04772",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Trovare o essere in una condizione di spazio limitato o mancanza di libertà di movimento.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Descrive il significato complessivo dell'espressione polirematica, basandosi sui lemmi e sulla loro combinazione.",
+    "response_hash": "9075a9f774cd4e643699781e01781c2cbd4bdc8b93ece28b780e255e51fc1fbe"
+  },
+  "elapsed": 125.7990352429988,
+  "error": ""
+}

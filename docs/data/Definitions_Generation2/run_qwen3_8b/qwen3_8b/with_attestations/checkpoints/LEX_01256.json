@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01256",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "proseguire in un percorso o direzione già intrapreso",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "15267fdbbc6234afa937f8e8130b3861f8000381580b653d2611318d0d5d2b8b"
+  },
+  "elapsed": 1.0151095679975697,
+  "error": ""
+}

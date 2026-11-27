@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04547",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "L'espressione \"se stesso\" indica un riferimento a se stesso o a qualcosa che è identico a se stesso.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "L'attestazione fornita mostra che \"se stesso\" può essere usato come riferimento a se stesso.",
+    "response_hash": "589ef3cf4cc3299483b4dbd02adf8d8c6210dae28340e5de0d2bfd479078ca8f"
+  },
+  "elapsed": 1.5995094280006015,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05098",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Un sacco di\" è una locuzione polirematica che indica una grande quantità o un insieme di qualcosa.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "f9dd34313e9450e7b23073a910040f96adfbc03763b39c7d1acb036512be84bd"
+  },
+  "elapsed": 1.2210000039995066,
+  "error": ""
+}

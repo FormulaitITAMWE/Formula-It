@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è parziale e non cattura il significato dell'espressione, che si riferisce a un'azione di riflettere o considerare qualcosa in modo veloce e fugace, non a un'esame interno.

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01054",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Esprimere rammarico o pentimento per un'azione compiuta, spesso accompagnato da una richiesta di perdono.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione combina il verbo \"chiedere\" con \"scusare\", indicando una richiesta di perdono.",
+    "response_hash": "fa641aa5a439d236fb03816c494345353059191307009f7c3c57e05693e37052"
+  },
+  "elapsed": 85.87830486000166,
+  "error": ""
+}

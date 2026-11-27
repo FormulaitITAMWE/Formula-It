@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è parzialmente corretta ma non precisa che un pluralia tantum è un termine grammaticale composto da un solo sostantivo plurale. L'aggettivo non è necessario.

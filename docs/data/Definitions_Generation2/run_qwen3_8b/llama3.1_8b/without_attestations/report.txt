@@ -1,0 +1,158 @@
+FormulaIT — LLM definition generation report
+==========================================================
+
+Model:                     llama3.1:8b
+Condition:                 without_attestations
+Mode:                      test
+Prompt version:            plain-definition-v3
+Temperature:               0.1
+Seed:                      42
+Started (UTC):             2026-11-23T18:29:41.790792+00:00
+Ended (UTC):               2026-11-23T18:34:49.451959+00:00
+Total execution time:      307.66 s
+
+PROCESSING
+  Entries selected:        125
+  Entries processed:       125
+  Generated:               125
+  Needs review:            0
+  Errors:                  0
+
+AGGREGATE METRICS
+  Mean confidence:         0.9440
+  Mean definition length:  10.42 words
+  Mean time per entry:     2.46 s
+
+SOURCE DISTRIBUTION
+  PARSEME                    95 total |   95 generated |    0 review
+  MWE_Annotation_ITA         30 total |   30 generated |    0 review
+  CombiNet                   13 total |   13 generated |    0 review
+  MGLF                        6 total |    6 generated |    0 review
+  ICW                         3 total |    3 generated |    0 review
+
+ENTRIES
+  LEX_00536    generated    confidence=1.00 time=1.05s sources=PARSEME form=si arenasse
+  LEX_03093    generated    confidence=1.00 time=0.94s sources=PARSEME form=laureatosi vincitore
+  LEX_01236    generated    confidence=1.00 time=0.79s sources=PARSEME form=conquistato il TITOLO
+  LEX_00624    generated    confidence=0.95 time=0.82s sources=MWE_Annotation_ITA form=avere modo
+  LEX_03546    generated    confidence=0.95 time=0.82s sources=MWE_Annotation_ITA form=non ho idea
+  LEX_02789    generated    confidence=0.95 time=0.79s sources=MWE_Annotation_ITA form=in mezzo ai
+  LEX_02155    generated    confidence=0.95 time=0.94s sources=CombiNet | PARSEME form=fare finta
+  LEX_05126    generated    confidence=0.95 time=1.12s sources=CombiNet | PARSEME form=uscire di scena
+  LEX_04228    generated    confidence=0.95 time=1.13s sources=CombiNet | MWE_Annotation_ITA form=raccolta firma
+  LEX_02788    generated    confidence=0.95 time=0.79s sources=CombiNet | MGLF | MWE_Annotation_ITA form=in mezzo a
+  LEX_01746    generated    confidence=0.95 time=0.92s sources=MGLF | MWE_Annotation_ITA form=dopo di che
+  LEX_00294    generated    confidence=0.95 time=1.03s sources=MGLF | MWE_Annotation_ITA form=al di fuori
+  LEX_03950    generated    confidence=0.95 time=1.12s sources=ICW | MWE_Annotation_ITA form=pluralia tantum
+  LEX_03703    generated    confidence=1.00 time=0.62s sources=ICW | MGLF | MWE_Annotation_ITA form=open space
+  LEX_03148    generated    confidence=0.90 time=0.87s sources=ICW | MWE_Annotation_ITA form=low cost
+  LEX_01375    generated    confidence=0.90 time=0.68s sources=PARSEME form=dando avvio
+  LEX_04112    generated    confidence=0.95 time=1.06s sources=PARSEME form=prendersi troppo sul serio
+  LEX_03378    generated    confidence=0.90 time=0.84s sources=MWE_Annotation_ITA form=mi faccio vivo
+  LEX_01475    generated    confidence=0.95 time=0.88s sources=PARSEME form=dare il senso
+  LEX_02913    generated    confidence=0.90 time=0.80s sources=PARSEME form=incidente ha provocato
+  LEX_04182    generated    confidence=0.90 time=0.89s sources=PARSEME form=provocato le dimissione
+  LEX_02116    generated    confidence=0.95 time=0.82s sources=CombiNet | PARSEME form=fare chiarezza
+  LEX_02226    generated    confidence=0.95 time=0.74s sources=PARSEME form=fare un programma
+  LEX_05239    generated    confidence=0.90 time=1.00s sources=MWE_Annotation_ITA form=vogliamo dirla tutta
+  LEX_01402    generated    confidence=0.95 time=0.81s sources=PARSEME form=darà fama
+  LEX_04362    generated    confidence=0.95 time=1.19s sources=PARSEME form=rifutarsi
+  LEX_02143    generated    confidence=0.95 time=1.09s sources=PARSEME form=fatta distinzione
+  LEX_02534    generated    confidence=0.95 time=1.29s sources=MWE_Annotation_ITA form=grazie ad
+  LEX_04120    generated    confidence=0.95 time=0.81s sources=PARSEME form=presentava notevoli problemi
+  LEX_02281    generated    confidence=0.90 time=0.94s sources=PARSEME form=si fa mantenere
+  LEX_00737    generated    confidence=0.90 time=0.77s sources=MWE_Annotation_ITA form=avete un' idea
+  LEX_00650    generated    confidence=0.90 time=0.88s sources=PARSEME form=ho diritto a
+  LEX_01090    generated    confidence=0.95 time=1.16s sources=PARSEME form=ci si mettono
+  LEX_02711    generated    confidence=0.95 time=0.95s sources=CombiNet | MWE_Annotation_ITA form=in buono parte
+  LEX_00711    generated    confidence=0.95 time=1.00s sources=PARSEME form=ha preso atto
+  LEX_05149    generated    confidence=0.95 time=0.84s sources=PARSEME form=vederci chiaro
+  LEX_02430    generated    confidence=0.95 time=1.02s sources=MWE_Annotation_ITA form=fuori tema
+  LEX_01290    generated    confidence=0.95 time=1.17s sources=PARSEME form=si è costituito
+  LEX_04179    generated    confidence=0.95 time=0.85s sources=PARSEME form=provocato danni
+  LEX_04430    generated    confidence=0.95 time=0.88s sources=PARSEME form=si ritrovò
+  LEX_01722    generated    confidence=0.95 time=1.04s sources=PARSEME form=si disinteressano
+  LEX_00135    generated    confidence=0.95 time=0.82s sources=MWE_Annotation_ITA form=a scelta
+  LEX_04534    generated    confidence=0.90 time=1.03s sources=PARSEME form=se se adombrava
+  LEX_03550    generated    confidence=0.95 time=0.95s sources=PARSEME form=non hanno nulla da temere
+  LEX_01474    generated    confidence=0.95 time=0.79s sources=PARSEME form=dare sensazioni
+  LEX_05116    generated    confidence=0.95 time=0.81s sources=PARSEME form=urtare la sensibilità
+  LEX_00616    generated    confidence=0.95 time=0.92s sources=PARSEME form=ha al suo attivo
+  LEX_04503    generated    confidence=0.95 time=1.15s sources=PARSEME form=sbrigarsela
+  LEX_02034    generated    confidence=0.95 time=0.77s sources=PARSEME form=è una chimera
+  LEX_03741    generated    confidence=0.95 time=1.05s sources=PARSEME form=pagando il prezzo
+  LEX_04437    generated    confidence=0.95 time=1.11s sources=PARSEME form=Si rivolge
+  LEX_03460    generated    confidence=0.90 time=1.19s sources=MWE_Annotation_ITA form=passarne di tutti i colori
+  LEX_01783    generated    confidence=0.95 time=0.92s sources=PARSEME form=effettuate le intercettazioni
+  LEX_04966    generated    confidence=1.00 time=0.64s sources=PARSEME form=tira di sinistro
+  LEX_02227    generated    confidence=0.90 time=0.74s sources=PARSEME form=facendo forti provocazioni
+  LEX_04118    generated    confidence=0.95 time=1.09s sources=PARSEME form=presentato le sue dimissioni
+  LEX_04110    generated    confidence=0.95 time=0.88s sources=PARSEME form=prendersi responsabilità
+  LEX_02672    generated    confidence=0.95 time=0.77s sources=PARSEME form=impegnarme
+  LEX_00298    generated    confidence=0.95 time=0.99s sources=MWE_Annotation_ITA form=al di là
+  LEX_01973    generated    confidence=1.00 time=0.71s sources=PARSEME form=sarà moneta corrente
+  LEX_01592    generated    confidence=0.95 time=1.17s sources=CombiNet | MGLF | MWE_Annotation_ITA form=di fronte
+  LEX_00696    generated    confidence=0.95 time=0.99s sources=CombiNet | PARSEME form=avere luogo
+  LEX_03079    generated    confidence=0.95 time=0.66s sources=PARSEME form=lasciando spazio
+  LEX_01472    generated    confidence=0.95 time=1.15s sources=PARSEME form=dando un segnale
+  LEX_03564    generated    confidence=1.00 time=0.75s sources=PARSEME form=non chiudere mai occhio
+  LEX_03397    generated    confidence=0.95 time=0.89s sources=PARSEME form=milita in
+  LEX_04647    generated    confidence=0.95 time=0.83s sources=PARSEME form=si misero in evidenza
+  LEX_04507    generated    confidence=0.95 time=0.83s sources=PARSEME form=si scatena
+  LEX_04962    generated    confidence=0.90 time=0.86s sources=MWE_Annotation_ITA form=tirati a caso
+  LEX_04114    generated    confidence=0.95 time=0.90s sources=PARSEME form=si preoccupa
+  LEX_00546    generated    confidence=0.95 time=1.36s sources=PARSEME form=arriva perfino a
+  LEX_04961    generated    confidence=0.90 time=1.24s sources=PARSEME form=tirala corda
+  LEX_03888    generated    confidence=0.95 time=0.83s sources=CombiNet | PARSEME form=perdere tempo
+  LEX_04715    generated    confidence=0.95 time=0.79s sources=PARSEME form=sparare a zero
+  LEX_04914    generated    confidence=0.95 time=0.77s sources=PARSEME form=tempo perso
+  LEX_03461    generated    confidence=0.90 time=0.84s sources=PARSEME form=ne vado anche fiera
+  LEX_02329    generated    confidence=0.95 time=1.07s sources=MWE_Annotation_ITA form=fine a se stesso
+  LEX_04772    generated    confidence=0.95 time=0.96s sources=PARSEME form=state stretti
+  LEX_02500    generated    confidence=0.95 time=0.84s sources=PARSEME form=si giustifica
+  LEX_04706    generated    confidence=0.95 time=1.06s sources=PARSEME form=si sottoponeva
+  LEX_04123    generated    confidence=0.95 time=1.06s sources=PARSEME form=presentarsi
+  LEX_04880    generated    confidence=0.95 time=0.87s sources=MWE_Annotation_ITA form=tagli le gambe
+  LEX_04087    generated    confidence=0.95 time=0.85s sources=PARSEME form=preso la parola
+  LEX_02658    generated    confidence=0.95 time=0.86s sources=PARSEME form=il Cremlino si suggerisce l'ipotesi
+  LEX_02174    generated    confidence=0.95 time=0.89s sources=PARSEME form=fatto il tempo
+  LEX_04109    generated    confidence=0.95 time=2.64s sources=PARSEME form=Si prese la rivincita
+  LEX_01399    generated    confidence=0.90 time=1.25s sources=MWE_Annotation_ITA form=dare esami
+  LEX_00198    generated    confidence=0.95 time=0.90s sources=PARSEME form=si accompagna
+  LEX_02232    generated    confidence=0.95 time=1.17s sources=PARSEME form=fare rifornimento
+  LEX_04464    generated    confidence=1.00 time=0.68s sources=PARSEME form=s'accorgono
+  LEX_03053    generated    confidence=0.90 time=1.10s sources=PARSEME form=si lancia a rete
+  LEX_00752    generated    confidence=0.95 time=0.91s sources=PARSEME form=avvicinarsi
+  LEX_03348    generated    confidence=0.95 time=0.86s sources=MWE_Annotation_ITA form=mette un po' di ansia
+  LEX_01256    generated    confidence=0.95 time=1.02s sources=PARSEME form=continuerò su questa strada
+  LEX_03840    generated    confidence=0.90 time=6.98s sources=CombiNet | MWE_Annotation_ITA form=per il resto
+  LEX_00195    generated    confidence=0.95 time=38.00s sources=PARSEME form=accogliendo la richiesta
+  LEX_02535    generated    confidence=0.95 time=11.10s sources=MGLF | MWE_Annotation_ITA form=grazie mille
+  LEX_00547    generated    confidence=0.95 time=75.23s sources=PARSEME form=arrivare al balottaggio
+  LEX_01700    generated    confidence=0.95 time=62.51s sources=PARSEME form=detta soddisfatta
+  LEX_02222    generated    confidence=0.95 time=0.95s sources=CombiNet | PARSEME form=fare politica
+  LEX_02056    generated    confidence=0.95 time=1.21s sources=PARSEME form=evitare la vergogna
+  LEX_04103    generated    confidence=0.95 time=0.85s sources=PARSEME form=prende vita
+  LEX_01485    generated    confidence=0.95 time=0.82s sources=PARSEME form=dare alla città questo nuovo status
+  LEX_04600    generated    confidence=0.95 time=1.05s sources=PARSEME form=sentirsi parte
+  LEX_04366    generated    confidence=0.95 time=1.29s sources=PARSEME form=rilasceranno versioni
+  LEX_00609    generated    confidence=0.90 time=0.84s sources=PARSEME form=avanzato rivendicazioni
+  LEX_04067    generated    confidence=0.95 time=0.93s sources=CombiNet | PARSEME form=prendere il nome
+  LEX_04449    generated    confidence=0.90 time=0.90s sources=MWE_Annotation_ITA form=rompono il cazzo
+  LEX_05124    generated    confidence=0.95 time=0.92s sources=PARSEME form=esce di poco
+  LEX_01866    generated    confidence=0.90 time=0.78s sources=PARSEME form=essere all'oscuro
+  LEX_02214    generated    confidence=0.95 time=0.98s sources=PARSEME form=fanno invece parte
+  LEX_05098    generated    confidence=0.95 time=0.84s sources=MWE_Annotation_ITA form=un sacco di
+  LEX_04547    generated    confidence=0.95 time=0.83s sources=MWE_Annotation_ITA form=se stesso
+  LEX_00679    generated    confidence=0.95 time=0.69s sources=PARSEME form=avere il minimo di impatto
+  LEX_00434    generated    confidence=0.95 time=1.05s sources=PARSEME form=andrà a
+  LEX_05142    generated    confidence=0.90 time=0.80s sources=PARSEME form=valli a capire
+  LEX_04841    generated    confidence=0.95 time=0.91s sources=PARSEME form=subirà una penalità
+  LEX_02388    generated    confidence=0.90 time=0.67s sources=PARSEME form=fornire il contributo
+  LEX_00515    generated    confidence=1.00 time=0.91s sources=PARSEME form=apriamo a
+  LEX_01659    generated    confidence=0.90 time=0.87s sources=PARSEME form=di chi si trattava
+  LEX_04350    generated    confidence=0.95 time=1.21s sources=PARSEME form=ridotto i margini
+  LEX_01089    generated    confidence=0.95 time=0.94s sources=PARSEME form=ci siamo messi in gioco
+  LEX_04005    generated    confidence=0.95 time=1.11s sources=CombiNet | PARSEME form=portare dietro
+  LEX_04107    generated    confidence=0.95 time=0.94s sources=PARSEME form=prendersi cura
+  LEX_01054    generated    confidence=0.95 time=0.83s sources=PARSEME form=chiedo scusa

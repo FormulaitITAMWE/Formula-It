@@ -1,0 +1,4 @@
+DEFINITION: espressione preposizionale che indica una posizione o un stato esterno a qualcosa
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04362",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Rifiutarsi di qualcosa significa rifiutare o declinare qualcosa, come un'offerta, un invito o un impegno.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "83f7feabf708ac108f3566d78a883e2318a2660f4b57eb3207a2b9c0bbd8ca63"
+  },
+  "elapsed": 1.1926697839990084,
+  "error": ""
+}

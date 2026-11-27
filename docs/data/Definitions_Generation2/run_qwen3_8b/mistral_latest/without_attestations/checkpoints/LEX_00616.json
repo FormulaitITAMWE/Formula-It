@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00616",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Il verbo \"avere\" ha al suo attivo significa possedere o avere qualcosa.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "76d4cb3ec17689c778006858dee3f2ded9352afb437d669481d3670cdcc8523d"
+  },
+  "elapsed": 1.0427119609994406,
+  "error": ""
+}

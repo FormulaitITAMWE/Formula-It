@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02388",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "dare un'importanza riconosciuta a un'opera o a un'idea",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "173500338ee049319e32ce50ba9f4b9c409e65a7496e300a0cbd77e324bce179"
+  },
+  "elapsed": 1.07970967700021,
+  "error": ""
+}

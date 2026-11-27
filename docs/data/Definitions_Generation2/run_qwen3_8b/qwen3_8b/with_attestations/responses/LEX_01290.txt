@@ -1,0 +1,4 @@
+DEFINITION: espressione verbale che indica l'atto di assumere una posizione legale o formale in un procedimento
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

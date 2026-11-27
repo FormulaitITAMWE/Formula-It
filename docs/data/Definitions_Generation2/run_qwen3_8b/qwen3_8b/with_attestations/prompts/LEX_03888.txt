@@ -1,0 +1,46 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: perdere tempo
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-VID
+FONTI: CombiNet, PARSEME
+
+COMPONENTI:
+1. lemma=perdere; forma=perdono; POS=lexinfo:verb
+2. lemma=tempo; forma=tempo; POS=lexinfo:noun
+
+ATTESTAZIONI:
+- [7000543_4_MWE1] Germano legga questo ms o suo figlio glielo riferisca. –Non perda troppo tempo ad ascoltare i giovani a loro non interessa niente di politica hanno altre cose per la testa. siamo sicuramente noi che la possiamo aiutare.
+- [7000456_25_MWE1] Dietro c'è un anno di lavoro, ho perso un sacco di tempo per documentarme, e non sono andato nei soliti siti, ma a studiarme i progetti in provincia, ho letto libri, ho partecipato a convegni, agli incontri dei comitati (se vuoi c'è il coordinamento questa sera, al circolo unione, ore 21.00.
+- [6001623_4_MWE2] In ogni caso alla partenza prende subito la testa Räikkönen davanti ad Heidfeld, Jarno Trulli, David Coulthard e Alonso, dopo che alla prima curva diverse vetture tra cui Juan Pablo Montoya e le due Ferrari perdono molto tempo in un incidente innescato da Mark Webber con l'altra Williams che si deve ritirare.
+- [7000706_34_MWE1] Mi ha proprio stancato, e non voglio perdere altro tempo con le sue sfrontate affermazioni.
+- [7000540_12_MWE2] Non bisogna perdersi d'animo e non bisogna perdere tempo.
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

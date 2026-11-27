@@ -1,0 +1,4 @@
+DEFINITION: Avvicinarsi: tendere verso qualcosa o qualcuno, ridurre la distanza.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione si basa sull'analisi delle attestazioni, che mostrano l'uso del verbo in contesti di movimento verso un punto o di assomiglianza concettuale.

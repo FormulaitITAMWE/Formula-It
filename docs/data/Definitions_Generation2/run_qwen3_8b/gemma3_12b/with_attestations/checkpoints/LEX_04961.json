@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04961",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Impegno individuale per risolvere una situazione problematica, spesso in un contesto di collaborazione o competizione.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'espressione indica un'azione personale per superare una difficoltà, come suggerito dal contesto dell'attestazione.",
+    "response_hash": "e6d5496fae8e19afcc608c26449231c11460b3021821b06ecb75b3a22f5087b7"
+  },
+  "elapsed": 40.62954586900014,
+  "error": ""
+}

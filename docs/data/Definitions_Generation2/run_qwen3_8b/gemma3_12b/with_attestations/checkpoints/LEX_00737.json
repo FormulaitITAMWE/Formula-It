@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00737",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Espressione idiomatica che indica la richiesta o la disponibilità di un suggerimento, un parere o una soluzione a un problema.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'attestazione mostra l'uso in contesto di richiesta di chiarimento.",
+    "response_hash": "9c0e4e3046de0fb3ad7796228435773badfeed0b3d1fe64e3f38bf1479981532"
+  },
+  "elapsed": 5.766407999002695,
+  "error": ""
+}

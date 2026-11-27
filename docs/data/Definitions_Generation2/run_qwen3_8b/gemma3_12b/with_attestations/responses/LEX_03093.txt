@@ -1,0 +1,4 @@
+DEFINITION: Modo indefinito in cui si riferisce a una persona che ha conseguito un titolo accademico vincendo un premio o una competizione.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'espressione descrive un soggetto che ha ottenuto un titolo accademico in concomitanza con una vittoria.

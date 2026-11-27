@@ -1,0 +1,4 @@
+DEFINITION: Essere in uno spazio limitato, talmente ristretto da causare disagio o costringere.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica una condizione di mancanza di spazio, con implicazione di disagio.

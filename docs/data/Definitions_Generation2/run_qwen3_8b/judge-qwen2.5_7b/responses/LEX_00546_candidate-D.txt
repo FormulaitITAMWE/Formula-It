@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione è sostanzialmente corretta ma non copre completamente il significato delle attestazioni, che si riferiscono a un raggiungimento di un punto estremo o di un limite, spesso inaspettato o indesiderato, senza specificare la natura del punto estremo.

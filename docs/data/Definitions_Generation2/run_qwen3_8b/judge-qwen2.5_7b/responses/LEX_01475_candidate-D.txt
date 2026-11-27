@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione è corretta ma non cattura completamente il significato specifico di "dare il senso" come usato nelle attestazioni, che si riferisce a attribuire un significato o un valore a una situazione o a un'esperienza.

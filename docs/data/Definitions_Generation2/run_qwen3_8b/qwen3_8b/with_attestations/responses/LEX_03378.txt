@@ -1,0 +1,4 @@
+DEFINITION: espressione per indicare di farsi notare o di prendere contatto con qualcuno
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

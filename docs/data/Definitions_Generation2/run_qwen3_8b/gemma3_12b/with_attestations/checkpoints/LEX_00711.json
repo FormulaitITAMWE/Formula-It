@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00711",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Riconoscere ufficialmente una situazione o un fatto, accettandolo come base per ulteriori decisioni o azioni.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica un'azione di accettazione formale, come si evince dal contesto dell'attestazione fornita.",
+    "response_hash": "770deaa8b83c11ed749b94faafd06b460ab524a8352fbc30d369eaf33f3a6251"
+  },
+  "elapsed": 7.621516345996497,
+  "error": ""
+}

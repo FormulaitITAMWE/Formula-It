@@ -1,0 +1,4 @@
+DEFINITION: Sostenere un risarcimento o un'ammenda per un comportamento scorretto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

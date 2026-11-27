@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00298",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Espressione che indica superamento di un limite o di una condizione, sia in senso figurato che letterale.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione si basa sulla combinazione dei tre elementi lessicali e sul loro significato complessivo.",
+    "response_hash": "175bedaae0c9e61234911d88de57df880f02e6adad1a86d3b8b109e302f96ede"
+  },
+  "elapsed": 5.314332178000768,
+  "error": ""
+}

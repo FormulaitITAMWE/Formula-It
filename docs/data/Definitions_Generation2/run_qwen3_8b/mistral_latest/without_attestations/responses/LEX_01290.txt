@@ -1,0 +1,4 @@
+DEFINITION: Costituirsi significa "formare, crearsi, organizzarsi".
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

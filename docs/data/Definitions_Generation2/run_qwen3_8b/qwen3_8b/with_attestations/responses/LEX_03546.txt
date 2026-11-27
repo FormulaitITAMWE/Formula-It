@@ -1,0 +1,4 @@
+DEFINITION: espressione che esprime mancanza di conoscenza o informazione su un argomento
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

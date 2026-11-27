@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04430",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Trovare o imbattersi in una situazione, persona o luogo in modo inatteso o casuale.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica un'esperienza imprevista, spesso con connotazione di sorpresa o difficoltà, come si evince dalle attestazioni.",
+    "response_hash": "8dbdcf5963fead589a8800155be71f11585bf8e45cf4c14353c89a29f4abdea9"
+  },
+  "elapsed": 90.30653746000098,
+  "error": ""
+}

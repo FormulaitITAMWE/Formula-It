@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02388",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Fornire un contributo significa offrire un apporto significativo o essenziale a qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "d27c5ebafb77a1a0db73d42575d638010ae6a76da7047f4a4f870eecd0efaafe"
+  },
+  "elapsed": 0.9983853419980733,
+  "error": ""
+}

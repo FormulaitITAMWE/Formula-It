@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03888",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "spendere tempo inutilmente",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "6f73f8cdeb24d66be925eda24831cddb3280580f5cdfd4f81e0c88f8677e73e3"
+  },
+  "elapsed": 0.7123189399972034,
+  "error": ""
+}

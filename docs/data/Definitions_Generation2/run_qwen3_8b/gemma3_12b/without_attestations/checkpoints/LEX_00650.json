@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00650",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Esprimere la legittima possibilità di ottenere o rivendicare qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica una facoltà o un titolo a qualcosa.",
+    "response_hash": "4bb5d3503a5d7441f63664ad794fab58995fe654bb6b0adb68628587314214bc"
+  },
+  "elapsed": 4.6061327010029345,
+  "error": ""
+}

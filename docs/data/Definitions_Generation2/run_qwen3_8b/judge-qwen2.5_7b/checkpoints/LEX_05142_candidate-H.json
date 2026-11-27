@@ -1,0 +1,28 @@
+{
+  "source_model": "llama3.1:8b",
+  "source_condition": "with_attestations",
+  "definition_hash": "ade86a3228dcaa15",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_05142",
+    "canonical_form": "valli a capire",
+    "candidate": "H",
+    "definition": "esprimere disapprovazione o incredulità per l'incapacità di comprendere una situazione.",
+    "semantic_0_3": 1,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 2,
+    "total_score_0_12": 7,
+    "operational_A_R_N": "N",
+    "reason": "La definizione attribuisce un significato diverso dall'espressione originale, che richiede comprensione, non disapprovazione o incredulità.",
+    "source_model": "llama3.1:8b",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.3234,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_05142_candidate-H.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_05142_candidate-H.txt",
+    "error": ""
+  }
+}

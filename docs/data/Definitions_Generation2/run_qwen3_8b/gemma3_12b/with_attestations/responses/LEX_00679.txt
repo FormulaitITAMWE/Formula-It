@@ -1,0 +1,4 @@
+DEFINITION: Causare conseguenze limitate o ridotte sull'ambiente o su un determinato ambito.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione si riferisce alla riduzione degli effetti negativi di un'azione.

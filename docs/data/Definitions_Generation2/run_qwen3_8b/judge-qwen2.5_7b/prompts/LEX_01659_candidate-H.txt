@@ -1,0 +1,53 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente e severo.
+
+Valuti UNA sola definizione di un'espressione polirematica italiana, confrontandola con la forma e con le attestazioni fornite. Non confrontare altre candidate e non citare fonti esterne.
+
+Assegna un intero da 0 a 3 a ciascun criterio, secondo questa scala.
+
+SEMANTIC (correttezza semantica)
+0 = errata; 1 = parzialmente corretta; 2 = sostanzialmente corretta; 3 = corretta.
+
+ATTESTATION (coerenza con le attestazioni)
+0 = contraddice i contesti; 1 = aderenza debole; 2 = coerente; 3 = pienamente coerente con tutti i contesti.
+
+LEXICOGRAPHIC (qualità lessicografica)
+0 = inutilizzabile; 1 = debole; 2 = adeguata; 3 = chiara, autonoma e non circolare.
+Una definizione circolare, che spiega l'espressione ripetendone la parola principale o il lemma (per esempio «mangiare» definito come «azione di mangiare»), riceve al massimo 1.
+
+SUPPORTED (assenza di informazioni non supportate)
+0 = aggiunte gravi; 1 = aggiunte problematiche; 2 = aggiunte minime; 3 = nessuna informazione non supportata dalle attestazioni.
+
+Usa tutta la scala. Il punteggio 3 è riservato a definizioni senza difetti rilevabili: nel dubbio assegna 2. Non dare lo stesso punteggio a tutti i criteri per inerzia.
+
+Rispondi soltanto nei cinque campi richiesti.
+
+USER PROMPT
+===========
+FORMA: di chi si trattava
+
+ATTESTAZIONI:
+- [7000496_1_MWE1] Riguardo questo dramma che hai vissuto, perché di dramma trattasi, non vorrei scriverti quello che penso ma forse sai già la mia risposta perche io in tutta sincerità sarò un rompicoglioni ma sono onesto e leale e ti ho detto di persona quale sarà il futuro...
+- [0000285_51_MWE1] «Quando ho saputo di chi si trattava - ha detto -, ho a lungo sperato che non si trattasse di lui»; Saint-Exupéry era infatti all'epoca già conosciuto anche in Germania, non tanto per Il Piccolo Principe (scritto nel 1942), quanto per le precedenti pubblicazioni legate al mondo dell'aviazione.
+- [0000396_15_MWE1] Nel canto però dell'Odissea dedicato ai giochi dei Feaci, Omero, quasi per completare la gamma delle attività naturali di base (correre, saltare, lanciare) parla anche di una prova di salto ("il maggior salto Anfiolo spiccollo") senza specificare di quale salto si trattasse, anche se non è azzardato pensare che si trattasse di salto in lungo.
+- [7000413_11_MWE1] Perché di quello si tratta, di metanfetamina.
+- [7000582_4_MWE2] man mano che il tempo passa mi sto accorgendo che oramai l'argomento è diventato numerico, lineare, ilare, equoreo... e di continuo assisto a forse che si misurano come in una battaglia per intimorire l'avversario o per dire siamo noi "i Giusti della terra non vedete che Potere abbiamo che numeri quanti sedi quanti piani abbiamo affittato per impartire la sceneggiata" perché di rappresentazione teatrale trattasi!
+- [7000465_16_MWE1] E non di una figlia qualsiasi si trattava, come tutti i figli sono per i loro genitori; ma nel caso specifico di una appassionata di free climbers giudicata tra le prime 8 al mondo, che non gareggiava quasi mai e quindi per lo più sconosciuta, ma sponsorizzata da ditte importanti nelle sue uscite (si chieda a Lumigliano quali donne hanno aperto vie nuove di arrampicata libera, si veda ad Arco di Trento la targa con la quale gli amici hanno voluto ricordare il mio eroe omerico).
+
+DEFINIZIONE:
+Esprimere la propria opinione o giudizio su qualcuno o qualcosa, indicando chi o cosa si tratta.
+
+Compila esattamente questi cinque campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- REASON deve indicare il difetto principale (oppure "nessun difetto"), massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

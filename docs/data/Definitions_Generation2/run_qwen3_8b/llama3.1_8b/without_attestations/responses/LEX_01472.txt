@@ -1,0 +1,4 @@
+DEFINITION: Dare un segnale significa emettere un segnale per attirare l'attenzione o indicare qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

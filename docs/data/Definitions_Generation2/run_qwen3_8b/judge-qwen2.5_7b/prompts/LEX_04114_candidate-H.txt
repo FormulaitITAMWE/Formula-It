@@ -1,0 +1,53 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente e severo.
+
+Valuti UNA sola definizione di un'espressione polirematica italiana, confrontandola con la forma e con le attestazioni fornite. Non confrontare altre candidate e non citare fonti esterne.
+
+Assegna un intero da 0 a 3 a ciascun criterio, secondo questa scala.
+
+SEMANTIC (correttezza semantica)
+0 = errata; 1 = parzialmente corretta; 2 = sostanzialmente corretta; 3 = corretta.
+
+ATTESTATION (coerenza con le attestazioni)
+0 = contraddice i contesti; 1 = aderenza debole; 2 = coerente; 3 = pienamente coerente con tutti i contesti.
+
+LEXICOGRAPHIC (qualità lessicografica)
+0 = inutilizzabile; 1 = debole; 2 = adeguata; 3 = chiara, autonoma e non circolare.
+Una definizione circolare, che spiega l'espressione ripetendone la parola principale o il lemma (per esempio «mangiare» definito come «azione di mangiare»), riceve al massimo 1.
+
+SUPPORTED (assenza di informazioni non supportate)
+0 = aggiunte gravi; 1 = aggiunte problematiche; 2 = aggiunte minime; 3 = nessuna informazione non supportata dalle attestazioni.
+
+Usa tutta la scala. Il punteggio 3 è riservato a definizioni senza difetti rilevabili: nel dubbio assegna 2. Non dare lo stesso punteggio a tutti i criteri per inerzia.
+
+Rispondi soltanto nei cinque campi richiesti.
+
+USER PROMPT
+===========
+FORMA: si preoccupa
+
+ATTESTAZIONI:
+- [0000003_17_MWE1] Uno dei primi precursori dell'antropologia, nell'antichità fu Aristotele, che si preoccupò di classificare il mondo zoologico, comprendente l '"uomo animale ragionevole".
+- [7000426_5_MWE1] Israele non si preoccupa nemmeno di negare di avere bombardato coscientemente una scuola rifugio dell'Onu e si giustifica: "Avevamo notizia di terroristi nella scuola".
+- [7000576_27_MWE1] Si preoccupa dei concorrenti politici, senza mai farlo sapere, anzi ostenta nella piazza una sorridente e scaramantica sicurezza.
+- [7000719_41_MWE1] Avevano già acceso il fuoco, ma poi gli altri hanno visto il fumo e si sono preoccupati della sua sorte.
+- [7000560_5_MWE1] quindi chi ha non si preoccupa, chi non ne ha si arrangia.
+- [7000526_31_MWE2] se adria oggi stà vivendo forse il peggior periodo della sua storia, non la considera nessuno, si spopola sempre più, le aziende (le poche rimaste) sono sempre più in crisi e... i nostri amministratori si litigano le sorti degli scranni senza preoccuparsi minimamente dei problemi che assillano i cittadini, eh si, caro sig costa, questa è soluzione per il rilancio di adria, spinello e migliorini, che fortuna per noi "adrioti" almeno abbiamo loro, uno il sig spinello, che non ha mai lavorato un giorno per vivere e ha fatto solo il politico fra l'altro non raggiungendo nemmeno i risultati dei suo
+
+DEFINIZIONE:
+Verbo composto da "si" (pronome) e "preoccupa" (verbare), che indica l'atto di preoccuparsi per qualcuno o qualcosa.
+
+Compila esattamente questi cinque campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- REASON deve indicare il difetto principale (oppure "nessun difetto"), massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

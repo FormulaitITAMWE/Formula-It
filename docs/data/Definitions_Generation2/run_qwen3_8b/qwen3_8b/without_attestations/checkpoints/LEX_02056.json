@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02056",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "agire per non essere colpiti da un senso di imbarazzo o disonore",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "5a246b16596ff7d3bfc0ffbbd08ed79824d0deeb0a3673a280950673e6244bfd"
+  },
+  "elapsed": 1.0198551590001443,
+  "error": ""
+}

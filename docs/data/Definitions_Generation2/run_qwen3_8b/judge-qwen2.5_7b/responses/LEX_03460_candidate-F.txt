@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 1
+REASON: La definizione è parzialmente corretta ma incoerente con l'attestazione originale, che si riferisce a esperienze negative o problematiche, non a varie condizioni o situazioni in generale.

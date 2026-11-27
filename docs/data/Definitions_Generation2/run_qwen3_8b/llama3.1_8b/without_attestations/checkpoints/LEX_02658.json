@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02658",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Suggestere un'ipotesi riguardante il Cremlino.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "b5572db6f77a2860911d224611475bc27e80376015090cd9b4467f6e36c0a730"
+  },
+  "elapsed": 0.8628696320010931,
+  "error": ""
+}

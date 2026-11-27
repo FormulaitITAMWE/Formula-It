@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica formata da "avere" (verbo) + "diritto a" (preposizione + sostantivo) che indica il possesso di un diritto o un'aspettativa legittima.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

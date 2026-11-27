@@ -1,0 +1,4 @@
+DEFINITION: "Grazie mille" è un'espressione polirematica italiana di ringraziamento profondo e cordiale.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

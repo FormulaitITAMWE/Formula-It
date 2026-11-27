@@ -1,0 +1,45 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: non hanno nulla da temere
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-VID
+FONTI: PARSEME
+
+COMPONENTI:
+1. lemma=non; forma=non; POS=lexinfo:adverb
+2. lemma=avere; forma=hanno; POS=lexinfo:verb
+3. lemma=nulla; forma=nulla; POS=lexinfo:pronoun
+4. lemma=da; forma=da; POS=lexinfo:adposition
+5. lemma=temere; forma=temere; POS=lexinfo:verb
+
+ATTESTAZIONI:
+- [7000601_10_MWE3] Ribadendo il fatto che il Sig. Matteo Stoppa (arrampicandosi sugli specchi) avrebbe fatto meglio a partecipare alle serate di Obiettivo Condiviso, già Progetto Condiviso, senza fidarsi di quanto riportato da terzi (pessima abitudine della sinistra, mandare uno a sentire e poi spiegare a tutti cosa rispondere), avrebbe saputo in prima persona che il programma sicurezza richiamava ordinanze già emesse e approvate da cittadinanze nè xenofobe, né razziste, né neo talebane di altri comuni ben più grandi ed importanti di Adria, e che il programma prevede che le persone in regola con visti, permessi,
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

@@ -1,0 +1,4 @@
+DEFINITION: "Low cost" è un aggettivo che indica un prezzo o un costo basso, spesso usato per descrivere aziende o servizi che offrono prodotti o servizi a prezzi più bassi rispetto alla concorrenza.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione fornita indica che "low cost" è usato per descrivere una compagnia di autobus a prezzi bassi.

@@ -1,0 +1,4 @@
+DEFINITION: Adattamento verbale che indica che qualcosa o qualcuno è soddisfatto o soddisfatta di qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione fornita mostra l'uso del verbo "dire" seguito dall'aggettivo "soddisfatto" per esprimere la soddisfazione di una maggioranza.

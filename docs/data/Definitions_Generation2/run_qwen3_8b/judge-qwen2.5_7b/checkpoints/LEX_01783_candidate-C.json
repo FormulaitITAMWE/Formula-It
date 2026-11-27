@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "without_attestations",
+  "definition_hash": "3a646f227cb62f50",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_01783",
+    "canonical_form": "effettuate le intercettazioni",
+    "candidate": "C",
+    "definition": "Azione di effettuare intercettazioni, ovvero di catturare e registrare comunicazioni o segnali tramite mezzi tecnici.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 3,
+    "total_score_0_12": 10,
+    "operational_A_R_N": "A",
+    "reason": "La definizione è chiara ma non necessita dell'articolo \"di\" prima di \"effettuare\".",
+    "source_model": "mistral:latest",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.1147,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_01783_candidate-C.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_01783_candidate-C.txt",
+    "error": ""
+  }
+}

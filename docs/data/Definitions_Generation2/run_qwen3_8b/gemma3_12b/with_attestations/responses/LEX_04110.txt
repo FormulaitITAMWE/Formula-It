@@ -1,0 +1,4 @@
+DEFINITION: Assumere la responsabilità di azioni o decisioni, spesso in un contesto pubblico o formale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione mostra l'uso in riferimento a cittadini che si assumono responsabilità pubbliche.

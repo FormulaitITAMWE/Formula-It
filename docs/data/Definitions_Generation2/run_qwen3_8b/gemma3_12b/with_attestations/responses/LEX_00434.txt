@@ -1,0 +1,4 @@
+DEFINITION: Costruzione verbale che indica un movimento verso un luogo o una persona.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un'azione di recarsi o dirigersi verso un luogo o una persona, implicando un movimento intenzionale.

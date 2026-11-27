@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02788",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Espressione che indica una posizione intermedia tra due elementi o punti.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione si basa sulla combinazione dei lemmi e sulla loro funzione posizionale.",
+    "response_hash": "b40a055665912ee81a234adc7b02ff22e45002ff0e8b5c9eb4cc1c7c7ec85853"
+  },
+  "elapsed": 4.596254796997528,
+  "error": ""
+}

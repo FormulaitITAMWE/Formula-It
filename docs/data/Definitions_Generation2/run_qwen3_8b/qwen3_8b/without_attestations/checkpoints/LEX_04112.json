@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04112",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "comportarsi in modo eccessivamente serio e preoccupato",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "0778666be6941c8c408b1b455c289e0cf0a4337e80ebe51afdadfcfd97f75f89"
+  },
+  "elapsed": 0.9038797869980044,
+  "error": ""
+}

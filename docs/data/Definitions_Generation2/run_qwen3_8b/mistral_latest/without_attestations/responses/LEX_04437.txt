@@ -1,0 +1,4 @@
+DEFINITION: Esprimo un atto di rivolgere qualcosa o qualcuno, solitamente con una domanda o una richiesta.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

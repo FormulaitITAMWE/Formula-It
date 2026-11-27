@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03093",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Aver conseguito una laurea con il massimo dei voti e riconoscimenti.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione descrive un risultato accademico di eccellenza.",
+    "response_hash": "88a9e6377042db09b842671374cbc5590aeace73fc5cf9533c16a179e73d1781"
+  },
+  "elapsed": 69.37363357200229,
+  "error": ""
+}

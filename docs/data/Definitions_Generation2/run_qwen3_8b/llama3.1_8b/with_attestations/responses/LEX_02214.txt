@@ -1,0 +1,4 @@
+DEFINITION: Fare parte di qualcosa significa essere una componente o un elemento di esso.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

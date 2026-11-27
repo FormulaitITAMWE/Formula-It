@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02388",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Fornire il contributo\" significa offrire qualcosa di importante o fondamentale per l'esecuzione di un'attività o per l'ottenimento di un risultato.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione è basata sull'attestazione fornita, dove Bernardo Segni fornisce il contributo essenziale per tradurre in volgare la \"Poetica\" di Aristotele.",
+    "response_hash": "96dfae16f02003f1aba6633d4c83e68260203518a1c2e581a19b3b02b046db22"
+  },
+  "elapsed": 2.3025442569996812,
+  "error": ""
+}

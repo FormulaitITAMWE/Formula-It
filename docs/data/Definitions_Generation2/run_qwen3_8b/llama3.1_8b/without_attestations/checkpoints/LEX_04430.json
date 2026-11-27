@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04430",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Ritrovarsi significa incontrarsi casualmente o per caso con qualcuno o qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "6fe57abb2d2c60b086aa5c2bdc326e64dcf49941cedaccdf53d555d31523539c"
+  },
+  "elapsed": 0.878719683001691,
+  "error": ""
+}

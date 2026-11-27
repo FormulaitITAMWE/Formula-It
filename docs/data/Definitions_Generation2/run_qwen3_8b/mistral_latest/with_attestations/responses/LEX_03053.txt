@@ -1,0 +1,4 @@
+DEFINITION: Si lancia a rete significa "si getta nella rete per cercare di segnare un gol".
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: L'espressione è attestata nel testo fornito. Il verbo "lanciare" indica l'azione di gettare qualcosa, mentre "a rete" indica la direzione verso la rete da segnare un gol.

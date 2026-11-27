@@ -1,0 +1,4 @@
+DEFINITION: Verbo che esprime l'atto di giustificare sé stesso o la propria azione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

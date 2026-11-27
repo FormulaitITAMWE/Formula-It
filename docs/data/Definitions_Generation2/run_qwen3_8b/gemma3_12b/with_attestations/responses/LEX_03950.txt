@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica una parola o forma grammaticale usata esclusivamente al plurale, senza una corrispondente forma singolare.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: Deriva dall'unione di "pluralia" (plurale) e "tantum" (soltanto), evidenziando l'uso esclusivo al plurale.

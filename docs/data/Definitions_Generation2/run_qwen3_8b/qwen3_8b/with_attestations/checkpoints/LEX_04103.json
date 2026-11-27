@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04103",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "prende vita è un verbo composto che indica l'acquisizione di esistenza o di attività da una cosa inanimata o inattiva.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "ce910c0e9c2627ec9e70be190247b11b68b287aa7881c192172c9f030256e3ce"
+  },
+  "elapsed": 1.4063152199996694,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: dare un segnale per indicare una posizione o un'azione chiara e decisa
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

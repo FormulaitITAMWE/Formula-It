@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01746",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione polirematica che indica un momento successivo a un evento o una situazione.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "1c6455db01c7bed615a483c1e50a31230c0196d2e8f0a20b0891f6f29bfc2d2d"
+  },
+  "elapsed": 0.9599970130002475,
+  "error": ""
+}

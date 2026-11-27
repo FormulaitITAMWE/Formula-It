@@ -1,0 +1,4 @@
+DEFINITION: Verbo che esprime l'idea di accadere o succedere in un luogo specifico.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

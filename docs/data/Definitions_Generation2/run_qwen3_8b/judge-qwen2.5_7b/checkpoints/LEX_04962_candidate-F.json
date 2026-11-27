@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "without_attestations",
+  "definition_hash": "9efa4f39c9f99c57",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04962",
+    "canonical_form": "tirati a caso",
+    "candidate": "F",
+    "definition": "Tirati è un'espressione polirematica che indica l'azione di tirare qualcosa verso un determinato caso.",
+    "semantic_0_3": 1,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 1,
+    "supported_0_3": 1,
+    "total_score_0_12": 5,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è parzialmente corretta ma incoerente con l'attestazione. L'attestazione indica l'uso dell'espressione in un contesto numerico, mentre la definizione parla di un'azione generale di tirare.",
+    "source_model": "mistral:latest",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.7347,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04962_candidate-F.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04962_candidate-F.txt",
+    "error": ""
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02329",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Risultato o conclusione che non dipende da altri fattori o obiettivi esterni.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione descrive un esito autonomo, indipendente da ulteriori finalità.",
+    "response_hash": "a19800b54befab86be605996d010e9d791c9e05d750fc7d3f57771ea7bec186a"
+  },
+  "elapsed": 74.53259135299595,
+  "error": ""
+}

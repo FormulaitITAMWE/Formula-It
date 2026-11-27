@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04120",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Esprimere la presenza di difficoltà o inconvenienti significativi.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione si riferisce a una situazione che manifesta difficoltà rilevanti, come indicato dalle attestazioni.",
+    "response_hash": "3c8db71db66d7618dad1156b4163e9c43b1982e8835cb740e0b7b536cce4d33a"
+  },
+  "elapsed": 505.728319586,
+  "error": ""
+}

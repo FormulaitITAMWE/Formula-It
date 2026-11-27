@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica che indica l'espressione di gratitudine o riconoscimento verso qualcuno, utilizzata dopo un'azione o un favore ricevuto.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

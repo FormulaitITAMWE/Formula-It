@@ -1,0 +1,4 @@
+DEFINITION: Tirati è un'espressione polirematica che indica l'azione di tirare qualcosa verso un determinato caso.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00195",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "Accogliendo la richiesta significa ricevere o accettare una richiesta in modo positivo e disponibile.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "2bac323cfd17ec842cc55c3b32f5722569a3a970641cedeabce96d63891bdb7a"
+  },
+  "elapsed": 1.1299607600012678,
+  "error": ""
+}

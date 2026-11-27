@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05124",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "indicare che qualcosa esce appena, senza raggiungere un obiettivo",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "8e5e1d2513a77986c8a773e929d7d55bc93d497c13d47d14eba839cd9305347b"
+  },
+  "elapsed": 1.0733901320018049,
+  "error": ""
+}

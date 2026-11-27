@@ -1,0 +1,4 @@
+DEFINITION: Fatta distinzione significa "avere fatto una distinzione, una scelta tra due opzioni o due possibilità."
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

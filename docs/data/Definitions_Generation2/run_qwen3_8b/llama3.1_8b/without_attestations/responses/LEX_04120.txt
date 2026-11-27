@@ -1,0 +1,4 @@
+DEFINITION: Esprimere la presenza di difficoltà o inconvenienti.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

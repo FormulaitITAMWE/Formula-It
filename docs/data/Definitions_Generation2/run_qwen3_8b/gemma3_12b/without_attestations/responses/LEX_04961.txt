@@ -1,0 +1,4 @@
+DEFINITION: Azione di strattonare o tirare una corda.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'analisi dei componenti indica una locuzione verbale composta da una preposizione e un nome.

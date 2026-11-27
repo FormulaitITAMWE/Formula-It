@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04706",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Si sottoponeva è un verbo passato di sottoporre, che indica l'atto di sottomettersi a qualcosa o a qualcuno.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "43a14137eb265cfacaa61443e4a72998ef528a7465eebcef3853487a40ddb664"
+  },
+  "elapsed": 21.346925922000082,
+  "error": ""
+}

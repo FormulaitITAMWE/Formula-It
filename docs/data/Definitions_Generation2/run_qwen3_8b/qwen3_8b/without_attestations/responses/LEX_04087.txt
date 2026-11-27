@@ -1,0 +1,4 @@
+DEFINITION: prendere la parola in modo formale o ufficiale
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

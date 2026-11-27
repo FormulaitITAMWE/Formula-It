@@ -1,0 +1,4 @@
+DEFINITION: espressione preposizionale che introduce una posizione centrale o intermedia
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

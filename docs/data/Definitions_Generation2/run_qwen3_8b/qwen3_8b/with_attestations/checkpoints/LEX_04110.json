@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04110",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "assumere la responsabilità per un atto o una decisione",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "b3a65ad096179c3a08b02f8d1f4fd1042bdb9239c32c58cd906745c95e376cf0"
+  },
+  "elapsed": 1.8226219140015019,
+  "error": ""
+}

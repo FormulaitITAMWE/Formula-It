@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02913",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "L'incidente ha provocato significa che un evento imprevisto e avverso ha causato qualcosa.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "3c68e34d4672c299eb0457cff09e0d62c3e113ff97ef17615c039b4aeea67578"
+  },
+  "elapsed": 1.0964005009991524,
+  "error": ""
+}

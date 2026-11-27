@@ -1,0 +1,4 @@
+DEFINITION: "Passare di tutti i colori" è un'espressione polirematica che significa "essere cambiare continuamente di opinione, atteggiamento o aspetto".
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è composta da un verbo ("abbiam") al passato, un aggettivo ("passato") e un sostantivo ("colore"), tutti con significati diversi, ma che insieme creano un'espressione polirematica. Il verbo "abbiam" è un'abbreviazione di "abbiamo passato", che significa "abbiamo fatto qualcosa di passato", mentre "passato" ha il significato di "cambiato" e "colore" ha il significato di "colore". L'espressione "di tutti i colori" è un'espressione idiomatica che

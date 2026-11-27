@@ -1,0 +1,4 @@
+DEFINITION: "mettere un po' di ansia" è una espressione polirematica che indica mettere qualcosa di piccolo ma significativo di ansia o preoccupazione in qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è attestata nell'opera "MWE_Annotation_ITA__TOD2005_512_MWE1". La parola "po'" non ha una POS definita nella fonte fornita, ma è probabilmente un avverbio di modo.

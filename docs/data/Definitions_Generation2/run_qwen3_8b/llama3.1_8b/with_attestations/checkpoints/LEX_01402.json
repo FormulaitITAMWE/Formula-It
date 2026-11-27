@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01402",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Dare fama significa conferire notorietà o riconoscimento a qualcuno o qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "9fc82d5123187a08ed2435ee2d82d343fa1782a1f79e92a8d95f0fcb3e4dae60"
+  },
+  "elapsed": 1.0404417640020256,
+  "error": ""
+}

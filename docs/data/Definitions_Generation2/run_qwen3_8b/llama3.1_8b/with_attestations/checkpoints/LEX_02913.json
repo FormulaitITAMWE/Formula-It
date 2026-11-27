@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02913",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione polirematica che indica un evento accidentale che ha causato un effetto.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "1b7d1c384be8ec426e4806a20b43d74acc32659526dfc6018d6842da13aabeda"
+  },
+  "elapsed": 1.0669176320006954,
+  "error": ""
+}

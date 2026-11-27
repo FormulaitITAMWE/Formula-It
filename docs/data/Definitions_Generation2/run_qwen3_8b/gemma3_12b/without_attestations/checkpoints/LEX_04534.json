@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04534",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "coprire o oscurare in modo parziale e vago.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Deriva dalla combinazione del pronome riflessivo \"se\" con il verbo \"adombrare\".",
+    "response_hash": "8a0c0df23d923173064c38e621332a324397b207d00820c521979c09d1204ae7"
+  },
+  "elapsed": 4.761154533000081,
+  "error": ""
+}

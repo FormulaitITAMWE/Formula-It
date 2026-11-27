@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00609",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere formalmente una rivendicazione con un tono assertivo",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "6029bed89ec490b16582fdae18f13c92d194418eeddeea1aee04156cfaa0e478"
+  },
+  "elapsed": 1.0083526899979915,
+  "error": ""
+}

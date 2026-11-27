@@ -1,0 +1,4 @@
+DEFINITION: Laureatosi vincitore è un aggettivo composto che indica un laureato che ha vinto un concorso o un premio.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03741",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "azione di versare un importo come corrispettivo",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "598c0a51a40538bb948f2c2f273f66664f91d50265c43ac4f7d6879a5d8a76d8"
+  },
+  "elapsed": 0.9270193219999783,
+  "error": ""
+}

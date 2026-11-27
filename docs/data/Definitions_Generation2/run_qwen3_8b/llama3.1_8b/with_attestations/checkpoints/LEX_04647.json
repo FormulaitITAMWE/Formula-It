@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04647",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Si sono resi noti o famosi.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "9e9bd58cb3285b745317cb880afaaf394f80c79a6fd80400abc7533598909431"
+  },
+  "elapsed": 0.7821432189994084,
+  "error": ""
+}

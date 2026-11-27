@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione non è errata ma non è molto chiara. Non esprime bene il significato dell'espressione, che si riferisce a passare attraverso varie situazioni o avversità, piuttosto che esprimere un forte stato d'animo.

@@ -1,0 +1,4 @@
+DEFINITION: Verbo riflessivo che indica l'azione di rendere qualcosa o qualcuno più vicino.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione si basa sui lemmi e sulla natura riflessiva del verbo.

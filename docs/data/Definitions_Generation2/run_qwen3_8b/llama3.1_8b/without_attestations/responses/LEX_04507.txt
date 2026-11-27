@@ -1,0 +1,4 @@
+DEFINITION: Si mette in moto con violenza un'azione o un evento.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

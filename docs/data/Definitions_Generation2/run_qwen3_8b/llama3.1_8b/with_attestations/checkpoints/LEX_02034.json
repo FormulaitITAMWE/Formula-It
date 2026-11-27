@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02034",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Essere una chimera significa essere qualcosa di inaffidabile o irrealizzabile.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "Nessuna",
+    "response_hash": "0b540896a422d8d34fc0a287677cc45781fe6cefa2dcfd4b60f81a06c6635e4d"
+  },
+  "elapsed": 0.9413725080012227,
+  "error": ""
+}

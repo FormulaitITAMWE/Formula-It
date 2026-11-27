@@ -1,0 +1,4 @@
+DEFINITION: Elaborare un piano d'azione o un insieme di obiettivi da realizzare.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione combina il verbo "fare" con il sostantivo "programma", indicando l'atto di creare o sviluppare un programma.

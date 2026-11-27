@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04123",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere la propria identità o stato di fronte a un interlocutore",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "53aee7ce63ae50361d357689c4380b20f7e5f1933438cc6fcfeabc1da8408d6b"
+  },
+  "elapsed": 0.9898830710008042,
+  "error": ""
+}

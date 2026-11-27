@@ -1,0 +1,4 @@
+DEFINITION: dare fama a qualcuno significa attribuire a una persona o a un gruppo una notorietà o riconoscimento internazionale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

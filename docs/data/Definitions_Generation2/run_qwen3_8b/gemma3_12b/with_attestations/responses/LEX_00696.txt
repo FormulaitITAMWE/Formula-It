@@ -1,0 +1,4 @@
+DEFINITION: Verbo impersonale che indica il verificarsi, il susseguirsi di un evento o azione in un determinato tempo e spazio.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è formata da "avere" al passato remoto e "luogo" come nome, ma assume un significato unitario di verificarsi.

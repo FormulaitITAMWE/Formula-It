@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02143",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Effettuare una separazione o una differenziazione tra elementi.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Deriva dall'unione del verbo \"fare\" al sostantivo \"distinzione\".",
+    "response_hash": "0d0d3708bab8e1ec6a00f04ac6df10af5efecfd35c5744630da59c0ab24ced85"
+  },
+  "elapsed": 76.96621317599784,
+  "error": ""
+}

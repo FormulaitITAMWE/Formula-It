@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04067",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "attribuire un nome a qualcosa in base a un riferimento o origine specifica",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "40f2c5fb3b036c31fe53f3184a9a1875f7a0c590c3d8eaa6b5f598162a125a40"
+  },
+  "elapsed": 1.3872702619992197,
+  "error": ""
+}

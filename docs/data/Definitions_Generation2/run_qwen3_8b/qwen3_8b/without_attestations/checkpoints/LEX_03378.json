@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03378",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica l'azione di rendersi visibile o disponibile",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "15083396f67bf0b60cdf38d54d18c60798d88c3b9aa880d9c5f9de058dc54467"
+  },
+  "elapsed": 0.9768243990001793,
+  "error": ""
+}

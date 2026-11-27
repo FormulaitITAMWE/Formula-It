@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00198",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Accompagnare qualcuno significa accompagnarlo o essere con lui in qualche situazione.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "a9fe311a1db327b0a86219a26ff1845d0d06952d905d732be448f8de29928571"
+  },
+  "elapsed": 1.0343274639999436,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Esprimere la legittima possibilità di ottenere o rivendicare qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica una facoltà o un titolo a qualcosa.

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04534",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo composto da \"se\" e \"adombrava\", che indica un'ombra o un'immagine di qualcosa.",
+    "status": "generated",
+    "confidence": 0.8,
+    "notes": "nessuna",
+    "response_hash": "653f92e11fe1b24a0b910352b1ff00e5666b7af1f74f5e2f94858112faa43571"
+  },
+  "elapsed": 1.1717158840001503,
+  "error": ""
+}

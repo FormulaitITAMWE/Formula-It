@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02913",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Incidente che ha causato un effetto o una conseguenza.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "62994053c3871012eb84f1553e323d8d6a04970aeecd442f65e6f4f6893b80f4"
+  },
+  "elapsed": 0.7962229110016779,
+  "error": ""
+}

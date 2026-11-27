@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04228",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Raccolta firma è un insieme di documenti o firme raccolte in un unico luogo.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "6c56fb87df39c3e5d7d7d84938dee878409d79bca311c1a14cd53d21f73d8c70"
+  },
+  "elapsed": 1.0967738990002545,
+  "error": ""
+}

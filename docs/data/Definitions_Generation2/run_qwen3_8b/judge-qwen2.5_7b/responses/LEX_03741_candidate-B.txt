@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 0
+REASON: La definizione è troppo ampia e non cattura il significato metaforico dell'espressione, che si riferisce a subire un costo o un danno come conseguenza di una decisione o di un evento.

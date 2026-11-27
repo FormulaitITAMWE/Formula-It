@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00135",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Espressione che indica la possibilità di selezionare tra diverse opzioni.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Combinazione di preposizione e nome, con significato unitario.",
+    "response_hash": "afef37f5b06e13f8e9a56eab1043ff143360685f2cfe1269906d17283c26e13f"
+  },
+  "elapsed": 4.209104072004266,
+  "error": ""
+}

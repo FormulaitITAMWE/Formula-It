@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01866",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Stare senza conoscenza o informazione su qualcosa.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "015b2ceb7d60708c4558538514f177114b6abcc61301c88b6a62ff976da0ca0d"
+  },
+  "elapsed": 0.7813401710009202,
+  "error": ""
+}

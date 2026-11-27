@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02227",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Agendo in modo da suscitare reazioni o risposte aggressive.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Deriva dall'accostamento di \"fare\" e \"provocazioni\", indicando un'azione volta a provocare.",
+    "response_hash": "3abe8b753f7ae41abfd819d244ef3dd7194e79541b3f81e43d65a774a5af4f14"
+  },
+  "elapsed": 42.00660885999969,
+  "error": ""
+}

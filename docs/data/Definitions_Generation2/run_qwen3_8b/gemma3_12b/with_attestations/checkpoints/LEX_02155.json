@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02155",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Fingere di non vedere, sapere o considerare qualcosa, spesso per ignorare un problema o una realtà sgradita.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione implica un'azione deliberata di omissione o negazione.",
+    "response_hash": "43e8c97665a775add44814a83e9730f7d64a9da9892f1a7f740b1d2df92b51c1"
+  },
+  "elapsed": 6.107155956000497,
+  "error": ""
+}

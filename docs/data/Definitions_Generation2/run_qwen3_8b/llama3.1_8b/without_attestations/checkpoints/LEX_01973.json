@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01973",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Diventare moneta corrente.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "nessuna",
+    "response_hash": "7e24a9a78740ea42b37fd021fa048baac5eab020675fd83a7cb0eaa65db6f95e"
+  },
+  "elapsed": 0.7131985720006924,
+  "error": ""
+}

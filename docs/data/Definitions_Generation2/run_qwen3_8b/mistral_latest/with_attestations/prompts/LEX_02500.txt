@@ -1,0 +1,43 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: si giustifica
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-IRV
+FONTI: PARSEME
+
+COMPONENTI:
+1. lemma=si; forma=si; POS=lexinfo:pronoun
+2. lemma=giustificare; forma=giustifica; POS=lexinfo:verb
+
+ATTESTAZIONI:
+- [6004467_7_MWE1] Imbarazzo nel governo di Vienna, che sta cercando di giustificarsi, dicendo che la visita non è stata annullata, ma che non è mai stata fissata, a causa del prossimo scioglimento delle camere per le elezioni in Italia.
+- [7000426_5_MWE2] Israele non si preoccupa nemmeno di negare di avere bombardato coscientemente una scuola rifugio dell'Onu e si giustifica: "Avevamo notizia di terroristi nella scuola".
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

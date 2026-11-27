@@ -1,0 +1,4 @@
+DEFINITION: Causare o determinare il verificarsi delle dimissioni.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione descrive un'azione che porta direttamente al congedo di una persona da una carica.

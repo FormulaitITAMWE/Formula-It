@@ -1,0 +1,4 @@
+DEFINITION: Si rivolge è un verbo polirematico che indica l'azione di rivolgere qualcosa a una persona o entità specifica.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

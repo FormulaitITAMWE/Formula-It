@@ -1,0 +1,4 @@
+DEFINITION: Agire con l'intento di influenzare o partecipare alla gestione degli affari pubblici.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione si basa sul significato combinato dei due elementi, evitando riferimenti circolari.

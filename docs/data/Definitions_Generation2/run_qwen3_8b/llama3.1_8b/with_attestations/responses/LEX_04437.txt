@@ -1,0 +1,4 @@
+DEFINITION: Verbo che significa rivolgersi a qualcuno o a qualcosa per chiedere aiuto, informazioni o servizi.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

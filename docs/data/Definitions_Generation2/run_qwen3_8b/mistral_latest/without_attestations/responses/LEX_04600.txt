@@ -1,0 +1,4 @@
+DEFINITION: "Sentirsi parte" significa sentirsi come un membro integrato di un gruppo o di una comunità.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

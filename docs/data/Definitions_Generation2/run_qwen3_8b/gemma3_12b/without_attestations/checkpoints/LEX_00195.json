@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00195",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Prendere in considerazione e dare seguito a una richiesta.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Descrive l'azione espressa dall'espressione polirematica.",
+    "response_hash": "a864119850b4248c45ba37be9e12c491ce9fc924fd0e7d0dce42317e4c16c69d"
+  },
+  "elapsed": 34.13157196200336,
+  "error": ""
+}

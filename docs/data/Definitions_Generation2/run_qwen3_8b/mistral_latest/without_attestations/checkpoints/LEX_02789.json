@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02789",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Preposizione che indica la posizione di qualcosa in mezzo a qualcosa. Esempio: \"Il libro è in mezzo alla tavola.\" In questo caso, \"in\" indica la posizione del libro in mezzo alla tavola, mentre \"mezzo\" indica la posizione centrale. \"Al\" è una forma fusa della preposizione \"a\" e dell'articolo determinativo \"il\", che qui funge da complemento di \"mezzo\".",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Definizione basata sui componenti forniti. DEFINITION: Preposizione che indica la posizione di qualcosa in mezzo a qualcosa. Esempio: \"Il libro è in mezzo alla tavola.\" In questo caso, \"in\" indica la posizione del libro in mezzo alla tavola, mentre \"mezzo\" indica la posizione centrale. \"Al\" è una forma fusa della preposizione \"a\" e dell'articolo determinativo \"il\", che qui funge da complemento di \"mezzo\".",
+    "response_hash": "136c8f245dac6ebcd8fb9c24d6db588f73e30c064658796bd9ca2577246092fe"
+  },
+  "elapsed": 2.9406485530016653,
+  "error": ""
+}

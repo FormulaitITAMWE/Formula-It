@@ -1,0 +1,4 @@
+DEFINITION: Essere moneta corrente significa essere una moneta in uso comune e accettata come valuta.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

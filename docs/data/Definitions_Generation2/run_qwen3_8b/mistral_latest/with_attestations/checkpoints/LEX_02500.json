@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02500",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Giustificare si riferisce a fornire una spiegazione o una giustificazione per un'azione o una decisione, in modo da renderla accettabile o comprensibile.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "f2a84a96fd929628024f4e500a9bb9d06fab4ce57e0391f5ee91d9a12504f86b"
+  },
+  "elapsed": 2.590514465002343,
+  "error": ""
+}

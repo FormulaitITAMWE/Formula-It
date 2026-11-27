@@ -1,0 +1,4 @@
+DEFINITION: Fanno invece parte è una espressione polirematica che indica che le persone o gli oggetti indicati da "fanno" e "parte" sono parte di un insieme o di un processo comune.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

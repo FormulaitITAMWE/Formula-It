@@ -1,0 +1,4 @@
+DEFINITION: Una chimera è un essere immaginario composto da parti diverse e incompatibili, come se fosse stato creato artificiosamente.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

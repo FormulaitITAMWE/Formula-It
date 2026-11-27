@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01399",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "L'espressione \"dare esami\" indica l'atto di amministrare un esame a qualcuno.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "312b41674be7da556446cd4d3a042f971b0002e84f6c37071fe267263f2e58d2"
+  },
+  "elapsed": 1.2629223569965689,
+  "error": ""
+}

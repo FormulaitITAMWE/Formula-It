@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04118",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "Presentare le dimissioni è esprimere ufficialmente la volontà di abbandonare un incarico.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "51a3adb67d4f96471162c0199e58094a5db57c9badeb41fefa090f7f56d07ff7"
+  },
+  "elapsed": 2.8727433670028404,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Lasciando significa lasciare qualcosa in un determinato stato o luogo, lasciandolo aperto o disponibile per qualcuno.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

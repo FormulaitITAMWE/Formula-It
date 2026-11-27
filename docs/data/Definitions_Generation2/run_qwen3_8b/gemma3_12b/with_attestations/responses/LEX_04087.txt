@@ -1,0 +1,4 @@
+DEFINITION: Afferrare o ricevere verbalmente la parola, assumendo la responsabilità di esporre un argomento o fare un intervento.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Deriva dall'atto fisico di prendere la parola, esteso a un significato figurato di iniziativa verbale.

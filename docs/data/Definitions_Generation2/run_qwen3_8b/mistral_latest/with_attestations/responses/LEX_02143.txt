@@ -1,0 +1,4 @@
+DEFINITION: Fare distinzione significa separare o distinguere tra due cose, in particolare attraverso l'applicazione della chimica.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione fornita mostra che la distinzione viene fatta attraverso l'applicazione della chimica, quindi la definizione è basata su questa informazione.

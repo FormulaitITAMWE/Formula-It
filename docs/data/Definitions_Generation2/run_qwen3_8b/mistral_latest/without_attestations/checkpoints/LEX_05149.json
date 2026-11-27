@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05149",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Vedere ci chiaro significa chiarire o rendere chiara una situazione o una cosa a qualcuno.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "d8564962cf2cb271f18e13a7e610a34951855221923521e909de6e8cb21650ed"
+  },
+  "elapsed": 1.286868642000627,
+  "error": ""
+}

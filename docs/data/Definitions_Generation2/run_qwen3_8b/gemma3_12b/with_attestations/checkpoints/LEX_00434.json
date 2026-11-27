@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00434",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Costruzione verbale che indica un movimento verso un luogo o una persona.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica un'azione di recarsi o dirigersi verso un luogo o una persona, implicando un movimento intenzionale.",
+    "response_hash": "9f343f558a490ee862f89e0eb2bd47093b197e0241e334b7f1eeac5a516f2984"
+  },
+  "elapsed": 10.171166299998731,
+  "error": ""
+}

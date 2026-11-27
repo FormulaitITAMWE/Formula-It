@@ -1,0 +1,4 @@
+DEFINITION: Verbo che indica l'azione di avvicinarsi a qualcosa o qualcuno.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: nessuna

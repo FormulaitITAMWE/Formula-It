@@ -1,0 +1,5 @@
+SEMANTIC: 3
+ATTESTATION: 3
+LEXICOGRAPHIC: 3
+SUPPORTED: 3
+REASON: Nessun difetto rilevabile. La definizione è chiara e corrisponde bene alle attestazioni fornite.

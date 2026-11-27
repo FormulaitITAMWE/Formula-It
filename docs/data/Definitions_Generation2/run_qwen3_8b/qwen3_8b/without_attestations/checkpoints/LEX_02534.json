@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02534",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione preposizionale che introduce una causa o un motivo",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "2c12391ba5a8b7489835104b8b82ec3ffa7adc4308f566bc7fb2ca7ef0186a16"
+  },
+  "elapsed": 0.9315952450015175,
+  "error": ""
+}

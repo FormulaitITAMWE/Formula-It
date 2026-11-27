@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01474",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Dare sensazioni significa provocare una determinata impressione o percezione, attraverso l'esperienza di qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione è basata sull'attestazione fornita, dove \"dare sensazioni\" è usato per indicare che diverse visite allo stesso edificio possono provocare diverse impressioni.",
+    "response_hash": "27ae5e256ff09a4eeb27a461ab70e17bf19a4b1025766050ef666bbbd7fdb4e6"
+  },
+  "elapsed": 1.9693450529994152,
+  "error": ""
+}

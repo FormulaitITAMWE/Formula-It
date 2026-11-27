@@ -1,0 +1,4 @@
+DEFINITION: Acquistare il titolo significa aver ottenuto il riconoscimento di un titolo, come ad esempio un titolo onorifico, un titolo nobiliare o un titolo accademico.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

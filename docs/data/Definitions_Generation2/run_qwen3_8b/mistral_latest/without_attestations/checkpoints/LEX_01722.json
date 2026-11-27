@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01722",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Si disinteressano significa non mostrare interesse o preoccuparsi per qualcosa.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "5d2652675cc842d3680779f62150567dedb158298acde62f7c1791c2f0c8b57a"
+  },
+  "elapsed": 1.0500154600013047,
+  "error": ""
+}

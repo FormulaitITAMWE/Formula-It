@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00624",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere la possibilità o la capacità di fare qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "79f52c034edad5b9bc15d50706458834853a385e348c91277f0f2f5ac05462e8"
+  },
+  "elapsed": 0.8165110769987223,
+  "error": ""
+}

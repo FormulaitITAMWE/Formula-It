@@ -1,0 +1,4 @@
+DEFINITION: spendere tempo inutilmente
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

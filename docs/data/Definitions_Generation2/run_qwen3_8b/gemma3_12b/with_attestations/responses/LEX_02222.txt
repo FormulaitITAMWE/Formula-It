@@ -1,0 +1,4 @@
+DEFINITION: Agire, operare o comportarsi nel contesto della vita pubblica e delle istituzioni politiche, spesso con l'intento di influenzare decisioni o raggiungere obiettivi specifici.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione si basa sull'analisi del comportamento descritto nelle attestazioni, evitando riferimenti circolari.

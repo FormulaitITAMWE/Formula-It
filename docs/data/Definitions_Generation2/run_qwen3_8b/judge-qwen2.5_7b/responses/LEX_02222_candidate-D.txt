@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è chiara ma troppo ampia, non cattura l'idea specifica di "fare politica" come实践活动或管理政治活动，特别是指管理政党或政府。同时，它缺乏对具体语境的敏感性。

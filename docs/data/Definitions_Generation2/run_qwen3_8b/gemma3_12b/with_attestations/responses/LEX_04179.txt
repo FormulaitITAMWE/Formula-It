@@ -1,0 +1,4 @@
+DEFINITION: Causare danni materiali o economici.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione si costruisce con il verbo "provocare" e un sostantivo al plurale "danni".

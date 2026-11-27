@@ -1,0 +1,4 @@
+DEFINITION: Assumere carburante o provviste necessarie, tipicamente in un contesto di competizione automobilistica.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione si riferisce specificamente all'azione di "rifornire" un veicolo, come si evince dal contesto delle attestazioni.

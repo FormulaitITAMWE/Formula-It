@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04961",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "esprimere un'opinione o un giudizio su qualcuno o qualcosa, spesso con tono di critica o disapprovazione.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "06c1b502c18c9480db47603a2aad5045f40f8d2ea1df0be8ed47f530546bf729"
+  },
+  "elapsed": 1.2428891039999144,
+  "error": ""
+}

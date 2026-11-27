@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04067",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Attribuire un nome a qualcosa o qualcuno.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica l'atto di dare una denominazione.",
+    "response_hash": "f9e4c08323f25e53f5ef841fffaa90de47540751d19a2165c7c8d7bfa46a5ecb"
+  },
+  "elapsed": 46.8660235119969,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00298",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione che indica una distanza o una differenza rispetto a un luogo o una situazione.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "a794550aa982015f34a0947d63ef7b94216c9cef2ec0999a8346c7bbd1075279"
+  },
+  "elapsed": 0.9920284609979717,
+  "error": ""
+}

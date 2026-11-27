@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02430",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Fuori indica una posizione o una situazione al di fuori di qualcosa, come ad esempio al di fuori della porta o al di fuori del tema di una discussione.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "3d9de59ff87cc4bcdf508044ec1a66f8c408525ba2ab2a719e1ad5dd960bb4bc"
+  },
+  "elapsed": 1.4397980979993008,
+  "error": ""
+}

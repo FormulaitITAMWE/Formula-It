@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00624",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Possedere la capacità o l'opportunità di fare qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è formata da un verbo e un nome, con il verbo che assume diverse forme.",
+    "response_hash": "a29377fcf2319920efb05004988ca53995e23aea08e13e67bb2a39e9b1fb8394"
+  },
+  "elapsed": 80.8402807770035,
+  "error": ""
+}

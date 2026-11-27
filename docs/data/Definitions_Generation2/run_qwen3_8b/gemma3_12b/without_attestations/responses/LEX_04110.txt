@@ -1,0 +1,4 @@
+DEFINITION: Assumersi l'onere o la colpa di qualcosa, accettando le conseguenze delle proprie azioni o decisioni.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione implica un atto di accettazione e impegno.

@@ -1,0 +1,4 @@
+DEFINITION: "Fare un programma" significa creare un piano o un progetto, spesso inerente a un'attività politica o aziendale.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

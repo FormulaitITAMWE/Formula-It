@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04362",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Rifiutarsi di fornire informazioni o di collaborare, opporsi attivamente.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Deriva dall'atto di rifiutare, con implicazione di un comportamento attivo e deliberato.",
+    "response_hash": "54936431427bfb10b788740b9c70c46100a237ec36a663fcbe5fd8803ba5e182"
+  },
+  "elapsed": 74.29723259499951,
+  "error": ""
+}

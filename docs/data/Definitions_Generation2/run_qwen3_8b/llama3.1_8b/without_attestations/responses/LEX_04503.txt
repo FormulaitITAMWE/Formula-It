@@ -1,0 +1,4 @@
+DEFINITION: Fare in fretta e con facilità qualcosa, risolvere un problema o affrontare una situazione in modo rapido e semplice.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

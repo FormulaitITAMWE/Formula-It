@@ -1,0 +1,4 @@
+DEFINITION: Posizione o spazio davanti a qualcosa o qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione fornita mostra l'uso di "di fronte" per indicare una posizione davanti a qualcosa o qualcuno.

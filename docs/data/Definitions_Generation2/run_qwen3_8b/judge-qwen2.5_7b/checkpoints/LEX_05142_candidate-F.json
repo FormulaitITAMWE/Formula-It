@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "with_attestations",
+  "definition_hash": "e6be83f5badb6e96",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_05142",
+    "canonical_form": "valli a capire",
+    "candidate": "F",
+    "definition": "\"Valli a capire\" è un'espressione polirematica che indica una situazione in cui qualcuno o qualcosa deve essere compreso o capito, spesso in riferimento a una situazione o azione che è evidente o evidentemente sbagliata.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 2,
+    "total_score_0_12": 8,
+    "operational_A_R_N": "R",
+    "reason": "La definizione è sostanzialmente corretta ma non specifica completamente l'espressione polirematica. L'attenzione deve essere rivolta al fatto che \"valli a capire\" è un'espressione composta e non una frase completa.",
+    "source_model": "mistral:latest",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.6943,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_05142_candidate-F.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_05142_candidate-F.txt",
+    "error": ""
+  }
+}

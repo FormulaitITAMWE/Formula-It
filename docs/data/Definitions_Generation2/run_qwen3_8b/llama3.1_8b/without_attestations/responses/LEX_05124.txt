@@ -1,0 +1,4 @@
+DEFINITION: uscire di poco significa allontanarsi da qualcosa in misura minima.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

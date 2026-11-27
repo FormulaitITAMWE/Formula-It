@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02056",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Evitare la vergogna significa prendere misure per non subire o non essere associati a situazioni o comportamenti che potrebbero suscitare imbarazzo o discredito.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "ceb6cfc2802be9755af94c192949c581f9765b45b971b32b8ff0a8925b555627"
+  },
+  "elapsed": 1.4842346949990315,
+  "error": ""
+}

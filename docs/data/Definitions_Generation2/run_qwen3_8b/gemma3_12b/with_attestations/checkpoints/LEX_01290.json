@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01290",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Agire legalmente come parte attiva in una causa o procedimento, spesso per tutelare un interesse o un diritto.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica l'atto di costituirsi in giudizio, desumibile dal contesto delle attestazioni.",
+    "response_hash": "d08190b376fbd453101084ffc08532182972264e82541510cc34161339b4cc86"
+  },
+  "elapsed": 66.55818391599678,
+  "error": ""
+}

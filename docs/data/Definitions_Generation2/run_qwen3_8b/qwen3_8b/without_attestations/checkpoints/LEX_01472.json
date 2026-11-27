@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01472",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "dare un segnale in modo chiaro e diretto",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "14019609f36b40164b76a690b64a9a2c8279947a9bd76aedff3d6ee4bde17b56"
+  },
+  "elapsed": 0.8714053889998468,
+  "error": ""
+}

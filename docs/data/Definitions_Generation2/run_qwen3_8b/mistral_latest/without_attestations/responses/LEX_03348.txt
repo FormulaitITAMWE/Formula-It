@@ -1,0 +1,4 @@
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: La definizione è basata sulla conoscenza linguistica interna.
+DEFINITION: mettere un po' di ansia significa mettere qualcosa di piccolo ma sufficiente per causare qualche ansia o preoccupazione.

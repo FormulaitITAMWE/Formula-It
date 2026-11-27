@@ -1,0 +1,4 @@
+DEFINITION: Assumersi la responsabilità di provvedere alle esigenze di qualcuno o qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

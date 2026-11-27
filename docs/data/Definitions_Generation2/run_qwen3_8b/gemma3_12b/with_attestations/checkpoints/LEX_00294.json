@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00294",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Espressione che indica una posizione o un valore che eccede i limiti stabiliti o previsti.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione si basa sull'analisi delle attestazioni fornite, che mostrano l'uso dell'espressione per indicare qualcosa che si trova al di là di un determinato ambito.",
+    "response_hash": "94222dae9025cdb939565daac23055b282ace4ebc45160e6e1257a7e403d5ce8"
+  },
+  "elapsed": 96.43680550900172,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica un periodo di veglia prolungata
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04507",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Si scatena indica causare qualcosa di violento o improvviso.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "4731009a0e7a3a5bfe8e6145c49880f48b31461416fa7b359bac61b63985285e"
+  },
+  "elapsed": 0.9657947970008536,
+  "error": ""
+}

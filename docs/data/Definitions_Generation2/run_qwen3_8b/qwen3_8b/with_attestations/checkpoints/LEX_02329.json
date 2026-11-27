@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02329",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "azione o ragionamento privo di scopo pratico o utile",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "3d7133cbf2bffc579c409592028d478b59424db24df3dcd5d5d1b4118bc70c5d"
+  },
+  "elapsed": 1.024852637998265,
+  "error": ""
+}

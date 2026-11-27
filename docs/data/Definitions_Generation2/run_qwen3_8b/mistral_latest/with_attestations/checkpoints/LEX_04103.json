@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04103",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Prendere vita\" significa prendere forma, esistere o essere creato, spesso in un contesto di nascita o sviluppo di qualcosa di nuovo o di ripristino di qualcosa che era stato distrutto.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione è basata sulle attestazioni fornite, che mostrano l'uso del verbo \"prendere\" con il significato di \"prendere forma\" o \"esistere\" in relazione al sostantivo \"vita\".",
+    "response_hash": "46b34ffce67906e78864bd5791798696a11d97f2cf73012dfc2a0b61195dd6a5"
+  },
+  "elapsed": 2.7865319310003542,
+  "error": ""
+}

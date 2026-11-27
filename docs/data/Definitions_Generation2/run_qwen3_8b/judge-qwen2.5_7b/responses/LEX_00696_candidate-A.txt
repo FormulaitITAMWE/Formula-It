@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione è parziale e non cattura completamente il significato di "avere luogo", che si riferisce all'occasione o al momento in cui qualcosa è accaduto, non solo al luogo.

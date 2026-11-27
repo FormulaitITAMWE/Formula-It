@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è generale ma non cattura completamente l'uso dell'espressione "avete un' idea di che lingua sia questa", che richiede una specifica domanda o contesto.

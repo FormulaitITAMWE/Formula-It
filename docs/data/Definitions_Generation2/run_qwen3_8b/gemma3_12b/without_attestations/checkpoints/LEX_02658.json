@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02658",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Esprimere una possibilità o un'indicazione, senza certezza.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'analisi lessicografica dei componenti suggerisce un'espressione che indica una congettura o una proposta.",
+    "response_hash": "1003a9cfa712cb21f55040dde6ac9ca5f83c31c4a401974462ba02c59706856f"
+  },
+  "elapsed": 5.780313772003865,
+  "error": ""
+}

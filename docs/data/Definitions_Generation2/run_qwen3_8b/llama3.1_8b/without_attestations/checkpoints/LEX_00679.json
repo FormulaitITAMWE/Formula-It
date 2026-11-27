@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00679",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "causare un effetto minimo",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "b546c5b8ee307230f86048f0565bba3a5303bb5c3ab7b47a7b5de0429610879e"
+  },
+  "elapsed": 0.6916708970020409,
+  "error": ""
+}

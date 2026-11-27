@@ -1,0 +1,4 @@
+DEFINITION: impegnarsi con se stessi
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

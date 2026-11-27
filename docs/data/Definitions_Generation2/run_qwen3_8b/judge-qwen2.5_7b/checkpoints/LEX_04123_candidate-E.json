@@ -1,0 +1,28 @@
+{
+  "source_model": "gemma3:12b",
+  "source_condition": "without_attestations",
+  "definition_hash": "ae8b18fce60a7331",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04123",
+    "canonical_form": "presentarsi",
+    "candidate": "E",
+    "definition": "Venire a trovarsi in un luogo o in una situazione, spesso in modo spontaneo o inatteso.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 3,
+    "total_score_0_12": 9,
+    "operational_A_R_N": "R",
+    "reason": "La definizione è sostanzialmente corretta ma troppo ampia, potrebbe includere usi non previsti dalle attestazioni.",
+    "source_model": "gemma3:12b",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.2342,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04123_candidate-E.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04123_candidate-E.txt",
+    "error": ""
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "source_model": "gemma3:12b",
+  "source_condition": "with_attestations",
+  "definition_hash": "eeb03ee08a8fc067",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_02658",
+    "canonical_form": "il Cremlino si suggerisce l'ipotesi",
+    "candidate": "H",
+    "definition": "Esprimere un'ipotesi come possibile spiegazione, attribuendola a una fonte specifica, in questo caso il Cremlino.",
+    "semantic_0_3": 3,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 3,
+    "supported_0_3": 3,
+    "total_score_0_12": 12,
+    "operational_A_R_N": "A",
+    "reason": "Definizione chiara e coerente con l'esempio fornito.",
+    "source_model": "gemma3:12b",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 0.9566,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_02658_candidate-H.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_02658_candidate-H.txt",
+    "error": ""
+  }
+}

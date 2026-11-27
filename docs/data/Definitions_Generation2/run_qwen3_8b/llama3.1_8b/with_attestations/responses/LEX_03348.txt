@@ -1,0 +1,4 @@
+DEFINITION: Esprimere un sentimento di preoccupazione lieve.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: Nessuna

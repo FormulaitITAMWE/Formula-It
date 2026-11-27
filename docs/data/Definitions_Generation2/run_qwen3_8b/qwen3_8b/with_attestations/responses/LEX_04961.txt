@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica la divisione di un compito tra più persone
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02672",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "impegnarsi con se stessi",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "236818af7981969234291366f9df5e13530fc5aaa53343d51a8362f6bc71ca45"
+  },
+  "elapsed": 0.7976040430003195,
+  "error": ""
+}

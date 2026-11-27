@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00650",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Ho diritto a significa avere il diritto o il permesso di qualcosa.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "L'esempio fornito mostra l'uso del verbo \"avere\" con l'avverbio \"diritto\" per indicare il diritto o il permesso di qualcosa. L'avverbio \"diritto\" è utilizzato qui come avverbio di modo, indicando il modo in cui qualcosa viene fatto o accaduto.",
+    "response_hash": "4997d2df63e0400532faf9c5b4fbc6d0ec90f6a91e279402bed94674316e6a41"
+  },
+  "elapsed": 2.568812680998235,
+  "error": ""
+}

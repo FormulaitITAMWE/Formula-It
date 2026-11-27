@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica superamento di un limite o di una condizione, sia in senso figurato che letterale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione si basa sulla combinazione dei tre elementi lessicali e sul loro significato complessivo.

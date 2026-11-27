@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04647",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Venire a galla, manifestarsi in modo evidente e degno di nota.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'espressione descrive un'azione di rendere qualcosa o qualcuno visibile e importante.",
+    "response_hash": "81b1cbc234a9b1b9e392dddaf0a73ab8e6efce0f37adb81a6ac5f4fc6b90fc6c"
+  },
+  "elapsed": 64.00069626800178,
+  "error": ""
+}

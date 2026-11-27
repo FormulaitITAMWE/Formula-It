@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00198",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica un'azione reciproca e costante tra due entità",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "c0bfc4bf683add86f2b229a2be5b47368a4ef5dfbd9ac0a3650755ddb0494b77"
+  },
+  "elapsed": 1.0899681609989784,
+  "error": ""
+}

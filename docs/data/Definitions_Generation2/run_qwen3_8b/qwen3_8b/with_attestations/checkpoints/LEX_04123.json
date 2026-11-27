@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04123",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "presentarsi come azione di introdursi o far conoscere qualcuno o qualcosa",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "c21718d65da9f5ff27eda0bdeb6ddfa98f22f1608cba29838e978feab53eee7c"
+  },
+  "elapsed": 37.79038411200236,
+  "error": ""
+}

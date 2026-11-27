@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04366",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "azione di annunciare l'uscita di nuove versioni di un prodotto",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "d76a74c7b9a5f0b2c98552a9a5d393b917f1a47500a84ed9b8df403dca0e5dab"
+  },
+  "elapsed": 1.0706597409989627,
+  "error": ""
+}

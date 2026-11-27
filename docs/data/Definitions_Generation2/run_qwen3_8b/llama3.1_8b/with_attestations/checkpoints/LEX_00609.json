@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00609",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Presentare rivendicazioni territoriali in modo avanzato.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "1d0395108afecf28ecabb30d8c911c4a264657fa29faaa22fc4c490ef0b3120e"
+  },
+  "elapsed": 0.8748816769984842,
+  "error": ""
+}

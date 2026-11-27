@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04182",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo che significa causare la dimissione di qualcuno o qualcosa.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "3b185026d5efada47e5793825d5a6c3daf518a7a85402c7fc9ce8b4c6f5c9af3"
+  },
+  "elapsed": 0.889069107000978,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05149",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Comprendere appieno una situazione o un problema, avere una visione lucida e completa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione combina il verbo \"vedere\" con un complemento di luogo e un avverbio che ne specifica la qualità.",
+    "response_hash": "1e3fcc6d66517bc573b68724947663341995de33a54385c01965c29888e045a0"
+  },
+  "elapsed": 5.426640439000039,
+  "error": ""
+}

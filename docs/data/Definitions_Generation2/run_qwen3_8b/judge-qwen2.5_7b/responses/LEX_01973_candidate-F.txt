@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione è chiara ma non necessariamente corretta semanticamente, poiché "essere moneta in circolazione attuale" non è l'equivalente esatto di "sarà moneta corrente".

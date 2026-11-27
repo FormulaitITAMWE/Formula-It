@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04914",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "indicare che un periodo di tempo è stato speso inutilmente",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "614c6228f68979fc39e14d2d6d094e4324463f38cb3bc16f492a5487b17095bc"
+  },
+  "elapsed": 0.8570983799982059,
+  "error": ""
+}

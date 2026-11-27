@@ -1,0 +1,4 @@
+DEFINITION: azione di eseguire le intercettazioni in modo concreto e pratico
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

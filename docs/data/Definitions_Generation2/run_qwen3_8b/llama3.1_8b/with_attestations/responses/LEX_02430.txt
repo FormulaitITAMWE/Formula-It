@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica che indica un discorso o un argomento che si allontana dal tema principale o di interesse.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

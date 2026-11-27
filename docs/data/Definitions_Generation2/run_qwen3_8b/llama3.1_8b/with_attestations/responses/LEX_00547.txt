@@ -1,0 +1,4 @@
+DEFINITION: Verbo che indica l'azione di raggiungere il secondo turno di elezioni.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: Nessuna

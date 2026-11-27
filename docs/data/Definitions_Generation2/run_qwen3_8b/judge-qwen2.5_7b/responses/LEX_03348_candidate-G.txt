@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è chiara ma non esauriente; manca la specifica del contesto (MWE) e la forma verbale non è esplicita.

@@ -1,0 +1,4 @@
+DEFINITION: Fare ciò che è necessario per rispettare la legge.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

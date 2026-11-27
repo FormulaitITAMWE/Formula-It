@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00546",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione polirematica formata da \"arrivare\" e \"a\" che indica il raggiungimento di un limite o un'estremità.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "cb95ee0215bd852ccb096685240480a0d999663f42d158c9f766f7ce31e7cd30"
+  },
+  "elapsed": 1.5344150279997848,
+  "error": ""
+}

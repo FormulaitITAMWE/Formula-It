@@ -1,0 +1,4 @@
+DEFINITION: Effettuare una separazione o una differenziazione tra elementi.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Deriva dall'unione del verbo "fare" al sostantivo "distinzione".

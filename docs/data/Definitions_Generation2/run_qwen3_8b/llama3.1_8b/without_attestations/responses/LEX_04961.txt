@@ -1,0 +1,4 @@
+DEFINITION: esprimere un'opinione o un giudizio su qualcuno o qualcosa, spesso con tono di critica o disapprovazione.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

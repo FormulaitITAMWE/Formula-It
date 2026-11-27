@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica un'azione di accompagnamento spontaneo o incondizionato
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

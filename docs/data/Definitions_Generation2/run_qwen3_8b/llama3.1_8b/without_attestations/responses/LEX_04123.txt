@@ -1,0 +1,4 @@
+DEFINITION: Presentarsi significa esprimere la propria identità o presentare un'idea in modo formale o informale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,4 @@
+DEFINITION: "Facendo provocazioni" significa "provocare con forti provocazioni".
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

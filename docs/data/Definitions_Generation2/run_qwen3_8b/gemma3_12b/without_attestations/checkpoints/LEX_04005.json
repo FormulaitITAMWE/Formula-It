@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04005",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Trascinare o condurre qualcosa o qualcuno con sé, mantenendolo in una posizione arretrata rispetto a chi agisce.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica un movimento in cui un elemento segue un altro, implicando una relazione di dipendenza o controllo.",
+    "response_hash": "6294f24d83eb31bc8df3d4aa320f9ffed2e7d53ff10c9450d09931a795ea8462"
+  },
+  "elapsed": 59.44794624900533,
+  "error": ""
+}

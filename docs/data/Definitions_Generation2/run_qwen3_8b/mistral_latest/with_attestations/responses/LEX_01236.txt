@@ -1,0 +1,4 @@
+DEFINITION: Un soggetto conquista il titolo quando realizza una prestazione eccezionale in un determinato campo, superando i concorrenti e ottenendo il riconoscimento ufficiale come vincitore.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

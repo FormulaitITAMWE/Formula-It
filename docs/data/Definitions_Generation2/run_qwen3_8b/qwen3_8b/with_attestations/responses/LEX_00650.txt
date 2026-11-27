@@ -1,0 +1,4 @@
+DEFINITION: espressione che esprime il diritto di una persona a qualcosa
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

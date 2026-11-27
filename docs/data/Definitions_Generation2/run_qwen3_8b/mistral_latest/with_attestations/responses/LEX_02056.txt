@@ -1,0 +1,4 @@
+DEFINITION: Evitare la vergogna significa cercare di non essere coinvolti in una situazione che potrebbe portare a una sensazione di vergogna o imbarazzo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione è basata sull'attestazione fornita e sulla conoscenza linguistica interna. La parola "evitare" è un verbo che indica l'azione di non fare qualcosa per evitare un certo risultato, mentre "vergogna" è un sostantivo che indica una sensazione di imbarazzo o vergogna.

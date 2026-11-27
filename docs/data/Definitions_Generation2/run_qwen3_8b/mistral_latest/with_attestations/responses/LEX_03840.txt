@@ -1,0 +1,4 @@
+DEFINITION: "per il resto" è una locuzione polirematica che indica che ci si riferisce a tutto il resto di una situazione, di un argomento o di un discorso, senza specificare dettagli o particolari.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna.

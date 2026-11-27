@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03564",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Non chiudere mai occhio significa non dormire mai.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "nessuna",
+    "response_hash": "7f0e22244dcb4b636fc8d85623fbdb5d0a0cafde271c478c29de069281f69426"
+  },
+  "elapsed": 0.7523570730008942,
+  "error": ""
+}

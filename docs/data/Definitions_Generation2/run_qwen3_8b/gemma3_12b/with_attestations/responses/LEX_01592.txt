@@ -1,0 +1,4 @@
+DEFINITION: In una posizione opposta o anteriore a qualcosa o qualcuno.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: Deriva dalla combinazione della preposizione "di" e del sostantivo "fronte". L'attestazione fornita illustra un uso spaziale.

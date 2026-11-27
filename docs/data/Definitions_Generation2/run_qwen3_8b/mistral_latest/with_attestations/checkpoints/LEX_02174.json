@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02174",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Il tempo fatto è l'azione di aver trascorso il tempo necessario per completare un'attività o di aver raggiunto un determinato obiettivo.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "f60c79f8f0a5f25ad34c3a1304785be784e5285cdc2a8129de09781e1842a679"
+  },
+  "elapsed": 1.621176064996689,
+  "error": ""
+}

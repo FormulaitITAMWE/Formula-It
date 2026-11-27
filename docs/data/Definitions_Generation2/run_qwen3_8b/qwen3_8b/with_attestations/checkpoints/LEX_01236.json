@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01236",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "vincere un titolo in un contesto competitivo",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "437b0508d7098ba3ba1d3e167ae18ebb0cd94f03fd80ee0661bd2c7139b9c3ee"
+  },
+  "elapsed": 1.3201269999990473,
+  "error": ""
+}

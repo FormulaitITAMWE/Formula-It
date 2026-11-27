@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02222",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Attività di governo o partecipazione a un'istituzione politica.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "e06c014d589426c63531778132ace4f6ade0fcd220f0d574ca39a9c713597f62"
+  },
+  "elapsed": 0.9483579309999186,
+  "error": ""
+}

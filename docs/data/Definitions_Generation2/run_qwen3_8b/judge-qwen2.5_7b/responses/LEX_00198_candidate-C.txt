@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione è chiara ma troppo generica e non cattura completamente il significato specifico dell'espressione, che si riferisce in particolare a una relazione di coppia o convivenza.

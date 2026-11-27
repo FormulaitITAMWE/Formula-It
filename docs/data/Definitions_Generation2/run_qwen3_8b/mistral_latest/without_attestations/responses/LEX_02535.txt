@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica di ringraziamento, composta da "grazie" (avverbio di ringraziamento) e "mille" (numero indeterminato, usato per enfatizzare l'intensità dell'espressione).
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

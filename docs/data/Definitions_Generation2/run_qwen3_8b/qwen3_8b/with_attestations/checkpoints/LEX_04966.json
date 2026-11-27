@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04966",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "azione di tirare con la mano sinistra",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "f7ca426bfb36c168a9feb611b87fa79d7e02e0e5494dd463ffd338f97a76c4f2"
+  },
+  "elapsed": 1.1705771560009453,
+  "error": ""
+}

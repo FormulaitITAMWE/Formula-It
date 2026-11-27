@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01746",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Congiunzione subordinativa che indica una sequenza temporale o una conseguenza.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione si basa sull'analisi dei componenti lessicali e sulla loro funzione connettiva.",
+    "response_hash": "22f38e8bc5af6d9234c12ff0925c153e8e0f773663d9c1d8432d07052654528a"
+  },
+  "elapsed": 4.9150323450012365,
+  "error": ""
+}

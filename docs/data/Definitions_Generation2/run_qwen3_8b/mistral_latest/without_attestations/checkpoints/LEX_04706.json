@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04706",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Sottoporre qualcosa significa mettere qualcosa sotto la giurisdizione o la responsabilità di qualcuno. Si sottoponeva indica che qualcosa era stato sottoposto in precedenza.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "3a5400ebe8216f65f9489c8ff4f75265c1363678433a2e417d5e5b0f3f5c4629"
+  },
+  "elapsed": 1.5873093849986617,
+  "error": ""
+}

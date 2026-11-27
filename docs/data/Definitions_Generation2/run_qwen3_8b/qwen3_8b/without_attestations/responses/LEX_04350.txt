@@ -1,0 +1,4 @@
+DEFINITION: ridurre i margini è un'azione di diminuire la distanza tra elementi o di restringere gli spazi disponibili
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

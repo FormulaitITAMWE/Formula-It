@@ -1,0 +1,4 @@
+DEFINITION: Esprimere un'idea o un concetto in modo chiaro e comprensibile.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

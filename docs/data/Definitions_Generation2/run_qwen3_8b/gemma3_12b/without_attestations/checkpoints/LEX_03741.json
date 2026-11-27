@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03741",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Sottintendendo l'atto di corrispondere la somma dovuta.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Si riferisce all'azione di saldare un importo.",
+    "response_hash": "5eb97892a3779bda435bbcecc8578bafacaf4ea567d6c1c0c40a1ad0c38a9585"
+  },
+  "elapsed": 62.401004666004155,
+  "error": ""
+}

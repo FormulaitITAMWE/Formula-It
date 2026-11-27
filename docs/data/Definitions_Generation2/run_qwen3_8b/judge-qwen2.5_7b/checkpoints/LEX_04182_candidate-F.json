@@ -1,0 +1,28 @@
+{
+  "source_model": "llama3.1:8b",
+  "source_condition": "with_attestations",
+  "definition_hash": "ad6a6ca5ddf49580",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04182",
+    "canonical_form": "provocato le dimissione",
+    "candidate": "F",
+    "definition": "Verbo che causa la dimissione di qualcuno o qualcosa.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 3,
+    "total_score_0_12": 10,
+    "operational_A_R_N": "A",
+    "reason": "La definizione è chiara ma non specifica che il verbo causi direttamente la dimissione, che è il significato centrale delle attestazioni.",
+    "source_model": "llama3.1:8b",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.2891,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04182_candidate-F.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04182_candidate-F.txt",
+    "error": ""
+  }
+}

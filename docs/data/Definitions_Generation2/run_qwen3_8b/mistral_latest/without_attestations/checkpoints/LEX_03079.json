@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03079",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Lasciando significa lasciare qualcosa in un determinato stato o luogo, lasciandolo aperto o disponibile per qualcuno.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "160a442365931694489b2a3b59478e9782820ba80328ebc51194fec8e99b8a1f"
+  },
+  "elapsed": 1.2279333090009459,
+  "error": ""
+}

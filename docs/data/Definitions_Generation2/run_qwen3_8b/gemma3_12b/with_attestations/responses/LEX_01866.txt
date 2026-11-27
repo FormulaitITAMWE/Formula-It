@@ -1,0 +1,4 @@
+DEFINITION: Non sapere o non essere informati su qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione si riferisce a una condizione di ignoranza o mancanza di conoscenza.

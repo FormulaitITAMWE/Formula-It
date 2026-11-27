@@ -1,0 +1,4 @@
+DEFINITION: Verbo che indica l'azione di spingere o tirare a sinistra.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è sostanzialmente corretta ma potrebbe essere più specifica per l'espressione "ridotto i margini". L'attestazione è coerente ma il contesto politico potrebbe essere esplicitato.

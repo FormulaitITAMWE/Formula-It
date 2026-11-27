@@ -1,0 +1,4 @@
+DEFINITION: espressione idiomatica che indica una quantità considerevole o un numero elevato.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione assume un valore quantitativo, non letterale, come si evince dalle attestazioni.

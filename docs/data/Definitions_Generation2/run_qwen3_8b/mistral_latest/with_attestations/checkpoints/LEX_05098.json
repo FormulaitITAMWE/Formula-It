@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05098",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"un sacco di\" è una locuzione polirematica che indica una quantità imprecisa e grande di qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La locuzione è composta da un articolo determinativo, un sostantivo e una preposizione. La locuzione non ha una definizione precisa, ma è usata per esprimere una quantità imprecisa di qualcosa.",
+    "response_hash": "e6df6814da1259a72c3d38d8b164395bd7cac07db2e187b08b8050958fdcedce"
+  },
+  "elapsed": 2.190341420002369,
+  "error": ""
+}

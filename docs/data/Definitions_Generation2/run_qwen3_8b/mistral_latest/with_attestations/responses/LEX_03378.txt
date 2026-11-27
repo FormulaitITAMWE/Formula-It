@@ -1,0 +1,4 @@
+DEFINITION: "mi faccio vivo" è un'espressione polirematica che significa "mi faccio apparire vivente, attivo o presente".
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è attestata nella fonte MWE_Annotation_ITA e implica l'azione di "fare" e lo stato di "vivo".

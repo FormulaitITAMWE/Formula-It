@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04107",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Prendersi cura significa occuparsi e prendere cura di qualcosa o qualcuno, solitamente in modo attento e con attenzione.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "6ae13bd3b753401e595a866106139b5a52c41c00b556649e5d236447c0f96311"
+  },
+  "elapsed": 1.390211673999147,
+  "error": ""
+}

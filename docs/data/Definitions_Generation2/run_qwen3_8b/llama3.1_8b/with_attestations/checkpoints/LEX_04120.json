@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04120",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo che indica l'atto di presentare qualcosa che comporta difficoltà o inconvenienti.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "d9711dfdd25731bd2488954c9a4bda9e0af0789467e7b9fb0e7c29ba57e041a3"
+  },
+  "elapsed": 1.0572084870000253,
+  "error": ""
+}

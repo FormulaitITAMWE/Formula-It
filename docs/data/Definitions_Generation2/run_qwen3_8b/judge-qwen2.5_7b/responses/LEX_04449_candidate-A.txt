@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione non corrisponde esattamente al significato delle attestazioni fornite, che indicano un'espressione offensiva e fastidiosa piuttosto che un fallimento o un disastro.

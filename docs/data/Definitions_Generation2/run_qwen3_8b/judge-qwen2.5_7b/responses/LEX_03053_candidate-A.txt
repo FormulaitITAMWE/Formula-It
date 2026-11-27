@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 1
+REASON: La definizione è parzialmente corretta ma troppo ampia e non specifica il contesto sportivo. L'attestazione è coerente ma la definizione non lo è completamente.

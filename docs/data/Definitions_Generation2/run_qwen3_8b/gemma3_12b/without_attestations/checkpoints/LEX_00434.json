@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00434",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Indica un movimento verso un luogo o una destinazione.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Espressione polirematica formata da un verbo e una preposizione.",
+    "response_hash": "6e106eb91bb9df7c09fe605a9ebd2d8a173af34091b6b6bcdb3487c3ad1398aa"
+  },
+  "elapsed": 4.4394056940000155,
+  "error": ""
+}

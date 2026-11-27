@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04120",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Presentare ha il significato di \"mostrare\" o \"presentare qualcosa a qualcuno\". In questo contesto, \"presentava notevoli problemi\" significa \"mostrava notevoli problemi\".",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "5fc6bcf87bba020f5011550ce55dc5e54a874efdee49e407f9432f6dc472e08b"
+  },
+  "elapsed": 1.5689272339986928,
+  "error": ""
+}

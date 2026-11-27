@@ -1,0 +1,4 @@
+DEFINITION: azione di tirare con la mano sinistra
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

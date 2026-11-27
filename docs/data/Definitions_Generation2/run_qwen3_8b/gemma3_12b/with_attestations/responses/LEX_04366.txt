@@ -1,0 +1,4 @@
+DEFINITION: Pubblicheranno nuove edizioni o aggiornamenti di un prodotto software.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Si riferisce all'atto di rendere disponibili nuove versioni di software, come descritto nell'attestazione.

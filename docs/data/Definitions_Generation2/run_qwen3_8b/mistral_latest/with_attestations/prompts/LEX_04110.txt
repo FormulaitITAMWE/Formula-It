@@ -1,0 +1,43 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: prendersi responsabilità
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-VID
+FONTI: PARSEME
+
+COMPONENTI:
+1. lemma=prendere; forma=prender; POS=lexinfo:verb
+2. lemma=si; forma=si; POS=lexinfo:pronoun
+3. lemma=responsabilità; forma=responsabilità; POS=lexinfo:noun
+
+ATTESTAZIONI:
+- [7000504_38_MWE6] E dunque, cara gente nostra di adria, La politica siamo noi tutti, non solo quei poveri spesso bistrattati amministratori od eleggendi che per quanto a volte possano fare anche bene, non è mai troppo ed accontentano l'uno, ma scontentano l'altro!!! Quante volte ebbi modo di dire e di pensare che quella famosa "sedia" ha anche i suoi svantaggi! Quanti sarebbero disposti di coloro che si dicono cittadini e che mugugnano sempre, quanti, a mettersi "in piazza" ad esprimersi pubblicamente, a prendersi responsabilità, ad andare nei giornali oggetti di critiche spesso pesanti da parte anche dei perdi
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

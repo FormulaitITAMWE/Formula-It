@@ -1,0 +1,4 @@
+DEFINITION: Verbo composto da "andare" e la preposizione "a" che esprime destinazione o direzione.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: nessuna

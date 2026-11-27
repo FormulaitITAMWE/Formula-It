@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03546",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione che indica di non conoscere o comprendere qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "5c4d5a0ec0b7982825ddd2cf7d0533e66848493e60326aec40007b597a99b5ca"
+  },
+  "elapsed": 0.8179783960003988,
+  "error": ""
+}

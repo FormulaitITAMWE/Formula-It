@@ -1,0 +1,4 @@
+DEFINITION: Manifestarsi, comunicare la propria presenza o disponibilità.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'espressione implica un'azione di rendere nota la propria esistenza o partecipazione.

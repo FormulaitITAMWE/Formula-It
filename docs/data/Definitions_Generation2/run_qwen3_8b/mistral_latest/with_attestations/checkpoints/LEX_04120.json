@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04120",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Presentare notevoli problemi\" significa \"mostrare evidenti difficoltà o inconvenienti\".",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "L'espressione è attestata in due frasi diverse e presenta un significato chiaramente determinabile.",
+    "response_hash": "1bcd2a5bb4ab555569bb99104018a1ce8094a4441d83575e33111d0089d37909"
+  },
+  "elapsed": 1.536396480998519,
+  "error": ""
+}

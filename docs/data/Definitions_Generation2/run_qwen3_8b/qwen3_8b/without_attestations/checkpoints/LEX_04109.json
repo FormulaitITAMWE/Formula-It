@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04109",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "Azione di prendere una rivincita in modo esplicito e diretto.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "fb09881a2ecf16f1fc264020a4af749579a1e92bde38206b18b768c442ff6df9"
+  },
+  "elapsed": 0.9837575599995034,
+  "error": ""
+}

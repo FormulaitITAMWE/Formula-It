@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01474",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Provocare o suscitare determinate percezioni o emozioni.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione combina il verbo \"dare\" con il sostantivo \"sensazioni\", indicando l'atto di suscitare tali percezioni.",
+    "response_hash": "87b2c328f7af39d1737af580143f5b79308172d4df7673e2e4fd8b48fe8dd8f1"
+  },
+  "elapsed": 4.705229555998812,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01054",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Esprimere rammarico o pentimento per un'azione o un'affermazione, spesso con l'intento di attenuare una colpa o un'offesa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è formata da un verbo (\"chiedere\") seguito da un verbo all'infinito (\"scusare\"), e indica un atto di scuse.",
+    "response_hash": "bdf8f9b850382c8155a12a1a575f80234a3aecf3b0679bbfcb7c9fcb90fc18dd"
+  },
+  "elapsed": 130.66174836599384,
+  "error": ""
+}

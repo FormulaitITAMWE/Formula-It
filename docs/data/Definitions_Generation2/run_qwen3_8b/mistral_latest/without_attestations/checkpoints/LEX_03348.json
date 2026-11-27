@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03348",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "mettere un po' di ansia significa mettere qualcosa di piccolo ma sufficiente per causare qualche ansia o preoccupazione.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "La definizione è basata sulla conoscenza linguistica interna. DEFINITION: mettere un po' di ansia significa mettere qualcosa di piccolo ma sufficiente per causare qualche ansia o preoccupazione.",
+    "response_hash": "998621d95b53c7fb08f7a73cda90643f7a4bbe5b9cf343faf8a66e29f5d50232"
+  },
+  "elapsed": 1.498428471000807,
+  "error": ""
+}

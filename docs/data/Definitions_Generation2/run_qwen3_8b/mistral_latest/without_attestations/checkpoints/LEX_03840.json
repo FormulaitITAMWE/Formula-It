@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03840",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Il resto, in italiano, è un sostantivo comune che indica ciò che rimane dopo la divisione o la separazione di qualcosa.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "53710861fd5e6700608334586013303b6de8b244e0bfc297a5f38c54b42aa4b7"
+  },
+  "elapsed": 1.2964934249976068,
+  "error": ""
+}

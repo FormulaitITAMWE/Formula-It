@@ -1,0 +1,47 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: si preoccupa
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-IRV
+FONTI: PARSEME
+
+COMPONENTI:
+1. lemma=si; forma=si; POS=lexinfo:pronoun
+2. lemma=preoccupare; forma=preoccupa; POS=lexinfo:verb
+
+ATTESTAZIONI:
+- [0000003_17_MWE1] Uno dei primi precursori dell'antropologia, nell'antichità fu Aristotele, che si preoccupò di classificare il mondo zoologico, comprendente l '"uomo animale ragionevole".
+- [7000426_5_MWE1] Israele non si preoccupa nemmeno di negare di avere bombardato coscientemente una scuola rifugio dell'Onu e si giustifica: "Avevamo notizia di terroristi nella scuola".
+- [7000576_27_MWE1] Si preoccupa dei concorrenti politici, senza mai farlo sapere, anzi ostenta nella piazza una sorridente e scaramantica sicurezza.
+- [7000719_41_MWE1] Avevano già acceso il fuoco, ma poi gli altri hanno visto il fumo e si sono preoccupati della sua sorte.
+- [7000560_5_MWE1] quindi chi ha non si preoccupa, chi non ne ha si arrangia.
+- [7000526_31_MWE2] se adria oggi stà vivendo forse il peggior periodo della sua storia, non la considera nessuno, si spopola sempre più, le aziende (le poche rimaste) sono sempre più in crisi e... i nostri amministratori si litigano le sorti degli scranni senza preoccuparsi minimamente dei problemi che assillano i cittadini, eh si, caro sig costa, questa è soluzione per il rilancio di adria, spinello e migliorini, che fortuna per noi "adrioti" almeno abbiamo loro, uno il sig spinello, che non ha mai lavorato un giorno per vivere e ha fatto solo il politico fra l'altro non raggiungendo nemmeno i risultati dei suo
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

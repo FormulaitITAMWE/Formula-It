@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04120",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Mostrava o evidenziava difficoltà o inconvenienti significativi.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Si basa sulla combinazione di \"presentare\" (nel senso di mostrare) e \"problemi\".",
+    "response_hash": "4a97bb2098a44f618f3a7e856137ac689c972400e06402c41dcfeb05fa6f19bb"
+  },
+  "elapsed": 747.9310671509957,
+  "error": ""
+}

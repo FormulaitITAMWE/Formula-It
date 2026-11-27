@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03840",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione polirematica composta da \"per il resto\", che indica l'insieme delle cose che non sono state menzionate o specificate.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "fa40bc64a8a32dab6194659f2f487575512014e056f720b4125b9f797aa92de4"
+  },
+  "elapsed": 3.2008230479987105,
+  "error": ""
+}

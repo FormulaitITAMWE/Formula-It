@@ -1,0 +1,4 @@
+DEFINITION: Non avere nulla da temere significa essere in una situazione di sicurezza e tranquillità.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

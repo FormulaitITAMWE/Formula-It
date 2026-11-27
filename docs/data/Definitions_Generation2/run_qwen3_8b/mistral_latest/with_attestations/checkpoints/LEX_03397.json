@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03397",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Partecipare a un campionato o a un'attività sportiva a livello di una determinata categoria o divisione.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "eac8671a0434a8ee550e44ab35c6a09ab9a72f4f2575cd4a94413155bfa3bd81"
+  },
+  "elapsed": 1.429344060998119,
+  "error": ""
+}

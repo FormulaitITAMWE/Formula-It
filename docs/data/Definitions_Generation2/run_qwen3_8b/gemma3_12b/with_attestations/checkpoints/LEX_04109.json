@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04109",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Ottenere un risultato positivo dopo essere stati precedentemente sconfitti o svantaggiati.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione si basa sull'analisi dei componenti lessicali e del contesto fornito.",
+    "response_hash": "1a0ddb7c6d9bb32c60678a7460530674cd63585bbf48e9d3dd00af2862eab44e"
+  },
+  "elapsed": 78.38457312099854,
+  "error": ""
+}

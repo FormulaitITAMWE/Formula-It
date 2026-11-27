@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01474",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "dare sensazioni è un'espressione che indica provocare emozioni o reazioni in qualcuno.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "668cf8e760b9b542477912388ed0b9da31676ce3d58897afe96983144d128035"
+  },
+  "elapsed": 3.1956819580009324,
+  "error": ""
+}

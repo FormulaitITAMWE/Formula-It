@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00547",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "raggiungere una fase finale di una competizione o processo",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "ddeb6add27b257962509df305ecb36396f2de8fb909c0741e00de1f3308b631b"
+  },
+  "elapsed": 0.8536103480000747,
+  "error": ""
+}

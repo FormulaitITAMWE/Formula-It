@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00696",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo che indica l'occasione o il momento in cui qualcosa si verifica o si svolge.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "916a31333de3ed678e2f2fb8d29a14073157a0c4859a691da8ac504bce4b0b64"
+  },
+  "elapsed": 1.2205477979987336,
+  "error": ""
+}

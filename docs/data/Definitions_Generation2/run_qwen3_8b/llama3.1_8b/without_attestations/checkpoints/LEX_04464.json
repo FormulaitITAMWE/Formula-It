@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04464",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Si rendono conto di qualcosa.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "nessuna",
+    "response_hash": "0aac6c451dd8859036c9ba20af22ad5aab31fe9f9237ae956b010d071d090bd7"
+  },
+  "elapsed": 0.6839750380022451,
+  "error": ""
+}

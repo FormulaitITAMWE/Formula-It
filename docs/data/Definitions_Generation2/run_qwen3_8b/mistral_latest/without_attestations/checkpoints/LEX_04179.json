@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04179",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Causare danni o danneggiare deliberatamente qualcosa",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "7c88b13e17abb73b63d7f93d5adb64c618e9768b8d7ac6d5990911b560fdd133"
+  },
+  "elapsed": 0.8336552400032815,
+  "error": ""
+}

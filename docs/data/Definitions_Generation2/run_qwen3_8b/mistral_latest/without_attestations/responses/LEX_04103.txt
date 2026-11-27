@@ -1,0 +1,4 @@
+DEFINITION: prendere vita significa iniziare a esistere o a funzionare.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

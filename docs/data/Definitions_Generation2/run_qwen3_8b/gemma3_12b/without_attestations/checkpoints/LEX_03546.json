@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03546",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Esprime ignoranza o mancanza di conoscenza riguardo a qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è formata da \"non\", \"avere\" e \"idea\", e il suo significato complessivo è di incertezza.",
+    "response_hash": "c479026faf7895100ff88e7b28ccad5b15f257601c3039a59279dbb73c7e1289"
+  },
+  "elapsed": 93.01715227500245,
+  "error": ""
+}

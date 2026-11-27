@@ -1,0 +1,45 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: avere luogo
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-VID
+FONTI: CombiNet, PARSEME
+
+COMPONENTI:
+1. lemma=avere; forma=ebbe; POS=lexinfo:verb
+2. lemma=luogo; forma=luogo; POS=lexinfo:noun
+
+ATTESTAZIONI:
+- [0000397_13_MWE1] Anche la prima vera corsa americana è ascrivibile al 1895 ed ebbe luogo il 2 novembre, da Chicago a Waukegan e ritorno, per un totale di circa 92 miglia (148 chilometri): si impose la Mueller-Benz guidata da Oscar B.Mueller.
+- [7000645_2_MWE1] La sera del primo giugno ha avuto luogo presso il Teatro Comunale, il consueto spettacolo di fine anno della scuola di danza artistica adriese, che ha visto un tutto esaurito di cui andar fieri.
+- [0000287_5_MWE1] L'esatta definizione dei rapporti filogenetici è ostacolata dal fatto che la radiazione dei due maggiori gruppi - quello delle alzavole e quello del germano reale - ebbe luogo in un periodo di tempo relativamente breve nel corso del Pleistocene medio-superiore.
+- [6000981_4_MWE2] Le operazioni di scrutinio per le elezioni regionali avranno inizio lunedì 4 aprile, subito dopo la chiusura della votazione e l'accertamento dei votanti per tutte le consultazioni che hanno avuto luogo; per le elezioni provinciali e comunali, lo scrutinio avrà, invece, inizio alle ore 8 di martedì 5 aprile con precedenza alle elezioni provinciali.
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

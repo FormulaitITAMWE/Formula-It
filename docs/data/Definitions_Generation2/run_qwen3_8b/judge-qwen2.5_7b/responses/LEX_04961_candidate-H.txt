@@ -1,0 +1,5 @@
+SEMANTIC: 0
+ATTESTATION: 0
+LEXICOGRAPHIC: 0
+SUPPORTED: 0
+REASON: La definizione è errata semanticamente, l'espressione "tirala corda" si riferisce a non collaborare o a non fare la propria parte, non a esprimere un giudizio.

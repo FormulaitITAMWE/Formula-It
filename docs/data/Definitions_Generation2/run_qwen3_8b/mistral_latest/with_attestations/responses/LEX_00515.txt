@@ -1,0 +1,4 @@
+DEFINITION: Apriamo a indica l'azione di aprire verso qualcosa o qualcuno, implicando l'inizio di un dialogo o di una relazione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

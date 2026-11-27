@@ -1,0 +1,4 @@
+DEFINITION: Perdere tempo significa dedicare tempo inutilmente o senza scopo a qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

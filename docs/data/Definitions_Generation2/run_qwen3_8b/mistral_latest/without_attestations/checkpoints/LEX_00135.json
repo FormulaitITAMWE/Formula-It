@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00135",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Preposizione che indica una scelta, scegliere tra diverse opzioni.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "8a2ede4c69f4076afeba7400d85a1516966096bc4f192d542b3b6f6606539eab"
+  },
+  "elapsed": 0.9547312710019469,
+  "error": ""
+}

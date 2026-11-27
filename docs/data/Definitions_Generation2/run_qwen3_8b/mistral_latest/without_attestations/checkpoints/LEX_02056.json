@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02056",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Evitare la vergogna significa cercare di non far sentire vergogna a qualcuno.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "f6aecf09d5943dcb84f091bc639a291fb62ffd489fa9cd1f9cc69b31fdddfa52"
+  },
+  "elapsed": 1.1141982709996228,
+  "error": ""
+}

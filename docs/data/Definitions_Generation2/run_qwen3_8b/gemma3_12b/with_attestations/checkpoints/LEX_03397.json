@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03397",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Essere iscritta o partecipare a un campionato, lega o categoria sportiva.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica l'appartenenza di una squadra a un determinato circuito sportivo.",
+    "response_hash": "53b69bbb922008b0dfeed96f4d19aaa0fa5983d98c4371addda861246706ed72"
+  },
+  "elapsed": 51.30206745600299,
+  "error": ""
+}

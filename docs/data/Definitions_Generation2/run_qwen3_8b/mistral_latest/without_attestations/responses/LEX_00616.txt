@@ -1,0 +1,4 @@
+DEFINITION: Il verbo "avere" ha al suo attivo significa possedere o avere qualcosa.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

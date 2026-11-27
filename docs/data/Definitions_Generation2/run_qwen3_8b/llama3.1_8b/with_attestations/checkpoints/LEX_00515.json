@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00515",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo polirematico composto da \"aprire\" e la preposizione \"a\", indicante l'atto di aprire qualcosa in direzione di qualcuno o qualcosa.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "73dbb2011c44aeceec6d4b69950c694d21f906acb0864e04814598c91bc292bf"
+  },
+  "elapsed": 1.3482888399994408,
+  "error": ""
+}

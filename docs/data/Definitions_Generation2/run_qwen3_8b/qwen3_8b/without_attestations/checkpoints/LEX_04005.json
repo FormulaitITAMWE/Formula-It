@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04005",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "portare qualcosa dietro di sé",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "5be2ad0f9a846dbcd41f393259a3400602c44c371589eba36adf94786b100c0d"
+  },
+  "elapsed": 0.7399012809983105,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Attribuire ufficialmente una posizione o condizione a un centro urbano.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione si riferisce all'atto di conferire una qualifica o riconoscimento formale a una città.

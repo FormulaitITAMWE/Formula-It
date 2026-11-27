@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04179",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Provocare danni\" significa causare danni o danneggiare qualcosa, spesso in modo intenzionale o involontario.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "2f57e69797613ecdf3b23189646f9a793500ed015c08c26dea1c7b185f6a8649"
+  },
+  "elapsed": 1.3390148870021221,
+  "error": ""
+}

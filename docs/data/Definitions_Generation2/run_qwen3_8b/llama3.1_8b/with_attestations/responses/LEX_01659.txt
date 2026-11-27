@@ -1,0 +1,4 @@
+DEFINITION: Esprimere la propria opinione o giudizio su qualcuno o qualcosa, indicando chi o cosa si tratta.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

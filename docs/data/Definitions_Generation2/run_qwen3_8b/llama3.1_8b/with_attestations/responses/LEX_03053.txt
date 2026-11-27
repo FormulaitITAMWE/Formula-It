@@ -1,0 +1,4 @@
+DEFINITION: Verbo composto che significa lanciarsi in rete per segnare un gol.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

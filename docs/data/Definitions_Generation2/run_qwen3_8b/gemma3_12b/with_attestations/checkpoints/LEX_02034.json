@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02034",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "espressione figurata che indica qualcosa di irraggiungibile, un'illusione.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Si basa sull'attestazione e sul significato comune di \"chimera\".",
+    "response_hash": "b97d8024cc7f0609f1312780b2b682ab2f2a803ad86b951c79f94dd93c5dc7fe"
+  },
+  "elapsed": 5.220927627000492,
+  "error": ""
+}

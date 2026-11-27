@@ -1,0 +1,4 @@
+DEFINITION: avere un record di imprese o successi.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

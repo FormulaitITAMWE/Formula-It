@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04087",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Afferrare o ricevere verbalmente la parola, assumendo la responsabilità di esporre un argomento o fare un intervento.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Deriva dall'atto fisico di prendere la parola, esteso a un significato figurato di iniziativa verbale.",
+    "response_hash": "a355dd6ed6b6c99ea2668722063a5f2a823e34ac6b1ceb37d4c340c038976627"
+  },
+  "elapsed": 76.65045607999855,
+  "error": ""
+}

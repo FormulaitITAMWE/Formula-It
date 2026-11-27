@@ -1,0 +1,4 @@
+DEFINITION: esprimere disapprovazione o incredulità per l'incapacità di comprendere una situazione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01746",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che introduce una conseguenza o un'azione successiva a una precedente",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "160ea951bc393692851b1d44ef9f98932252f262fcbaaf39cbe1fcb5e2445ed8"
+  },
+  "elapsed": 0.9814583680017677,
+  "error": ""
+}

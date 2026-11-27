@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02788",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione preposizionale che indica una posizione intermedia o un contesto situazionale",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "dba14d63887590ba4c4b2e7d5c7946036ec46eaf2b97cdcd31d7718144b7366f"
+  },
+  "elapsed": 1.066225602000486,
+  "error": ""
+}

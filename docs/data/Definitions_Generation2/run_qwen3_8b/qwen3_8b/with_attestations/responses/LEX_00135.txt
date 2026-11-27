@@ -1,0 +1,4 @@
+DEFINITION: esame che l'utente può scegliere di sostenere
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

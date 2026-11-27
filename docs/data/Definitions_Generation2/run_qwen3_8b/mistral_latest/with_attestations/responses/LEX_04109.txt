@@ -1,0 +1,4 @@
+DEFINITION: Prendere la rivincita significa prendere una rappresaglia o una vendetta.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

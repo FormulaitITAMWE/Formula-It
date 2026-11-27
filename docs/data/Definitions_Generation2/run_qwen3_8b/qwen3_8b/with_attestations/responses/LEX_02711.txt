@@ -1,0 +1,4 @@
+DEFINITION: espressione preposizionale che indica una parte significativa o prevalente di qualcosa
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

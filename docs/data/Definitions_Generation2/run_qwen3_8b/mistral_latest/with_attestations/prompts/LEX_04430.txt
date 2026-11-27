@@ -1,0 +1,47 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: si ritrovò
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-IRV
+FONTI: PARSEME
+
+COMPONENTI:
+1. lemma=si; forma=si; POS=lexinfo:pronoun
+2. lemma=ritrovare; forma=ritrovò; POS=lexinfo:verb
+
+ATTESTAZIONI:
+- [7000709_2_MWE1] Devo dirti una cosa... qualche volta gioco anche al Bingo e se perdo o torno a casa o mi faccio prestare i soldi dalla mia amica... con quel culo che si ritrova, vince sempre e non va mai a casa con meno di 40 euro.
+- [7000656_11_MWE1] Pertanto, sempre più anacronistico risulta ritrovarsi in casa, in Italia, con un ulteriore doppione giacché palesemente ancora più ridondante ed anacronistico risulta il nostro bicameralismo perfetto.
+- [7000870_2_MWE1] Si sono ritrovati molti sindaci delle Amministrazioni comunali del Polesine, invitati dall'assessore Regionale ai Lavori Pubblici Renato CHISSO per una serata di informazioni sui finanziamenti che la Regione Veneto ha in atto per sostenere le opere pubbliche dei Comuni.
+- [6003107_3_MWE1] La gara viene fortemente condizionata da uno scroscio di pioggia caduto proprio durante le prove di qualificazione, cosicché alcuni dei maggiori protagonisti (Fernando Alonso su Renault, Kimi Räikkönen e Juan Pablo Montoya su McLaren) si ritrovano a partire dal fondo della griglia.
+- [0000304_39_MWE1] Per questo motivo, Moro si ritrovò nell'ingrata situazione di dover "armonizzare" realtà apparentemente inconciliabili tra loro.
+- [0000276_51_MWE1] Nel Meridione lo si rinviene sia nell'Appennino lucano e sia nell'Appennino calabro: in Basilicata, lo si ritrova nella Riserva regionale Abetina di Laurenzana e nel versante settentrionale Parco Nazionale del Pollino, associato al faggio; in Calabria lo si rinviene oltre che in Aspromonte, anche sulle Serre calabresi.
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

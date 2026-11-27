@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02174",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione verbale che indica l'atto di compiere qualcosa nel tempo",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "f7670aa5bbd9df73e7c4249d29e8ff5e718c2e3ecccac03abfeb19f6c450fe2f"
+  },
+  "elapsed": 0.9201950799979386,
+  "error": ""
+}

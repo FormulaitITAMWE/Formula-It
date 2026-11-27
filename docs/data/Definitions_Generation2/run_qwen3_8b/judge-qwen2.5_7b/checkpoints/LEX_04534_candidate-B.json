@@ -1,0 +1,28 @@
+{
+  "source_model": "gemma3:12b",
+  "source_condition": "without_attestations",
+  "definition_hash": "7c851d53c288f3e3",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04534",
+    "canonical_form": "se se adombrava",
+    "candidate": "B",
+    "definition": "coprire o oscurare in modo parziale e vago.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 3,
+    "supported_0_3": 3,
+    "total_score_0_12": 11,
+    "operational_A_R_N": "A",
+    "reason": "La definizione è corretta e coerente con l'attestazione, ma non è chiara e autonoma.",
+    "source_model": "gemma3:12b",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.1429,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04534_candidate-B.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04534_candidate-B.txt",
+    "error": ""
+  }
+}

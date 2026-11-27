@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02913",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Espressione che indica che un evento negativo, un incidente, ha causato o determinato una conseguenza.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione si basa sull'analisi delle attestazioni fornite e sulla relazione causale implicita tra \"incidente\" e \"provocato\".",
+    "response_hash": "1900f604fb307cf9f5f6cc263c267cdeb6e9bca672f593d0ec525db880b724c8"
+  },
+  "elapsed": 7.225426075001451,
+  "error": ""
+}

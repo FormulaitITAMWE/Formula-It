@@ -1,0 +1,4 @@
+DEFINITION: indicare che si possiede un certo modo di agire o comportarsi
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

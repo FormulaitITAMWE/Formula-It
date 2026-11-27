@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica la proprietà di un soggetto rispetto a se stesso
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

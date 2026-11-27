@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04350",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "ridurre i margini di un ambito o di un'area di libertà",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "f58249d2653a2595775c4cc58a557a9ac616b5075c89bd664af1350f65d43bf1"
+  },
+  "elapsed": 1.039854318001744,
+  "error": ""
+}

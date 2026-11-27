@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04350",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Ridurre i margini significa ridurre la dimensione o la larghezza di qualcosa, come di un testo o di un documento, per farlo più compatto o più facile da gestire.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "5711bdb8baff4c9dd9e262e038ff253bb66786aaced7b4398efa955e441704bb"
+  },
+  "elapsed": 1.55076635399746,
+  "error": ""
+}

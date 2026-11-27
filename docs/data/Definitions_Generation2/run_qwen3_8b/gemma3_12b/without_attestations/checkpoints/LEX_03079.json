@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03079",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Agendo in modo da permettere o creare disponibilità di spazio.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Deriva dalla combinazione di \"lasciare\" e \"spazio\", riflettendo l'azione di non occupare o di rendere disponibile un'area.",
+    "response_hash": "9d31920ea69695ca9c01b6e40426d8eb80d3d36379c5b4e630c89e3e9c7503ef"
+  },
+  "elapsed": 6.18374151000171,
+  "error": ""
+}

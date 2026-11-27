@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione include "concorso o premio" che non è necessario per "laureatosi vincitore", rendendola un po' eccessiva.

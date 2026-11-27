@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è sostanzialmente corretta ma non copre completamente il contesto, che si riferisce a una situazione specifica piuttosto che a un concetto astratto.

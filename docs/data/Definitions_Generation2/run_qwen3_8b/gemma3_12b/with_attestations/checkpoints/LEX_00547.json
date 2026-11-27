@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00547",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Raggiungere la fase finale di un'elezione, in cui si vota tra i due candidati più votati.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione si riferisce specificamente a una situazione elettorale.",
+    "response_hash": "6b518c3db75142e9d772afa7e11ee1d28dbb9f29efc1216b8c91a7f3bc0bdc06"
+  },
+  "elapsed": 86.74219647199789,
+  "error": ""
+}

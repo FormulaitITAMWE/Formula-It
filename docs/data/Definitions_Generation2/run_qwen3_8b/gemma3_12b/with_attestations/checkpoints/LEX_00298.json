@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00298",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Espressione che indica superamento di un limite, una condizione o una situazione, spesso con implicazione di indifferenza o distacco.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La presenza di \"al\", \"di\" e \"là\" come elementi lessicali distinti, unita all'attestazione fornita, suggerisce un significato di superamento o distacco.",
+    "response_hash": "4a4c0b4bbfe57fa6893faad9eca148fd3455d988eaa59ebf82067e7b6b963805"
+  },
+  "elapsed": 8.883294664999994,
+  "error": ""
+}

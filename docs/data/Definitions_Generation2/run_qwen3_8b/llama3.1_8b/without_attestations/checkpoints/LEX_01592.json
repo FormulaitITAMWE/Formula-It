@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01592",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione che indica la posizione di qualcosa rispetto a qualcos'altro, in particolare la parte anteriore o opposta.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "8be865b46afdd962bb889ff90618fb5b4810925ef5ba4c6537a4e875e61b84b8"
+  },
+  "elapsed": 1.1730824490005034,
+  "error": ""
+}

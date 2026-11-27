@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02116",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "azione di rendere chiaro o di eliminare ambiguità",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "b22189c26587c2d98bdbf0de6ab447ee090e3bc076647b6285813a499d0a9c00"
+  },
+  "elapsed": 1.2759513159980997,
+  "error": ""
+}

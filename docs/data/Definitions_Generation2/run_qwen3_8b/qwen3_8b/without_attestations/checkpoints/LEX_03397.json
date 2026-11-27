@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03397",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere l'idea di essere in servizio o in attività militare",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "cba971c314ad81a5b0fde17bc9b51c41dcdcf1a2efd68ba1fb6538eed27c7566"
+  },
+  "elapsed": 0.9019318909995491,
+  "error": ""
+}

@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione attribuisce un significato diverso dall'espressione originale, che richiede comprensione, non disapprovazione o incredulità.

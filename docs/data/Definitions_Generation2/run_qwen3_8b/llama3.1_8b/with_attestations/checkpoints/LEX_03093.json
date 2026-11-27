@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03093",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Persona laureata che è stata vincitrice di un concorso o di un evento.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "78386b56f5c4e5170769c14558911d72b8fbea5a5af7272b5808e07b345b5296"
+  },
+  "elapsed": 1.1063545229990268,
+  "error": ""
+}

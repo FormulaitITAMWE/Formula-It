@@ -1,0 +1,4 @@
+DEFINITION: Ottenere un risultato positivo dopo essere stati precedentemente sconfitti o svantaggiati.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione si basa sull'analisi dei componenti lessicali e del contesto fornito.

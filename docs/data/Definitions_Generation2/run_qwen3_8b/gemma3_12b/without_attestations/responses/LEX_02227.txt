@@ -1,0 +1,4 @@
+DEFINITION: Agendo in modo da suscitare reazioni o risposte aggressive.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Deriva dall'accostamento di "fare" e "provocazioni", indicando un'azione volta a provocare.

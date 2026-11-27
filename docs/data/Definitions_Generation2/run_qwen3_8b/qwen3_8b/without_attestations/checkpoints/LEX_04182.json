@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04182",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "causare la dimissione di qualcuno",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "b910a670265bd767c7134a713df29270881a0c2ef44e79add9e3d4415b43643e"
+  },
+  "elapsed": 0.8399965500029793,
+  "error": ""
+}

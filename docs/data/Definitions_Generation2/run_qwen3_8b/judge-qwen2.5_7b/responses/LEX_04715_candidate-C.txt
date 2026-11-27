@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è parziale e non cattura l'idea di "sparare a zero" come azione disorganizzata specificamente in una situazione politica negativa.

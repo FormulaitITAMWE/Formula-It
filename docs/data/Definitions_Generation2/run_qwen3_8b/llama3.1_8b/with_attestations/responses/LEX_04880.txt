@@ -1,0 +1,4 @@
+DEFINITION: Espressione idiomatica che significa "tagliare le gambe" in senso figurato, ovvero privare qualcuno di ogni possibilità di uscita o di successo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

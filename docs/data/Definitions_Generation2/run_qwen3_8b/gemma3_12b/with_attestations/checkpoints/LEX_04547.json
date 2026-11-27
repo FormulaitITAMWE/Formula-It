@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04547",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Pronome riflessivo che, in coordinazione con un altro pronome, indica il soggetto dell'azione che compie l'azione espressa dal verbo.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'unica attestazione mostra \"se stesso\" in funzione di complemento oggetto coordinato.",
+    "response_hash": "b09e7a8836877fac73878dc7ce976029bfcb494e31ef7718f5bcf6f50699c21a"
+  },
+  "elapsed": 128.92278146099852,
+  "error": ""
+}

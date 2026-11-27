@@ -1,0 +1,4 @@
+DEFINITION: Il verbo "fatto" indica un atto compiuto nel tempo, con il significato di "avere fatto qualcosa".
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

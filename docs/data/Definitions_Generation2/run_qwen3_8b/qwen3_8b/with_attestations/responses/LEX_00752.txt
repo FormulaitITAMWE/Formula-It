@@ -1,0 +1,4 @@
+DEFINITION: avvicinarsi di qualcuno a qualcosa o a qualcuno, in modo graduale o progressivo
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

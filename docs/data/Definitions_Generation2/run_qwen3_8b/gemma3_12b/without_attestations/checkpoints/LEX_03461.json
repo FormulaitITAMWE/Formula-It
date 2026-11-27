@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03461",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Esprimere orgoglio per qualcosa, manifestando soddisfazione e piacere.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione deriva dall'atto di \"andare\" in una condizione di \"fierezza\" e sottolinea la volontà di esibirla.",
+    "response_hash": "e30186d268e3f18ddcc8450d72d50f70c1cad72ec4263271a10d94cc73f7dd97"
+  },
+  "elapsed": 90.18620690100215,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03564",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Evitare di addormentarsi o di perdere di vista qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica una vigilanza costante.",
+    "response_hash": "b7f0c525bd9ac8c95ba932117f8ec33a9fbbc1eb72995350e9a3043be4d35fec"
+  },
+  "elapsed": 4.153429995996703,
+  "error": ""
+}

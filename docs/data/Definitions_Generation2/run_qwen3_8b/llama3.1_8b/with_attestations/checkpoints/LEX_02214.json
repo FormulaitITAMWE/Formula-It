@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02214",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Fare parte di qualcosa significa essere una componente o un elemento di esso.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "9fb9971e997d28a546c8e6ea50173f1fbd199e9c469510f6529e05a5a8194cef"
+  },
+  "elapsed": 0.8728738390018407,
+  "error": ""
+}

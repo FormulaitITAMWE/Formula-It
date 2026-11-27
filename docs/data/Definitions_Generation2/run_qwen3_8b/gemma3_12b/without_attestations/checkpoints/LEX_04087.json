@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04087",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Afferrare o cogliere una parola, spesso in senso figurato, per comprenderla o ricordarla.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Si basa sulla combinazione dei verbi \"prendere\" e del sostantivo \"parola\".",
+    "response_hash": "9cce90906b7c7621a7a5b03eca3b01dd8beea04260a483db824244080e5f57d0"
+  },
+  "elapsed": 5.226782755999011,
+  "error": ""
+}

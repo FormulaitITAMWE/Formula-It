@@ -1,0 +1,4 @@
+DEFINITION: prendersi responsabilità significa assumere la responsabilità di qualcosa, prendendo decisioni o azioni in relazione ad esso.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

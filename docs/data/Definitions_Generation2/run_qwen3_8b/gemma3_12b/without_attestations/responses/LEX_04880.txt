@@ -1,0 +1,4 @@
+DEFINITION: Impedire a qualcuno di progredire o di avere successo, neutralizzandone le risorse o le capacità.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'espressione è metaforica e si basa sull'immagine di privare qualcuno della capacità di sostenersi.

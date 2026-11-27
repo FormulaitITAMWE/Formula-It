@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 0
+LEXICOGRAPHIC: 1
+SUPPORTED: 0
+REASON: La definizione è errata semanticamente perché "vado" non è un verbo di movimento, ma il presente del verbo "avere". L'espressione "ne vado fiera" implica orgoglio, non movimento.

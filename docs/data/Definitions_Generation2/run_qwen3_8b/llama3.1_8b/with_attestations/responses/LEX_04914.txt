@@ -1,0 +1,4 @@
+DEFINITION: Tempo perso che si riduce grazie all'uso di macchine che facilitano e semplificano il lavoro.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

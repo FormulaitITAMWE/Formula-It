@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02174",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Riuscire a completare un percorso o un compito entro un limite di tempo stabilito; o, in senso figurato, aver concluso un'epoca o un periodo significativo della propria vita.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione assume significati diversi a seconda del contesto, legato sia a performance (sportive) che a considerazioni esistenziali.",
+    "response_hash": "2b467d95351963c70c99bb7554470b422e69f0fa29466edaff53f310aa0e2c2e"
+  },
+  "elapsed": 115.1090779469996,
+  "error": ""
+}

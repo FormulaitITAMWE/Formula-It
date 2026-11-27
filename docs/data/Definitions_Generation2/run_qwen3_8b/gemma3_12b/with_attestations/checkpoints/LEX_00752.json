@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00752",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Avvicinarsi: tendere verso qualcosa o qualcuno, ridurre la distanza.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione si basa sull'analisi delle attestazioni, che mostrano l'uso del verbo in contesti di movimento verso un punto o di assomiglianza concettuale.",
+    "response_hash": "26e5fdc07ab78c3fb093c35fd99af3b85dadece48d4bfe35142dce6234c86777"
+  },
+  "elapsed": 6.973044282996852,
+  "error": ""
+}

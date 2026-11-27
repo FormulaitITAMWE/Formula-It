@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03378",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Esprimo la mia esistenza o il fatto di essere presente fisicamente.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "f34731c4dff357f529ca1aba85874f5a2e1ee931b027c8579a49afb5786b44fc"
+  },
+  "elapsed": 1.01181158899999,
+  "error": ""
+}

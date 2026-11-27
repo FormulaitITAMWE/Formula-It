@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00624",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere di non avere la possibilità o la capacità di fare qualcosa.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "051ee1612e70d1711d3cd59e7b90ac8a7d510610c849ebdff9343e55837b034a"
+  },
+  "elapsed": 1.0383494079978846,
+  "error": ""
+}

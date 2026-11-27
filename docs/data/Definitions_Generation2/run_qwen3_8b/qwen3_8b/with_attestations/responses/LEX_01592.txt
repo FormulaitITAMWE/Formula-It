@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica la posizione reciproca di due entità in direzione opposta
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

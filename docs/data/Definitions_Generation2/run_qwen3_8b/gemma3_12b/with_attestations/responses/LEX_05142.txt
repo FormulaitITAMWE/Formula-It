@@ -1,0 +1,4 @@
+DEFINITION: Esclamazione retorica usata per esprimere incredulità o disappunto verso il comportamento o le decisioni altrui.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione combina un sostantivo (valli) con una preposizione e un verbo all'infinito, creando un'espressione idiomatica.

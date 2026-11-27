@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01783",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Azione di captare o registrare comunicazioni senza autorizzazione.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Deriva dall'azione di \"effettuare\" delle \"intercettazioni\".",
+    "response_hash": "2ad323bbaa26029d3f050efe4eec43befb7c79dc7bdeb4dc7c9560e36de03688"
+  },
+  "elapsed": 71.92766478100384,
+  "error": ""
+}

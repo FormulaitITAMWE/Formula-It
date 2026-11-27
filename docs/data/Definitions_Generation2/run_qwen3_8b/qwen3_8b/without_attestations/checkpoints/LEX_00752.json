@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00752",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "muoversi verso qualcosa o qualcuno",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "6b3f06e6fcaa5b0a32858ff254f7d6761dd7f3b7e176a4060c21b1ce601fc5f9"
+  },
+  "elapsed": 0.8077038070005074,
+  "error": ""
+}

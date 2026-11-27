@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03546",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione polirematica composta da \"non\" (negazione), \"avere\" (verbo) e \"idea\" (sostantivo), che indica mancanza di conoscenza o comprensione su qualcosa.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "Nessuna",
+    "response_hash": "cc232246b6214003bcde7e8f322dca521767599126e23f4bf53826604acec28c"
+  },
+  "elapsed": 1.5781813629982935,
+  "error": ""
+}

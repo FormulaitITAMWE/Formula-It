@@ -1,0 +1,4 @@
+DEFINITION: Cessare di essere in uso, rilevante o attivo in un determinato contesto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Deriva dall'immagine di un attore che abbandona il palcoscenico.

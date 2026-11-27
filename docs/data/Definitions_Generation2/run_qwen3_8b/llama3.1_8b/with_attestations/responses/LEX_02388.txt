@@ -1,0 +1,4 @@
+DEFINITION: Fornire un contributo significa offrire un apporto significativo o essenziale a qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

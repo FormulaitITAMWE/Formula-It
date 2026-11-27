@@ -1,0 +1,4 @@
+DEFINITION: Forma verbale congiuntiva terza persona singolare del verbo "arenare", preceduta dal pronome riflessivo "si".
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Descrizione basata sui componenti lessicali e sulla forma verbale forniti.

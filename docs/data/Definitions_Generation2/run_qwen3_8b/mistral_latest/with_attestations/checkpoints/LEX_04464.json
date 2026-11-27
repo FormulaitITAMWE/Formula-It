@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04464",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Accorgersi significa \"accorgersi di qualcosa\" o \"comprendere qualcosa\".",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione è basata sulle attestazioni fornite, dove \"s'accorgono\" è usato come complemento pronominale di \"accorgersi\".",
+    "response_hash": "084fa772e8d66f49f0245405f9978768840a06589e3da281ea60aedaf6830481"
+  },
+  "elapsed": 2.255050466999819,
+  "error": ""
+}

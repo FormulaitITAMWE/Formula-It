@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04503",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Affrontare e risolvere una situazione o un problema in modo autonomo, cavandosela.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'attestazione mostra un uso in riferimento alla gestione di conseguenze legali o sociali.",
+    "response_hash": "983c6a0a35a378d52b06a2d327b6881e7b9acd03056bc9fb29c495079cd6d5c6"
+  },
+  "elapsed": 5.913771725998231,
+  "error": ""
+}

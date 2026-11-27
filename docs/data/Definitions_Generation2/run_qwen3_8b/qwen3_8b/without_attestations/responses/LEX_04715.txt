@@ -1,0 +1,4 @@
+DEFINITION: esprimere un giudizio negativo estremo su qualcosa
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

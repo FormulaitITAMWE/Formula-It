@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02034",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Una chimera è un essere immaginario composto da parti diverse e incompatibili, come se fosse stato creato artificiosamente.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "3c95720de2a7457fc5580e332d82f301e4f5578173c56e74629aecd22897531f"
+  },
+  "elapsed": 1.218569093001861,
+  "error": ""
+}

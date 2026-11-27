@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02143",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "fare distinzione tra due o più cose",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "eb030433d2c5ac9f685ebedeb379683d00ebed3c9823ca06f0f83160d12ae9a3"
+  },
+  "elapsed": 1.0468650299990259,
+  "error": ""
+}

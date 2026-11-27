@@ -1,0 +1,4 @@
+DEFINITION: Periodo di tempo impiegato in attività improduttive o inutili.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Combinazione di "tempo" (sostantivo) e il participio passato di "perdere", che indica un'azione compiuta sul tempo.

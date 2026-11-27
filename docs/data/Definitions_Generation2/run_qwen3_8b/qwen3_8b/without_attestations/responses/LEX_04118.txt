@@ -1,0 +1,4 @@
+DEFINITION: esprimere formalmente la decisione di smettere di esercitare un incarico
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

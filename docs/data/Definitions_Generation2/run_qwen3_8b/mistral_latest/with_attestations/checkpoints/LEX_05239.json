@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05239",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Vogliamo dirla tutta\" è una espressione polirematica che significa \"vogliamo dire tutto\" o \"vogliamo esprimere tutto\".",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "L'espressione è composta da tre parole: \"vogliamo\" (volere), \"dirla\" (dire) e \"tutta\" (tutto). La forma \"dirla\" è la forma reflexiva di \"dire\", mentre \"tutta\" è la forma femminile del dimostrativo \"tutto\". L'espressione è attestata nella frase \"esatto e sono degli ultra del toro se vogliamo dirla tutta\", dove \"dirla tutta\" è usata per esprimere l'idea di esporre tutto il contenuto di una situazione o di una discussione.",
+    "response_hash": "12f54312ce45338d095e9454fcb4ee300585c456e4dc57be826c5b89708514f1"
+  },
+  "elapsed": 4.0783976720013015,
+  "error": ""
+}

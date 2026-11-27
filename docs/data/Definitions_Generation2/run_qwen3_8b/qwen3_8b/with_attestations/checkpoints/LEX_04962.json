@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04962",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica una scelta o una determinazione fatta senza criterio o senza un motivo specifico",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "7eb94a90d355d2d254dad46c07c4b3db51d7f4ec434f691e81e833aabf813667"
+  },
+  "elapsed": 10.395311878997745,
+  "error": ""
+}

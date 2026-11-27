@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04110",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Assumersi l'onere o la colpa di qualcosa, accettando le conseguenze delle proprie azioni o decisioni.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione implica un atto di accettazione e impegno.",
+    "response_hash": "b88a22ac7cfec032ed3438afeb90ba64513040982d97a68d9702966e22e9c8bd"
+  },
+  "elapsed": 5.0318169919992215,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01475",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere un'idea o un concetto in modo chiaro e comprensibile.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "7f0355dd70bf7be12e392caafa4e11fd4feadf41a49dc65fb4e9e579bc21a7d9"
+  },
+  "elapsed": 0.8816889400004584,
+  "error": ""
+}

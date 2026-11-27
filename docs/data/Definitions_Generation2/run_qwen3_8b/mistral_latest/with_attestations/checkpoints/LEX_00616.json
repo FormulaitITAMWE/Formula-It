@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00616",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Avere al suo attivo significa avere esperienza o attività in qualcosa, come dimostrato dai casi \"Luca Zaia\" e \"Horst Rippert\".",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "50f0684381e9c06fda97b941f010bc233bd5dcdac6a1b99918af3d8949cfa4bd"
+  },
+  "elapsed": 1.5921748479995586,
+  "error": ""
+}

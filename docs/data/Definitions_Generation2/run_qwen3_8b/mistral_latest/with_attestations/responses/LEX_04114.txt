@@ -1,0 +1,4 @@
+DEFINITION: Si preoccupare è un verbo che indica l'atto di occuparsi, preoccuparsi o preoccuparsi di qualcosa, con implicazione di preoccupazione o preoccupazione per qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione è basata su attestazioni che mostrano l'uso del verbo "si preoccupare" per indicare l'atto di occuparsi o preoccuparsi di qualcosa, con implicazione di preoccupazione o preoccupazione per qualcosa.

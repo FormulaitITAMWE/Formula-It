@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00434",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "indicazione di movimento verso un luogo specificato",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "9a2b5f88300fb7e591f29108d9a9777686caa1f37c1b05e0cc9de64bd1fddab7"
+  },
+  "elapsed": 0.7950998509986675,
+  "error": ""
+}

@@ -1,0 +1,28 @@
+{
+  "source_model": "qwen3:8b",
+  "source_condition": "without_attestations",
+  "definition_hash": "2dd815955b69a888",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_03546",
+    "canonical_form": "non ho idea",
+    "candidate": "A",
+    "definition": "espressione che esprime mancanza di conoscenza o di informazioni",
+    "semantic_0_3": 3,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 3,
+    "supported_0_3": 3,
+    "total_score_0_12": 12,
+    "operational_A_R_N": "A",
+    "reason": "Definizione corretta e coerente con le attestazioni fornite.",
+    "source_model": "qwen3:8b",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 0.9808,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_03546_candidate-A.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_03546_candidate-A.txt",
+    "error": ""
+  }
+}

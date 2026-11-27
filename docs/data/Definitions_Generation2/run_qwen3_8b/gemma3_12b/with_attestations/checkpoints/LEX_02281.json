@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02281",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Ottenere mantenimento economico da qualcun altro, spesso in modo non lavorativo.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'attestazione indica un contesto specifico (Accattone che si fa mantenere), ma il significato generale è più ampio.",
+    "response_hash": "a81da9a072b3a0abc3da49e111893af0ecb20cf07fb201e9d269aef1ed751935"
+  },
+  "elapsed": 6.022141335000924,
+  "error": ""
+}

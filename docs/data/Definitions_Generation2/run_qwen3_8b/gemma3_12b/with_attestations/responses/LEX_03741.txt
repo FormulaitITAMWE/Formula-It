@@ -1,0 +1,4 @@
+DEFINITION: Sopportare o subire conseguenze negative, oneri o svantaggi derivanti da una determinata situazione o decisione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica una conseguenza negativa che ricade su un soggetto.

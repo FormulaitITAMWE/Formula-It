@@ -1,0 +1,28 @@
+{
+  "source_model": "gemma3:12b",
+  "source_condition": "without_attestations",
+  "definition_hash": "53aac67d09fa8400",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_01592",
+    "canonical_form": "di fronte",
+    "candidate": "G",
+    "definition": "Avverbiale derivante dalla preposizione \"di\" e dal sostantivo \"fronte\", indica una posizione opposta a quella da cui si guarda o si parte.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 3,
+    "total_score_0_12": 9,
+    "operational_A_R_N": "R",
+    "reason": "La definizione è sostanzialmente corretta ma potrebbe essere più chiara. L'attestazione mostra l'espressione in contesto, ma non è necessariamente un avverbiale.",
+    "source_model": "gemma3:12b",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.4674,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_01592_candidate-G.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_01592_candidate-G.txt",
+    "error": ""
+  }
+}

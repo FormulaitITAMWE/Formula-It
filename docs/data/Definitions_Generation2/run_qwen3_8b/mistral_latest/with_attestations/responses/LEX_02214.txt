@@ -1,0 +1,4 @@
+DEFINITION: "Fare invece parte" è una espressione polirematica che indica l'appartenenza di qualcosa a un determinato gruppo o insieme, in opposizione a qualcosa che non fa parte di esso.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

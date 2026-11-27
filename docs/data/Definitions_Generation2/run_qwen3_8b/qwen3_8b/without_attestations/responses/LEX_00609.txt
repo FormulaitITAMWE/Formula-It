@@ -1,0 +1,4 @@
+DEFINITION: espressione verbale che indica l'azione di avanzare una rivendicazione
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

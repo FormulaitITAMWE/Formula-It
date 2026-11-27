@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04067",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Attribuire un nome a un luogo, persona o cosa, in riferimento alla sua origine o caratteristica.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica l'atto di denominare qualcosa, spesso in relazione a una sua peculiarità o storia.",
+    "response_hash": "7d52b096a41e1438e8640445ff012786931b802743706758f01be2cf592e6765"
+  },
+  "elapsed": 8.111075911998341,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04430",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo che esprime l'azione di ritrovarsi in un luogo o in una situazione.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "aa1dbd3b1c6d7923d060d362c4ec274b34bc74f6aed16d65545f4fbeb1dc9e90"
+  },
+  "elapsed": 1.316666429000179,
+  "error": ""
+}

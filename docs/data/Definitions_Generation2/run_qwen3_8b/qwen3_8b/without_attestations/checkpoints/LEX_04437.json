@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04437",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "Si rivolge è un verbo che indica l'azione di orientare qualcosa verso una direzione o un destinatario.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "5ba95f51551e05ae692cbad3cda0c8510f534ccbf1e4917477888f153ff6f31c"
+  },
+  "elapsed": 1.2468898629995238,
+  "error": ""
+}

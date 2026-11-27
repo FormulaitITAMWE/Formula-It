@@ -1,0 +1,4 @@
+DEFINITION: Prendere in considerazione e accettare una richiesta.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione deriva dalla combinazione del verbo "accogliere" e del sostantivo "richiesta", indicando l'atto di dare seguito a una domanda o istanza.

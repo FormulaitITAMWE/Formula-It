@@ -1,0 +1,53 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente e severo.
+
+Valuti UNA sola definizione di un'espressione polirematica italiana, confrontandola con la forma e con le attestazioni fornite. Non confrontare altre candidate e non citare fonti esterne.
+
+Assegna un intero da 0 a 3 a ciascun criterio, secondo questa scala.
+
+SEMANTIC (correttezza semantica)
+0 = errata; 1 = parzialmente corretta; 2 = sostanzialmente corretta; 3 = corretta.
+
+ATTESTATION (coerenza con le attestazioni)
+0 = contraddice i contesti; 1 = aderenza debole; 2 = coerente; 3 = pienamente coerente con tutti i contesti.
+
+LEXICOGRAPHIC (qualità lessicografica)
+0 = inutilizzabile; 1 = debole; 2 = adeguata; 3 = chiara, autonoma e non circolare.
+Una definizione circolare, che spiega l'espressione ripetendone la parola principale o il lemma (per esempio «mangiare» definito come «azione di mangiare»), riceve al massimo 1.
+
+SUPPORTED (assenza di informazioni non supportate)
+0 = aggiunte gravi; 1 = aggiunte problematiche; 2 = aggiunte minime; 3 = nessuna informazione non supportata dalle attestazioni.
+
+Usa tutta la scala. Il punteggio 3 è riservato a definizioni senza difetti rilevabili: nel dubbio assegna 2. Non dare lo stesso punteggio a tutti i criteri per inerzia.
+
+Rispondi soltanto nei cinque campi richiesti.
+
+USER PROMPT
+===========
+FORMA: arriva perfino a
+
+ATTESTAZIONI:
+- [7000438_18_MWE1] Lynas arriva perfino a dire che la moratoria sulla costruzione di nuove centrali, ora revocata dal governo di Londra, è stata un «errore enorme, per il quale ora la terra sta pagando il prezzo».
+- [7000683_16_MWE1] Poi, con la ricerca in continua evoluzione, si arriverà a produrre idrogeno a costi sempre più convenienti; sono avviate ricerche per produrre idrogeno da batteri e catalizzatori metallici.
+- [7000576_31_MWE1] Domani arriverà qualche "grande" a magnificare le sue doti, a mettere il timbro sulla qualità del prodotto e ciò accrescerà il suo Io davanti alla platea dei cittadini votanti.
+- [7000881_16_MWE2] Sinceramente nell'allora dicembre 2008 tutti i cittadini, esclusa la maggioranza del tempo, aveva nutrito forti dubbi sulla fattibilità dell'intervento proposto e approvato ma non si capisce perché, solo ieri, a carte ormai firmate, si è arrivati a porsi questa domanda.
+- [7000645_3_MWE2] Alle ore 21.00, all'apertura delle porte del Teatro, un grandissimo numero di spettatori, ha cercato di guadagnarsi i posti migliori, arrivando a riempire fino la seconda galleria, tanto che circa 150 persone non sono state ammesse allo spettacolo per ragioni di sicurezza.
+- [7000449_4_MWE1] In entrambi i casi sarebbe opportuno, prima di arrivare a dover rifare tutta la pavimentazione in porfido di ADRIA, intervenire con una stuccatura a base di sabbia e cemento che, per quanto possa essere costosa (ma mai quanto rifare l'intera pavimentazione), risolverebbe il problema.
+
+DEFINIZIONE:
+Arriva perfino a significa arrivare fino a un punto o stato estremo, anche se ciò richiede sforzi o impegni particolari.
+
+Compila esattamente questi cinque campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- REASON deve indicare il difetto principale (oppure "nessun difetto"), massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

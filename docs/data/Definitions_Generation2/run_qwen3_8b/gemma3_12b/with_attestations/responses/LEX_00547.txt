@@ -1,0 +1,4 @@
+DEFINITION: Raggiungere la fase finale di un'elezione, in cui si vota tra i due candidati più votati.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione si riferisce specificamente a una situazione elettorale.

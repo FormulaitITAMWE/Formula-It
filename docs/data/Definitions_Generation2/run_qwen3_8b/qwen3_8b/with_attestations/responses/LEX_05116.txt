@@ -1,0 +1,4 @@
+DEFINITION: provocare un fastidio o una reazione emotiva in qualcuno
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

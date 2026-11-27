@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04110",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Assumere la responsabilità di azioni o decisioni, spesso in un contesto pubblico o formale.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'attestazione mostra l'uso in riferimento a cittadini che si assumono responsabilità pubbliche.",
+    "response_hash": "3a2e005a2b88fb476e8d85a3a316d1a0798c86c6761beb3698b3cdfcd882d25b"
+  },
+  "elapsed": 5.717201128998568,
+  "error": ""
+}

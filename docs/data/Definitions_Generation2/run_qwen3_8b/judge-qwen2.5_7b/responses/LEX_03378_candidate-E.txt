@@ -1,0 +1,5 @@
+SEMANTIC: 3
+ATTESTATION: 2
+LEXICOGRAPHIC: 3
+SUPPORTED: 3
+REASON: La definizione è corretta e chiara, ma non cattura completamente l'uso colloquiale dell'espressione, che implica anche una certa spontaneità o casualità nella comunicazione.

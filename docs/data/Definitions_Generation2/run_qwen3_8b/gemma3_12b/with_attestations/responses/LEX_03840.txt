@@ -1,0 +1,4 @@
+DEFINITION: Espressione con cui si indica che, a parte alcuni aspetti specifici, il resto è conforme a un modello o presenta caratteristiche positive.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione si basa sull'analisi del contesto delle attestazioni fornite, che suggeriscono un significato di generalizzazione positiva dopo aver menzionato delle eccezioni.

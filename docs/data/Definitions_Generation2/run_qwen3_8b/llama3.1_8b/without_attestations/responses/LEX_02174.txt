@@ -1,0 +1,4 @@
+DEFINITION: Esprimere che qualcosa è stato fatto in un momento specifico del passato.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica formata da "raccolta" e "firma" che indica un insieme di firme raccolte.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

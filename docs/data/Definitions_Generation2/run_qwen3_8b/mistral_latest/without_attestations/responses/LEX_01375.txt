@@ -1,0 +1,4 @@
+DEFINITION: Inizio, azione di dare inizio a qualcosa.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

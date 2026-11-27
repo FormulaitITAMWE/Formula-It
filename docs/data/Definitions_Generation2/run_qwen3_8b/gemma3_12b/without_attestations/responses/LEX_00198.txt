@@ -1,0 +1,4 @@
+DEFINITION: Avere compagnia o scorta durante un percorso o un'attività.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Descrive l'azione espressa dal verbo composto.

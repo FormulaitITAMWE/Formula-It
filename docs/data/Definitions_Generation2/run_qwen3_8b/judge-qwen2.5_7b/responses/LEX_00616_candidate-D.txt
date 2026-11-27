@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 0
+REASON: La definizione è parziale e non cattura completamente il significato dell'espressione, che si riferisce a un'azione o un fatto positivo o notevole.

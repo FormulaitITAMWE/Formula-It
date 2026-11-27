@@ -1,0 +1,4 @@
+DEFINITION: esprimere la propria identità o stato di fronte a un interlocutore
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

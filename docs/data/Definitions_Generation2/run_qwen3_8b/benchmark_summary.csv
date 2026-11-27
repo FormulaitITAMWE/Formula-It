@@ -1,0 +1,9 @@
+model,condition,mode,entries_processed,generated,needs_review,errors,mean_confidence,mean_definition_words,mean_seconds_per_entry,total_seconds
+qwen3:8b,with_attestations,test,125,124,1,0,0.93,10.62,2.93,367.41
+qwen3:8b,without_attestations,test,125,124,1,0,0.9236,8.87,3.32,415.01
+llama3.1:8b,with_attestations,test,125,125,0,0,0.9276,12.42,4.25,531.84
+llama3.1:8b,without_attestations,test,125,125,0,0,0.944,10.42,2.46,307.66
+mistral:latest,with_attestations,test,125,125,0,0,0.9748,19.94,2.85,356.25
+mistral:latest,without_attestations,test,125,123,2,0,0.9812,16.95,1.75,218.56
+gemma3:12b,with_attestations,test,125,125,0,0,0.9308,13.14,52.19,6525.23
+gemma3:12b,without_attestations,test,125,125,0,0,0.9392,10.29,51.71,6464.48

@@ -1,0 +1,4 @@
+DEFINITION: esprimere l'idea di non dedicare ulteriore energia o attenzione a qualcosa
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

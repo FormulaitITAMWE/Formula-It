@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03741",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Pagare il prezzo significa effettuare il pagamento di un importo stabilito per un bene o servizio.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "7a79202d50457cc7fe5e1046e21309bf596ba95ac673aada963e7cf9b5008e64"
+  },
+  "elapsed": 1.047855819997494,
+  "error": ""
+}

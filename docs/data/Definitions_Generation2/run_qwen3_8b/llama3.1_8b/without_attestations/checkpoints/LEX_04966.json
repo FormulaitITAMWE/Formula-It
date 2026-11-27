@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04966",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Direzione di sinistra.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "nessuna",
+    "response_hash": "b7805ad3f7f5314fe99c790977a7bcd69c67337509e3c6c952758df5cfa3a52c"
+  },
+  "elapsed": 0.6397757490012737,
+  "error": ""
+}

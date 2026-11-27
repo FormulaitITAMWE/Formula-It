@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02226",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Fare un programma\" significa creare un piano o un progetto, spesso inerente a un'attività politica o aziendale.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "090386033b722a3040f38fc7eacc452a4266fb52f511c0fd8caa2dafeabcba81"
+  },
+  "elapsed": 1.3168618290001177,
+  "error": ""
+}

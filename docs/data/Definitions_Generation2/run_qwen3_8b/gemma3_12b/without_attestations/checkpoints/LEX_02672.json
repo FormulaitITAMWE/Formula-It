@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02672",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Assumere un obbligo o una responsabilità nei confronti di qualcuno o qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Il verbo è formato da \"impegnare\" e il pronome personale \"me\".",
+    "response_hash": "6cb7b6e109ccc54ed3eb44b333c932ada09e80729e436a9de1ff46d4db5cf40d"
+  },
+  "elapsed": 4.631999295001151,
+  "error": ""
+}

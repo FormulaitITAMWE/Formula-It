@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05149",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere la volontà di chiarire una situazione o un rapporto",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "4e256c967eb3c04921b3eb5177b281349939d1a457670383d76fa06a3f99459b"
+  },
+  "elapsed": 1.2609973260005063,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01236",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Ottenere o aggiudicarsi un titolo, un riconoscimento formale o un primato.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione si riferisce all'atto di acquisire un titolo specifico, come quello di campione del mondo o europeo, o un titolo italiano.",
+    "response_hash": "ce1e61696f54ab06e4915debb1ce568d6fdba4944b91184cce5c291ee58a1479"
+  },
+  "elapsed": 8.301704149002035,
+  "error": ""
+}

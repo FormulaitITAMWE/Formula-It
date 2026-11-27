@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01485",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Concedere ufficialmente a una città una nuova qualifica o posizione.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione si riferisce all'attribuzione formale di una condizione o ruolo a un'entità urbana.",
+    "response_hash": "32f0bda0a4a810135553efac3274aa5ba702fe03ead1f47b2658406fe62e1a14"
+  },
+  "elapsed": 5.875623200998234,
+  "error": ""
+}

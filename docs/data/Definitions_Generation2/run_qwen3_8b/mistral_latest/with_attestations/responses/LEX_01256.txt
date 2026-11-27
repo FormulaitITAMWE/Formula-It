@@ -1,0 +1,4 @@
+DEFINITION: Continuare su questa strada significa proseguire sulla stessa via o in un determinato percorso.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

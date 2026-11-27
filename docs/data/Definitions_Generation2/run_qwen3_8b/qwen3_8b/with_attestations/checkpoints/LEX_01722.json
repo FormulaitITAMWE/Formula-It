@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01722",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che indica l'indifferenza o l'ignoranza verso un argomento o una situazione",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "a7cda183fa8d4610fbfa3da256defa15d5ad0e53ec76f89b43f5b5f7dd33f1d9"
+  },
+  "elapsed": 1.7433531610004138,
+  "error": ""
+}

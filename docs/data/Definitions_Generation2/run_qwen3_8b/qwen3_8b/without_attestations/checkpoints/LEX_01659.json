@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01659",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione verbale che indica l'oggetto di un'azione in atto",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "b161f9e74bd33f9850241efe3c0c9efc23e52c9f900fda602eba2e9c7c5d3426"
+  },
+  "elapsed": 0.9833135890003177,
+  "error": ""
+}

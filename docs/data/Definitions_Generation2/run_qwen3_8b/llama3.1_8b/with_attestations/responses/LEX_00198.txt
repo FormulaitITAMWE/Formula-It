@@ -1,0 +1,4 @@
+DEFINITION: Verbo che esprime l'azione di accompagnarsi a qualcuno o qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

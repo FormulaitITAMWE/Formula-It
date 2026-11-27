@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02214",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione verbale in cui due verbi si combinano per indicare un'azione che segue o sostituisce un'altra",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "5dc7e6775ae3ae83351ea47b14706e59891a8e499674dfd7e4bd6b0a3b9de501"
+  },
+  "elapsed": 1.1898091019975254,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04880",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Tagli le gambe è un'espressione polirematica che significa \"ridurre drasticamente le gambe di qualcuno, in particolare attraverso una pratica di tortura o di umiliazione\".",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "a4fdb3126299c4dd9864a04f801c52d78c3a59d0fd8fc847799faca556013254"
+  },
+  "elapsed": 1.5831045459999586,
+  "error": ""
+}

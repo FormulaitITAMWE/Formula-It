@@ -1,0 +1,4 @@
+DEFINITION: Essere iscritta o partecipare a un campionato, lega o categoria sportiva.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica l'appartenenza di una squadra a un determinato circuito sportivo.

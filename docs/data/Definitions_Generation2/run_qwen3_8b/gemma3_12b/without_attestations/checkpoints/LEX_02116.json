@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02116",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Spiegare in modo comprensibile e dettagliato una situazione o un argomento, eliminando ambiguità o incertezze.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione combina il verbo \"fare\" con il sostantivo \"chiarezza\", indicando l'azione di rendere qualcosa chiaro.",
+    "response_hash": "bb7595ac335c703783d681fdab0e87079c51cc7f6db0e96b5430354705903535"
+  },
+  "elapsed": 85.38332451600581,
+  "error": ""
+}

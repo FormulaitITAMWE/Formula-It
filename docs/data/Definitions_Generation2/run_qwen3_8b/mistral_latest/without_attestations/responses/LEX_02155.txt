@@ -1,0 +1,4 @@
+DEFINITION: Simulare, fingere di fare qualcosa che non si sta realmente facendo.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

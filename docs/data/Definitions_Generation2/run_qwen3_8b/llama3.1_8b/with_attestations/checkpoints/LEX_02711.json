@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02711",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione che indica una parte di un insieme considerata di buon qualità o sufficiente.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "4dd5bdbdff0cc0c57aba32144798833d59888923d75655daa602667e3214c6d3"
+  },
+  "elapsed": 1.033809246000601,
+  "error": ""
+}

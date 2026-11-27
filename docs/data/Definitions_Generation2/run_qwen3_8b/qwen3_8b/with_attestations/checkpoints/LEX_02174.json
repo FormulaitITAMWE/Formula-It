@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02174",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espletare un periodo di tempo determinato",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "b093d8f8363562a955d15974140ee946109aa46aeddfc0719007f1088dc3d0ab"
+  },
+  "elapsed": 0.8630959019974398,
+  "error": ""
+}

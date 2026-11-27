@@ -1,0 +1,9 @@
+source_model,source_condition,n_valid,mean_semantic_0_3,mean_attestation_0_3,mean_lexicographic_0_3,mean_supported_0_3,mean_total_score_0_12,share_A,share_R,share_N
+gemma3:12b,with_attestations,125,2.824,2.904,2.84,2.912,11.48,0.904,0.08,0.016
+gemma3:12b,without_attestations,125,2.528,2.728,2.584,2.744,10.584,0.768,0.144,0.088
+llama3.1:8b,with_attestations,125,2.536,2.792,2.576,2.824,10.728,0.808,0.144,0.048
+llama3.1:8b,without_attestations,125,2.232,2.592,2.296,2.536,9.656,0.656,0.168,0.176
+mistral:latest,with_attestations,125,2.44,2.616,2.456,2.616,10.128,0.664,0.28,0.056
+mistral:latest,without_attestations,125,1.896,2.352,1.992,2.152,8.392,0.424,0.272,0.304
+qwen3:8b,with_attestations,125,2.6,2.832,2.608,2.856,10.896,0.84,0.144,0.016
+qwen3:8b,without_attestations,125,2.4,2.728,2.448,2.712,10.288,0.736,0.168,0.096

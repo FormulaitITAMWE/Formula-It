@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "without_attestations",
+  "definition_hash": "9df21d23b2a2262b",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_02226",
+    "canonical_form": "fare un programma",
+    "candidate": "F",
+    "definition": "\"Programma\" è un termine che indica un insieme di istruzioni scritte in un linguaggio di programmazione, che vengono eseguite da un computer per realizzare un determinato compito.",
+    "semantic_0_3": 1,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 1,
+    "supported_0_3": 0,
+    "total_score_0_12": 4,
+    "operational_A_R_N": "N",
+    "reason": "La definizione confonde \"fare un programma\" con il concetto tecnico di \"programma\" come insieme di istruzioni.",
+    "source_model": "mistral:latest",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.2002,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_02226_candidate-F.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_02226_candidate-F.txt",
+    "error": ""
+  }
+}

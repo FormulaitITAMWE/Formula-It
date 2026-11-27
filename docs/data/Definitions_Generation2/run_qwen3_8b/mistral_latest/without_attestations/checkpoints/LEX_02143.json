@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02143",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Fatta distinzione significa \"avere fatto una distinzione, una scelta tra due opzioni o due possibilità.\"",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "fb616a42123cc947d9e5290253c746b4536765ffc11da5bad12f06e458606f09"
+  },
+  "elapsed": 1.224950515999808,
+  "error": ""
+}

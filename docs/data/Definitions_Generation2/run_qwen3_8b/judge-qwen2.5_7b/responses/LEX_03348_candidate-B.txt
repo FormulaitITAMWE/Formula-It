@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è chiara ma presenta un piccolo difetto in quanto "espressione polirematica" non è necessario e potrebbe essere considerato circolare.

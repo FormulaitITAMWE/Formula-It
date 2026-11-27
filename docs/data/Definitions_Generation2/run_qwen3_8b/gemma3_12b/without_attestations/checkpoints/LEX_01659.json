@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01659",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Modo in cui una persona veniva considerata o trattata.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Deriva dall'unione della preposizione \"di\" con il pronome riflessivo \"si\" e il verbo \"trattare\".",
+    "response_hash": "79e02a91d2678f8f0680d5ce39f15384267270c056f54fefcebd1d7e56b30c95"
+  },
+  "elapsed": 5.412596797999868,
+  "error": ""
+}

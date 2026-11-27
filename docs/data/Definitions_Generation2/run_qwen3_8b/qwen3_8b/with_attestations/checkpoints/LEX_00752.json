@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00752",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "avvicinarsi di qualcuno a qualcosa o a qualcuno, in modo graduale o progressivo",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "a971793f4f0692fd921e249c264d82e6a7403b1c402c64de33c0b7af64f1f481"
+  },
+  "elapsed": 1.4413843670008646,
+  "error": ""
+}

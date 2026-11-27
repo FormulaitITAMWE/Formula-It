@@ -1,0 +1,4 @@
+DEFINITION: L'incidente ha causato o potrebbe aver causato l'evento o la situazione che segue.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02174",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Fare il tempo significa raggiungere o superare un limite di tempo stabilito.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "833293e4b94adb3a90e6ee6cd8d7bc39fbdaaa27d4d3e552001b00fc7c5e2409"
+  },
+  "elapsed": 1.1052389999968,
+  "error": ""
+}

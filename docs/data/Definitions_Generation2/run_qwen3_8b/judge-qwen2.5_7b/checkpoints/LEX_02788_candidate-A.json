@@ -1,0 +1,28 @@
+{
+  "source_model": "llama3.1:8b",
+  "source_condition": "with_attestations",
+  "definition_hash": "9cae9570909d4bf9",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_02788",
+    "canonical_form": "in mezzo a",
+    "candidate": "A",
+    "definition": "Espressione polirematica che indica una posizione centrale o intermedia.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 3,
+    "total_score_0_12": 9,
+    "operational_A_R_N": "R",
+    "reason": "La definizione è sostanzialmente corretta ma non specifica completamente il significato dell'espressione, che implica anche una situazione di difficoltà o confusione.",
+    "source_model": "llama3.1:8b",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.3702,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_02788_candidate-A.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_02788_candidate-A.txt",
+    "error": ""
+  }
+}

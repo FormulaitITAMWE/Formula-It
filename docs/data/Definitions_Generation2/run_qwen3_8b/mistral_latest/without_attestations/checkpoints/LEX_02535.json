@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02535",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Espressione polirematica di ringraziamento, composta da \"grazie\" (avverbio di ringraziamento) e \"mille\" (numero indeterminato, usato per enfatizzare l'intensità dell'espressione).",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "5f4f3f34accdab851ac8bec11474571283322f796d114821ae47c48769621ffa"
+  },
+  "elapsed": 1.7738919610019366,
+  "error": ""
+}

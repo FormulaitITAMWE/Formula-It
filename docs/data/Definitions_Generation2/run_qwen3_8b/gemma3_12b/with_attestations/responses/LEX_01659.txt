@@ -1,0 +1,4 @@
+DEFINITION: Espressione impersonale che indica l'argomento, la questione o la persona di cui si sta parlando.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione introduce un riferimento a qualcosa di specifico precedentemente menzionato o implicito.

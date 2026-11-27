@@ -1,0 +1,4 @@
+DEFINITION: esprimere che qualcosa è fatto in modo da essere mantenuto
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

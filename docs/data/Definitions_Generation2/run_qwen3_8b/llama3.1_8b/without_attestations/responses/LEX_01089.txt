@@ -1,0 +1,4 @@
+DEFINITION: Esprimere impegno o entusiasmo per un'attività o un progetto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

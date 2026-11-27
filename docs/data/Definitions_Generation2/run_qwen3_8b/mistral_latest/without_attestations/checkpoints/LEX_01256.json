@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01256",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Continuare su questa strada significa proseguire lungo la stessa via.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione è basata sulla composizione semantica delle parole. DEFINITION: Continuare su questa strada significa proseguire lungo la stessa via.",
+    "response_hash": "99622945ed83a8c334d8d165193374b74270b8c1489fad4ba7fd970bc73c8296"
+  },
+  "elapsed": 1.2487589660013327,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00434",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo composto da \"andare\" e la preposizione \"a\" che esprime destinazione o direzione.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "nessuna",
+    "response_hash": "c3f6a19755360cfdfabb62ff2022660bd6be81fae39c94727bd73ef62d283ab0"
+  },
+  "elapsed": 1.1814555679993646,
+  "error": ""
+}

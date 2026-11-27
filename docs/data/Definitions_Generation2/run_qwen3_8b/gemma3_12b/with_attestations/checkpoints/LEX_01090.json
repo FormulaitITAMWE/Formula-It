@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01090",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Si usa per indicare l'intervento o l'aggiunta di persone o entità a una situazione già in corso, spesso in modo indesiderato o problematico.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'attestazione mostra l'uso in un contesto di lamentela per un'aggiunta inattesa.",
+    "response_hash": "91007fdd7b3261a9ef945badf8d058d99cbfd454ca80423499b540b5c75511a8"
+  },
+  "elapsed": 6.726706914996612,
+  "error": ""
+}

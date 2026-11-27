@@ -1,0 +1,4 @@
+DEFINITION: L'espressione "se stesso" indica la stessa persona o cosa.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Prendere in considerazione e dare seguito a una richiesta.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Descrive l'azione espressa dall'espressione polirematica.

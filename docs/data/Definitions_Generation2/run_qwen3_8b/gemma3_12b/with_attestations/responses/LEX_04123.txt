@@ -1,0 +1,4 @@
+DEFINITION: Manifestarsi, comparire, mostrarsi in una determinata situazione o condizione; presentarsi anche come soggetto a un'azione o a una scelta.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione assume diverse sfumature contestuali, che vanno dalla semplice comparizione fisica alla presentazione di una condizione o di una candidatura.

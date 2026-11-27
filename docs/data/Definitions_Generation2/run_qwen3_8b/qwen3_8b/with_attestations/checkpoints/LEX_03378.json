@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03378",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione per indicare di farsi notare o di prendere contatto con qualcuno",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "8dd839120ac6e4a6ef1725430b0844de97545d7ef6e33eb2408c09393b82fb75"
+  },
+  "elapsed": 1.349509047002357,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Formula prefissata che indica un ringraziamento o un riconoscimento per un'azione o un contributo ricevuto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione mostra l'uso in un contesto di apprezzamento per elementi che hanno portato a una comprensione.

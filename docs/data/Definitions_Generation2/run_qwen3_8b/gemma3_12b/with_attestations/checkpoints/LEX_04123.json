@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04123",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Manifestarsi, comparire, mostrarsi in una determinata situazione o condizione; presentarsi anche come soggetto a un'azione o a una scelta.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione assume diverse sfumature contestuali, che vanno dalla semplice comparizione fisica alla presentazione di una condizione o di una candidatura.",
+    "response_hash": "058532f92829800e5d4d5abcfc1a372c36189440c0b67304e5a2bf2056222cb1"
+  },
+  "elapsed": 7.388096955000947,
+  "error": ""
+}

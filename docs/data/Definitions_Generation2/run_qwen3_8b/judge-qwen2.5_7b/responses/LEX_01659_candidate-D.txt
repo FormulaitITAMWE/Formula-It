@@ -1,0 +1,5 @@
+SEMANTIC: 0
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 0
+REASON: La definizione è errata semanticamente, poiché "di chi si trattava" si riferisce a identificare o specificare la persona o cosa a cui si fa riferimento, non a esprimere un'opinione.

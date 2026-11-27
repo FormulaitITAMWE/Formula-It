@@ -1,0 +1,6 @@
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Definizione basata sui componenti forniti.
+DEFINITION: Preposizione che indica la posizione di qualcosa in mezzo a qualcosa.
+Esempio: "Il libro è in mezzo alla tavola."
+In questo caso, "in" indica la posizione del libro in mezzo alla tavola, mentre "mezzo" indica la posizione centrale. "Al" è una forma fusa della preposizione "a" e dell'articolo determinativo "il", che qui funge da complemento di "mezzo".

@@ -1,0 +1,4 @@
+DEFINITION: azione di annunciare l'uscita di nuove versioni di un prodotto
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

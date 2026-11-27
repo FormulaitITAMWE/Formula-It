@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04534",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo che indica l'atto di ombreggiare o coprire qualcosa con la propria ombra.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "2ee291f8a7975b6a96f5ff2753eaeb343fdd14b3d492ba85750dbb710c129896"
+  },
+  "elapsed": 1.0327691639977274,
+  "error": ""
+}

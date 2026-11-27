@@ -1,0 +1,4 @@
+DEFINITION: ridurre i margini di un ambito o di un'area di libertà
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica superamento di un limite, una condizione o una situazione, spesso con implicazione di indifferenza o distacco.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La presenza di "al", "di" e "là" come elementi lessicali distinti, unita all'attestazione fornita, suggerisce un significato di superamento o distacco.

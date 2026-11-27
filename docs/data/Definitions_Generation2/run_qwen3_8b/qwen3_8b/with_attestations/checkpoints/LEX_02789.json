@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02789",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione preposizionale che indica un contesto o un ambiente",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "50c711e6c8da3d17160c5ba051d7965fa730ebad920de9a97ec14bf707f81723"
+  },
+  "elapsed": 1.1884634870002628,
+  "error": ""
+}

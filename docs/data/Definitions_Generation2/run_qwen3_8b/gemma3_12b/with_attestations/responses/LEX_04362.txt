@@ -1,0 +1,4 @@
+DEFINITION: Rifiutarsi di fornire informazioni o di collaborare, opporsi attivamente.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Deriva dall'atto di rifiutare, con implicazione di un comportamento attivo e deliberato.

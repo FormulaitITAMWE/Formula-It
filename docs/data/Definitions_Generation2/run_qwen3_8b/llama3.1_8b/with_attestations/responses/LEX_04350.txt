@@ -1,0 +1,4 @@
+DEFINITION: Ridurre i margini significa ridurre la libertà o l'autonomia di qualcosa o qualcuno.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Negare o respingere una affermazione o una proposta.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

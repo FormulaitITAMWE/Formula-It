@@ -1,0 +1,4 @@
+DEFINITION: "Fornire" significa "offrire qualcosa, fornire un servizio o un aiuto".
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Esprimere che qualcosa è ampiamente accettato o diffuso.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica qualcosa di usuale e in voga.

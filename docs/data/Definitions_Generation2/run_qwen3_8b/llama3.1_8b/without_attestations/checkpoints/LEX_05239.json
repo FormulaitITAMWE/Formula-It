@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05239",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione polirematica che significa esprimere un'opinione sincera e totale.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "5992e48d6202a530d5de90040f39f4cf36d087a39b3070f07a2e45cc999187b7"
+  },
+  "elapsed": 0.9982540759992844,
+  "error": ""
+}

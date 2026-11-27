@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04449",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Espressione volgare che indica qualcosa di fastidioso o irritante.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "Il significato è deducibile dal contesto dell'attestazione e dalla connotazione negativa del termine \"cazzo\".",
+    "response_hash": "e98b391ed3180ff9086cdce02d8a7d8e3781793750544c8f7e02ad105875f3b6"
+  },
+  "elapsed": 63.06453435200092,
+  "error": ""
+}

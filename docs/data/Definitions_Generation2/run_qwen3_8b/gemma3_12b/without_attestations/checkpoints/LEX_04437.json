@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04437",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Dire qualcosa o fare qualcosa indirizzato a una persona o a un gruppo.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Descrive l'azione espressa dalla combinazione dei due elementi lessicali.",
+    "response_hash": "92131b366504ab4c594d8f97ed2d34d6b9632f0d9f4348cfecc260211fdb4d61"
+  },
+  "elapsed": 69.54413464800018,
+  "error": ""
+}

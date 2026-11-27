@@ -1,0 +1,4 @@
+DEFINITION: Verbo polirematico composto da "aprire" e la preposizione "a", indicante l'atto di aprire qualcosa in direzione di qualcuno o qualcosa.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

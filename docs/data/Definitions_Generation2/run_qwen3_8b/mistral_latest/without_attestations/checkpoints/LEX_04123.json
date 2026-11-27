@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04123",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Presentarsi significa presentarsi in una determinata situazione, ad esempio in un'udienza o in un'intervista, con l'intenzione di essere visti o ascoltati.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "abf911fcaf176544a6de1ba692c67ade5e0502c39bccafb48d7d1b54d6f2b0fc"
+  },
+  "elapsed": 1.4950519259982684,
+  "error": ""
+}

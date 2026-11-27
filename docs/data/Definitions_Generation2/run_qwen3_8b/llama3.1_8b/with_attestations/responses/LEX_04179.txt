@@ -1,0 +1,4 @@
+DEFINITION: Provocare danni significa causare un danno o un pregiudizio a qualcosa o qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

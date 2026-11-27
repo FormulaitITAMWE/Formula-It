@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01054",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere un atto di scusa per un'azione ritenuta inopportuna o impropria",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "e9dcb62b85e798c804783f5b5297ad639a480c73acd98b2b1ea453edc07c5987"
+  },
+  "elapsed": 1.1716433110013895,
+  "error": ""
+}

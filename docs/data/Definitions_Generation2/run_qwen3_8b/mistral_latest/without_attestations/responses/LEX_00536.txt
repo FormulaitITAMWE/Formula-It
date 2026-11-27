@@ -1,0 +1,4 @@
+DEFINITION: Si arenasse è l'azione di essere imbavagliato o intrappolato nel sabbia.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

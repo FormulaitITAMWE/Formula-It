@@ -1,0 +1,28 @@
+{
+  "source_model": "qwen3:8b",
+  "source_condition": "without_attestations",
+  "definition_hash": "146493129dc08c01",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04350",
+    "canonical_form": "ridotto i margini",
+    "candidate": "F",
+    "definition": "ridurre i margini è un'azione di diminuire la distanza tra elementi o di restringere gli spazi disponibili",
+    "semantic_0_3": 2,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 2,
+    "total_score_0_12": 8,
+    "operational_A_R_N": "R",
+    "reason": "La definizione è chiara ma non cattura completamente il significato specifico dell'espressione \"ridurre i margini\" nel contesto fornito.",
+    "source_model": "qwen3:8b",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.2791,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04350_candidate-F.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04350_candidate-F.txt",
+    "error": ""
+  }
+}

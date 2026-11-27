@@ -1,0 +1,4 @@
+DEFINITION: avere un impatto ridotto o limitato
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

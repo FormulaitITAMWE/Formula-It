@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03950",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Nessuna definizione autonoma e breve possibile per il termine \"pluralia tantum\" in italiano, poiché si riferisce a una categoria grammaticale di parole che non hanno forma singolare.",
+    "status": "needs_review",
+    "confidence": 0.0,
+    "notes": "La definizione richiede un approccio differente rispetto ai termini singoli.",
+    "response_hash": "44d0d5f652868d2a9e01bc0c18cecbb56eb0721eba07b59e24fedfa2b4df58d6"
+  },
+  "elapsed": 1.9049057570009609,
+  "error": ""
+}

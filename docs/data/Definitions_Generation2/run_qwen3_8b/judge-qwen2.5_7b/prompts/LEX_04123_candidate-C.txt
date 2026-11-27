@@ -1,0 +1,53 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente e severo.
+
+Valuti UNA sola definizione di un'espressione polirematica italiana, confrontandola con la forma e con le attestazioni fornite. Non confrontare altre candidate e non citare fonti esterne.
+
+Assegna un intero da 0 a 3 a ciascun criterio, secondo questa scala.
+
+SEMANTIC (correttezza semantica)
+0 = errata; 1 = parzialmente corretta; 2 = sostanzialmente corretta; 3 = corretta.
+
+ATTESTATION (coerenza con le attestazioni)
+0 = contraddice i contesti; 1 = aderenza debole; 2 = coerente; 3 = pienamente coerente con tutti i contesti.
+
+LEXICOGRAPHIC (qualità lessicografica)
+0 = inutilizzabile; 1 = debole; 2 = adeguata; 3 = chiara, autonoma e non circolare.
+Una definizione circolare, che spiega l'espressione ripetendone la parola principale o il lemma (per esempio «mangiare» definito come «azione di mangiare»), riceve al massimo 1.
+
+SUPPORTED (assenza di informazioni non supportate)
+0 = aggiunte gravi; 1 = aggiunte problematiche; 2 = aggiunte minime; 3 = nessuna informazione non supportata dalle attestazioni.
+
+Usa tutta la scala. Il punteggio 3 è riservato a definizioni senza difetti rilevabili: nel dubbio assegna 2. Non dare lo stesso punteggio a tutti i criteri per inerzia.
+
+Rispondi soltanto nei cinque campi richiesti.
+
+USER PROMPT
+===========
+FORMA: presentarsi
+
+ATTESTAZIONI:
+- [0000273_14_MWE1] La convenzione era quella di usare il cognome per la denominazione delle scoperte, tranne nel caso dei diritti d'autore o quando una derivazione (come nel caso di Amerigo "Vespucci" potesse presentarsi problematica).
+- [7000850_1_MWE1] Tutti gli assessori si sono presentati e hanno riportato il loro impegno nella scuderia del signor Sindaco, che li ha definiti scherzosamente "Cavalli da Corsa" elogiandone l'impegno e la dedizione di ognuno nei loro compiti.
+- [7000873_60_MWE2] Vorrei raccontarvi un'altra situazione, quando vanno in ospedale non si curano per niente di lavarsi... se avete qualche infermiera amica o medico chiedete come si presentano, soprattutto i piedi, in sala parto.
+- [0000273_18_MWE1] Prima del contatto con gli europei, i nativi del Nord America si presentavano suddivisi in diverse realtà, che andavano da piccole tribù formate da alcuni nuclei familiari a veri e propri grandi imperi.
+- [7000601_3_MWE1] Allo stesso modo, al momento della sua candidatura Fabio aveva detto che se si fosse presentato un candidato capace di fare da catalizzatore per forze nuove, lui avrebbe ritirato la sua di candidatura.
+- [6004453_8_MWE1] Qualche giorno dopo, la Costova si presenta in questura, dicendo di voler regolarizzare la propria posizione in Italia, in quanto ora ha una casa e un marito italiano, facendo riferimento a Milano.
+
+DEFINIZIONE:
+Manifestarsi, comparire, mostrarsi in una determinata situazione o condizione; presentarsi anche come soggetto a un'azione o a una scelta.
+
+Compila esattamente questi cinque campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- REASON deve indicare il difetto principale (oppure "nessun difetto"), massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

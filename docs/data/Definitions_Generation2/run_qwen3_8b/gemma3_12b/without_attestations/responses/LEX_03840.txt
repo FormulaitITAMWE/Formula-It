@@ -1,0 +1,4 @@
+DEFINITION: Per indicare la parte rimanente o ciò che non è stato specificato.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'analisi dei componenti lessicali permette di ricostruire il significato dell'espressione.

@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è coerente con il significato dell'espressione, ma non esaurisce completamente il concetto originale. L'espressione si riferisce specificamente al sonno, mentre la definizione è più generale.

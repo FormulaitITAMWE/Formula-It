@@ -1,0 +1,4 @@
+DEFINITION: Forma verbale di terza persona singolare dell'indicativo presente del verbo sottoporre, preceduta dal pronome riflessivo si.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Descrizione basata sui componenti lessicali e sulla loro combinazione.

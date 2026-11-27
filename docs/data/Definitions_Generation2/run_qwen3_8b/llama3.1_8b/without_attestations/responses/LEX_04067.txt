@@ -1,0 +1,4 @@
+DEFINITION: Prendere il nome significa assumere un ruolo o un titolo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

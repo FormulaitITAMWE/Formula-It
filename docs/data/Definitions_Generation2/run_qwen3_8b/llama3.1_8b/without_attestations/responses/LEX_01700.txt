@@ -1,0 +1,4 @@
+DEFINITION: Esprimere soddisfazione per qualcosa o qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

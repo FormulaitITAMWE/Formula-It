@@ -1,0 +1,4 @@
+DEFINITION: esortare qualcuno a fare la propria parte in un compito o situazione.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01089",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"ci siamo messi in gioco\" significa \"ci siamo metti in una situazione di gioco\" o \"ci siamo metti in una situazione di competizione\". In questo contesto, \"ci\" è un pronomine riferito a sé stessi, \"messi\" è il passato di \"mettere\", \"in\" è un preposizione che indica la posizione o la direzione, e \"gioco\" è un nome che indica una competizione o un divertimento.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna DEFINITION: \"ci siamo messi in gioco\" significa \"ci siamo metti in una situazione di gioco\" o \"ci siamo metti in una situazione di competizione\". In questo contesto, \"ci\" è un pronomine riferito a sé stessi, \"messi\" è il passato di \"mettere\", \"in\" è un preposizione che indica la posizione o la direzione, e \"gioco\" è un nome che indica una competizione o un divertimento.",
+    "response_hash": "8efad7d14e898039eef0f72ca204fe418ba153a007a7648e33024fb0b4fcbfe1"
+  },
+  "elapsed": 2.7404253919994517,
+  "error": ""
+}

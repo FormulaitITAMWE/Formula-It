@@ -1,0 +1,49 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente e severo.
+
+Valuti UNA sola definizione di un'espressione polirematica italiana, confrontandola con la forma e con le attestazioni fornite. Non confrontare altre candidate e non citare fonti esterne.
+
+Assegna un intero da 0 a 3 a ciascun criterio, secondo questa scala.
+
+SEMANTIC (correttezza semantica)
+0 = errata; 1 = parzialmente corretta; 2 = sostanzialmente corretta; 3 = corretta.
+
+ATTESTATION (coerenza con le attestazioni)
+0 = contraddice i contesti; 1 = aderenza debole; 2 = coerente; 3 = pienamente coerente con tutti i contesti.
+
+LEXICOGRAPHIC (qualità lessicografica)
+0 = inutilizzabile; 1 = debole; 2 = adeguata; 3 = chiara, autonoma e non circolare.
+Una definizione circolare, che spiega l'espressione ripetendone la parola principale o il lemma (per esempio «mangiare» definito come «azione di mangiare»), riceve al massimo 1.
+
+SUPPORTED (assenza di informazioni non supportate)
+0 = aggiunte gravi; 1 = aggiunte problematiche; 2 = aggiunte minime; 3 = nessuna informazione non supportata dalle attestazioni.
+
+Usa tutta la scala. Il punteggio 3 è riservato a definizioni senza difetti rilevabili: nel dubbio assegna 2. Non dare lo stesso punteggio a tutti i criteri per inerzia.
+
+Rispondi soltanto nei cinque campi richiesti.
+
+USER PROMPT
+===========
+FORMA: fare rifornimento
+
+ATTESTAZIONI:
+- [6001622_4_MWE1] In questa situazione di safety car alcuni piloti riescono a fare rifornimento e altri no, ma se a prima vista ciò sembra avvantaggiare Fernando Alonso nella rimonta su Räikkönen, in realtà il pilota della Renault patisce il traffico in pista mentre Räikkönen può ricostruire il vantaggio perduto e rifornire a sua volta senza perdere la posizione.
+- [6001652_7_MWE1] Durante la procedura di uscita, la gran parte dei piloti riesce a fare l'ultimo di rifornimento ma essendo il box della McLaren occupato da Räikkönen, Montoya deve aspettare un giro cosicché si trova a uscire dai box dopo il proprio "pit-stop" proprio mentre sfila il serpentone delle vetture guidate dalla "safety-car" e il semaforo della corsia box è rosso.
+
+DEFINIZIONE:
+Fare rifornimento significa effettuare la procedura di ricarica del carburante della vettura durante una gara.
+
+Compila esattamente questi cinque campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- REASON deve indicare il difetto principale (oppure "nessun difetto"), massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

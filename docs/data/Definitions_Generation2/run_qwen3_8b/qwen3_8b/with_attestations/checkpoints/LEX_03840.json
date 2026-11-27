@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03840",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che introduce una limitazione a una caratteristica o a una descrizione",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "5a989296dce14d89e1c503768b2a733e213fb31b640f93100440bdfc717dafcd"
+  },
+  "elapsed": 1.0577504519969807,
+  "error": ""
+}

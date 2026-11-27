@@ -1,0 +1,4 @@
+DEFINITION: Esprimere la propria presenza o attività in un contesto.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

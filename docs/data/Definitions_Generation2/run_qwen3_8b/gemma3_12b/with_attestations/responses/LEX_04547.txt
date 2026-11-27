@@ -1,0 +1,4 @@
+DEFINITION: Pronome riflessivo che, in coordinazione con un altro pronome, indica il soggetto dell'azione che compie l'azione espressa dal verbo.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'unica attestazione mostra "se stesso" in funzione di complemento oggetto coordinato.

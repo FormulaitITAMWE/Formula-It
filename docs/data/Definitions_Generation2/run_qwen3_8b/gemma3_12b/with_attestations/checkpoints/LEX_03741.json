@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03741",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Sopportare o subire conseguenze negative, oneri o svantaggi derivanti da una determinata situazione o decisione.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica una conseguenza negativa che ricade su un soggetto.",
+    "response_hash": "a5de2ee23d1d52525fece75ec1f658f0a024cee875a7f007572bb099f9e15d0a"
+  },
+  "elapsed": 8.790254262999952,
+  "error": ""
+}

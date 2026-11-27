@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05126",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "terminare una rappresentazione teatrale o un'azione simbolica.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "33ab13d55464f8e0d60de9d5e90631147846b64e6cf4b9f1a7f62c5c2213bb00"
+  },
+  "elapsed": 0.9305309369992756,
+  "error": ""
+}

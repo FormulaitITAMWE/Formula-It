@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04109",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "azione di prendere una rivincita in modo determinato",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "d817df9e7fb61803d8967466aeff20df5f655c9aebe4615813d6374ca98a3129"
+  },
+  "elapsed": 0.9281383840025228,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04366",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Rilasciare versioni significa distribuire aggiornamenti o nuove edizioni di un software.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "5777bfc8181fc46ca86a1ea0ff65dbbb969894d3627392a3b402de32716ff4d9"
+  },
+  "elapsed": 1.1103539620016818,
+  "error": ""
+}

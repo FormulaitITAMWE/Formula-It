@@ -1,0 +1,4 @@
+DEFINITION: Prendersi troppo sul serio significa essere eccessivamente serio o preoccupato per qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

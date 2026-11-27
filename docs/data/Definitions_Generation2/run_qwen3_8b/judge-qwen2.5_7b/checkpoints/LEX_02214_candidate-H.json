@@ -1,0 +1,28 @@
+{
+  "source_model": "qwen3:8b",
+  "source_condition": "without_attestations",
+  "definition_hash": "1288998d7517be07",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_02214",
+    "canonical_form": "fanno invece parte",
+    "candidate": "H",
+    "definition": "espressione verbale in cui due verbi si combinano per indicare un'azione che segue o sostituisce un'altra",
+    "semantic_0_3": 1,
+    "attestation_0_3": 0,
+    "lexicographic_0_3": 1,
+    "supported_0_3": 0,
+    "total_score_0_12": 2,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è parziale e circolare, non spiega il significato dell'espressione.",
+    "source_model": "qwen3:8b",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.1055,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_02214_candidate-H.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_02214_candidate-H.txt",
+    "error": ""
+  }
+}

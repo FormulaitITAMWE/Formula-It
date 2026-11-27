@@ -1,0 +1,4 @@
+DEFINITION: L'espressione "dare esami" indica l'atto di amministrare un esame a qualcuno.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

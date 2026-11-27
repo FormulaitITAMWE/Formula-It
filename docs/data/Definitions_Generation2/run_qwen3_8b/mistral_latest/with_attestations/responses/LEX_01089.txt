@@ -1,0 +1,4 @@
+DEFINITION: "ci siamo messi in gioco" significa "ci siamo impegnati in qualcosa, come una partita o un gioco, per conto nostro.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

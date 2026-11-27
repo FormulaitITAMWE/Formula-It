@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02711",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"In buono parte\" è un espressione polirematica che indica una quantità o una percentuale significativa ma non esatta di qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è attestata nel lessico italiano e indica una quantità significativa ma non esatta di qualcosa.",
+    "response_hash": "05700b6c53eb06c4b21c51e54f71cb4232efd7a895a0178f6ad768b7691c7079"
+  },
+  "elapsed": 1.8224379850034893,
+  "error": ""
+}

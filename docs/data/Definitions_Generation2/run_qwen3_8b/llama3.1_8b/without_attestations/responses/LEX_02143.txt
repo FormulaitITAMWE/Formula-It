@@ -1,0 +1,4 @@
+DEFINITION: Fattare una distinzione significa fare una distinzione, cioè creare una differenza tra due o più cose.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

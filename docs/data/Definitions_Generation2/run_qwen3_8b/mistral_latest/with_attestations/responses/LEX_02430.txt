@@ -1,0 +1,4 @@
+DEFINITION: Adverbio che indica una deviazione o un allontanamento dal tema discusso.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Attestato nella frase "mh diciamo va un po' più fuori tema".

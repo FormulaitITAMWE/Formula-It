@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è corretta ma non copre completamente il significato originale dell'espressione, che implica anche una certa fretta o urgenza.

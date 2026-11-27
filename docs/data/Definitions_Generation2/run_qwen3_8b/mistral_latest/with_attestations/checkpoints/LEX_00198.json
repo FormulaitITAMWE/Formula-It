@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00198",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Si accompagna indica l'azione di seguire o essere accompagnato da qualcuno o qualcosa, in particolare in contesti in cui si implica una relazione stretta o un legame.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "1ef16d3a5ae08ee80759a63edf9ceb50cc14a17ddf2601bea8d22081d4748c29"
+  },
+  "elapsed": 1.7599354469966784,
+  "error": ""
+}

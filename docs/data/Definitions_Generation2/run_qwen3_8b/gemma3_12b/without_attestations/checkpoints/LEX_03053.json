@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03053",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Afferrare o catturare qualcuno in modo improvviso e inaspettato, spesso con l'intento di ingannarlo o sfruttarlo.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione metaforicamente richiama l'azione di pescare con una rete.",
+    "response_hash": "f4b781d423755ea5894b4a9754f704198ad027d996daab353008afd5e1ebe7d3"
+  },
+  "elapsed": 7.068480960995657,
+  "error": ""
+}

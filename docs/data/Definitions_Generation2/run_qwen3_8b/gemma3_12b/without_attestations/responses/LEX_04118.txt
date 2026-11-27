@@ -1,0 +1,4 @@
+DEFINITION: Formalmente comunicato l'intenzione di lasciare un incarico o una posizione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Espressione polirematica che indica l'atto di rassegnare le dimissioni.

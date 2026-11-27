@@ -1,0 +1,4 @@
+DEFINITION: Esprimere di essere disponibile o attivo.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

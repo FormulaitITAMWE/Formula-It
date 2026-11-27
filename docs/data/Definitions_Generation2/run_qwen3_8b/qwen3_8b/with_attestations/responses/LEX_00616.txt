@@ -1,0 +1,4 @@
+DEFINITION: indicare il possesso di un record o di un risultato ottenuto
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

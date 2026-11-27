@@ -1,0 +1,28 @@
+{
+  "source_model": "gemma3:12b",
+  "source_condition": "with_attestations",
+  "definition_hash": "e1b5ee7abeb095b4",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04880",
+    "canonical_form": "tagli le gambe",
+    "candidate": "D",
+    "definition": "Impedire a qualcosa o qualcuno di continuare o di avere successo, privandolo delle risorse necessarie.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 2,
+    "total_score_0_12": 8,
+    "operational_A_R_N": "R",
+    "reason": "La definizione è generale e non cattura completamente l'idea di \"tagliare le gambe\", che implica un'azione più drastica e immediata.",
+    "source_model": "gemma3:12b",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.3699,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04880_candidate-D.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04880_candidate-D.txt",
+    "error": ""
+  }
+}

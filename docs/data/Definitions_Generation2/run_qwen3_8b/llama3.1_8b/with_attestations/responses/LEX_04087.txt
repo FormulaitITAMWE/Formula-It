@@ -1,0 +1,4 @@
+DEFINITION: Verbo composto da "prendere" e "la parola", che significa assumere la parola in un discorso o una discussione.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: nessuna

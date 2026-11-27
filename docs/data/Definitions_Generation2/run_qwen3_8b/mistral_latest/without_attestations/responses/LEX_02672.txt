@@ -1,0 +1,4 @@
+DEFINITION: Impegnare si riferisce a prendere un impegno o un compromesso, impegnandosi a fare qualcosa.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

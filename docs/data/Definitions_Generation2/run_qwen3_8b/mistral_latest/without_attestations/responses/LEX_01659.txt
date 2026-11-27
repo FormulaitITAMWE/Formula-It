@@ -1,0 +1,4 @@
+DEFINITION: Trattare di qualcosa significa discutere o gestire una determinata materia.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

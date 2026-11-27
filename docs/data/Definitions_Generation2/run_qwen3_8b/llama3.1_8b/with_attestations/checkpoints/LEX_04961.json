@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04961",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "esortare qualcuno a fare la propria parte in un compito o situazione.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "8530368f4f8f93aeeb50a1e8588fed6ef604359b44ca8c421cd3361c461d02ac"
+  },
+  "elapsed": 1.0099685690001934,
+  "error": ""
+}

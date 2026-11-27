@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00515",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Apriamo a indica l'azione di aprire verso qualcosa o qualcuno, implicando l'inizio di un dialogo o di una relazione.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "57305aca6d3d6209e9eb0d5be8ca4d12c293d767b7a21be1cd38d70c726893a5"
+  },
+  "elapsed": 1.372379517997615,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04706",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "si sottoponeva a una richiesta o a un'azione da parte di qualcun altro",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "5b1c0c70d9276f16eb5c19fb5728e0923e3f7476f6be5b18b1cd1c7c38b38255"
+  },
+  "elapsed": 1.0357364499977848,
+  "error": ""
+}

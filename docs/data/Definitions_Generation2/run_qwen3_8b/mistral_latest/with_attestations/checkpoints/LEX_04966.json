@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04966",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Verbo che indica l'azione di spostare o sollevarsi con una forza laterale a sinistra.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione \"tira di sinistro\" è un MWE (Multi-Word Expression) che non ha un significato letterale, ma implica un movimento laterale a sinistra.",
+    "response_hash": "5168d4f9e56485d8a806b6cd893e45f9b925186fd650b37a1fa1d30116ceca7f"
+  },
+  "elapsed": 1.8846324639998784,
+  "error": ""
+}

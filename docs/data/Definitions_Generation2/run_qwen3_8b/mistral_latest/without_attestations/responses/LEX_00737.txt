@@ -1,0 +1,4 @@
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Definizione basata sui componenti forniti.
+DEFINITION: Avete un' idea significa avere una comprensione o una percezione generale di qualcosa.

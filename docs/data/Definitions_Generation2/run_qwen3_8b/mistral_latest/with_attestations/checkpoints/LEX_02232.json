@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02232",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Acquistare carburante o altre necessità durante la corsa.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "35dad7af83872d599f59e4c118826bcbce67fc633cb8f3b8e8ddb64e7940df80"
+  },
+  "elapsed": 1.1507453770027496,
+  "error": ""
+}

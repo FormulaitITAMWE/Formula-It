@@ -1,0 +1,4 @@
+DEFINITION: presentarsi come azione di introdursi o far conoscere qualcuno o qualcosa
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

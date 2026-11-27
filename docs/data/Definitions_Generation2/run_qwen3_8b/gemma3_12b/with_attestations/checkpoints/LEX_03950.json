@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03950",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Espressione che indica una parola o forma grammaticale usata esclusivamente al plurale, senza una corrispondente forma singolare.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "Deriva dall'unione di \"pluralia\" (plurale) e \"tantum\" (soltanto), evidenziando l'uso esclusivo al plurale.",
+    "response_hash": "88c8cb28addb3194ee0e7d71039c5a939363de30110da7b4457d05787c0051aa"
+  },
+  "elapsed": 103.48909291499876,
+  "error": ""
+}

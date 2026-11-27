@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04772",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Essere in uno spazio limitato, talmente ristretto da causare disagio o costringere.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica una condizione di mancanza di spazio, con implicazione di disagio.",
+    "response_hash": "f65a36d44f59e9251b82e18ca21338181164c360773295d86114ccdf9a74b0bf"
+  },
+  "elapsed": 5.1098164550021465,
+  "error": ""
+}

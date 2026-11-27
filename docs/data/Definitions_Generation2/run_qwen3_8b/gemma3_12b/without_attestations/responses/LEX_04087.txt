@@ -1,0 +1,4 @@
+DEFINITION: Afferrare o cogliere una parola, spesso in senso figurato, per comprenderla o ricordarla.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Si basa sulla combinazione dei verbi "prendere" e del sostantivo "parola".

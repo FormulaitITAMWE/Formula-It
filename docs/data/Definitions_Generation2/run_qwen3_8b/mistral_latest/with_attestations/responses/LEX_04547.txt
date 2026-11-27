@@ -1,0 +1,4 @@
+DEFINITION: L'espressione "se stesso" indica un riferimento a se stesso o a qualcosa che è identico a se stesso.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: L'attestazione fornita mostra che "se stesso" può essere usato come riferimento a se stesso.

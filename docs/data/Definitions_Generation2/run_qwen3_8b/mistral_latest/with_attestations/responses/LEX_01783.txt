@@ -1,0 +1,4 @@
+DEFINITION: Effettuare le intercettazioni significa eseguire le operazioni necessarie per registrare o ascoltare le comunicazioni telefoniche o le trasmissioni di dati, spesso in modo clandestino.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

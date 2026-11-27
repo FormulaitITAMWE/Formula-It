@@ -1,0 +1,4 @@
+DEFINITION: Diventare una soluzione comune e accettata.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

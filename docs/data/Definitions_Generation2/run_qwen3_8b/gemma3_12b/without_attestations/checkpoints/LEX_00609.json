@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00609",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Presentare o sostenere pretese o richieste in modo formale e deciso.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Combinazione di \"avanzare\" (presentare) e \"rivendicazioni\" (richieste).",
+    "response_hash": "71b70da7ece90badc9e5a37eab643f091be24ddd7ec0dc1642afa892c5ce7ec5"
+  },
+  "elapsed": 675.1174989960055,
+  "error": ""
+}

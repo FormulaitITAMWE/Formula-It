@@ -1,0 +1,4 @@
+DEFINITION: azione di comportarsi in modo inutile o inefficace, senza produrre risultati significativi
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

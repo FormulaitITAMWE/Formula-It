@@ -1,0 +1,4 @@
+DEFINITION: In misura considerevole; in gran parte.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica una proporzione significativa, ma non totale.

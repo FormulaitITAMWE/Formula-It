@@ -1,0 +1,4 @@
+DEFINITION: azione di prevenire un'umiliazione o un imbarazzo sociale
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

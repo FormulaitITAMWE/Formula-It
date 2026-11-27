@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04841",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Essere soggetto a una sanzione o svantaggio.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica l'azione di ricevere una penalità.",
+    "response_hash": "6270765fe443cab22140172317851fbd1622cb4ac006134b075c5cf3f9f41ba1"
+  },
+  "elapsed": 4.526209288000246,
+  "error": ""
+}

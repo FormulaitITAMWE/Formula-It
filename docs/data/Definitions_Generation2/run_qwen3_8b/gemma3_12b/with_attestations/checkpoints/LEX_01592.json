@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01592",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "In una posizione opposta o anteriore a qualcosa o qualcuno.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "Deriva dalla combinazione della preposizione \"di\" e del sostantivo \"fronte\". L'attestazione fornita illustra un uso spaziale.",
+    "response_hash": "1fe5101d4bc07808ef6b090bc4a8dfd7e59c101b808928e20acdb8e3db9a0617"
+  },
+  "elapsed": 5.778337989002466,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Esprimo la mia esistenza o il fatto di essere presente fisicamente.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Esprimere un sostegno o un avvertimento attraverso un gesto o un'azione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un'azione volta a comunicare qualcosa in modo chiaro e deciso.

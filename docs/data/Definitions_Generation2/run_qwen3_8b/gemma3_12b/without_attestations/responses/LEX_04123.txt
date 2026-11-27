@@ -1,0 +1,4 @@
+DEFINITION: Venire a trovarsi in un luogo o in una situazione, spesso in modo spontaneo o inatteso.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è formata da un verbo e un pronome riflessivo, con un significato che va oltre la semplice presentazione formale.

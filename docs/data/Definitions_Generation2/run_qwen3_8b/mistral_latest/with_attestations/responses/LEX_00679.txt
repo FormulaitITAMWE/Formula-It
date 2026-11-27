@@ -1,0 +1,4 @@
+DEFINITION: Avere il minimo di impatto significa agire in modo da minimizzare l'influenza negativa o positiva su un determinato ambiente o sistema.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione è basata su tre attestazioni fornite.

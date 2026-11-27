@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04503",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Sbrigarsela è un'espressione polirematica che indica l'azione di risolvere o concludere rapidamente un problema o un compito, utilizzando il verbo sbrigare e i pronomi se e la.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Definizione basata sui componenti forniti. DEFINITION: Sbrigarsela è un'espressione polirematica che indica l'azione di risolvere o concludere rapidamente un problema o un compito, utilizzando il verbo sbrigare e i pronomi se e la.",
+    "response_hash": "2cde238c9b21edb7029750abdc75b98df5154af2b7269b549d10b467670299a1"
+  },
+  "elapsed": 1.8007075249988702,
+  "error": ""
+}

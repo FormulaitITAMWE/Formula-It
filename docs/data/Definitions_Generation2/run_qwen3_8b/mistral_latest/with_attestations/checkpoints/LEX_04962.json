@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04962",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Tirati a caso\" è una espressione polirematica che indica una scelta casuale, non premeditata o non basata su criteri precisi.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è attestata nell'input fornito.",
+    "response_hash": "319e5d67b07208833da16fc6361fa1f57b6920b66aa17b4ae04ce3ee414ee9f8"
+  },
+  "elapsed": 1.6338349050020042,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Aver conseguito una laurea con il massimo dei voti e riconoscimenti.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione descrive un risultato accademico di eccellenza.

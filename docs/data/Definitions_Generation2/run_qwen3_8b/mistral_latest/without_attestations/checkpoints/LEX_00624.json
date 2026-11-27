@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00624",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Modo è un modo di avere qualcosa o di fare qualcosa.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "6e2ef4238237e20e990dd4e2f48f6492eb303864d2eb469898f2f02d4cbeaf89"
+  },
+  "elapsed": 0.9492314339986478,
+  "error": ""
+}

@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "without_attestations",
+  "definition_hash": "33906212fe5d71b7",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_02329",
+    "canonical_form": "fine a se stesso",
+    "candidate": "F",
+    "definition": "Il termine \"fine\" indica un punto di arrivo o di conclusione, che può essere identificato come lo stesso punto di partenza. Ad esempio, \"il muro ha fine in piazza\" significa che il muro termina nella piazza, che è lo stesso punto dove inizia.",
+    "semantic_0_3": 1,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 1,
+    "supported_0_3": 0,
+    "total_score_0_12": 4,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è parziale e non cattura il significato dell'espressione \"fine a se stesso\". L'esempio fornito non è coerente con l'uso lessicale dell'espressione.",
+    "source_model": "mistral:latest",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.5232,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_02329_candidate-F.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_02329_candidate-F.txt",
+    "error": ""
+  }
+}

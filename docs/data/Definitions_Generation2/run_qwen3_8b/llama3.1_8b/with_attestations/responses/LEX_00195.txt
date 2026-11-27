@@ -1,0 +1,4 @@
+DEFINITION: Accogliere una richiesta significa darle seguito o convalidarla.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

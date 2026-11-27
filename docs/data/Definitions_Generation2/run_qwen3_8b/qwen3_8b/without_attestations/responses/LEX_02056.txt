@@ -1,0 +1,4 @@
+DEFINITION: agire per non essere colpiti da un senso di imbarazzo o disonore
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

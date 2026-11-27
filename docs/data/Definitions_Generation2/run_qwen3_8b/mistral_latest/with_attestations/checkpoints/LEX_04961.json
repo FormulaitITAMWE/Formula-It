@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04961",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Tirare corda è un'espressione polirematica che indica l'azione di agire o intervenire in modo indipendente e autonomo, spesso in contesti in cui si cerca di risolvere un problema o raggiungere un obiettivo comune.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è attestata nel testo \"Finiscono, come spesso ho visto, nel cestino e sai perché?. perché quando sono lassù, meglio qua giù ognuno tirala corda dalla sua parte e si finisce per fare poco o nulla.\" dove viene usata per indicare l'azione di agire in modo autonomo e indipendente.",
+    "response_hash": "5f04d82a31258b49e5082816ef8819430ca6cf2c62ab2faf96330246540ad8de"
+  },
+  "elapsed": 3.540774703997158,
+  "error": ""
+}

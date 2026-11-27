@@ -1,0 +1,4 @@
+DEFINITION: Non è l'avere una precisa idea.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione è basata sulle informazioni fornite e sulla conoscenza linguistica interna.

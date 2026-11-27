@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00135",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione preposizionale che indica una scelta effettuata",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "c69a0654baddd846f1afde7fb6911ac1b32a82aef03500a9f2ac33d2df11a268"
+  },
+  "elapsed": 17.38392884899804,
+  "error": ""
+}

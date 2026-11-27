@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04114",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo composto da \"si\" (pronome) e \"preoccupa\" (verbare), che indica l'atto di preoccuparsi per qualcuno o qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "778ca3a55ca723557e9e9029e7c9f0a8654df7e3e86942a8e9b13cf0693f190d"
+  },
+  "elapsed": 1.5906060859997524,
+  "error": ""
+}

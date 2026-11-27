@@ -1,0 +1,4 @@
+DEFINITION: espressione idiomatica che indica una sensazione di preoccupazione o turbamento lieve.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'espressione descrive una reazione emotiva, non un'azione letterale.

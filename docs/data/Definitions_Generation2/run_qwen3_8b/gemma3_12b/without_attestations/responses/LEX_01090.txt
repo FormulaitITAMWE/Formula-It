@@ -1,0 +1,4 @@
+DEFINITION: Forma pronominale impersonale che indica l'azione di impegnarsi o partecipare a qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'analisi dei componenti permette di identificare una costruzione pronominale impersonale con verbo all'infinito.

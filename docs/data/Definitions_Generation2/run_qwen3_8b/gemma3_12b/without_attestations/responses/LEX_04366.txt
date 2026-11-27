@@ -1,0 +1,4 @@
+DEFINITION: Pubblicheranno nuove edizioni o aggiornamenti di un'opera o prodotto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Combinazione di "rilasciare" (dare, fornire) e "versioni" (edizioni), indica l'atto di rendere disponibili diverse iterazioni.

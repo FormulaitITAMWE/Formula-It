@@ -1,0 +1,4 @@
+DEFINITION: Conferire alla città un nuovo stato o condizione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

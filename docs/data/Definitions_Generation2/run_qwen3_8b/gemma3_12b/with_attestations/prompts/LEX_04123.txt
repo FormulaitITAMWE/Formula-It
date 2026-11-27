@@ -1,0 +1,47 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: presentarsi
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-IRV
+FONTI: PARSEME
+
+COMPONENTI:
+1. lemma=presentare; forma=presentar; POS=lexinfo:verb
+2. lemma=si; forma=si; POS=lexinfo:pronoun
+
+ATTESTAZIONI:
+- [0000273_14_MWE1] La convenzione era quella di usare il cognome per la denominazione delle scoperte, tranne nel caso dei diritti d'autore o quando una derivazione (come nel caso di Amerigo "Vespucci" potesse presentarsi problematica).
+- [7000850_1_MWE1] Tutti gli assessori si sono presentati e hanno riportato il loro impegno nella scuderia del signor Sindaco, che li ha definiti scherzosamente "Cavalli da Corsa" elogiandone l'impegno e la dedizione di ognuno nei loro compiti.
+- [7000873_60_MWE2] Vorrei raccontarvi un'altra situazione, quando vanno in ospedale non si curano per niente di lavarsi... se avete qualche infermiera amica o medico chiedete come si presentano, soprattutto i piedi, in sala parto.
+- [0000273_18_MWE1] Prima del contatto con gli europei, i nativi del Nord America si presentavano suddivisi in diverse realtà, che andavano da piccole tribù formate da alcuni nuclei familiari a veri e propri grandi imperi.
+- [7000601_3_MWE1] Allo stesso modo, al momento della sua candidatura Fabio aveva detto che se si fosse presentato un candidato capace di fare da catalizzatore per forze nuove, lui avrebbe ritirato la sua di candidatura.
+- [6004453_8_MWE1] Qualche giorno dopo, la Costova si presenta in questura, dicendo di voler regolarizzare la propria posizione in Italia, in quanto ora ha una casa e un marito italiano, facendo riferimento a Milano.
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

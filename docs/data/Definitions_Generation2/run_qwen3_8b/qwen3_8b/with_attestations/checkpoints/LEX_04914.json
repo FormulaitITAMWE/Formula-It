@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04914",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "perdita di tempo",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "841510ba0cb747ec53c6548295d41faa54e7324278a4a2bf25e15548f12f369f"
+  },
+  "elapsed": 0.7549334539980919,
+  "error": ""
+}

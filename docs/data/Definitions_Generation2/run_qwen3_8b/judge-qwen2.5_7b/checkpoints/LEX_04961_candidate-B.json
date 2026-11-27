@@ -1,0 +1,28 @@
+{
+  "source_model": "gemma3:12b",
+  "source_condition": "with_attestations",
+  "definition_hash": "15b2629555273b60",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04961",
+    "canonical_form": "tirala corda",
+    "candidate": "B",
+    "definition": "Impegno individuale per risolvere una situazione problematica, spesso in un contesto di collaborazione o competizione.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 2,
+    "total_score_0_12": 8,
+    "operational_A_R_N": "R",
+    "reason": "La definizione è parziale e non cattura completamente il significato dell'espressione, che si riferisce più alla rinuncia volontaria o all'abbandono di un compito o responsabilità.",
+    "source_model": "gemma3:12b",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.5242,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04961_candidate-B.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04961_candidate-B.txt",
+    "error": ""
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04772",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Stare stretti\" significa \"essere stretti o ristretto in un luogo o in una situazione.\"",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "\"Stretto\" è un aggettivo che descrive una condizione di stretta o ristrettezza, mentre \"stare\" è un verbo che indica una condizione o una situazione. Quando si combinano, \"stare stretti\" indica che qualcosa o qualcuno è in una condizione di stretta o ristrettezza.",
+    "response_hash": "98957da7f8dff65b3edd9a2fbc2b7684c35e8999764e25802bf3f2401d54ccac"
+  },
+  "elapsed": 2.553304475000914,
+  "error": ""
+}

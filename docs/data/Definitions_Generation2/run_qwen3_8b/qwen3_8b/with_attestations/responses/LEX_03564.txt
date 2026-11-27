@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica un'incapacità di dormire, rimanendo sveglio per tutta la notte
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

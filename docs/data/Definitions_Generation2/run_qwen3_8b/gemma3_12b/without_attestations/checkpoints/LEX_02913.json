@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02913",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Causa o conseguenza di un evento inatteso.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Descrive il rapporto causale implicito nell'espressione.",
+    "response_hash": "e8c3974da6cff956ec0f57893e5e14bda3c45b3ae3e8323348683a67fc34a996"
+  },
+  "elapsed": 35.05306961399765,
+  "error": ""
+}

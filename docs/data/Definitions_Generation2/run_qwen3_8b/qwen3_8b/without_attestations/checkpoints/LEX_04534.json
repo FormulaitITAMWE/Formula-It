@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04534",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione condizionale che introduce un'ipotesi o un'azione potenziale",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "1fd4eb09a67976324fc95e45932f0ff91d56cf2f883ebf6e524bc63604ebee23"
+  },
+  "elapsed": 29.48150864100171,
+  "error": ""
+}

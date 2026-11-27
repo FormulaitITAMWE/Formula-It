@@ -1,0 +1,4 @@
+DEFINITION: Rendere una decisione o un'azione logicamente fondata e accettabile.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna.

@@ -1,0 +1,4 @@
+DEFINITION: Dare un segnale forte, indicare chiaramente una posizione o un atteggiamento.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica una posizione intermedia tra due elementi o punti.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione si basa sulla combinazione dei lemmi e sulla loro funzione posizionale.

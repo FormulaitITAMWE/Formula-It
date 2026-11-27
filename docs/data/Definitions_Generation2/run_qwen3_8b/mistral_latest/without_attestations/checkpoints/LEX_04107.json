@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04107",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "prendersi cura = prendere responsabilità per qualcosa o qualcuno, proteggerlo o aiutarlo.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "nessuna DEFINITION: prendersi cura = prendere responsabilità per qualcosa o qualcuno, proteggerlo o aiutarlo.",
+    "response_hash": "4d508e754bb302084bedba892ab7aae736f0b3d4de3ca5c8e96f6b924601c396"
+  },
+  "elapsed": 1.2285852249988238,
+  "error": ""
+}

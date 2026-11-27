@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01485",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Attribuire ufficialmente una posizione o condizione a un centro urbano.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione si riferisce all'atto di conferire una qualifica o riconoscimento formale a una città.",
+    "response_hash": "4a8a7d2ec4bd7b901190e4e39d156f56d4087e351286fb5788ed8b16486b79c7"
+  },
+  "elapsed": 79.1421937740015,
+  "error": ""
+}

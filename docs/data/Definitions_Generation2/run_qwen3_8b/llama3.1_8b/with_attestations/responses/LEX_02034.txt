@@ -1,0 +1,4 @@
+DEFINITION: Essere una chimera significa essere qualcosa di inaffidabile o irrealizzabile.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: Nessuna

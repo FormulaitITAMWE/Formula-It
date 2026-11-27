@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03093",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "persona che ha conseguito un titolo accademico e ha vinto una competizione",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "0feb2853408826e7c261f6761425645dae0e18fc4f7c09d30a74423346310d06"
+  },
+  "elapsed": 1.5591146849983488,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Chiedere scusa significa richiedere perdono o esprimere rimezzo per un errore o un comportamento inappropriato.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

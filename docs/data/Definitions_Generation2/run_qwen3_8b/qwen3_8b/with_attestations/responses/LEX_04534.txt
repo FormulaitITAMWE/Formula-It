@@ -1,0 +1,4 @@
+DEFINITION: espressione che esprime incertezza o dubbio su un'azione passata
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

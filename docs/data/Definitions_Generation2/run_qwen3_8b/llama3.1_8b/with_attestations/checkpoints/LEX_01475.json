@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01475",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Dare un senso significa attribuire un significato o un scopo a qualcosa di difficile o complesso.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "2eda009ae91182ee95164587fa53a576a1a35aa3637515354ae370b2ce7e5427"
+  },
+  "elapsed": 1.2162305370002287,
+  "error": ""
+}

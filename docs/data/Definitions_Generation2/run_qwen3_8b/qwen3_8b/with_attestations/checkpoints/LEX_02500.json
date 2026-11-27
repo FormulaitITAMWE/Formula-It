@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02500",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere una giustificazione per un proprio comportamento o azione",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "9a4e37c84fd79332ea2237b9b415afd5ff12ab8b9d459249c25e0522b57adf7f"
+  },
+  "elapsed": 1.0574101129968767,
+  "error": ""
+}

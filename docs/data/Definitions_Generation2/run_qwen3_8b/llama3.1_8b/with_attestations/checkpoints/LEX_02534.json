@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02534",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione polirematica formata da \"grazie\" e \"ad\", utilizzata per esprimere riconoscenza o ringraziamento verso qualcosa o qualcuno.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "0d703f36a719437da6425c56eed50f51132aa95e827331426f9fb484707a7c57"
+  },
+  "elapsed": 1.3951741460004996,
+  "error": ""
+}

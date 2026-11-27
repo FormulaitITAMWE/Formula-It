@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04880",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione idiomatica che significa \"tagliare le gambe\" in senso figurato, ovvero privare qualcuno di ogni possibilità di uscita o di successo.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "7c2d437de4e437c30b68925b9746b8c6a38d4752096d1d8aa5f1272496a3df20"
+  },
+  "elapsed": 1.429189704998862,
+  "error": ""
+}

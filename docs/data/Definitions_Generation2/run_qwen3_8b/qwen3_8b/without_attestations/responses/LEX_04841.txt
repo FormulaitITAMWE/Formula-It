@@ -1,0 +1,4 @@
+DEFINITION: subirà una penalità: sarà soggetto a una sanzione o conseguenza negativa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

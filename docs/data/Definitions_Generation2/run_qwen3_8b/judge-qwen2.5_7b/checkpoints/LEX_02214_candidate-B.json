@@ -1,0 +1,28 @@
+{
+  "source_model": "gemma3:12b",
+  "source_condition": "without_attestations",
+  "definition_hash": "bb7a61544e6e2bbd",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_02214",
+    "canonical_form": "fanno invece parte",
+    "candidate": "B",
+    "definition": "Agiscono in modo diverso rispetto a quanto previsto o usuale.",
+    "semantic_0_3": 1,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 1,
+    "supported_0_3": 2,
+    "total_score_0_12": 6,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è parziale e non cattura il significato dell'espressione, che indica l'inclusione di qualcosa in un insieme.",
+    "source_model": "gemma3:12b",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.277,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_02214_candidate-B.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_02214_candidate-B.txt",
+    "error": ""
+  }
+}

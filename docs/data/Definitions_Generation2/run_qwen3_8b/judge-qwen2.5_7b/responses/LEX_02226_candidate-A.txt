@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è sostanzialmente corretta ma manca precisione. L'idea di "esprimere un piano d'azione attraverso un'idea o un progetto" è troppo vaga e potrebbe essere confusa con altre definizioni.

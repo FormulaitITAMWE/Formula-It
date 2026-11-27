@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02658",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "L'azione di proporre un'ipotesi da parte di un ente o persona.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "50b67f09f634baa8bd1299591c42aac3513cdb4053b5c1be57951dcc27432fc9"
+  },
+  "elapsed": 0.9888434130007226,
+  "error": ""
+}

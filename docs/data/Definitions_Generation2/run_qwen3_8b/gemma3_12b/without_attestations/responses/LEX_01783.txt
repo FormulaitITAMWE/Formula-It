@@ -1,0 +1,4 @@
+DEFINITION: Azione di captare o registrare comunicazioni senza autorizzazione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Deriva dall'azione di "effettuare" delle "intercettazioni".

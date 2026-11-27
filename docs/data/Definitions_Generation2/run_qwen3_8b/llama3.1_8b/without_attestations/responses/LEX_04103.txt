@@ -1,0 +1,4 @@
+DEFINITION: Assumere un aspetto o una qualità vitale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

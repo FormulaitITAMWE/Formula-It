@@ -1,0 +1,4 @@
+DEFINITION: Riuscire a completare un percorso o un compito entro un limite di tempo stabilito; o, in senso figurato, aver concluso un'epoca o un periodo significativo della propria vita.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione assume significati diversi a seconda del contesto, legato sia a performance (sportive) che a considerazioni esistenziali.

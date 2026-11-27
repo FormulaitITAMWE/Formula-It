@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04118",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere formalmente la decisione di smettere di esercitare un incarico",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "ab35257c216e1ed91b0f47938d072278969317ebb28e654e6a4a3d81daf3e4af"
+  },
+  "elapsed": 1.1217035019981267,
+  "error": ""
+}

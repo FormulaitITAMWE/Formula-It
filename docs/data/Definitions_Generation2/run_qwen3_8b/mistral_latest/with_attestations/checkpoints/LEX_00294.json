@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00294",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Espressione polirematica che indica qualcosa che è oltre un determinato limite o confine.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "Due attestazioni mostrano l'uso di \"al di fuori\" come espressione polirematica per indicare qualcosa che è oltre un determinato limite o confine. DEFINITION: Espressione polirematica che indica qualcosa che è oltre un determinato limite o confine.",
+    "response_hash": "1fca8e75b01e80c5b00aa9e741228caef6afbba5efe24a11803cabcdd7829a47"
+  },
+  "elapsed": 1.885913956000877,
+  "error": ""
+}

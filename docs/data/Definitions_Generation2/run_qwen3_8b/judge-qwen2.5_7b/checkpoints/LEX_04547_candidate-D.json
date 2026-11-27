@@ -1,0 +1,28 @@
+{
+  "source_model": "gemma3:12b",
+  "source_condition": "with_attestations",
+  "definition_hash": "d5d90e96e66e05bb",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04547",
+    "canonical_form": "se stesso",
+    "candidate": "D",
+    "definition": "Pronome riflessivo che, in coordinazione con un altro pronome, indica il soggetto dell'azione che compie l'azione espressa dal verbo.",
+    "semantic_0_3": 1,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 2,
+    "total_score_0_12": 7,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è parzialmente corretta ma non specifica completamente il ruolo di \"se stesso\" come MWE.",
+    "source_model": "gemma3:12b",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.1629,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04547_candidate-D.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04547_candidate-D.txt",
+    "error": ""
+  }
+}

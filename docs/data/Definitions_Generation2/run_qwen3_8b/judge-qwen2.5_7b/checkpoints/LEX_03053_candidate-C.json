@@ -1,0 +1,28 @@
+{
+  "source_model": "gemma3:12b",
+  "source_condition": "without_attestations",
+  "definition_hash": "b679b2d13dc5caac",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_03053",
+    "canonical_form": "si lancia a rete",
+    "candidate": "C",
+    "definition": "Afferrare o catturare qualcuno in modo improvviso e inaspettato, spesso con l'intento di ingannarlo o sfruttarlo.",
+    "semantic_0_3": 0,
+    "attestation_0_3": 0,
+    "lexicographic_0_3": 0,
+    "supported_0_3": 0,
+    "total_score_0_12": 0,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è errata e circolare, poiché \"si lancia a rete\" non si riferisce a afferrare o catturare qualcuno, ma a segnare un gol in un gioco sportivo.",
+    "source_model": "gemma3:12b",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.6447,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_03053_candidate-C.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_03053_candidate-C.txt",
+    "error": ""
+  }
+}

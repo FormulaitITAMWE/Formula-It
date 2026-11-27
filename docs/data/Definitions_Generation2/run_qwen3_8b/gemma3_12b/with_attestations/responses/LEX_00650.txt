@@ -1,0 +1,4 @@
+DEFINITION: Esprimere la pretesa o la legittimità di ottenere qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica un'asserzione di un titolo o di una facoltà.

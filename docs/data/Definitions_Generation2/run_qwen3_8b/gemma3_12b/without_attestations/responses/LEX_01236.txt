@@ -1,0 +1,4 @@
+DEFINITION: Ottenere ufficialmente un titolo, riconoscimento o posizione di rilievo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione polirematica descrive l'atto di acquisire un titolo formale.

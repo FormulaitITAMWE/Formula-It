@@ -1,0 +1,6 @@
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: La definizione è basata sulla conoscenza linguistica interna e sulle informazioni fornite nell'input.
+DEFINITION: Adverbio che indica il tempo successivo a qualcosa.
+Esempio: Ho letto il libro dopo di che ho dormito.
+In questo esempio, "dopo" indica il tempo successivo alla lettura del libro, ovvero il tempo in cui si dormì.

@@ -1,0 +1,4 @@
+DEFINITION: Aggettivo che indica qualcosa offerto a un prezzo inferiore rispetto alla media.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: Deriva dall'inglese e si riferisce a un modello di business basato sulla riduzione dei costi.

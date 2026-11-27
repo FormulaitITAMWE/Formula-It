@@ -1,0 +1,4 @@
+DEFINITION: evitare o affrontare una situazione difficile in modo autonomo
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

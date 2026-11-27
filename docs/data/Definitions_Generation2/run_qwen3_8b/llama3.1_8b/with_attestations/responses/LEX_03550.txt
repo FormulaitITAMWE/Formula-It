@@ -1,0 +1,4 @@
+DEFINITION: Esprimere assenza di preoccupazioni o timori per qualcosa.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: Nessuna

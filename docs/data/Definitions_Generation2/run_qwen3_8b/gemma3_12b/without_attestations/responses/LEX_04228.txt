@@ -1,0 +1,4 @@
+DEFINITION: Insieme di firme raccolte.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Descrizione basata sui componenti lessicali.

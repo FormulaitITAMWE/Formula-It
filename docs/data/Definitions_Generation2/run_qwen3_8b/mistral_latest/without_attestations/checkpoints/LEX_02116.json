@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02116",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Fare chiarezza significa rendere chiaro o comprensibile qualcosa, spiegare o chiarire una situazione o un argomento.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "441a848df1c0d8960df8abe0a14b72ba84bf2169a6635a323f6f18e17903a64b"
+  },
+  "elapsed": 1.2880715610008338,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Esprimere la determinazione a non trascurare o ignorare qualcosa, spesso una situazione o una persona, rimanendo costantemente vigili.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione si riferisce a una vigilanza continua, implicando una preoccupazione o un'attenzione costante.

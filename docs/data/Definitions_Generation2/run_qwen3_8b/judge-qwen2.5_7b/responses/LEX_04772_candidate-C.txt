@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è parziale e non cattura completamente il significato dell'espressione, che si riferisce specificamente a una situazione di difficoltà o di non avere spazio.

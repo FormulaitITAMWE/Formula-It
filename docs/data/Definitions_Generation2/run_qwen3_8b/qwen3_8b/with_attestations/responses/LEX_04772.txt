@@ -1,0 +1,4 @@
+DEFINITION: esprimere una situazione di sovraffollamento o di limitata spazialità
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

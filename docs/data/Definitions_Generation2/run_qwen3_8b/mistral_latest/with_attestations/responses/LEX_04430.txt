@@ -1,0 +1,4 @@
+DEFINITION: Trovarsi in una determinata situazione o posizione, spesso in modo imprevisto o casuale.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

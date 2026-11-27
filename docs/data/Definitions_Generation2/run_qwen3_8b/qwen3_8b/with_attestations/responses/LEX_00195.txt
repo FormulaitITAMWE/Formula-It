@@ -1,0 +1,4 @@
+DEFINITION: Accogliendo la richiesta significa decidere di adottare una richiesta in modo positivo e ufficialmente.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

@@ -1,0 +1,28 @@
+{
+  "source_model": "llama3.1:8b",
+  "source_condition": "without_attestations",
+  "definition_hash": "b493e4516ff29796",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_00679",
+    "canonical_form": "avere il minimo di impatto",
+    "candidate": "E",
+    "definition": "causare un effetto minimo",
+    "semantic_0_3": 2,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 2,
+    "total_score_0_12": 8,
+    "operational_A_R_N": "R",
+    "reason": "La definizione è sostanzialmente corretta ma manca di precisione. L'effetto minimo può variare in intensità, mentre la definizione suggerisce un effetto fisicamente minimo.",
+    "source_model": "llama3.1:8b",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.4732,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_00679_candidate-E.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_00679_candidate-E.txt",
+    "error": ""
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03148",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione che indica un prezzo basso o un servizio economico.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "e619057a5587c5313a37955f4e1f7dfd2c2bd4c412ad6da2f493961979de2675"
+  },
+  "elapsed": 0.8725900779973017,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00616",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "avere un attivo significa avere un'attività o un'azienda in funzione.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "12a88665aec00f0835aaecca96b90c5278af0bcffe4d0d9a0c3aea7a5fbba08b"
+  },
+  "elapsed": 0.9173831499974767,
+  "error": ""
+}

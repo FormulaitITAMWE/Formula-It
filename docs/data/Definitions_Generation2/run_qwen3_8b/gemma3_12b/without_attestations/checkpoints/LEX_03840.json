@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03840",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Per indicare la parte rimanente o ciò che non è stato specificato.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'analisi dei componenti lessicali permette di ricostruire il significato dell'espressione.",
+    "response_hash": "d8e48ee8bb5a1eaec6832fcb7a8b861810795eb7e3abc4bed3b242cc0f1ef27b"
+  },
+  "elapsed": 20.416178977997333,
+  "error": ""
+}

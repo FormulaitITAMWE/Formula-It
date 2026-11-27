@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01290",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione verbale che indica l'atto di assumere una posizione legale o formale in un procedimento",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "13317bb0c9edbd1fd90d6c9fd231982e833d5545263003eb8cdab24a2f7206b9"
+  },
+  "elapsed": 1.6740646210018895,
+  "error": ""
+}

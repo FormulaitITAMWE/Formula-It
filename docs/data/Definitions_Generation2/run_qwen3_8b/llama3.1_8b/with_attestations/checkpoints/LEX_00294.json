@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00294",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione polirematica che indica una posizione o un ambito esterno o diverso da un contesto specifico.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "4b2e6fbbba85cb6fc88ec95ebafab7342b364b13a1b534c150c5660f71f97bd6"
+  },
+  "elapsed": 1.1397530670001288,
+  "error": ""
+}

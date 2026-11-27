@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00650",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione polirematica formata da \"avere\" (verbo) + \"diritto a\" (preposizione + sostantivo) che indica il possesso di un diritto o un'aspettativa legittima.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "46ebc6c3f22729f98f31ae1a2f93dfb344946d38c1946e23ab0d04cb91212d8e"
+  },
+  "elapsed": 1.6689110890001757,
+  "error": ""
+}

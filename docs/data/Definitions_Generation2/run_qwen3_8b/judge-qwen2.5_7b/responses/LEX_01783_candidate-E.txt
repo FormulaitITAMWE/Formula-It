@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione include elementi non supportati dalle attestazioni, come l'aspetto clandestino, e non copre completamente il concetto di accertamento.

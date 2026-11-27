@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04228",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "raccolta di firme effettuata da un gruppo o un'organizzazione per raccogliere supporto o adesioni",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "9e1e65832b6bb2f80164032566aa846ff2dd15f38dad40fac9481e4710e28fff"
+  },
+  "elapsed": 1.5659202339993499,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01290",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Si è costituito significa che una persona o un'organizzazione ha assunto una forma ufficiale o ha iniziato a funzionare.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "3e76c1148fe96c48c9e78e7dab5edbce1e3918ffaa53d69354e4efe498317c4b"
+  },
+  "elapsed": 1.1720552259976103,
+  "error": ""
+}

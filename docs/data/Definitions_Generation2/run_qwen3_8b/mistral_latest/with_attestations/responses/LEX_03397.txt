@@ -1,0 +1,4 @@
+DEFINITION: Partecipare a un campionato o a un'attività sportiva a livello di una determinata categoria o divisione.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

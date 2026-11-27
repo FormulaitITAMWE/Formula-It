@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica una digressione o un'osservazione che non è pertinente all'argomento in discussione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione si basa sulla combinazione dei due elementi lessicali e sul loro significato contestuale.

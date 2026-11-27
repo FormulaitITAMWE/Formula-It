@@ -1,0 +1,4 @@
+DEFINITION: Agire o comportarsi in modo impulsivo e imprevedibile.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: Deriva dall'accostamento di "tirare" (agire con forza) e "caso" (evento fortuito), suggerendo un'azione non ponderata.

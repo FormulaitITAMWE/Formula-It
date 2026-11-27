@@ -1,0 +1,4 @@
+DEFINITION: indicare la partecipazione di una squadra a un campionato
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

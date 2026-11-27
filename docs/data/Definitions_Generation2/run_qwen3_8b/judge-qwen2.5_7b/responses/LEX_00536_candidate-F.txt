@@ -1,0 +1,5 @@
+SEMANTIC: 0
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 0
+REASON: La definizione è errata semanticamente, confondendo l'espressione con un fenomeno naturale.

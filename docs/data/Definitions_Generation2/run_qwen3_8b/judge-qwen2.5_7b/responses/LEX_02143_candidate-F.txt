@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione include un elemento non attestato (l'applicazione della chimica), che non è presente nelle attestazioni.

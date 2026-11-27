@@ -1,0 +1,4 @@
+DEFINITION: Essere soggetto a una sanzione o svantaggio.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica l'azione di ricevere una penalità.

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03148",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Espressione anglicismo che indica qualcosa offerto a un prezzo contenuto o inferiore alla media.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "Deriva dall'unione di \"low\" (basso) e \"cost\" (costo), indicando un costo ridotto.",
+    "response_hash": "b23f824c3c1bded9269890c9b47276df1647f627fc88a1e77d21ea6a27e86094"
+  },
+  "elapsed": 7.442943940004625,
+  "error": ""
+}

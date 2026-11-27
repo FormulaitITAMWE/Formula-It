@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01090",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione polirematica formata da \"ci\", \"si\" e \"mettono\", utilizzata per indicare l'arrivo di qualcuno o qualcosa in un luogo.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "Nessuna",
+    "response_hash": "ecb36f5030b66630579a1f6c14bbf14763d5541a615219aea63b38e833ed5306"
+  },
+  "elapsed": 1.430137809998996,
+  "error": ""
+}

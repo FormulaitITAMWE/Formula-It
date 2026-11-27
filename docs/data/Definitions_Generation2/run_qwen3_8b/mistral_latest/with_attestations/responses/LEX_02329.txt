@@ -1,0 +1,4 @@
+DEFINITION: "fine a se stesso" è un aggettivo che indica qualcosa che è autosufficiente, privo di necessità di interazione con l'esterno, come descritto nel testo: "il tuol il tuo ragionamento è un po' fine a se stesso".
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione è basata sull'attestazione fornita e sulla conoscenza linguistica interna.

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02430",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Espressione che indica una digressione o un'osservazione che non è pertinente all'argomento in discussione.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione si basa sulla combinazione dei due elementi lessicali e sul loro significato contestuale.",
+    "response_hash": "c77b17e7a7a1d6077be88bcdef5d461115c6bea7ac7d7eadb1e86de93cab18ac"
+  },
+  "elapsed": 6.239066570000432,
+  "error": ""
+}

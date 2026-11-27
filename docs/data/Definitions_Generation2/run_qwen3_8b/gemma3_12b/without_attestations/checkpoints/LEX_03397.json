@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03397",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Fa parte di un'organizzazione militare.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica l'appartenenza a un corpo militare.",
+    "response_hash": "1cb75b6fdaa03378a82c92319df824dc622193f321739727a28266c343f39459"
+  },
+  "elapsed": 4.089757386995188,
+  "error": ""
+}

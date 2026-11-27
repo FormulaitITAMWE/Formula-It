@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03079",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere volontà di non interrompere un'azione o un processo",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "f6d91fd3244e20e65fd2c604b5ab1d07bfa29642349b4247a319f55db3771c9c"
+  },
+  "elapsed": 1.0645500800019363,
+  "error": ""
+}

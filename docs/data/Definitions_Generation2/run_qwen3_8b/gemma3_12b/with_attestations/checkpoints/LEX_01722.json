@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01722",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Non mostrare interesse o preoccupazione per qualcosa o qualcuno.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'analisi dei contesti mostra un significato di mancanza di interesse o coinvolgimento.",
+    "response_hash": "00165c0df2494cbfd3ed84f57bfa03a400b8c0f27c40fc5252295bf5c0571a6e"
+  },
+  "elapsed": 67.14616846900026,
+  "error": ""
+}

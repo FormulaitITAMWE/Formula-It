@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01236",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo che indica l'atto di ottenere un titolo o un riconoscimento.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "34bc3434a51b957128afa09cd4a559be8cc20017fcc2c1b7100d766bd40b122c"
+  },
+  "elapsed": 1.2124979100008204,
+  "error": ""
+}

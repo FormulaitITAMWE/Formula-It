@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05142",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "esprimere disapprovazione o incredulità per l'incapacità di comprendere una situazione.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "3d0d54dce7cbb56cb735526e12d68c844412f7e76ff0195b54676234b4e12e80"
+  },
+  "elapsed": 1.127419706001092,
+  "error": ""
+}

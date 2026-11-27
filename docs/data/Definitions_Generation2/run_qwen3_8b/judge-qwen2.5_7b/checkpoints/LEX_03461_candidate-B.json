@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "without_attestations",
+  "definition_hash": "df51ecbe835be2e8",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_03461",
+    "canonical_form": "ne vado anche fiera",
+    "candidate": "B",
+    "definition": "\"Ne vado anche fiera\" è un'espressione polirematica che significa \"io vado anche se sono orgogliosa o superba\".",
+    "semantic_0_3": 1,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 2,
+    "total_score_0_12": 7,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è parziale e non cattura completamente il significato dell'espressione, che è più di un semplice orgoglio personale. L'attestazione è coerente ma non fornisce contesti sufficienti per valutare completamente la definizione.",
+    "source_model": "mistral:latest",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.7734,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_03461_candidate-B.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_03461_candidate-B.txt",
+    "error": ""
+  }
+}

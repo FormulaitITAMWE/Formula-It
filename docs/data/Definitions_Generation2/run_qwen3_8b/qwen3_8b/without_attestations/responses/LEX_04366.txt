@@ -1,0 +1,4 @@
+DEFINITION: azione di pubblicare diverse versioni di un prodotto
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

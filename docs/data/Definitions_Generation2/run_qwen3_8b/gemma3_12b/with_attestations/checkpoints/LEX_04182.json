@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04182",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Causare o determinare il verificarsi delle dimissioni.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione descrive un'azione che porta direttamente al congedo di una persona da una carica.",
+    "response_hash": "6d9864f66b476988e42c0989f89a13a56766ec76b45c075b57eaf86a8111b519"
+  },
+  "elapsed": 5.14797211000041,
+  "error": ""
+}

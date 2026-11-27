@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04118",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Presentare le dimissioni significa formalmente rassegnare le proprie dimissioni da un incarico o da un ruolo.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "cfc7ad70237e0690ad19bd8f3012d5816e3018b3e9ca6274379d6ee502828285"
+  },
+  "elapsed": 1.269368637997104,
+  "error": ""
+}

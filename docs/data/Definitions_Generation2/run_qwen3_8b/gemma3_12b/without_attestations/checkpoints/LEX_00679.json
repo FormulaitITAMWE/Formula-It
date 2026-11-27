@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00679",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Causare effetti minimi o limitati.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è composta da un verbo e un nome, con un significato unitario.",
+    "response_hash": "9eb91624cd829a70626adc0157ed65766772f6dbc292730e9be734f7df76f713"
+  },
+  "elapsed": 5.879347150003014,
+  "error": ""
+}

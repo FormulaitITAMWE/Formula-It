@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02711",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Principalmente, per una porzione significativa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Si basa sull'attestazione fornita e sul significato letterale dei componenti.",
+    "response_hash": "092554f24ce9300183b77122e04a61e58362778e8c216721cfc1e6e460bffb9f"
+  },
+  "elapsed": 4.087657890999253,
+  "error": ""
+}

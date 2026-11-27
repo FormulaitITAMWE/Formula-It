@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 0
+REASON: La definizione è circolare e non corrisponde al significato dell'espressione. "Si sottoponeva" indica che qualcosa era stato sottoposto in precedenza, non che significa "mettere qualcosa sotto la giurisdizione o la responsabilità di qualcuno".

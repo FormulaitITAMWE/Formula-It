@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04437",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Si rivolge significa rivolgere la parola a qualcuno, generalmente in un contesto formale o ufficiale.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "70e9215602000c6489e458ef6f86eda3ff2d46922f3ac96e9606d26ffb43860b"
+  },
+  "elapsed": 1.1070433959976071,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01783",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "azione di eseguire le intercettazioni in modo concreto e pratico",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "db262903a7c2d0e88788cd832f2063edbc46b020d70151ee2b369f98484849ab"
+  },
+  "elapsed": 1.5026019230026577,
+  "error": ""
+}

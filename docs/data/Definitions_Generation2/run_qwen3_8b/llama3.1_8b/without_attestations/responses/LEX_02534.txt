@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica formata da "grazie" e "ad", che indica un ringraziamento per un aiuto o un favore ricevuto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

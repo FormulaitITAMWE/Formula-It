@@ -1,0 +1,5 @@
+SEMANTIC: 3
+ATTESTATION: 2
+LEXICOGRAPHIC: 3
+SUPPORTED: 3
+REASON: La definizione è corretta e coerente con le attestazioni, ma non fornisce dettagli aggiuntivi che rendano l'entry più utile.

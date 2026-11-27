@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 0
+REASON: La definizione confonde "fare un programma" con il concetto tecnico di "programma" come insieme di istruzioni.

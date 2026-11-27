@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02116",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Portare alla comprensione di una situazione o questione, eliminando ambiguità o incertezze.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione combina il verbo \"fare\" con il sostantivo \"chiarezza\", indicando l'azione di rendere qualcosa chiaro.",
+    "response_hash": "c81705664c051698676951660e5442676b8f73f5af1982233631f91188623e87"
+  },
+  "elapsed": 6.0703159350014175,
+  "error": ""
+}

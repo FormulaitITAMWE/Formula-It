@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica che, utilizzando la forma verbale "vogliamo" del verbo "volere", implica l'espressione "dire tutto" con la forma verbale "dirla" del verbo "dire".
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

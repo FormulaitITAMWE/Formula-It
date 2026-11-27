@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01474",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Provocare emozioni o impressioni.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "23e7fed15be60a0194417e7efc55f45e3d1372542e50d6e0cdc698b2ed953b88"
+  },
+  "elapsed": 0.7320011859992519,
+  "error": ""
+}

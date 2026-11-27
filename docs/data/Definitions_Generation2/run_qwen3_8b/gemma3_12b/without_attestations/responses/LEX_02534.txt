@@ -1,0 +1,4 @@
+DEFINITION: Avverbiale che esprime gratitudine o cortesia, introdotto dalla preposizione "ad".
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'analisi dei componenti permette di identificare una costruzione avverbiale idiomatica.

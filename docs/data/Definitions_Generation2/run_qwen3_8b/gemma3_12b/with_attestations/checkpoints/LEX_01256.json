@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01256",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Perseverare in un determinato comportamento o approccio.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica la prosecuzione di un percorso, inteso metaforicamente come linea di condotta.",
+    "response_hash": "80a527e13117e666980ef5b18e28d3c5c37ab1a702aa71fb7ff18d95807f1579"
+  },
+  "elapsed": 6.126393198002916,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Raccolta firma è un insieme di documenti o firme raccolte in un unico luogo.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

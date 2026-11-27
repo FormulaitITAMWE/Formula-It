@@ -1,0 +1,4 @@
+DEFINITION: Trovarsi in un luogo o in una situazione, in seguito ad un movimento o un evento.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

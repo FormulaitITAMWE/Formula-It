@@ -1,0 +1,4 @@
+DEFINITION: Formula espressiva che indica una quantità considerata come plurale, pur riferendosi a un singolo elemento.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'analisi dei componenti suggerisce una costruzione complessa, ma il significato può essere desunto dalla combinazione dei termini.

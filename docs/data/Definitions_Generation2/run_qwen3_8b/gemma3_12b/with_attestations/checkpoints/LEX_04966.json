@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04966",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Calciare un oggetto, tipicamente un pallone, con il piede sinistro.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione descrive un'azione specifica nel contesto sportivo, in particolare nel calcio.",
+    "response_hash": "a686cebb6254f2e71db399c865b019fbf5d342b3f3aa21369df21f4f8b3f8ff4"
+  },
+  "elapsed": 76.97915326300063,
+  "error": ""
+}

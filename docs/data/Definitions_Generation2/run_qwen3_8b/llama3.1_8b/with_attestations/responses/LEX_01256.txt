@@ -1,0 +1,4 @@
+DEFINITION: Esprimere l'intenzione di proseguire in una direzione o comportamento già intrapreso.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

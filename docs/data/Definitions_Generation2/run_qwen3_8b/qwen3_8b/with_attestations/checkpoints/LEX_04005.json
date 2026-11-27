@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04005",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "portare dietro un problema o un'azione non desiderata, lasciandolo persistere o influenzando negativamente una situazione.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "4825e3a8b72c37428e1f8a86aa525d999fd9e35ab2f7113216a89c29d167ff0f"
+  },
+  "elapsed": 1.2875994030000584,
+  "error": ""
+}

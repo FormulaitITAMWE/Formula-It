@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00650",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione che indica un diritto o un vantaggio che si possiede.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "4434e397141c469dde50bbdc067d804e219dcf22063b7a52cbb8572efbbf186e"
+  },
+  "elapsed": 0.8818146289995639,
+  "error": ""
+}

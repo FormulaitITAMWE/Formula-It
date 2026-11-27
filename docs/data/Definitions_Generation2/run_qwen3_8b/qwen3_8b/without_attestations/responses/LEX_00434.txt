@@ -1,0 +1,4 @@
+DEFINITION: indicazione di movimento verso un luogo specificato
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

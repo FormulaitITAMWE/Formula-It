@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04507",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Si mette in moto con violenza un'azione o un evento.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "6221a397b4daebe18cea3180a1274df2a7b8c3f274c654591f9462d5605d39e0"
+  },
+  "elapsed": 0.8331808910006657,
+  "error": ""
+}

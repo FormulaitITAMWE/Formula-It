@@ -1,0 +1,4 @@
+DEFINITION: "Dare un segnale" significa esprimere un'azione o una posizione in modo esplicito e chiaro, spesso in un contesto politico o di discussione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è attestata nella frase "dando un segnale forte al pd" e si riferisce alla comunicazione di un'opinione o di un'azione in modo esplicito e chiaro.

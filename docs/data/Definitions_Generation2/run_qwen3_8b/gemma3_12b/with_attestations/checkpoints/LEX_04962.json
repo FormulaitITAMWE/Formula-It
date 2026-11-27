@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04962",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Espressione idiomatica che indica una selezione o determinazione di elementi o valori effettuata in modo arbitrario e non sistematico.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "Il significato è ricavabile dal contesto e dalla combinazione dei componenti lessicali.",
+    "response_hash": "a800638dd8d2c58372192d05915be70ae009a60287a588061d8849d926e9f719"
+  },
+  "elapsed": 83.63569235500108,
+  "error": ""
+}

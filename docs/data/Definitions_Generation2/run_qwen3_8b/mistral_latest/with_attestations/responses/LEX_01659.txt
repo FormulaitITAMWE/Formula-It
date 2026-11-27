@@ -1,0 +1,4 @@
+DEFINITION: Di qualcuno o qualcosa si riferisce a trattare di qualcosa o qualcuno, indicando che si sta discutendo o trattando di un determinato argomento o soggetto.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02430",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione polirematica che indica un discorso o un argomento che si allontana dal tema principale o di interesse.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "e84045e08a9b127272fe1c46fa8c12de0e43004a7eaf3da4ddec1cd9ab231b98"
+  },
+  "elapsed": 1.1752576910002972,
+  "error": ""
+}

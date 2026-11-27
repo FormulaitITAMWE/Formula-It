@@ -1,0 +1,4 @@
+DEFINITION: riflettere su un fatto già accaduto
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Non chiudere mai occhio significa mantenere una costante attenzione o vigilanza.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

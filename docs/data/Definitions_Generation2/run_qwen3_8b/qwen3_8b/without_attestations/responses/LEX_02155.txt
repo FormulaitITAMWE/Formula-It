@@ -1,0 +1,4 @@
+DEFINITION: agire in modo da far credere a qualcosa che non è vero
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

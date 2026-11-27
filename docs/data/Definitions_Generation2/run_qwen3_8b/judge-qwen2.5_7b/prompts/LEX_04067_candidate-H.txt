@@ -1,0 +1,53 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente e severo.
+
+Valuti UNA sola definizione di un'espressione polirematica italiana, confrontandola con la forma e con le attestazioni fornite. Non confrontare altre candidate e non citare fonti esterne.
+
+Assegna un intero da 0 a 3 a ciascun criterio, secondo questa scala.
+
+SEMANTIC (correttezza semantica)
+0 = errata; 1 = parzialmente corretta; 2 = sostanzialmente corretta; 3 = corretta.
+
+ATTESTATION (coerenza con le attestazioni)
+0 = contraddice i contesti; 1 = aderenza debole; 2 = coerente; 3 = pienamente coerente con tutti i contesti.
+
+LEXICOGRAPHIC (qualità lessicografica)
+0 = inutilizzabile; 1 = debole; 2 = adeguata; 3 = chiara, autonoma e non circolare.
+Una definizione circolare, che spiega l'espressione ripetendone la parola principale o il lemma (per esempio «mangiare» definito come «azione di mangiare»), riceve al massimo 1.
+
+SUPPORTED (assenza di informazioni non supportate)
+0 = aggiunte gravi; 1 = aggiunte problematiche; 2 = aggiunte minime; 3 = nessuna informazione non supportata dalle attestazioni.
+
+Usa tutta la scala. Il punteggio 3 è riservato a definizioni senza difetti rilevabili: nel dubbio assegna 2. Non dare lo stesso punteggio a tutti i criteri per inerzia.
+
+Rispondi soltanto nei cinque campi richiesti.
+
+USER PROMPT
+===========
+FORMA: prendere il nome
+
+ATTESTAZIONI:
+- [0000315_84_MWE1] La baia prende il nome dallo scoglio omonimo di "Trentova", perché, secondo la leggenda popolare, in tempi lontani, furono trovate nelle grotte sottostanti la roccia affiorante trenta uova di gabbiano o di tartaruga marina.
+- [0000005_58_MWE1] Una parte di questa agricoltura tradizionale prende oggi il nome di agricoltura biologica, che costituisce comunque una nicchia di mercato di una certa rilevanza e presenta prezzi medio-alti.
+- [0000386_481_MWE1] Questa direttrice urbana assume vari nomi: nel tratto iniziale è costituita dai tre corsi paralleli già citati, nel tratto finale invece prende il nome di viale della Vittoria.
+- [0000344_24_MWE1] In seguito Settimio Severo vi stabilì gli accampamenti della "Legio II Parthica", che presero il nome di "Castra Albana" e dai quali prese origine la città di Albano Laziale.
+- [0000315_89_MWE1] La piccola baia prende il nome dall'omonimo monastero sovrastante e dallo scoglio sito in mezzo al mare, riconoscibile per la croce posta sull'estremità superiore.
+- [0000315_11_MWE1] Sul vicino promontorio, che prese il nome di Petra, venne edificato un tempio dedicato ad Artemide, dea della caccia.
+
+DEFINIZIONE:
+Attribuire un nome a qualcosa o qualcuno.
+
+Compila esattamente questi cinque campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- REASON deve indicare il difetto principale (oppure "nessun difetto"), massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

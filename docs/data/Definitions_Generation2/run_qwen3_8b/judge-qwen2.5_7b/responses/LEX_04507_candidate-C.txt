@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 2
+REASON: La definizione è parziale e non cattura il significato originale dell'espressione. L'attestazione mostra un uso come verbo transitivo, mentre la definizione lo interpreta come verbo intransitivo.

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01472",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Dare un segnale forte, indicare chiaramente una posizione o un atteggiamento.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "41eb653e86a2b33ea77122c140e6308c91d5be3366732840791bd3d5186cf90c"
+  },
+  "elapsed": 1.0901679449998483,
+  "error": ""
+}

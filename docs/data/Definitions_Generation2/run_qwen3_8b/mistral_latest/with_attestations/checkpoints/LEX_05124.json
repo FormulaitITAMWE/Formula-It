@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05124",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Verbo che indica uscire in modo poco preciso o impreciso, con un'azione che non ha un risultato desiderato o che non raggiunge il bersaglio.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'espressione \"esce di poco\" implica un'azione che non ha un risultato desiderato o che non raggiunge il bersaglio, come nel caso dell'esempio fornito.",
+    "response_hash": "65d5299573a957d07a8a7234ca436c471ca71fa0662c9027c603480c27431370"
+  },
+  "elapsed": 2.2600265220025904,
+  "error": ""
+}

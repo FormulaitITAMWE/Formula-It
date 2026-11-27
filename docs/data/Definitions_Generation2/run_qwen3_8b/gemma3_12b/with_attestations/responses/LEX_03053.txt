@@ -1,0 +1,4 @@
+DEFINITION: Avviare un'azione improvvisa e inaspettata, spesso con l'intento di sorprendere o superare un ostacolo.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'attestazione suggerisce un'azione rapida e imprevedibile, tipica del contesto sportivo.

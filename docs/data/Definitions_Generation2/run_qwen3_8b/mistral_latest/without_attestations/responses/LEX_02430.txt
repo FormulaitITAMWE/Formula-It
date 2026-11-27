@@ -1,0 +1,4 @@
+DEFINITION: Fuori indica una posizione o una situazione al di fuori di qualcosa, come ad esempio al di fuori della porta o al di fuori del tema di una discussione.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

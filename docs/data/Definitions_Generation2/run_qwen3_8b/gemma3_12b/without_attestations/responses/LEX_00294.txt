@@ -1,0 +1,4 @@
+DEFINITION: In una posizione o condizione che non rientra in un determinato ambito o limite.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione si basa sull'analisi dei componenti lessicali e sulla loro combinazione.

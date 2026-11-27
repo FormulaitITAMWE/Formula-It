@@ -1,0 +1,5 @@
+SEMANTIC: 0
+ATTESTATION: 0
+LEXICOGRAPHIC: 0
+SUPPORTED: 0
+REASON: La definizione è errata e circolare, non corrisponde al significato dell'espressione "preso la parola".

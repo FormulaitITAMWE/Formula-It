@@ -1,0 +1,4 @@
+DEFINITION: Arrivare al balottaggio significa raggiungere la fase finale di una competizione o elezione, in cui due candidati o concorrenti si sfidano a vicenda.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: L'espressione è attestata nel testo fornito, dove è usata per indicare la possibilità di raggiungere la fase finale di una competizione.

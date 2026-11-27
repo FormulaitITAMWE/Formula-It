@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01290",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Formarsi o crearsi, spesso in riferimento a un'organizzazione o a un gruppo.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Descrive il processo di formazione implicito nella forma verbale.",
+    "response_hash": "ed5e7b66b14e697a4b9abbd8b71b104f6255bcc29e4157daf68f0697cb1a48ed"
+  },
+  "elapsed": 5.067614425999636,
+  "error": ""
+}

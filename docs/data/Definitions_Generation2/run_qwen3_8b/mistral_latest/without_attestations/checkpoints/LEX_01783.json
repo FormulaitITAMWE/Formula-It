@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01783",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Azione di effettuare intercettazioni, ovvero di catturare e registrare comunicazioni o segnali tramite mezzi tecnici.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "64d9ec486305fb62135acb195ba8cabba7991ce0a7ee15b6a678322ee62381c7"
+  },
+  "elapsed": 1.2943975079979282,
+  "error": ""
+}

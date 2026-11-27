@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01700",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere soddisfazione per qualcosa o qualcuno.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "bd29bbf1064d6267578a80cb885e039b88a9fdfbc2e2619434cb80c7458c81d7"
+  },
+  "elapsed": 62.51247651399899,
+  "error": ""
+}

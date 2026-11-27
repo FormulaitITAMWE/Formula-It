@@ -1,0 +1,4 @@
+DEFINITION: Prendere il nome significa assumere un nome o una denominazione, spesso in riferimento a una località, un monumento o un evento storico.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

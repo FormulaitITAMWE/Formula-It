@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04112",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Assumere un atteggiamento eccessivamente formale e pomposo, attribuendo grande importanza a sé stessi o alle proprie azioni.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica un'eccessiva serietà e mancanza di umorismo.",
+    "response_hash": "00a855bb0d49f116856fcc7c86715914f2586c13811922a302b0e68e5330a412"
+  },
+  "elapsed": 6.076729712003726,
+  "error": ""
+}

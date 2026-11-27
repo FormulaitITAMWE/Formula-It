@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04362",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Rifutarsi significa negare o rifiutare qualcosa, in particolare di dare informazioni personali.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "cd6c490ec1d9c9983814213980e2d1dd8b67b684671856cffe1d8adc5405ab22"
+  },
+  "elapsed": 1.0370868569989398,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Prendere la rivincita in un contesto sportivo.
+STATUS: generated
+CONFIDENCE: 0.80
+NOTES: nessuna

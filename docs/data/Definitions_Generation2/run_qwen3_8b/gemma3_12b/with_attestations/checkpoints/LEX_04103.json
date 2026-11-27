@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04103",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Espressione idiomatica che indica l'inizio di un'esistenza, di un'attività o di un fenomeno, spesso in senso figurato.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione combina il verbo \"prendere\" con il sostantivo \"vita\" in un significato unitario che va oltre la somma delle parti.",
+    "response_hash": "69c87a389123b20a5ec1513fc1362dd2322af13672557d17d3e4164ec1b1c88b"
+  },
+  "elapsed": 7.790646842997376,
+  "error": ""
+}

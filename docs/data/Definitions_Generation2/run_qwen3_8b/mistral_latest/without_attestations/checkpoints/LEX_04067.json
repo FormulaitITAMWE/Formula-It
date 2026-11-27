@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04067",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Prendere il nome significa assegnare un nome a qualcuno o qualcosa.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "f8cb92e9e4dd36b7b41ff9da2a1d0aba1486220a725ebe705f34a73bd4a7543f"
+  },
+  "elapsed": 1.0795046709972667,
+  "error": ""
+}

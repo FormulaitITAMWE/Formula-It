@@ -1,0 +1,4 @@
+DEFINITION: Esce di poco significa uscire in modo imprevisto o improvviso, in modo che sembra essere uscito troppo presto o troppo prematuramente.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04841",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "subirà una penalità: sarà soggetto a una sanzione o conseguenza negativa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "adf3e44388d3a7c77a729e3bd9a8e5344c07d4e29f265b3915809df19c40fb78"
+  },
+  "elapsed": 0.9898048270006257,
+  "error": ""
+}

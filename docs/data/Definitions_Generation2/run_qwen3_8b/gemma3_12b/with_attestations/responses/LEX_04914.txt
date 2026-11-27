@@ -1,0 +1,4 @@
+DEFINITION: Tempo impiegato in attività improduttive o inutili.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione deriva dalla combinazione di "tempo" (sostantivo) e "perso" (participio passato del verbo "perdere"), indicando una perdita di tempo.

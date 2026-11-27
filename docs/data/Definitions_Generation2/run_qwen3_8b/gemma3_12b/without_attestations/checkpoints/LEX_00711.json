@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00711",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Riconoscere ufficialmente e formalmente qualcosa, accettandone le implicazioni.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica un'azione di accettazione formale, non necessariamente di approvazione.",
+    "response_hash": "e2a9045f0aa76a8c7943952bae5796472682e952e6892638d39e6714e7690960"
+  },
+  "elapsed": 5.067874964996008,
+  "error": ""
+}

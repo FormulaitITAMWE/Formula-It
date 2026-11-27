@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "without_attestations",
+  "definition_hash": "5720a351914db9ab",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_02788",
+    "canonical_form": "in mezzo a",
+    "candidate": "B",
+    "definition": "Preposizione che indica una posizione centrale o intermedia tra due punti o entità. Esempio: \"Il libro è in mezzo alla tavola.\"",
+    "semantic_0_3": 3,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 3,
+    "supported_0_3": 3,
+    "total_score_0_12": 12,
+    "operational_A_R_N": "A",
+    "reason": "Definizione corretta e coerente con le attestazioni fornite.",
+    "source_model": "mistral:latest",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 0.9617,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_02788_candidate-B.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_02788_candidate-B.txt",
+    "error": ""
+  }
+}

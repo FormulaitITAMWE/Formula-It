@@ -1,0 +1,4 @@
+DEFINITION: Espressione che esprime la mancanza di motivo per temere qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

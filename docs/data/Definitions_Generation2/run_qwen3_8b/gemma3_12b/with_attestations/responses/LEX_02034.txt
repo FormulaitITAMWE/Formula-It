@@ -1,0 +1,4 @@
+DEFINITION: espressione figurata che indica qualcosa di irraggiungibile, un'illusione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Si basa sull'attestazione e sul significato comune di "chimera".

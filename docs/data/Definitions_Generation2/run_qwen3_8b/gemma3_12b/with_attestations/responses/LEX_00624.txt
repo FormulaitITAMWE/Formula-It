@@ -1,0 +1,4 @@
+DEFINITION: Avere modo indica la possibilità o l'opportunità di fare qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Deriva dalla combinazione di "avere" e "modo", con un significato che va oltre la semplice presenza di un modo.

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01866",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "essere a conoscenza di qualcosa in modo limitato o non informato",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "6e57c7fc70c2f5c3a6253783b58ae6442a7338547df2e510bb761e7bdc0f4e16"
+  },
+  "elapsed": 0.9891369849974581,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02232",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Acquistare o ottenere carburante, materiali o provviste necessarie per riempire o rifornire qualcosa.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "97c1e52fe674cce8fd03b94ce42fdd33d412fb34928f1717522a86d86699c21f"
+  },
+  "elapsed": 1.1945078959979583,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03550",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Esprimere assenza di preoccupazioni o timori.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Si riferisce all'assenza di pericolo o motivo di ansia.",
+    "response_hash": "b6e954796b6c210a28f46d0acecec43b2e4be788526fca1d712b454d11bcb4a5"
+  },
+  "elapsed": 4.109163830002217,
+  "error": ""
+}

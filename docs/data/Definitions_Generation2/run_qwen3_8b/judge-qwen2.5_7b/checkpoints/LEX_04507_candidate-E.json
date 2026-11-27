@@ -1,0 +1,28 @@
+{
+  "source_model": "llama3.1:8b",
+  "source_condition": "with_attestations",
+  "definition_hash": "090745367178c8b6",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04507",
+    "canonical_form": "si scatena",
+    "candidate": "E",
+    "definition": "Verbo che indica l'atto di liberare un'energia o un'azione trattenuta.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 3,
+    "total_score_0_12": 10,
+    "operational_A_R_N": "A",
+    "reason": "La definizione è sostanzialmente corretta ma non specifica completamente il contesto sportivo. L'attestazione conferma il senso sportivo.",
+    "source_model": "llama3.1:8b",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.2766,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04507_candidate-E.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04507_candidate-E.txt",
+    "error": ""
+  }
+}

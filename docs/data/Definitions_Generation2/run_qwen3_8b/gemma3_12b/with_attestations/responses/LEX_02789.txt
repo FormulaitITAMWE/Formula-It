@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica una posizione intermedia o inclusa tra elementi.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: La frase "in mezzo ai mondi o no" suggerisce una collocazione tra diverse realtà.

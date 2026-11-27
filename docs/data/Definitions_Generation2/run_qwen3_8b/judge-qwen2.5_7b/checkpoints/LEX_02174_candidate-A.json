@@ -1,0 +1,28 @@
+{
+  "source_model": "qwen3:8b",
+  "source_condition": "without_attestations",
+  "definition_hash": "bdbde8338615e704",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_02174",
+    "canonical_form": "fatto il tempo",
+    "candidate": "A",
+    "definition": "espressione verbale che indica l'atto di compiere qualcosa nel tempo",
+    "semantic_0_3": 1,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 1,
+    "supported_0_3": 2,
+    "total_score_0_12": 6,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è troppo generica e non cattura il significato specifico delle espressioni fornite.",
+    "source_model": "qwen3:8b",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.2229,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_02174_candidate-A.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_02174_candidate-A.txt",
+    "error": ""
+  }
+}

@@ -1,0 +1,4 @@
+DEFINITION: indicare il significato di una parola o espressione
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

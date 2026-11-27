@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01375",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Dare inizio a qualcosa.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "6b42e5943cd669bd80c9dfc354d3df88a4a08cb472f52d6e5072d030c07b8c61"
+  },
+  "elapsed": 0.6825144200010982,
+  "error": ""
+}

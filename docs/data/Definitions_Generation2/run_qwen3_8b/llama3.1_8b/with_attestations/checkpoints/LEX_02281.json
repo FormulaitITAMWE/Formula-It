@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02281",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Farsi mantenere significa ricevere il sostegno economico o materiale da qualcuno.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "Nessuna",
+    "response_hash": "920834ffd64f8d2a973950bf3e2af785fc1c1d4ec1c2991291e70ad9af0e04d1"
+  },
+  "elapsed": 0.9901934939989587,
+  "error": ""
+}

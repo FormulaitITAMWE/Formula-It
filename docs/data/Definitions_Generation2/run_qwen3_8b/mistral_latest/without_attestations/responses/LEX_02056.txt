@@ -1,0 +1,4 @@
+DEFINITION: Evitare la vergogna significa cercare di non far sentire vergogna a qualcuno.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

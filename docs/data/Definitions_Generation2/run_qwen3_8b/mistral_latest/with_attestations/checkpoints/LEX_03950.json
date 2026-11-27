@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03950",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Pluralia tantum è un tipo di parola italiana che esiste solo al plurale e non ha forma singolare.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "565c030298e0bcb5b975be3ba8efa26065a9104f055250a34a4b84a4672d2049"
+  },
+  "elapsed": 1.13286980599878,
+  "error": ""
+}

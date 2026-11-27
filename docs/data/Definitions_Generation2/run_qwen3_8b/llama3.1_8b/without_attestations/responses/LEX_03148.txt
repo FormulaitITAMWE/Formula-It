@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica un prezzo basso o un servizio economico.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

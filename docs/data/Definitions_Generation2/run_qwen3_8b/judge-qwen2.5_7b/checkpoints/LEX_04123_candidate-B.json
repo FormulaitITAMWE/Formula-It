@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "with_attestations",
+  "definition_hash": "d12b0ed0e70bb50b",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04123",
+    "canonical_form": "presentarsi",
+    "candidate": "B",
+    "definition": "Presentarsi indica l'atto di comparire o apparire in un luogo o in un'occasione specifica, solitamente per presentare qualcosa o qualcuno.",
+    "semantic_0_3": 3,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 3,
+    "supported_0_3": 3,
+    "total_score_0_12": 12,
+    "operational_A_R_N": "A",
+    "reason": "Nessun difetto rilevabile.",
+    "source_model": "mistral:latest",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 0.8385,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04123_candidate-B.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04123_candidate-B.txt",
+    "error": ""
+  }
+}

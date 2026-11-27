@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03703",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "spazio aperto",
+    "status": "needs_review",
+    "confidence": 0.65,
+    "notes": "nessuna",
+    "response_hash": "46129ed560e16ebffb24ea8ddd5e94cbd9959ea93f995e42f47a925507f7400d"
+  },
+  "elapsed": 0.7240581280020706,
+  "error": ""
+}

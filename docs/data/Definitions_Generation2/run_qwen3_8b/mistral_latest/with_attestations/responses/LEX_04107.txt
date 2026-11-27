@@ -1,0 +1,4 @@
+DEFINITION: Prendersi cura significa occuparsi e prendere cura di qualcosa o qualcuno, solitamente in modo attento e con attenzione.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

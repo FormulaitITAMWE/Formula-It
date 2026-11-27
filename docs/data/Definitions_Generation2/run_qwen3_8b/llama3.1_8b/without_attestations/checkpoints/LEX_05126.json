@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05126",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "uscire dalla scena, cioè lasciare il proprio posto o ruolo in un'azione teatrale o cinematografica.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "5bf23c3c17095c142c52e5ae724c6bd6c2a08dee2e45ac5352f1b2eef6abe327"
+  },
+  "elapsed": 1.123598492002202,
+  "error": ""
+}

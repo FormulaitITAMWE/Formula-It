@@ -1,0 +1,4 @@
+DEFINITION: azione di lanciare qualcosa verso una rete
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

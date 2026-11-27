@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02232",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Fare rifornimento significa effettuare la procedura di ricarica del carburante della vettura durante una gara.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "42f9722c843918fc320e8bd592d0c9fb55a7438a503b1016ceb65ed3147cc902"
+  },
+  "elapsed": 1.391744517000916,
+  "error": ""
+}

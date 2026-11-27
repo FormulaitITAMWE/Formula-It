@@ -1,0 +1,28 @@
+{
+  "source_model": "qwen3:8b",
+  "source_condition": "with_attestations",
+  "definition_hash": "8138d3ceed095a06",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_05142",
+    "canonical_form": "valli a capire",
+    "candidate": "B",
+    "definition": "esprimere frustrazione o sconcerto per un'azione o decisione incomprensibile",
+    "semantic_0_3": 2,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 3,
+    "total_score_0_12": 9,
+    "operational_A_R_N": "R",
+    "reason": "La definizione è chiara ma potrebbe essere formulata in modo più conciso.",
+    "source_model": "qwen3:8b",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 0.9791,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_05142_candidate-B.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_05142_candidate-B.txt",
+    "error": ""
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00135",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione che indica un atto di scelta tra diverse opzioni.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "571a4786cf04d56b2db28351bbbb1e89dbde336b74aa4b551667f2f8b7eb5f11"
+  },
+  "elapsed": 0.8222208540028078,
+  "error": ""
+}

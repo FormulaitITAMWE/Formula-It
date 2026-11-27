@@ -1,0 +1,4 @@
+DEFINITION: Aver concluso un periodo di lavoro o di attività.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica la conclusione di un'azione o di un'attività, implicando un'idea di completamento.

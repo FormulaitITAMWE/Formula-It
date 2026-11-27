@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01783",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Effettuare le intercettazioni significa realizzare le operazioni di ascolto o sorveglianza autorizzate dal giudice.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "b0e9fb7a4b05d2586a8f05e90cc4fd4c93729d0defa829e54dcaeda1fbffbaab"
+  },
+  "elapsed": 1.2430473990025348,
+  "error": ""
+}

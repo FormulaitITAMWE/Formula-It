@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 0
+REASON: La definizione è parziale e non cattura il significato dell'espressione "fine a se stesso". L'esempio fornito non è coerente con l'uso lessicale dell'espressione.

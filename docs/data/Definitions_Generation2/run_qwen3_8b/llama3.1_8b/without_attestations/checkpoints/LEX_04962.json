@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04962",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione che indica un evento imprevedibile o fortuito.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "8a97927e70afc328f9fc9985b6d94dfe30cc4b895b3a57b6dce77a3efa844c78"
+  },
+  "elapsed": 0.8609060369999497,
+  "error": ""
+}

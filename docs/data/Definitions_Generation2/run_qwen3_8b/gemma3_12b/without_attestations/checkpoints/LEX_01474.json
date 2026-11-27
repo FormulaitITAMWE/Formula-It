@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01474",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Trasmettere o provocare determinate emozioni o percezioni.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione combina il verbo \"dare\" con il sostantivo \"sensazioni\", indicando un'azione che produce un effetto emotivo o percettivo.",
+    "response_hash": "96c18d8244249e930025d48078f6fabce0781d9704bbbd3017b207e2b838e149"
+  },
+  "elapsed": 6.007940742005303,
+  "error": ""
+}

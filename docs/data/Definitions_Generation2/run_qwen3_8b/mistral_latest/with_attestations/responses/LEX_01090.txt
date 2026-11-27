@@ -1,0 +1,4 @@
+DEFINITION: "Ci si mettono" è una espressione polirematica composta da due pronomi personali ("ci" e "si") e dal verbo "mettere" (in forma coniugata "mettono"). L'espressione indica che qualcuno si mette a fare qualcosa, solitamente in un contesto in cui si fa riferimento a un atto o una decisione che è già in corso o che è stato preso da qualcuno.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

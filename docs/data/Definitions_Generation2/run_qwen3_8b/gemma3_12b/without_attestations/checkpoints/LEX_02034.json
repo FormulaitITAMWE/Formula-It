@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02034",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Affermare che qualcosa è illusorio o irrealizzabile.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Si basa sulla connotazione metaforica di \"chimera\" come qualcosa di inafferrabile.",
+    "response_hash": "a452883723833629586b793e4fd7f5e0b3a7bc46f563a7b603b8028bd4d05b61"
+  },
+  "elapsed": 62.02014369000244,
+  "error": ""
+}

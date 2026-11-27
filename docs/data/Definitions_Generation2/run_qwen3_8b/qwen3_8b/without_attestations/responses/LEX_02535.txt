@@ -1,0 +1,4 @@
+DEFINITION: espressione di apprezzamento o ringraziamento
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

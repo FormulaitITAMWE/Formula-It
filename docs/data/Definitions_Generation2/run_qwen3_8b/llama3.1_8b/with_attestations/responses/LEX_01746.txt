@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica che indica un momento successivo a un evento o una situazione.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

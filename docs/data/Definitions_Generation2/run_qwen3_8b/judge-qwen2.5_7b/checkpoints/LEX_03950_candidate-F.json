@@ -1,0 +1,28 @@
+{
+  "source_model": "llama3.1:8b",
+  "source_condition": "without_attestations",
+  "definition_hash": "155c94114db6846b",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_03950",
+    "canonical_form": "pluralia tantum",
+    "candidate": "F",
+    "definition": "Espressione linguistica composta da un sostantivo plurale e un aggettivo che indica una quantità o una grandezza.",
+    "semantic_0_3": 1,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 2,
+    "total_score_0_12": 7,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è parzialmente corretta ma non precisa che un pluralia tantum è un termine grammaticale composto da un solo sostantivo plurale. L'aggettivo non è necessario.",
+    "source_model": "llama3.1:8b",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.5141,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_03950_candidate-F.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_03950_candidate-F.txt",
+    "error": ""
+  }
+}

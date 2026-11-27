@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03348",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Provoca o suscita un sentimento di ansia.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'espressione polirematica descrive un'azione che produce ansia.",
+    "response_hash": "9c1daf798967e2ea406cc5edc51ae18d16f49c371cc40f8ab963efb2077bd13e"
+  },
+  "elapsed": 4.82754929499788,
+  "error": ""
+}

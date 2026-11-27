@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01475",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Attribuire significato o interpretazione a qualcosa, comprendere il significato intrinseco.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione si riferisce all'atto di interpretare e comprendere qualcosa, come si evince dalle attestazioni.",
+    "response_hash": "5660e2253d12ec96debeb5b49a8cf28afe7c88c585b853aef2bb4b43de45d88c"
+  },
+  "elapsed": 5.799085668000771,
+  "error": ""
+}

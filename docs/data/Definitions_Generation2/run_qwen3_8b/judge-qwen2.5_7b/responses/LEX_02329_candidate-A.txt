@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è corretta ma non copre completamente l'uso specifico dell'espressione, che si riferisce a un ragionamento o un argomento che non ha fondamento.

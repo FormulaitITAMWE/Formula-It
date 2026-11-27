@@ -1,0 +1,53 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente e severo.
+
+Valuti UNA sola definizione di un'espressione polirematica italiana, confrontandola con la forma e con le attestazioni fornite. Non confrontare altre candidate e non citare fonti esterne.
+
+Assegna un intero da 0 a 3 a ciascun criterio, secondo questa scala.
+
+SEMANTIC (correttezza semantica)
+0 = errata; 1 = parzialmente corretta; 2 = sostanzialmente corretta; 3 = corretta.
+
+ATTESTATION (coerenza con le attestazioni)
+0 = contraddice i contesti; 1 = aderenza debole; 2 = coerente; 3 = pienamente coerente con tutti i contesti.
+
+LEXICOGRAPHIC (qualità lessicografica)
+0 = inutilizzabile; 1 = debole; 2 = adeguata; 3 = chiara, autonoma e non circolare.
+Una definizione circolare, che spiega l'espressione ripetendone la parola principale o il lemma (per esempio «mangiare» definito come «azione di mangiare»), riceve al massimo 1.
+
+SUPPORTED (assenza di informazioni non supportate)
+0 = aggiunte gravi; 1 = aggiunte problematiche; 2 = aggiunte minime; 3 = nessuna informazione non supportata dalle attestazioni.
+
+Usa tutta la scala. Il punteggio 3 è riservato a definizioni senza difetti rilevabili: nel dubbio assegna 2. Non dare lo stesso punteggio a tutti i criteri per inerzia.
+
+Rispondi soltanto nei cinque campi richiesti.
+
+USER PROMPT
+===========
+FORMA: si ritrovò
+
+ATTESTAZIONI:
+- [7000709_2_MWE1] Devo dirti una cosa... qualche volta gioco anche al Bingo e se perdo o torno a casa o mi faccio prestare i soldi dalla mia amica... con quel culo che si ritrova, vince sempre e non va mai a casa con meno di 40 euro.
+- [7000656_11_MWE1] Pertanto, sempre più anacronistico risulta ritrovarsi in casa, in Italia, con un ulteriore doppione giacché palesemente ancora più ridondante ed anacronistico risulta il nostro bicameralismo perfetto.
+- [7000870_2_MWE1] Si sono ritrovati molti sindaci delle Amministrazioni comunali del Polesine, invitati dall'assessore Regionale ai Lavori Pubblici Renato CHISSO per una serata di informazioni sui finanziamenti che la Regione Veneto ha in atto per sostenere le opere pubbliche dei Comuni.
+- [6003107_3_MWE1] La gara viene fortemente condizionata da uno scroscio di pioggia caduto proprio durante le prove di qualificazione, cosicché alcuni dei maggiori protagonisti (Fernando Alonso su Renault, Kimi Räikkönen e Juan Pablo Montoya su McLaren) si ritrovano a partire dal fondo della griglia.
+- [0000304_39_MWE1] Per questo motivo, Moro si ritrovò nell'ingrata situazione di dover "armonizzare" realtà apparentemente inconciliabili tra loro.
+- [0000276_51_MWE1] Nel Meridione lo si rinviene sia nell'Appennino lucano e sia nell'Appennino calabro: in Basilicata, lo si ritrova nella Riserva regionale Abetina di Laurenzana e nel versante settentrionale Parco Nazionale del Pollino, associato al faggio; in Calabria lo si rinviene oltre che in Aspromonte, anche sulle Serre calabresi.
+
+DEFINIZIONE:
+Trovare o imbattersi in una situazione, persona o luogo in modo inatteso o casuale.
+
+Compila esattamente questi cinque campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- REASON deve indicare il difetto principale (oppure "nessun difetto"), massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

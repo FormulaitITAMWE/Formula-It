@@ -1,0 +1,4 @@
+DEFINITION: Giustificare si riferisce a fornire una spiegazione o una giustificazione per un'azione o una decisione, in modo da renderla accettabile o comprensibile.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

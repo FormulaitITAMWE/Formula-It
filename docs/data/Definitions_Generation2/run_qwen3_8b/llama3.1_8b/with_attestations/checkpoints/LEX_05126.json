@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05126",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "uscire definitivamente dalla produzione o dalla distribuzione di qualcosa, sostituito da un nuovo formato o tecnologia.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "1f04ecda18c92eb432471cd257906d58d8ce39870cc40c15867f7c34e96e1b09"
+  },
+  "elapsed": 1.143266611998115,
+  "error": ""
+}

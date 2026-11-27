@@ -1,0 +1,4 @@
+DEFINITION: impegnarsi con qualcuno in modo personale o emotivo
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

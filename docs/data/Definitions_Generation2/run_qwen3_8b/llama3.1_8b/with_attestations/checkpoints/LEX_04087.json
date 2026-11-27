@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04087",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo composto da \"prendere\" e \"la parola\", che significa assumere la parola in un discorso o una discussione.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "nessuna",
+    "response_hash": "d96a907e9208fb2a7625ee0c4595b9ad6c78f13bb0d409cf101df5c7aa7f6ec3"
+  },
+  "elapsed": 1.2481310270013637,
+  "error": ""
+}

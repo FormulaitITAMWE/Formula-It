@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03348",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"mettere un po' di ansia\" è una espressione polirematica che indica mettere qualcosa di piccolo ma significativo di ansia o preoccupazione in qualcuno.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è attestata nell'opera \"MWE_Annotation_ITA__TOD2005_512_MWE1\". La parola \"po'\" non ha una POS definita nella fonte fornita, ma è probabilmente un avverbio di modo.",
+    "response_hash": "417f0ddd479d10b67c075a6a3d9e9449288a0e56c143bac4db379a3b3bcb08a5"
+  },
+  "elapsed": 2.643287881001015,
+  "error": ""
+}

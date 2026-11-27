@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04880",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere la volontà di amputare le gambe di qualcuno.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "f773fb7d3e983d06f8fd240c4bd8a252dda552348244079e6ec959c12e1127b2"
+  },
+  "elapsed": 0.8696718789979059,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04182",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Causare formalmente il congedo di una persona dalla carica che ricopre.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica un'azione che porta direttamente alla cessazione del mandato di qualcuno.",
+    "response_hash": "2ff5877e147904d241e631045f8f32b0fab6250e2e150e6d1f9e10ac20ee0540"
+  },
+  "elapsed": 59.47204809100367,
+  "error": ""
+}

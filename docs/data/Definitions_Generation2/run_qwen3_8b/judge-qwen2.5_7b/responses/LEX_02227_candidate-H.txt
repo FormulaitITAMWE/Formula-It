@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 0
+REASON: La definizione è circolare e non fornisce informazioni utili. L'attestazione utilizza l'espressione stessa per definirla, creando un ciclo logico.

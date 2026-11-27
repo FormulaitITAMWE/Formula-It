@@ -1,0 +1,4 @@
+DEFINITION: Esprimere una deviazione dal discorso principale
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

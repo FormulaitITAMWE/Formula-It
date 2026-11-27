@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: La definizione è parziale e non cattura completamente il significato dell'espressione, che implica anche un riferimento al momento opportuno o adatto per fare qualcosa.

@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 2
+LEXICOGRAPHIC: 2
+SUPPORTED: 2
+REASON: Definizione chiara ma non completamente autonoma, poiché ripete parzialmente la parola "accogliere".

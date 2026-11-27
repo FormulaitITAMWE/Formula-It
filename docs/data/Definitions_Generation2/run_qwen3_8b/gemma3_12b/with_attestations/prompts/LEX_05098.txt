@@ -1,0 +1,48 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: un sacco di
+POS: non specificata
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/mwe-annotation-ita/mwe-UNKNOWN
+FONTI: MWE_Annotation_ITA
+
+COMPONENTI:
+1. lemma=un; forma=un; POS=lexinfo:article
+2. lemma=sacco; forma=sacco; POS=lexinfo:noun
+3. lemma=di; forma=di; POS=lexinfo:preposition
+
+ATTESTAZIONI:
+- [MWE_Annotation_ITA__TOD2005_518_MWE1] quando torni hai sempre un sacco di cose da fare quindi non ho neanche avuto tempo di rendermi conto che ero tornata
+- [MWE_Annotation_ITA__TOD1005_1559_MWE1] perché un sacco di arabi vi diranno no i dialetti sono soltanto una forma dell' arabo standard
+- [MWE_Annotation_ITA__TOD1005_1405_MWE2] eccetera eccetera ci sono un sacco di minoranze linguistiche ma
+- [MWE_Annotation_ITA__TOD1005_662_MWE1] ti posso dire un sacco di cose sulla struttura di quella lingua
+- [MWE_Annotation_ITA__TOA3012_243_MWE1] ho sentito olga mi ha detto che ha un sacco di cose da fare
+- [MWE_Annotation_ITA__BOA3015_290_MWE1] sì sì sì gi ti fa un sacco di domande
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

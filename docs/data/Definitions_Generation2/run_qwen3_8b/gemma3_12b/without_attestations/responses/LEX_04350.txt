@@ -1,0 +1,4 @@
+DEFINITION: Diminuire l'ampiezza dei margini.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è interpretabile come un'azione diretta su "margini".

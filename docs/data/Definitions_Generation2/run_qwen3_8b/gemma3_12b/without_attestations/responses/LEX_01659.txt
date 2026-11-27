@@ -1,0 +1,4 @@
+DEFINITION: Modo in cui una persona veniva considerata o trattata.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Deriva dall'unione della preposizione "di" con il pronome riflessivo "si" e il verbo "trattare".

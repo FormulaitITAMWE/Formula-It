@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04534",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Se adombrava indica una forma verbale implicativa che esprime una condizione ipotetica o una possibilità, con una connotazione di incertezza o di circostanza.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna.",
+    "response_hash": "54200c52da1608b867ae542796edc6776978c92efc2626716ec747b3c49e4cc5"
+  },
+  "elapsed": 1.5402238490023592,
+  "error": ""
+}

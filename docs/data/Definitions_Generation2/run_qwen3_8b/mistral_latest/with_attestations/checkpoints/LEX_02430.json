@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02430",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Adverbio che indica una deviazione o un allontanamento dal tema discusso.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Attestato nella frase \"mh diciamo va un po' più fuori tema\".",
+    "response_hash": "eb0727db6cd5fe34c550ff41a345766a303eb3f0e3fb87c7a3957eb1ef244921"
+  },
+  "elapsed": 1.4026449699995283,
+  "error": ""
+}

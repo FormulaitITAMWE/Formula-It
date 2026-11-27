@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01592",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Posizione o spazio davanti a qualcosa o qualcuno.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'attestazione fornita mostra l'uso di \"di fronte\" per indicare una posizione davanti a qualcosa o qualcuno.",
+    "response_hash": "fbad4fbb6a61036ff644b8506294548b6a3f790250aeff5ccb360f3b986907f3"
+  },
+  "elapsed": 1.5186585400006152,
+  "error": ""
+}

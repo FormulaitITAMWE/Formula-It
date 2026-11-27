@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00737",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione polirematica formata da \"avete\", \"un'\" e \"idea\", utilizzata per esprimere un concetto o un pensiero.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "Nessuna",
+    "response_hash": "5a6b6c7dd30b420c5da887f9d43ad6cae6f6047f7e4f7802ea136dd2f6c3a5d3"
+  },
+  "elapsed": 1.2845660310013045,
+  "error": ""
+}

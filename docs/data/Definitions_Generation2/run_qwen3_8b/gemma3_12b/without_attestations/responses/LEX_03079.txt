@@ -1,0 +1,4 @@
+DEFINITION: Agendo in modo da permettere o creare disponibilità di spazio.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Deriva dalla combinazione di "lasciare" e "spazio", riflettendo l'azione di non occupare o di rendere disponibile un'area.

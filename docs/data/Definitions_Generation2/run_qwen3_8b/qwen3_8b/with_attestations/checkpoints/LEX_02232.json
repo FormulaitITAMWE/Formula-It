@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02232",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "effettuare un rifornimento di carburante durante una gara automobilistica",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "05f7de3824bb8fca541c4163602a9f05424d9f0b0c6ba355ed2e526ec456d56d"
+  },
+  "elapsed": 1.1361602090000815,
+  "error": ""
+}

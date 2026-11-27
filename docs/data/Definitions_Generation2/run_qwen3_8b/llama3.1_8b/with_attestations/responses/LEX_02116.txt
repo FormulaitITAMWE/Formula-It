@@ -1,0 +1,4 @@
+DEFINITION: Fornire informazioni chiare e precise su un argomento.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

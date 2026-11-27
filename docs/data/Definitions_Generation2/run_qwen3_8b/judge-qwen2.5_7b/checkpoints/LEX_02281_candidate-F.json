@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "without_attestations",
+  "definition_hash": "f38cfef0eec5cb4c",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_02281",
+    "canonical_form": "si fa mantenere",
+    "candidate": "F",
+    "definition": "\"Si fa mantenere\" significa \"si mantiene\" o \"si tiene a mantenere qualcosa\".",
+    "semantic_0_3": 1,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 1,
+    "supported_0_3": 1,
+    "total_score_0_12": 5,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è parziale e circolare, non spiega il significato dell'espressione.",
+    "source_model": "mistral:latest",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.0823,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_02281_candidate-F.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_02281_candidate-F.txt",
+    "error": ""
+  }
+}

@@ -1,0 +1,4 @@
+DEFINITION: Si rendono conto di qualcosa.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: nessuna

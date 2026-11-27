@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04110",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "prendersi responsabilità significa assumere la responsabilità di qualcosa, prendendo decisioni o azioni in relazione ad esso.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "de35e6d77f1d8dc0292c28a5a2b91ffb9c7b4e69cb4d0f461bcc05c20b260da7"
+  },
+  "elapsed": 1.2769104719991446,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03053",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Avviare un'azione improvvisa e inaspettata, spesso con l'intento di sorprendere o superare un ostacolo.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'attestazione suggerisce un'azione rapida e imprevedibile, tipica del contesto sportivo.",
+    "response_hash": "827e962b2525901de4d145da7d4238576228156ae546125d9b21ad09ebf44078"
+  },
+  "elapsed": 6.524718745000428,
+  "error": ""
+}

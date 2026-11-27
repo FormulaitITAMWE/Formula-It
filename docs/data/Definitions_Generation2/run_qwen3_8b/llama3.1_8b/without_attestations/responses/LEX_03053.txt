@@ -1,0 +1,4 @@
+DEFINITION: lanciare qualcosa in aria, in un senso figurato, prendere una decisione improvvisa.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

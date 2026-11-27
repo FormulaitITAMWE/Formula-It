@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04772",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Stare stretti\" significa avere una posizione o una situazione stretta, stretta o ristretta, in senso figurato o letterale.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è attestata nel testo \"Se ci state stretti, a qualunque religione apparteniate, evacuate velocemente.\" e implica una situazione stretta o ristretta.",
+    "response_hash": "ef37b9c8682058000225192798137680ae1f0e3125cbe7c49263d2dbb9bb56e4"
+  },
+  "elapsed": 2.6500965949999227,
+  "error": ""
+}

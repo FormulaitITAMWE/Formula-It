@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02658",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere un'ipotesi da parte di un'autorità",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "c5ec25bb692bc64195e4e5583f237a75f72e7a5ce081ca31f17a2b196fe2ce7f"
+  },
+  "elapsed": 1.0423430320006446,
+  "error": ""
+}

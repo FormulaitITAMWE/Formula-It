@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00616",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Possedere o aver conseguito risultati significativi.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica un bilancio positivo di risultati ottenuti.",
+    "response_hash": "61ab0bd8e60fd9959fb6d272767af31cb52084f32a84c77c75bb7369625b5f70"
+  },
+  "elapsed": 9.985429989996192,
+  "error": ""
+}

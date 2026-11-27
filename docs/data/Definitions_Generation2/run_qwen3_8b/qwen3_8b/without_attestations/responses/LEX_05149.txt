@@ -1,0 +1,4 @@
+DEFINITION: comprendere bene una situazione o un fatto
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

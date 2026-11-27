@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04087",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere il concetto di aver afferrato o compreso qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "611f407f80de920affe5f0d7d5b0df1606eaa019af73b29cf9011390a03e763f"
+  },
+  "elapsed": 0.8516789130007965,
+  "error": ""
+}

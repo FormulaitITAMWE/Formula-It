@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02711",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "In misura considerevole; in gran parte.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica una proporzione significativa, ma non totale.",
+    "response_hash": "80cf5b0a7f42f0563461a4c4f1c4f2f0b99c9966ddf76b194f7139d14bba74fa"
+  },
+  "elapsed": 3.7475338610020117,
+  "error": ""
+}

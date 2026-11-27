@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00515",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Aprire a: in una determinata situazione, accogliere o dare accesso a persone o gruppi.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'attestazione mostra l'uso in riferimento all'apertura verso un gruppo specifico di persone.",
+    "response_hash": "1363bd9f724f79b80cc18104581778c8928763a7ed1d72a1e78c04b3ae780466"
+  },
+  "elapsed": 6.371155482000177,
+  "error": ""
+}

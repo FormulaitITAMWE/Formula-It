@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05142",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere comprensione o approvazione per qualcosa.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "5ff0ac0f42418ee14064bc7eb2855bcd7dc989206cc7bf542cdd5f47db807ec1"
+  },
+  "elapsed": 0.795134063999285,
+  "error": ""
+}

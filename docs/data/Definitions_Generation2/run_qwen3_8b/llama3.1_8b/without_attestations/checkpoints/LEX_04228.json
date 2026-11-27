@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04228",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione composta da \"raccolta\" e \"firma\" che indica un insieme di firme raccolte insieme.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "8869c9f26f35e82727ed02322eb74d04f492f977fd3a7b7b9318737f295fc879"
+  },
+  "elapsed": 1.1252880089996324,
+  "error": ""
+}

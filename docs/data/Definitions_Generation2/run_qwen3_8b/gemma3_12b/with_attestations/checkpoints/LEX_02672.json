@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02672",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Riflettere attentamente e dedicarsi a qualcosa, con l'intenzione di agire o investire energie.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica un'azione di riflessione e dedizione, implicando un coinvolgimento personale.",
+    "response_hash": "d1897e805b23537ebcd0abe9fd9c36c2ad0022d422c9d2492d3ca6d0e93fb9bb"
+  },
+  "elapsed": 5.733349374000682,
+  "error": ""
+}

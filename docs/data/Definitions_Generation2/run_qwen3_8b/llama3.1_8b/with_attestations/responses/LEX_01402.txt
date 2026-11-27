@@ -1,0 +1,4 @@
+DEFINITION: Dare fama significa conferire notorietà o riconoscimento a qualcuno o qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

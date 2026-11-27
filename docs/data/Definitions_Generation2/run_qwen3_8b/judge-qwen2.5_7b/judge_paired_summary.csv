@@ -1,0 +1,5 @@
+source_model,n_pairs,mean_delta,with_better,ties,without_better
+gemma3:12b,125,0.896,38,79,8
+llama3.1:8b,125,1.072,45,67,13
+mistral:latest,125,1.736,64,42,19
+qwen3:8b,125,0.608,35,75,15

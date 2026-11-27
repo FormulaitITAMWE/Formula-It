@@ -1,0 +1,6 @@
+STATUS: generated
+CONFIDENCE: 0.9
+NOTES: Attestazione presente nell'input.
+DEFINITION: Preposizione che indica la posizione di qualcosa tra due o più entità, generalmente di dimensioni paragonabili.
+Esempio: "Il libro è in mezzo ai libri."
+In questo caso, "in mezzo ai" indica che il libro si trova tra i libri.

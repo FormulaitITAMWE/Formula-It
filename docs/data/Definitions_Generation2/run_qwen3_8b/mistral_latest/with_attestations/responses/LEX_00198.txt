@@ -1,0 +1,4 @@
+DEFINITION: Si accompagna indica l'azione di seguire o essere accompagnato da qualcuno o qualcosa, in particolare in contesti in cui si implica una relazione stretta o un legame.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

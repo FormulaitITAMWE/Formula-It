@@ -1,0 +1,4 @@
+DEFINITION: "Presentare notevoli problemi" significa "mostrare evidenti difficoltà o inconvenienti".
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: L'espressione è attestata in due frasi diverse e presenta un significato chiaramente determinabile.

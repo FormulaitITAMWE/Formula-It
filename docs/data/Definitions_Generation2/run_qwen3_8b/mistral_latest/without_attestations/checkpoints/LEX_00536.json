@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00536",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Si arenasse è l'azione di essere imbavagliato o intrappolato nel sabbia.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "899edf62ec33bd039091bd22aa746dc376ecdf44a390d64bfea80152d28bd299"
+  },
+  "elapsed": 1.1155111900006887,
+  "error": ""
+}

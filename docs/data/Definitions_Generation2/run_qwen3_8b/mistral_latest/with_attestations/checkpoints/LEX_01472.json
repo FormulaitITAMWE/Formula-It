@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01472",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Dare un segnale\" significa esprimere un'azione o una posizione in modo esplicito e chiaro, spesso in un contesto politico o di discussione.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è attestata nella frase \"dando un segnale forte al pd\" e si riferisce alla comunicazione di un'opinione o di un'azione in modo esplicito e chiaro.",
+    "response_hash": "730fba4fe35218264cfaf323cf0bb78899788e7cca6b90de2a56bada09fb01c3"
+  },
+  "elapsed": 2.442322924001928,
+  "error": ""
+}

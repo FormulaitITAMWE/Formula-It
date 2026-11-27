@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03703",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Spazio aperto, area libera da oggetti fisici.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "4ab079a692f1e384441e4e4a4aa0a9dd656ab2c3685f4ce7177fc9383d585889"
+  },
+  "elapsed": 0.8846996739994211,
+  "error": ""
+}

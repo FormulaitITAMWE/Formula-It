@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica l'azione di posizionarsi o introdursi in un contesto
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

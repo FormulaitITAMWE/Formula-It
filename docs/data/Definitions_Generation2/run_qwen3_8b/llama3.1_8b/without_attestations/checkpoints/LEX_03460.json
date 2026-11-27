@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03460",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere un forte stato d'animo, spesso di sorpresa o incredulità, per qualcosa che è accaduto.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "383c598cbf449283364d1540eb871dc96887a610a7f088e850624bd2bbcf9110"
+  },
+  "elapsed": 1.1865804439985368,
+  "error": ""
+}

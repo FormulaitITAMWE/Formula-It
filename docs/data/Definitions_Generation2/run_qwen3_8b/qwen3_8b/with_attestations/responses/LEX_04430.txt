@@ -1,0 +1,4 @@
+DEFINITION: verbo riflessivo che indica la situazione di ritrovamento di una persona in una condizione o contesto imprevisto o inaspettato
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

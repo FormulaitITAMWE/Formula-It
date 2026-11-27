@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01700",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Verbo trascorrente che indica l'atto di soddisfare qualcosa o qualcuno, implicando che la cosa o la persona richiesta è stata soddisfatta.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "a3f374ab003a603961727ad041e998705100844cffa2fbda13fd530481afcce4"
+  },
+  "elapsed": 1.386184144001163,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01700",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Esprimere qualcosa comunicandolo in modo che soddisfi una richiesta o un'aspettativa.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "Combinazione di \"dire\" e \"soddisfatto\" indica un'espressione che porta a una condizione di soddisfazione.",
+    "response_hash": "a2f402e417d6f60068e5c15c21fc768025893595a2d20353211164990f747a80"
+  },
+  "elapsed": 86.50732867199986,
+  "error": ""
+}

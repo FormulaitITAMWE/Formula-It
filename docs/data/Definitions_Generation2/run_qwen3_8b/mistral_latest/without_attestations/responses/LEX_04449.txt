@@ -1,0 +1,4 @@
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'espressione "rompono il cazzo" è una espressione polirematica informale, di natura offensiva e disprezzante, che indica una situazione di fallimento o di disastro.
+DEFINITION: Situazione di fallimento o di disastro, espressa in modo offensivo e disprezzante.

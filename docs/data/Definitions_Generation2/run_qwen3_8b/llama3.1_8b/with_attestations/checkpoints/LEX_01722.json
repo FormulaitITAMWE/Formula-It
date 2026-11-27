@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01722",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Si disinteressano significa trascurare o dimenticare le proprie responsabilità o interessi in una situazione.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "641cf2272f93a0eceb1c830026a7d401f17ed1866fa6bdcb0dd9de7cf573e7a5"
+  },
+  "elapsed": 5.590672867998364,
+  "error": ""
+}

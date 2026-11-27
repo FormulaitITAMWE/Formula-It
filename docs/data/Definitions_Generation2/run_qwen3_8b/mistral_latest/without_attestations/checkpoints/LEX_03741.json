@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03741",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Pagando il prezzo\" significa \"pagare il costo di qualcosa\".",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "473766aae0814b24a9c32025b166c25b8a86352a8659b88b390850d86dc002d8"
+  },
+  "elapsed": 0.9828163659985876,
+  "error": ""
+}

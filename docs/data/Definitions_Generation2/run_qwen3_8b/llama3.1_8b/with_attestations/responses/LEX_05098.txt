@@ -1,0 +1,4 @@
+DEFINITION: Espressione idiomatica che indica una quantità grande o ingente di qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

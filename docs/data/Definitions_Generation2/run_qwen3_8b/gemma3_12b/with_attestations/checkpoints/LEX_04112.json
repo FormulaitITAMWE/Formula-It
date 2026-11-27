@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04112",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Assumere un atteggiamento eccessivamente solenne e importante, perdendo la capacità di relativizzare e ridere di sé stessi.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica un comportamento eccessivamente serio e pomposo, spesso con implicazioni negative.",
+    "response_hash": "3142662a79ad0ec71d5e148d509d77b8c4b907638271bb44eea88e89057155e5"
+  },
+  "elapsed": 10.370478490000096,
+  "error": ""
+}

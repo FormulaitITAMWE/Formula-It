@@ -1,0 +1,28 @@
+{
+  "source_model": "llama3.1:8b",
+  "source_condition": "with_attestations",
+  "definition_hash": "de34a12f197e1891",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04914",
+    "canonical_form": "tempo perso",
+    "candidate": "F",
+    "definition": "Tempo perso che si riduce grazie all'uso di macchine che facilitano e semplificano il lavoro.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 3,
+    "total_score_0_12": 10,
+    "operational_A_R_N": "A",
+    "reason": "La definizione è chiara ma non copre completamente il significato originale dell'espressione, che si riferisce anche al tempo sprecato tra una attività e un'altra.",
+    "source_model": "llama3.1:8b",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.3976,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04914_candidate-F.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04914_candidate-F.txt",
+    "error": ""
+  }
+}

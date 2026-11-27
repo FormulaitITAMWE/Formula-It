@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04067",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Prendere il nome significa assumere un nome o una denominazione, spesso in riferimento a una località, un monumento o un evento storico.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "9d452f570b9eae5ffff71165befdbbbd6a9872a2a135f186f419dfb442373c59"
+  },
+  "elapsed": 1.4390490090008825,
+  "error": ""
+}

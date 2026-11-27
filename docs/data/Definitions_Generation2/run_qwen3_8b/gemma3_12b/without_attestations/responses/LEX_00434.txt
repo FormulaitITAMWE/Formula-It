@@ -1,0 +1,4 @@
+DEFINITION: Indica un movimento verso un luogo o una destinazione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Espressione polirematica formata da un verbo e una preposizione.

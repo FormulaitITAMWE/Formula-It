@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04464",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Non rendersi conto di una situazione, spesso con implicazione di una presa di coscienza tardiva o di un errore di valutazione.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Deriva dalla combinazione del pronome \"si\" e del verbo \"accorgersi\".",
+    "response_hash": "fcf1c65106416a981813c823ddfe545d915915a5375b1f67266e1638e6799c9c"
+  },
+  "elapsed": 6.683688878001703,
+  "error": ""
+}

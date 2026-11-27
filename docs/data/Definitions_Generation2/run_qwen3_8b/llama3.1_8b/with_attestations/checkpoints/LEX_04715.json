@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04715",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Agire in modo disorganizzato o senza controllo, specialmente in una situazione difficile.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "ad694145705da466f60b1b4495e193edb4fdc46a5d86ce9f4c545d1c81e04cb7"
+  },
+  "elapsed": 1.0215683890019136,
+  "error": ""
+}

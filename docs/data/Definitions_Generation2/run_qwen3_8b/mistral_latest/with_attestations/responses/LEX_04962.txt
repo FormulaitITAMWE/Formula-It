@@ -1,0 +1,4 @@
+DEFINITION: "Tirati a caso" è una espressione polirematica che indica una scelta casuale, non premeditata o non basata su criteri precisi.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è attestata nell'input fornito.

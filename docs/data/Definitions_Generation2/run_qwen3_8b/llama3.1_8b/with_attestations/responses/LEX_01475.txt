@@ -1,0 +1,4 @@
+DEFINITION: Dare un senso significa attribuire un significato o un scopo a qualcosa di difficile o complesso.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

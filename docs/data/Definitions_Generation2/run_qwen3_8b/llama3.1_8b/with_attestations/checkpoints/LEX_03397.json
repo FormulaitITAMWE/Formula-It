@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03397",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere la partecipazione di un gruppo o squadra a un campionato o torneo sportivo.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "a6de73644111ec76412c4ba5e13ec503ed03d992d6163615d3fb96d5217c4120"
+  },
+  "elapsed": 1.1610994990005565,
+  "error": ""
+}

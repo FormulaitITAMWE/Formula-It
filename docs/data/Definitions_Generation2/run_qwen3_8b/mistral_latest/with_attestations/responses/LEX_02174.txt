@@ -1,0 +1,4 @@
+DEFINITION: Il tempo fatto è l'azione di aver trascorso il tempo necessario per completare un'attività o di aver raggiunto un determinato obiettivo.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna.

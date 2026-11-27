@@ -1,0 +1,4 @@
+DEFINITION: Contribuire con il proprio contributo.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Espressione che indica di non conoscere o comprendere qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

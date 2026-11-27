@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00135",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esame o materia scelta tra quelle disponibili.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "1c8d6249d3b4b3e730485c91359d9edb9c78c0a4a053c96e6b7e4d4e96ff2eee"
+  },
+  "elapsed": 0.903303462000622,
+  "error": ""
+}

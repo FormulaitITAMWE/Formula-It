@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04005",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Portare dietro significa portare qualcosa con sé, in particolare in modo non intenzionale o non desiderato.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è attestata nel testo fornito, dove si riferisce al trasportare il problema delle scorie.",
+    "response_hash": "d273556a6ae466acc9f20681673b39c76a7562ebe327b378d1a01b38ed8783c8"
+  },
+  "elapsed": 1.7395856080001977,
+  "error": ""
+}

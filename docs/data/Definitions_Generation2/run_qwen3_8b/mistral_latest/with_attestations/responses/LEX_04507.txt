@@ -1,0 +1,4 @@
+DEFINITION: Verbo trascorrente che indica un atto di reagire o di perdere il controllo, come in "Trezeguet si scatena".
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

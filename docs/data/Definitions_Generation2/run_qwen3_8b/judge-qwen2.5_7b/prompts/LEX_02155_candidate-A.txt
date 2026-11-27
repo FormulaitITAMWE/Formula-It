@@ -1,0 +1,53 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente e severo.
+
+Valuti UNA sola definizione di un'espressione polirematica italiana, confrontandola con la forma e con le attestazioni fornite. Non confrontare altre candidate e non citare fonti esterne.
+
+Assegna un intero da 0 a 3 a ciascun criterio, secondo questa scala.
+
+SEMANTIC (correttezza semantica)
+0 = errata; 1 = parzialmente corretta; 2 = sostanzialmente corretta; 3 = corretta.
+
+ATTESTATION (coerenza con le attestazioni)
+0 = contraddice i contesti; 1 = aderenza debole; 2 = coerente; 3 = pienamente coerente con tutti i contesti.
+
+LEXICOGRAPHIC (qualità lessicografica)
+0 = inutilizzabile; 1 = debole; 2 = adeguata; 3 = chiara, autonoma e non circolare.
+Una definizione circolare, che spiega l'espressione ripetendone la parola principale o il lemma (per esempio «mangiare» definito come «azione di mangiare»), riceve al massimo 1.
+
+SUPPORTED (assenza di informazioni non supportate)
+0 = aggiunte gravi; 1 = aggiunte problematiche; 2 = aggiunte minime; 3 = nessuna informazione non supportata dalle attestazioni.
+
+Usa tutta la scala. Il punteggio 3 è riservato a definizioni senza difetti rilevabili: nel dubbio assegna 2. Non dare lo stesso punteggio a tutti i criteri per inerzia.
+
+Rispondi soltanto nei cinque campi richiesti.
+
+USER PROMPT
+===========
+FORMA: fare finta
+
+ATTESTAZIONI:
+- [7000434_5_MWE1] La differenza – illogica, ma prevista dalle regole vigenti – è che le emissioni "post-combustione" siano conteggiate – e demonizzate -, mentre le altre rilevanti emissioni "pre-combustione" si fa finta, addirittura, che non esistano.
+- [7000567_32_MWE1] In tutto ciò c'era qualche sapore di cavalleria. (fare finta di aver discusso la problematica con altri e riportare le loro considerazioni)... "Mi dicono" che ancora, anche se rari ci siano (il verbo essere in questi casi trasformarlo sempre in verbo "dare".
+- [7000681_30_MWE1] la fantasia (te lo immagini tutti ammucchiati per il corso con il bicchiere vuoto a fare finta di bere lo spritz?)?
+- [7000434_4_MWE1] Quindi, serve a ben poco preoccuparci delle emissioni dalla combustione del carbone, se poi facciamo finta di non sapere quali e quante emissioni della stessa molecola CO2 (oltre a quelle dirette di metano) sono rilasciate in atmosfera nelle fasi di estrazione dei vari combustibili (e del gas naturale in particolare) nei Paesi di provenienza.
+- [7000711_9_MWE1] Mah... comunque io so solo che d'estate anche se il petrolio è a 70 dollari il gasolio non cala neanche di un centesimo anzi... cresce e se anche il dollaro è sopra l '1,40 con l'euro fanno finta che non conta... ma se il dollaro scende sotto, crescono subito i prezzi perché dicono che il petrolio si paga in dollari... ‘sti ladroni de 'petrolieri.
+- [7000667_1_MWE1] Carbone perchè... ma che ne sto a parlarne con lei tanto è inutile... Non capisce nemmeno (o forse fa finta di non capire) che era impossibile convertire la centrale di Polesine Camerini a gas in quanto il RIGASSIFICATORE è di EDISON principale concorrente di ENEL nella produzione e distribuzione di energia elettrica e l'altro, quello nei tubi, è di ENI altro concorrente di ENEL.
+
+DEFINIZIONE:
+fare finta è un'espressione verbale che indica l'atto di simulare una condotta o un atteggiamento non reale.
+
+Compila esattamente questi cinque campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- REASON deve indicare il difetto principale (oppure "nessun difetto"), massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

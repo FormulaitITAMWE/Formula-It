@@ -1,0 +1,4 @@
+DEFINITION: Assumere un obbligo o una responsabilità nei confronti di qualcuno o qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Il verbo è formato da "impegnare" e il pronome personale "me".

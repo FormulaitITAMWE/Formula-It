@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "without_attestations",
+  "definition_hash": "1e826f8a5597383a",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_02222",
+    "canonical_form": "fare politica",
+    "candidate": "G",
+    "definition": "\"Fare politica\" significa \"adottare o applicare una politica\".",
+    "semantic_0_3": 1,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 1,
+    "supported_0_3": 2,
+    "total_score_0_12": 6,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è troppo astratta e non cattura il significato pratico e interazionale dell'espressione.",
+    "source_model": "mistral:latest",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.1621,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_02222_candidate-G.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_02222_candidate-G.txt",
+    "error": ""
+  }
+}

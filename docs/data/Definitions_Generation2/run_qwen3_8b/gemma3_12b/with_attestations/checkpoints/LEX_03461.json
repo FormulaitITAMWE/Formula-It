@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03461",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Esprimere orgoglio o soddisfazione per qualcosa, spesso in risposta a critiche o inaspettate circostanze.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione indica un sentimento positivo nonostante un contesto potenzialmente negativo.",
+    "response_hash": "db9ec4aa917d2976a0c9f2df248fbb9eae8257e7b8b31367deaadbcf3442cc29"
+  },
+  "elapsed": 5.906228279000061,
+  "error": ""
+}

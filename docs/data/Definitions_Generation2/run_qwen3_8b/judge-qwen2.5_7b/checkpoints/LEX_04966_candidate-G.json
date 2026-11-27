@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "without_attestations",
+  "definition_hash": "28184a1be15a2e46",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_04966",
+    "canonical_form": "tira di sinistro",
+    "candidate": "G",
+    "definition": "Verbo che indica l'azione di spingere o tirare a sinistra.",
+    "semantic_0_3": 2,
+    "attestation_0_3": 3,
+    "lexicographic_0_3": 2,
+    "supported_0_3": 3,
+    "total_score_0_12": 10,
+    "operational_A_R_N": "A",
+    "reason": "La definizione manca di specificità sul contesto sportivo e non è circolare, ma non è del tutto chiara senza contesto.",
+    "source_model": "mistral:latest",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.2051,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_04966_candidate-G.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_04966_candidate-G.txt",
+    "error": ""
+  }
+}

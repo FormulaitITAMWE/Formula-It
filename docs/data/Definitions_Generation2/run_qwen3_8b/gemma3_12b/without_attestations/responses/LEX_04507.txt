@@ -1,0 +1,4 @@
+DEFINITION: Inizia improvvisamente e con forza, liberando energia o movimento represso.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Descrive l'azione espressa dal verbo composto, tenendo conto del pronome riflessivo.

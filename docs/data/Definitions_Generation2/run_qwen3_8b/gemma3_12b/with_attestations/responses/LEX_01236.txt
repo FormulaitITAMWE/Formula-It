@@ -1,0 +1,4 @@
+DEFINITION: Ottenere o aggiudicarsi un titolo, un riconoscimento formale o un primato.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione si riferisce all'atto di acquisire un titolo specifico, come quello di campione del mondo o europeo, o un titolo italiano.

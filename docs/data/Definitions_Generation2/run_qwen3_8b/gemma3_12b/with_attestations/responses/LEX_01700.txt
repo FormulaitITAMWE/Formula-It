@@ -1,0 +1,4 @@
+DEFINITION: Esprimersi in modo positivo e compiaciuto riguardo a qualcosa o qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione combina il verbo "dire" con l'aggettivo "soddisfatto", indicando una dichiarazione di appagamento.

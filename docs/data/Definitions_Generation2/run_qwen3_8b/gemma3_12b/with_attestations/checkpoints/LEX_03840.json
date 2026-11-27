@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03840",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Espressione con cui si indica che, a parte alcuni aspetti specifici, il resto è conforme a un modello o presenta caratteristiche positive.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "La definizione si basa sull'analisi del contesto delle attestazioni fornite, che suggeriscono un significato di generalizzazione positiva dopo aver menzionato delle eccezioni.",
+    "response_hash": "c5d999b8fb16c6f582b0d8a19d01a1bc78e5cf962000842a7fa81083c8decbb7"
+  },
+  "elapsed": 7.028911071000039,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Concedere ufficialmente a una città una nuova qualifica o posizione.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione si riferisce all'attribuzione formale di una condizione o ruolo a un'entità urbana.

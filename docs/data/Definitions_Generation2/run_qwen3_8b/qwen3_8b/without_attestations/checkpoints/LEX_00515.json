@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00515",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "apriamo a - espressione verbale con preposizione, usata per indicare l'apertura verso qualcosa o qualcuno",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "475e44396d0cdc81a5ad0cceeba7ba51d3205f6bb16608d50d1383808f99e476"
+  },
+  "elapsed": 1.2430461889998696,
+  "error": ""
+}

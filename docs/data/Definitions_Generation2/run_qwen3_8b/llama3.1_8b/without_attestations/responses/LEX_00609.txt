@@ -1,0 +1,4 @@
+DEFINITION: Presentare rivendicazioni in modo avanzato.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

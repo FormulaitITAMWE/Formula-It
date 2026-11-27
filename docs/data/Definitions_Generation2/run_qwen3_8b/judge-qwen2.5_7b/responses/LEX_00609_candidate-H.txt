@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione è sostanzialmente corretta ma potrebbe essere più chiara. L'aggiunta di "in modo avanzato" non è necessaria e potrebbe essere considerata un'aggiunta minima non supportata.

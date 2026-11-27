@@ -1,0 +1,4 @@
+DEFINITION: espressione figurata che indica qualcosa di ampiamente accettato, diffuso o utilizzato, spesso in riferimento a una soluzione drastica o impopolare.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione mostra un contesto di preoccupazione per una soluzione radicale, suggerendo un'accezione negativa di "moneta corrente".

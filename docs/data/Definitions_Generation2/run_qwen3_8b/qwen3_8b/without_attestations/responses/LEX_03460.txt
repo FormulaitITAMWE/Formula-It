@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica un'ampia varietà di colori
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

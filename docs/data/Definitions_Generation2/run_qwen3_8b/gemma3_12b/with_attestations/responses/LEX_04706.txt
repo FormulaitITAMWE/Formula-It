@@ -1,0 +1,4 @@
+DEFINITION: Riflettere o sopportare con pazienza e costanza una difficoltà o un impegno, come farebbero gli altri soggetti coinvolti.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: La definizione si basa sull'attestazione e sul significato di "sottoporre" nel contesto di un'azione condivisa con altri.

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01973",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "espressione figurata che indica qualcosa di ampiamente accettato, diffuso o utilizzato, spesso in riferimento a una soluzione drastica o impopolare.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'attestazione mostra un contesto di preoccupazione per una soluzione radicale, suggerendo un'accezione negativa di \"moneta corrente\".",
+    "response_hash": "b9401a3aeeeeeb5d932824d67cf642de66bf395ca27cd7b2f11d47bc180327cf"
+  },
+  "elapsed": 7.0621823350011255,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: "Fare politica" significa condurre o gestire le attività politiche, in particolare la gestione di un partito politico o di un governo, con riferimento alla definizione di "politica" come sistema di regole e pratiche che regolano le relazioni tra le persone e le istituzioni in un determinato contesto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna.

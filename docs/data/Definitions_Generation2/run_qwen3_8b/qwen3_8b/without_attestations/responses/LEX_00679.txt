@@ -1,0 +1,4 @@
+DEFINITION: avere il minimo di impatto significa agire in modo da causare il minimo effetto possibile.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

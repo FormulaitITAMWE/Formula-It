@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04503",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "evitare o affrontare una situazione difficile in modo autonomo",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "6c1b51ef59d8c2d4deed1d59bb33dd70d9b5da4b59abc57bf06399f5b813805e"
+  },
+  "elapsed": 1.271235471998807,
+  "error": ""
+}

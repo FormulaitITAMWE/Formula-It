@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "without_attestations",
+  "definition_hash": "ba7027fa436f7272",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_01090",
+    "canonical_form": "ci si mettono",
+    "candidate": "F",
+    "definition": "Pronomi riflessivi che indicano l'azione di agire su se stessi.",
+    "semantic_0_3": 1,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 1,
+    "supported_0_3": 0,
+    "total_score_0_12": 4,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è errata e circolare, non spiega il significato dell'espressione.",
+    "source_model": "mistral:latest",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.0574,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_01090_candidate-F.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_01090_candidate-F.txt",
+    "error": ""
+  }
+}

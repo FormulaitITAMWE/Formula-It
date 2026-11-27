@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01592",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Preposizione di localizzazione, indicante la posizione di qualcosa rispetto a un punto di riferimento.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "28c38691a75ff4180dab07b86d67f5ae6d6799dbcf664f74238285ff1eda4f50"
+  },
+  "elapsed": 1.0893580830015708,
+  "error": ""
+}

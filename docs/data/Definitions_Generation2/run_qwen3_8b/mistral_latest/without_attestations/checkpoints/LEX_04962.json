@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04962",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Tirati è un'espressione polirematica che indica l'azione di tirare qualcosa verso un determinato caso.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "e82ab5e438d02a46e7869755d5d0187e824b783654759c04a00313288a55c6f6"
+  },
+  "elapsed": 1.1924243779976678,
+  "error": ""
+}

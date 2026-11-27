@@ -1,0 +1,4 @@
+DEFINITION: raggiungere una fase finale di una competizione o processo
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

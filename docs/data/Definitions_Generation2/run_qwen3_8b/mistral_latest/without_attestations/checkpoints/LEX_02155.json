@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02155",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Simulare, fingere di fare qualcosa che non si sta realmente facendo.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "fb71a4a61c9cd922d4a01b12314210783c72390b7c070103808a6d6f55710594"
+  },
+  "elapsed": 0.9438796230024309,
+  "error": ""
+}

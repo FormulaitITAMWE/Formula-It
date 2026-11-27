@@ -1,0 +1,4 @@
+DEFINITION: Assumere la responsabilità e l'impegno di garantire il benessere e la salute di qualcuno o qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione è formata da un verbo e un pronome riflessivo che implicano un'azione volta a provvedere a qualcuno o qualcosa.

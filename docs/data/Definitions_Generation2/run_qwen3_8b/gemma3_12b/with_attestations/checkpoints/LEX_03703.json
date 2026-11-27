@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03703",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Area di lavoro o di attività caratterizzata da una disposizione ampia e aperta, senza pareti divisorie.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'attestazione suggerisce un contesto di ambiente fisico. La POS del secondo componente è incerta, ma \"space\" in questo contesto assume valore di nome.",
+    "response_hash": "75faf8fba81b207a49f34c5fd447b0b4efc0ee06bbaf9bc7caf09ab90a2c356c"
+  },
+  "elapsed": 99.91581664700061,
+  "error": ""
+}

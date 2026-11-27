@@ -1,0 +1,4 @@
+DEFINITION: Verbo composto da "si" e "arenare" in forma condizionale.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: nessuna

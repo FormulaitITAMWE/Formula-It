@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04600",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Sentirsi parte significa avere la sensazione di appartenere a qualcosa o qualcuno.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "e2b1aa32512f6666663f6e3401024af43eab05ec47de7ef655f8de0ac27e86fe"
+  },
+  "elapsed": 1.0604056760021194,
+  "error": ""
+}

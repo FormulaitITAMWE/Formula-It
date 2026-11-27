@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02534",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Avverbiale che esprime gratitudine o cortesia, introdotto dalla preposizione \"ad\".",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'analisi dei componenti permette di identificare una costruzione avverbiale idiomatica.",
+    "response_hash": "0494037e032c2c258a0433d8aa367d616365d16f5dc0b7719a22a619ba9e09d9"
+  },
+  "elapsed": 106.53196369099896,
+  "error": ""
+}

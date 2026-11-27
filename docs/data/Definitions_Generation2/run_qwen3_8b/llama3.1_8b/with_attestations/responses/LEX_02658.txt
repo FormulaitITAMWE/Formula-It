@@ -1,0 +1,4 @@
+DEFINITION: Esprimere un'ipotesi o una possibilità, in particolare da un'autorità o un organo di potere.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

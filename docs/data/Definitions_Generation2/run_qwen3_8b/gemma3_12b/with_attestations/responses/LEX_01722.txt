@@ -1,0 +1,4 @@
+DEFINITION: Non mostrare interesse o preoccupazione per qualcosa o qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'analisi dei contesti mostra un significato di mancanza di interesse o coinvolgimento.

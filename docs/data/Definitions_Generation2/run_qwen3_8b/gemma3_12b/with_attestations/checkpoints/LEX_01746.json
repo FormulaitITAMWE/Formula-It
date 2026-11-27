@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01746",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Congiunzione avverbiale che indica una successione temporale, equivalente a \"dopo ciò\".",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'unica attestazione disponibile conferma l'uso come congiunzione avverbiale.",
+    "response_hash": "9cfff889a66804430625bbb88f807fb817f80f4509aae21a0d674d56d4966120"
+  },
+  "elapsed": 61.14145272799942,
+  "error": ""
+}

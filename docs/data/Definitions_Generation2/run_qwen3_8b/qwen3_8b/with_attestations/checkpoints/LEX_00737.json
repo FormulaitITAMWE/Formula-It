@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00737",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che introduce un'idea o un'ipotesi",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "ea856b398dca986d158846a2eb22f009f9805239e33cc412bbc8f17eec782f02"
+  },
+  "elapsed": 1.2730360189998464,
+  "error": ""
+}

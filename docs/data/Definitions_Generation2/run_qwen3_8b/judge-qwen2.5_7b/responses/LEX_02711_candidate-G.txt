@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione è corretta ma non specifica il significato preciso dell'espressione, che indica una porzione significativa ma non necessariamente maggiore della totale.

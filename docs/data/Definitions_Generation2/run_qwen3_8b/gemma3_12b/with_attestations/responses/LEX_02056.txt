@@ -1,0 +1,4 @@
+DEFINITION: Impedire che si verifichi una situazione che possa causare disonore o imbarazzo.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione si riferisce all'azione di prevenire un evento che potrebbe portare a una condizione di vergogna.

@@ -1,0 +1,4 @@
+DEFINITION: Verbo di prima persona plurale che esprime l'azione di aprire qualcosa.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: nessuna

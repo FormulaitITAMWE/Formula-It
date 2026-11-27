@@ -1,0 +1,4 @@
+DEFINITION: indicare che una persona o entità possiede un certo numero di successi o risultati positivi
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

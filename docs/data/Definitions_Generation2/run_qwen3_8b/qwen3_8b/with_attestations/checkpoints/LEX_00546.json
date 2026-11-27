@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00546",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione verbale che indica un progresso o un raggiungimento di un livello o di un risultato, spesso in modo estremo o inaspettato",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "86ccf9be43603ec28ec4d38451e29c272607cc5947e3d6edc64b3ff3bacd7546"
+  },
+  "elapsed": 8.06080403800297,
+  "error": ""
+}

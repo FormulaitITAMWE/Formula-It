@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04118",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Presentare le proprie dimissioni significa formalmente comunicare l'intenzione di lasciare un incarico o un lavoro.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "2967c35ba82cb2ad8c449a57e5e870bb48ec5dc6409c94bd9b7259689bc9fefb"
+  },
+  "elapsed": 1.0915324480010895,
+  "error": ""
+}

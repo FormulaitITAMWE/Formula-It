@@ -1,0 +1,4 @@
+DEFINITION: azione di rendere chiaro o di eliminare ambiguità
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

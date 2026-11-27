@@ -1,0 +1,4 @@
+DEFINITION: Capire qualcosa con chiarezza, distinguendo il vero dal falso.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

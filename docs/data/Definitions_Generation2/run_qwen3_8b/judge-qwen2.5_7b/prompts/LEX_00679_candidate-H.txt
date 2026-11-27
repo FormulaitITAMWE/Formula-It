@@ -1,0 +1,50 @@
+SYSTEM PROMPT
+=============
+Sei un valutatore lessicografico indipendente e severo.
+
+Valuti UNA sola definizione di un'espressione polirematica italiana, confrontandola con la forma e con le attestazioni fornite. Non confrontare altre candidate e non citare fonti esterne.
+
+Assegna un intero da 0 a 3 a ciascun criterio, secondo questa scala.
+
+SEMANTIC (correttezza semantica)
+0 = errata; 1 = parzialmente corretta; 2 = sostanzialmente corretta; 3 = corretta.
+
+ATTESTATION (coerenza con le attestazioni)
+0 = contraddice i contesti; 1 = aderenza debole; 2 = coerente; 3 = pienamente coerente con tutti i contesti.
+
+LEXICOGRAPHIC (qualità lessicografica)
+0 = inutilizzabile; 1 = debole; 2 = adeguata; 3 = chiara, autonoma e non circolare.
+Una definizione circolare, che spiega l'espressione ripetendone la parola principale o il lemma (per esempio «mangiare» definito come «azione di mangiare»), riceve al massimo 1.
+
+SUPPORTED (assenza di informazioni non supportate)
+0 = aggiunte gravi; 1 = aggiunte problematiche; 2 = aggiunte minime; 3 = nessuna informazione non supportata dalle attestazioni.
+
+Usa tutta la scala. Il punteggio 3 è riservato a definizioni senza difetti rilevabili: nel dubbio assegna 2. Non dare lo stesso punteggio a tutti i criteri per inerzia.
+
+Rispondi soltanto nei cinque campi richiesti.
+
+USER PROMPT
+===========
+FORMA: avere il minimo di impatto
+
+ATTESTAZIONI:
+- [7000530_13_MWE1] Legambiente insegna e promuove proprio questo, scoprire e imparare mestieri che diano da vivere pur essendo in armonia con l'ambiente per avere il minimo di impatto o di contrasto.
+- [0000337_127_MWE1] L'intensivo turismo di massa ha portato anche problemi ecologici, come inquinamento, problemi di smaltimento dei rifiuti, incremento del traffico stradale e "inquinamento estetico", ad esempio a causa di strutture altamente tecnologiche come le funivie, che hanno un notevole impatto ambientale.
+- [0000393_39_MWE1] Dunque il lavoro di Cauchy ha avuto un forte impatto sia sulla matematica pura che sulla ingegneria applicativa.
+
+DEFINIZIONE:
+avere il minimo di impatto significa agire in modo da causare il minimo effetto possibile.
+
+Compila esattamente questi cinque campi:
+
+SEMANTIC:
+ATTESTATION:
+LEXICOGRAPHIC:
+SUPPORTED:
+REASON:
+
+Regole:
+- I primi quattro campi devono contenere un solo intero da 0 a 3.
+- REASON deve indicare il difetto principale (oppure "nessun difetto"), massimo 40 parole.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00624",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Avere modo implica avere la possibilità o l'occasione di fare qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è attestata nel testo \"non non ho ancora avuto modo quindi\" dove \"modo\" indica la possibilità o l'occasione.",
+    "response_hash": "141ce5176bbffb84000b951902665f2780a0a1215e65d6fdc2b7b42936559410"
+  },
+  "elapsed": 1.711597774999973,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02232",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Assumere carburante o provviste necessarie, tipicamente in un contesto di competizione automobilistica.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione si riferisce specificamente all'azione di \"rifornire\" un veicolo, come si evince dal contesto delle attestazioni.",
+    "response_hash": "650931376ce7cbc61bb2a07b1ee29ea434952cbb7c1b295cf500152358c81caf"
+  },
+  "elapsed": 6.5323704139991605,
+  "error": ""
+}

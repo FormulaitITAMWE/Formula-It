@@ -1,0 +1,4 @@
+DEFINITION: Si disinteressare significa perdere interesse o attenzione verso qualcosa, come mostrato nei testi forniti.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

@@ -1,0 +1,4 @@
+DEFINITION: Espressione polirematica formata da "se" e "stesso" utilizzata per indicare un riferimento a se stesso.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: nessuna

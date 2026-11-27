@@ -1,0 +1,4 @@
+DEFINITION: Evitare di addormentarsi o di perdere di vista qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione indica una vigilanza costante.

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02388",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "dare un contributo significativo",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "d0b9aa6a2ffb1ffa0202ce529796488bd65373e849dadf7c9d3051ba34338cc5"
+  },
+  "elapsed": 0.7102074329995958,
+  "error": ""
+}

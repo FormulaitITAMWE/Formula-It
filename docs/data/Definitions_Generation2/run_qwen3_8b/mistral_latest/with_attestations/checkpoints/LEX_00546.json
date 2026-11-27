@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00546",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Arriva perfino a esprime l'arrivo a un punto estremo, oltre al normale limite di aspettative o di possibilità.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "e1c2d1fcf35337f22ecb0c11c5c5d4639d620821594be47c6ec5a42eac298282"
+  },
+  "elapsed": 1.687873707000108,
+  "error": ""
+}

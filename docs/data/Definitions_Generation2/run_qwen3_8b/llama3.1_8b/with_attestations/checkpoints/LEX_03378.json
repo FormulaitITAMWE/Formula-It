@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03378",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Esprimere di essere disponibile o attivo.",
+    "status": "generated",
+    "confidence": 0.9,
+    "notes": "nessuna",
+    "response_hash": "a4722971d4a5c856303e123d10281c597a770ccad01d6a3f4282fb5b0f3b511a"
+  },
+  "elapsed": 0.7870270980019995,
+  "error": ""
+}

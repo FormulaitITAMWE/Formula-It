@@ -1,0 +1,4 @@
+DEFINITION: Presentare o sostenere formalmente delle rivendicazioni, in particolare di natura territoriale o legale.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'espressione combina l'azione di "avanzare" con il concetto di "rivendicazioni", indicando un atto formale di asserzione.

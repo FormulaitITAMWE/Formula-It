@@ -1,0 +1,4 @@
+DEFINITION: Chiedere scusa significa esprimere le proprie scuse per un atto o una parola che potrebbe aver offeso o deluso qualcuno.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La definizione è basata sulle attestazioni fornite e sulla conoscenza linguistica interna. La parola "chiedere" indica l'azione di chiedere, mentre "scusa" indica l'espressione delle scuse.

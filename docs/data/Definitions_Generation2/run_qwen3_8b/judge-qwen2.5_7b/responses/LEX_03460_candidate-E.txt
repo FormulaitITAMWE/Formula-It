@@ -1,0 +1,5 @@
+SEMANTIC: 0
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 0
+REASON: La definizione è errata semanticamente, poiché "passar di tutti i colori" non si riferisce a un'ampia varietà di colori, ma a esperienze o situazioni difficili o problematiche.

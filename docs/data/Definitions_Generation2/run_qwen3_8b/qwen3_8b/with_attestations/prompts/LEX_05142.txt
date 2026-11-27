@@ -1,0 +1,43 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: valli a capire
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-VID
+FONTI: PARSEME
+
+COMPONENTI:
+1. lemma=valle; forma=valli; POS=lexinfo:noun
+2. lemma=a; forma=a; POS=lexinfo:adposition
+3. lemma=capire; forma=capire; POS=lexinfo:verb
+
+ATTESTAZIONI:
+- [7000542_1_MWE4] E non mi si venga a dire che è proprio in questo caso che si sente il bisogno di edifici che vengano usati allo scopo..... perchè vorrei rispondere... embè lo dovevate immaginare che poteva piovere... mi sembra di assistere alla gara di ieri di F1... TUTTI sapevano che sarebbe arrivato il diluvio... però ha fatto comodo far finta di nulla quando si è stabilito l'orario di partenza... valli a capire gli ORGANIZZATORI... come al solito chi ci rimette sono gli spettatori.
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

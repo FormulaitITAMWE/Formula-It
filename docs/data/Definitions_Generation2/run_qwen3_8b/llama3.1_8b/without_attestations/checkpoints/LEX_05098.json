@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05098",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Espressione idiomatica che indica una grande quantità di qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "5c4953b69edbf03bcb09a9d5edb2b00146d0e70b218d78dec82aeb62712b5b51"
+  },
+  "elapsed": 0.837482599003124,
+  "error": ""
+}

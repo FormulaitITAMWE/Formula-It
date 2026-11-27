@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03564",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Esprimere la determinazione a non trascurare o ignorare qualcosa, spesso una situazione o una persona, rimanendo costantemente vigili.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione si riferisce a una vigilanza continua, implicando una preoccupazione o un'attenzione costante.",
+    "response_hash": "4b1aefa49b007f45f681850997c8fb4497d89cb24a1f372484fb45e26d779d8f"
+  },
+  "elapsed": 7.287790720998601,
+  "error": ""
+}

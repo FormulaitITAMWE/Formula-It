@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04966",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Agire in modo inaspettato o contrario alle convenzioni, spesso con l'intento di sorprendere o destabilizzare.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'espressione si riferisce a un'azione che si discosta dalla norma, paragonata al gesto di tirare con la mano sinistra, meno comune e quindi inattesa.",
+    "response_hash": "d36cdb772a6cc52cd8b5599b0a8cfce832e3a336f57d2e698d62cbddc731d03d"
+  },
+  "elapsed": 162.3323693489947,
+  "error": ""
+}

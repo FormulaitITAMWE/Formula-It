@@ -1,0 +1,48 @@
+SYSTEM PROMPT
+=============
+Sei un lessicografo esperto di lingua italiana e di espressioni polirematiche.
+
+Formula una definizione lessicografica breve e accurata usando soltanto:
+1. le attestazioni fornite;
+2. le informazioni linguistiche presenti nell'input;
+3. la tua conoscenza linguistica interna.
+
+Non consultare o citare fonti esterne.
+Non inventare attestazioni, etimologie, riferimenti o dati.
+Se il senso non è sufficientemente determinabile, usa STATUS: needs_review.
+Rispondi soltanto nei quattro campi richiesti.
+
+USER PROMPT
+===========
+FORMA: prendere il nome
+POS: lexinfo:verb
+TIPO_MWE: https://w3id.org/formulait/ontology/scheme/parseme/mwe-LVC.FULL
+FONTI: CombiNet, PARSEME
+
+COMPONENTI:
+1. lemma=prendere; forma=presero; POS=lexinfo:verb
+2. lemma=il; forma=il; POS=lexinfo:determiner
+3. lemma=nome; forma=nome; POS=lexinfo:noun
+
+ATTESTAZIONI:
+- [0000315_84_MWE1] La baia prende il nome dallo scoglio omonimo di "Trentova", perché, secondo la leggenda popolare, in tempi lontani, furono trovate nelle grotte sottostanti la roccia affiorante trenta uova di gabbiano o di tartaruga marina.
+- [0000005_58_MWE1] Una parte di questa agricoltura tradizionale prende oggi il nome di agricoltura biologica, che costituisce comunque una nicchia di mercato di una certa rilevanza e presenta prezzi medio-alti.
+- [0000386_481_MWE1] Questa direttrice urbana assume vari nomi: nel tratto iniziale è costituita dai tre corsi paralleli già citati, nel tratto finale invece prende il nome di viale della Vittoria.
+- [0000344_24_MWE1] In seguito Settimio Severo vi stabilì gli accampamenti della "Legio II Parthica", che presero il nome di "Castra Albana" e dai quali prese origine la città di Albano Laziale.
+- [0000315_89_MWE1] La piccola baia prende il nome dall'omonimo monastero sovrastante e dallo scoglio sito in mezzo al mare, riconoscibile per la croce posta sull'estremità superiore.
+- [0000315_11_MWE1] Sul vicino promontorio, che prese il nome di Petra, venne edificato un tempio dedicato ad Artemide, dea della caccia.
+
+Compila esattamente questi quattro campi:
+
+DEFINITION:
+STATUS:
+CONFIDENCE:
+NOTES:
+
+Regole:
+- DEFINITION: una definizione breve, autonoma e non circolare in italiano.
+- STATUS: generated oppure needs_review.
+- CONFIDENCE: numero decimale tra 0.00 e 1.00.
+- NOTES: breve motivazione; usa "nessuna" se non serve.
+- Non aggiungere introduzioni, conclusioni, XML, JSON o markdown.
+

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00650",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che esprime il diritto di una persona a qualcosa",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "8107ed7d07753af94bd7b0b58e9a4813334ae6c7d9dbd601a2d78bcda57ca3b2"
+  },
+  "elapsed": 1.4114123639992613,
+  "error": ""
+}

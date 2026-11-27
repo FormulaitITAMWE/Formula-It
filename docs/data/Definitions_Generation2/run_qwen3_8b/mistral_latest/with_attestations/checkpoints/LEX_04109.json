@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04109",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Prendere la rivincita significa prendere una rappresaglia o una vendetta.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "e723a2f0252bb02583e1f817c03ef8a3fbbbd6d1297db46d5a95ae2d7a5eb103"
+  },
+  "elapsed": 1.163744378998672,
+  "error": ""
+}

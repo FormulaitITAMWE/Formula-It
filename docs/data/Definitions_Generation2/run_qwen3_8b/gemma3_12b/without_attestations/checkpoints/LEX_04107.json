@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04107",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Assumere la responsabilità e l'impegno di garantire il benessere e la salute di qualcuno o qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'espressione è formata da un verbo e un pronome riflessivo che implicano un'azione volta a provvedere a qualcuno o qualcosa.",
+    "response_hash": "2c62d0c19afb46f4c475034e957073decfa23c7cd24000ebd18fc91472b25536"
+  },
+  "elapsed": 81.88656798900047,
+  "error": ""
+}

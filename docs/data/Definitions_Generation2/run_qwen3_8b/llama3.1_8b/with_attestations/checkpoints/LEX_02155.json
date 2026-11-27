@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02155",
+  "condition": "with_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Fare finta significa fingere di credere o di fare qualcosa, spesso per evitare di affrontare una situazione difficile o per nascondere la propria ignoranza.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna",
+    "response_hash": "df27707bfd67aca2586e752fca3bf1fb45e6972335ea8b3f1bf16ce9f2da0de4"
+  },
+  "elapsed": 1.5932398360018851,
+  "error": ""
+}

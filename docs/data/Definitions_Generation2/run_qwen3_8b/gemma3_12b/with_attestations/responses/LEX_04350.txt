@@ -1,0 +1,4 @@
+DEFINITION: Diminuire l'ampiezza o l'estensione dei margini.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: L'attestazione mostra l'uso in riferimento a margini di manovra o di spazio, in un contesto politico.

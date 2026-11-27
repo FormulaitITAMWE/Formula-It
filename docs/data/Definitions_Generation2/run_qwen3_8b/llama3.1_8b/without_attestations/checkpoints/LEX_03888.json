@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03888",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Sprecare tempo in attività inutili o oziose.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "bda3164473bf1d0c243cf4e1d6cbb928f305bd7f43c71f10a5fc2d1ffb1ab89e"
+  },
+  "elapsed": 0.8293804809982248,
+  "error": ""
+}

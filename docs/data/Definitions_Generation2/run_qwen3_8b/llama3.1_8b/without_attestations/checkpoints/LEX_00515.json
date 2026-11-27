@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00515",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Verbo di prima persona plurale che esprime l'azione di aprire qualcosa.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "nessuna",
+    "response_hash": "ff534a54147434ef441a41eac92f253265a953c67f1ce6fa5ec24b0381ae0e7f"
+  },
+  "elapsed": 0.9087686269995174,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04547",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "L'espressione \"se stesso\" indica la stessa persona o cosa.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "15ea525e329467577f1ae4be2365f7bef58401c4e988017f99723fbf68cf79ad"
+  },
+  "elapsed": 0.9525970989998314,
+  "error": ""
+}

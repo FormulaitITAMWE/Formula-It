@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04109",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Prendere la rivincita significa prendere una azione o una vendetta in risposta a qualcosa che è accaduto prima. Esempio: \"Ho preso la rivincita su di lui per aver fatto quello che ha fatto.\" \"Ho preso la rivincita prendendo la sua bici e andando a giro per il parco.\" \"Ho preso la rivincita su di me, facendo un'esercitazione agonistica ogni giorno.\"",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Nessuna DEFINITION: Prendere la rivincita significa prendere una azione o una vendetta in risposta a qualcosa che è accaduto prima. Esempio: \"Ho preso la rivincita su di lui per aver fatto quello che ha fatto.\" \"Ho preso la rivincita prendendo la sua bici e andando a giro per il parco.\" \"Ho preso la rivincita su di me, facendo un'esercitazione agonistica ogni giorno.\"",
+    "response_hash": "e20204ab3cf9c4a37ac7afd2a3924080d3257405d19a2d1f90508742fa636604"
+  },
+  "elapsed": 2.835848546001216,
+  "error": ""
+}

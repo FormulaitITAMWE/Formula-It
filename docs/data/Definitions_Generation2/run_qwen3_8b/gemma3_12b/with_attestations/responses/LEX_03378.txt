@@ -1,0 +1,4 @@
+DEFINITION: Espressione idiomatica che indica la ripresa dei contatti o la manifestazione della propria presenza, spesso dopo un periodo di assenza o silenzio.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'analisi dei componenti e dell'unica attestazione suggerisce un significato di "riprendere a comunicare" o "farsi sentire".

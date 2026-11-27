@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04534",
+  "condition": "with_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "espressione che esprime incertezza o dubbio su un'azione passata",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "nessuna",
+    "response_hash": "39f8460e3966367606308743dbc712bac64a6f853931c61058758e7f6f1f6d57"
+  },
+  "elapsed": 1.355824322999979,
+  "error": ""
+}

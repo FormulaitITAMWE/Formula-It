@@ -1,0 +1,4 @@
+DEFINITION: Aprire a: in una determinata situazione, accogliere o dare accesso a persone o gruppi.
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: L'attestazione mostra l'uso in riferimento all'apertura verso un gruppo specifico di persone.

@@ -1,0 +1,4 @@
+DEFINITION: Essere all'oscuro significa non avere informazioni o conoscenza su qualcosa.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna

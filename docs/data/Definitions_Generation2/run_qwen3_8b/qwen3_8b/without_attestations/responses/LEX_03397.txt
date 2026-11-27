@@ -1,0 +1,4 @@
+DEFINITION: esprimere l'idea di essere in servizio o in attività militare
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

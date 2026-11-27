@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04880",
+  "condition": "without_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Impedire a qualcuno di progredire o di avere successo, neutralizzandone le risorse o le capacità.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'espressione è metaforica e si basa sull'immagine di privare qualcuno della capacità di sostenersi.",
+    "response_hash": "abdf05924035cd1cb9c5191def512c484d9c22798905dbf9af780052ebb17f12"
+  },
+  "elapsed": 5.6680810780017055,
+  "error": ""
+}

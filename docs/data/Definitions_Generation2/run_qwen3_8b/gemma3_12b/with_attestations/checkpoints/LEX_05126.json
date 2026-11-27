@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_05126",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Cessare di essere in uso, rilevante o attivo in un determinato contesto.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "Deriva dall'immagine di un attore che abbandona il palcoscenico.",
+    "response_hash": "bb3f388175c0cd167aee4318e42e09eadc729980fd9fbbf23ad47f9801738979"
+  },
+  "elapsed": 5.9130598539995844,
+  "error": ""
+}

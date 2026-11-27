@@ -1,0 +1,5 @@
+SEMANTIC: 0
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 0
+REASON: La definizione è errata semanticamente, poiché "si ritrovò" indica un'incontro casuale o la scoperta di qualcosa, non riflettere su un fatto accaduto.

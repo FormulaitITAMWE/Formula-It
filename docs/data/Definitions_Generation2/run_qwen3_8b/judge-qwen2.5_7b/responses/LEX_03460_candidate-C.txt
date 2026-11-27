@@ -1,0 +1,5 @@
+SEMANTIC: 0
+ATTESTATION: 0
+LEXICOGRAPHIC: 0
+SUPPORTED: 0
+REASON: La definizione è errata e circolare, poiché "passare di tutti i colori" non significa "essere cambiare continuamente di opinione, atteggiamento o aspetto".

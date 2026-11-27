@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04362",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Rifiutarsi significa negare o respingere una richiesta, una proposta o una verità.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "f81b2c9987bdd7baa240cbf47d227f01e777d2cb18ada89fa50e431c0f5c9f4c"
+  },
+  "elapsed": 1.094867087998864,
+  "error": ""
+}

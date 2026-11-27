@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "with_attestations",
+  "definition_hash": "cd41c6cb17392274",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_03460",
+    "canonical_form": "passarne di tutti i colori",
+    "candidate": "F",
+    "definition": "\"passare di tutti i colori\" è un'espressione polirematica che significa \"essere in tutte le varie condizioni o situazioni\". Esempio: \"abbiam passate di tutti i colori in questa casa\" significa \"abbiamo passato attraverso tutte le varie condizioni o situazioni in questa casa\".",
+    "semantic_0_3": 1,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 1,
+    "supported_0_3": 1,
+    "total_score_0_12": 5,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è parzialmente corretta ma incoerente con l'attestazione originale, che si riferisce a esperienze negative o problematiche, non a varie condizioni o situazioni in generale.",
+    "source_model": "mistral:latest",
+    "source_condition": "with_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.6099,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_03460_candidate-F.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_03460_candidate-F.txt",
+    "error": ""
+  }
+}

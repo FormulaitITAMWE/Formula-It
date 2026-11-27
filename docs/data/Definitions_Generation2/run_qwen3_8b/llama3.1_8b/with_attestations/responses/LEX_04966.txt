@@ -1,0 +1,4 @@
+DEFINITION: Toccare o colpire con la sinistra parte del corpo o di un oggetto.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

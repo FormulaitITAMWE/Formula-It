@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01256",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "esprimere l'intenzione di proseguire lungo un percorso già intrapreso",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "8417c013b51bca11be6f9e3d42cf1d8b01edb619be91148bed7da984fc9969db"
+  },
+  "elapsed": 1.0469935910005006,
+  "error": ""
+}

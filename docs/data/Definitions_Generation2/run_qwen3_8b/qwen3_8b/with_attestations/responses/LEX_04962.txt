@@ -1,0 +1,4 @@
+DEFINITION: espressione che indica una scelta o una determinazione fatta senza criterio o senza un motivo specifico
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

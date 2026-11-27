@@ -1,0 +1,4 @@
+DEFINITION: Espressione idiomatica che indica cose fastidiose o sgradevoli.
+STATUS: generated
+CONFIDENCE: 0.90
+NOTES: nessuna

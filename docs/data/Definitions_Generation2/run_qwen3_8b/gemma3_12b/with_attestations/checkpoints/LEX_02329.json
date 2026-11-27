@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02329",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Ragionamento o discorso che si concentra su sé stesso, senza mirare a un obiettivo esterno o a un risultato pratico.",
+    "status": "generated",
+    "confidence": 0.85,
+    "notes": "L'attestazione mostra un ragionamento che si auto-riferisce, mancando di un collegamento con elementi esterni.",
+    "response_hash": "754794d25e4f110e6c7f35fc67e1e746e9582ef36f3f51a2d0738d85fcfd37bf"
+  },
+  "elapsed": 6.3406533140005195,
+  "error": ""
+}

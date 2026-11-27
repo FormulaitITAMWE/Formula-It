@@ -1,0 +1,4 @@
+DEFINITION: lasciare un intervallo vuoto
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

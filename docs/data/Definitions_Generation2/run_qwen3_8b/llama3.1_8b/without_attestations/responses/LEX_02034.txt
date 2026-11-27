@@ -1,0 +1,4 @@
+DEFINITION: Sostanza immaginaria composta da parti diverse.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: Nessuna

@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione è corretta ma insufficiente, poiché non specifica il senso specifico di "tira di sinistro" nel contesto del calcio.

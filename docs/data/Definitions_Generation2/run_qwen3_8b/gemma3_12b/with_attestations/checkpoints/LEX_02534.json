@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02534",
+  "condition": "with_attestations",
+  "model": "gemma3:12b",
+  "parsed": {
+    "definition": "Formula prefissata che indica un ringraziamento o un riconoscimento per un'azione o un contributo ricevuto.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "L'attestazione mostra l'uso in un contesto di apprezzamento per elementi che hanno portato a una comprensione.",
+    "response_hash": "01d52cdb8c63057f67130196d18db2c53a702f3af665c624df90e508f0122a7e"
+  },
+  "elapsed": 90.0977932909991,
+  "error": ""
+}

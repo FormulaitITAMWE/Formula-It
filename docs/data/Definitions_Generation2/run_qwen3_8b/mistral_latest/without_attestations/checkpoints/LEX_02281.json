@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_02281",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "\"Si fa mantenere\" significa \"si mantiene\" o \"si tiene a mantenere qualcosa\".",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "\"Si\" è un pronomime di terza persona singolare che può fungere da soggetto, mentre \"fare\" è un verbo ausiliare che serve a formare il coniugato del verbo \"mantenere\". \"Mantenere\" è un verbo transitivo che significa \"tenere qualcosa in vita, in funzione, in condizioni desiderate\".",
+    "response_hash": "ac8da7684462648b13a2fc5d00a7ad9d30d523ec9ac2c593a8c1509273db98fa"
+  },
+  "elapsed": 3.45287898999959,
+  "error": ""
+}

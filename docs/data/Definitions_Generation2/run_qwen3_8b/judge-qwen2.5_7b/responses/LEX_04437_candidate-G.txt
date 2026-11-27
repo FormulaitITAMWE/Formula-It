@@ -1,0 +1,5 @@
+SEMANTIC: 1
+ATTESTATION: 2
+LEXICOGRAPHIC: 1
+SUPPORTED: 1
+REASON: Definizione parziale e troppo ampia, non cattura il significato specifico di "si rivolge" come verbo di comunicazione.

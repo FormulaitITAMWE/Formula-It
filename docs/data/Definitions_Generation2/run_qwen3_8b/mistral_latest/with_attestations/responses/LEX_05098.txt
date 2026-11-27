@@ -1,0 +1,4 @@
+DEFINITION: "un sacco di" è una locuzione polirematica che indica una quantità imprecisa e grande di qualcosa.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: La locuzione è composta da un articolo determinativo, un sostantivo e una preposizione. La locuzione non ha una definizione precisa, ma è usata per esprimere una quantità imprecisa di qualcosa.

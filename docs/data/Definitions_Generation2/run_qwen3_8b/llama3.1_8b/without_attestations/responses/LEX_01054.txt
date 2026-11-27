@@ -1,0 +1,4 @@
+DEFINITION: Esprimere rammarico o pentimento per un'azione o comportamento.
+STATUS: generated
+CONFIDENCE: 0.95
+NOTES: nessuna

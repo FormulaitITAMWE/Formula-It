@@ -1,0 +1,4 @@
+DEFINITION: azione di tagliare le gambe
+STATUS: generated
+CONFIDENCE: 0.85
+NOTES: nessuna

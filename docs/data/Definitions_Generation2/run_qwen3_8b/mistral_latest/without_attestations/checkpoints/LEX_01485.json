@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01485",
+  "condition": "without_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Dare al status significa assegnare un nuovo stato a qualcosa.",
+    "status": "needs_review",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "67a69186410fa73a5555e09d8a7d6262fa9bbef4a3fca6f039bc077b75a97674"
+  },
+  "elapsed": 1.0010949369971058,
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00711",
+  "condition": "without_attestations",
+  "model": "llama3.1:8b",
+  "parsed": {
+    "definition": "Avere preso atto significa riconoscere o accettare qualcosa come vero o reale.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "078bbe4ecbd83b236839d657b09d981ff0d5017258a8cc8b16993485f69e64d1"
+  },
+  "elapsed": 0.9971860080004262,
+  "error": ""
+}

@@ -1,0 +1,5 @@
+SEMANTIC: 2
+ATTESTATION: 3
+LEXICOGRAPHIC: 2
+SUPPORTED: 3
+REASON: La definizione è chiara ma non specifica che il verbo causi direttamente la dimissione, che è il significato centrale delle attestazioni.

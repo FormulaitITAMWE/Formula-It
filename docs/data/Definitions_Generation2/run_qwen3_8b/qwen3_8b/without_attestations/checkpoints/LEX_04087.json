@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_04087",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "prendere la parola in modo formale o ufficiale",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "601635ec09c3c2d526956b791f9bc7ef77237d8358e976e7abb598dba84a6572"
+  },
+  "elapsed": 0.8575266590014508,
+  "error": ""
+}

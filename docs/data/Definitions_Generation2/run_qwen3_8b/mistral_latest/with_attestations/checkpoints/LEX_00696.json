@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_00696",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Il verbo \"avere luogo\" indica che un evento, un'azione o un processo è avvenuto o si è svolto.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna",
+    "response_hash": "dfe8dffa4b9248508be985b712fabc320837ca81fe3e74fa92d1d56117b26b83"
+  },
+  "elapsed": 1.438543001000653,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: Condizionale del verbo "arenare" nella terza persona singolare del passato prossimo.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: nessuna

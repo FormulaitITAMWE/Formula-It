@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_03550",
+  "condition": "without_attestations",
+  "model": "qwen3:8b",
+  "parsed": {
+    "definition": "Espressione che esprime la mancanza di motivo per temere qualcosa.",
+    "status": "generated",
+    "confidence": 0.95,
+    "notes": "nessuna",
+    "response_hash": "cc6202b8320fd43aa6b0e6c2bdcbe2a2d36002aeefd8e2f630431ff429457a1c"
+  },
+  "elapsed": 45.080612156001735,
+  "error": ""
+}

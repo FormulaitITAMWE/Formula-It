@@ -1,0 +1,28 @@
+{
+  "source_model": "mistral:latest",
+  "source_condition": "without_attestations",
+  "definition_hash": "99a7a0a9261ebbb6",
+  "config_hash": "42975e356c455a78",
+  "row": {
+    "lex_id": "LEX_01089",
+    "canonical_form": "ci siamo messi in gioco",
+    "candidate": "E",
+    "definition": "\"ci siamo messi in gioco\" significa \"ci siamo metti in una situazione di gioco\" o \"ci siamo metti in una situazione di competizione\". In questo contesto, \"ci\" è un pronomine riferito a sé stessi, \"messi\" è il passato di \"mettere\", \"in\" è un preposizione che indica la posizione o la direzione, e \"gioco\" è un nome che indica una competizione o un divertimento.",
+    "semantic_0_3": 1,
+    "attestation_0_3": 2,
+    "lexicographic_0_3": 1,
+    "supported_0_3": 1,
+    "total_score_0_12": 5,
+    "operational_A_R_N": "N",
+    "reason": "La definizione è troppo ampia e circolare, non cattura il significato specifico dell'espressione.",
+    "source_model": "mistral:latest",
+    "source_condition": "without_attestations",
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "rubric-v4",
+    "attempts": 1,
+    "elapsed_seconds_candidate": 1.1658,
+    "prompt_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/prompts/LEX_01089_candidate-E.txt",
+    "response_file": "llm_definition_output/run_qwen3_8b/judge-qwen2.5_7b/responses/LEX_01089_candidate-E.txt",
+    "error": ""
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "lex_id": "LEX_01290",
+  "condition": "with_attestations",
+  "model": "mistral:latest",
+  "parsed": {
+    "definition": "Si costituire significa istituirsi o formarsi in qualità di ente o organo, come dimostrato nei casi di Comitati Antirumore, Comune di Vetralla e Comune di Adria.",
+    "status": "generated",
+    "confidence": 1.0,
+    "notes": "Nessuna.",
+    "response_hash": "d212debcde313f94a4ad6ab7b435bd449e19723362b80ede55bc2f062b8708b5"
+  },
+  "elapsed": 1.8620120279992989,
+  "error": ""
+}

@@ -1,0 +1,4 @@
+DEFINITION: "Si" è un pronomime personale usato per indicare la seconda persona singolare, che può anche esprimere un atto di richiesta o di rivolgimento verso qualcuno.
+STATUS: generated
+CONFIDENCE: 1.00
+NOTES: Nessuna
