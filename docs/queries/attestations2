@@ -1,0 +1,46 @@
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+PREFIX frac: <http://www.w3.org/ns/lemon/frac#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX fo: <https://w3id.org/formulait/ontology/>
+
+SELECT
+  ?entry
+  ?entryLabel
+  ?attestation
+  ?quotedText
+  ?sourceSurface
+  ?lemmaSequence
+  ?sentenceId
+  ?sourceFile
+  ?source
+  ?sourceLabel
+WHERE {
+  ?entry a ontolex:LexicalEntry ;
+         rdfs:label ?entryLabel ;
+         frac:attestation ?attestation .
+
+  ?attestation a frac:Attestation ;
+               frac:quotedText ?quotedText ;
+               frac:observedIn ?document .
+
+  OPTIONAL {
+    ?attestation fo:sourceSurfaceForm ?sourceSurface .
+  }
+
+  OPTIONAL {
+    ?attestation fo:lemmaSequence ?lemmaSequence .
+  }
+
+  OPTIONAL {
+    ?attestation fo:sentenceId ?sentenceId .
+  }
+
+  OPTIONAL {
+    ?document fo:sourceFile ?sourceFile ;
+              dcterms:isPartOf ?source .
+    ?source rdfs:label ?sourceLabel .
+  }
+}
+ORDER BY ?entryLabel ?sourceLabel
+LIMIT 300
