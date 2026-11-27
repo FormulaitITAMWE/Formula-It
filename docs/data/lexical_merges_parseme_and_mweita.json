@@ -1,0 +1,2821 @@
+[
+  {
+    "canonical_lemma_sequence": "andare avanti",
+    "canonical_surface_form": "andare avanti",
+    "corpus_sources": [
+      "CombiNet",
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 3,
+    "attestation_count": 20,
+    "uids": [
+      "7000831_44_MWE1",
+      "7000522_10_MWE3",
+      "6001376_7_MWE1",
+      "7000904_77_MWE1",
+      "7000710_19_MWE1",
+      "6003372_43_MWE1",
+      "6003450_17_MWE1",
+      "7000471_1_MWE5",
+      "7000882_29_MWE1",
+      "7000710_13_MWE1",
+      "7000711_15_MWE1",
+      "7000431_50_MWE1",
+      "7000614_10_MWE3",
+      "7000484_13_MWE4",
+      "MWE_Annotation_ITA__BOC1007_176_MWE2",
+      "MWE_Annotation_ITA__BOD1003_270_MWE1",
+      "MWE_Annotation_ITA__BOD1003_440_MWE1",
+      "MWE_Annotation_ITA__BOD1003_909_MWE1",
+      "MWE_Annotation_ITA__TOD1005_122_MWE1",
+      "CombiNet__combinet_MWE185"
+    ],
+    "mwe_types": [
+      "MWE",
+      "UNKNOWN",
+      "VPC.full"
+    ],
+    "attestations": [
+      {
+        "uid": "7000831_44_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "La scienza deve andare avanti, per assicurare condizioni di vita migliori, ma purtroppo queste sperimentazioni nascondono pagamenti in denaro, fatti a chi ne bisogno: quindi ci si approfitta della necessità."
+      },
+      {
+        "uid": "7000522_10_MWE3",
+        "corpus_source": "PARSEME",
+        "sent_text": "ho letto codesto scritto e..... in tutta semplicità tanto per discutere democraticamente le devo dire che se avrà modo di leggere il programma che a quel tempo avevo abbozzato, e che con largo anticipo, ancora prima d'incontrarci, mandai ad un giornalista, perchè lo pubblichi nel mese di aprile, proprio perchè sono a conoscenza che negli ultimi giorni per accaparrarsi gli ultimi voti ci sarà la ressa per... e io. che ho già avuto le mie esperienze su questo fatto conosco bene che in giro ci sono molti ladri di idee che pur di arrivare... vedrà che quasi tutti i punti da lei menzionati ci sono e sono andato molto più avanti di voi ambientalisti."
+      },
+      {
+        "uid": "6001376_7_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Per la Sgrena ora \" è importante che la magistratura vada avanti."
+      },
+      {
+        "uid": "7000904_77_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "L? ultima edizione di TERI News lo cita per aver detto all? Agenzia per la Protezione dell? Ambiente USA di andare avanti nella regolamentazione delle emissioni di CO2 degli Stati Uniti senza aspettare che il Congresso approvi un? apposita legge."
+      },
+      {
+        "uid": "7000710_19_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "A proposito... ‘sto mese siamo andati avanti un sacco... vuoi vedere che non gli sono venute le sue cose e magari è incinta?"
+      },
+      {
+        "uid": "6003372_43_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Amin: «Signor Saddam, vada avanti."
+      },
+      {
+        "uid": "6003450_17_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Per oggi i manifestanti hanno vinto una battaglia di una lotta che va avanti da una decina di anni, per difendere il territorio da un'opera considerata inutile dai cittadini, oltre che pericolosa e dannosa per l'immagine e l'economia dei paesi della valle."
+      },
+      {
+        "uid": "7000471_1_MWE5",
+        "corpus_source": "PARSEME",
+        "sent_text": "Quando la realtà ci mette alle strette, la nostra misura non è in grado di offrire il senso di cui abbiamo bisogno per andare avanti."
+      },
+      {
+        "uid": "7000882_29_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "L'opera doveva andare avanti e non si capisce perché."
+      },
+      {
+        "uid": "7000710_13_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Mi sa che con tutto il fango e la melma che c'è sul fondo ci fai andare avanti una beauty farm per almeno 50 anni."
+      },
+      {
+        "uid": "7000711_15_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Avranno capito finalmente che non si poteva andare avanti così..."
+      },
+      {
+        "uid": "7000431_50_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Come si è soliti ad Adria, si va avanti alla giornata."
+      },
+      {
+        "uid": "7000614_10_MWE3",
+        "corpus_source": "PARSEME",
+        "sent_text": "Egregio signor Zambello: è sempre un piacere parlare con lei, ma no, io non sono d'accordo coi metodi usati in campagna elettorale dalal cosidetta destra.Guardi, io non sono né di destra né di sinistra, Sono liberale, E voto Sandro perché lo stimo, Ma tutto quel giovanilismo, quegli sbandieramentei, quello slogan continuo del cambiare mia sa più della sagra da pese che non da autentica campagna elettorale, Perché cambiare, cosa vuol dire in fondo? è solo cambiando dei volti che si realizzano dei cambiamenti profondi? E poi, Adria, è tutta da bittare? non è invece da andare avanti al meglio, con gente anche che sa come si muovono le cose?"
+      },
+      {
+        "uid": "7000484_13_MWE4",
+        "corpus_source": "PARSEME",
+        "sent_text": "Come prima cosa tanto per tamponare la falla che la passata generazione ha causato aiutiamo i giovani e non solo, della nostra città a imparare a costruirli i panelli solari, c'è bisogno di creare una vera agorà, traduco: l'incontro fra pubblico e privato, dando loro il sostegno come fossero nostri figli e non con la puzza sotto il naso da politico o trincerandosi dietro la politica o il burocratese o le pratiche che vanno avanti a rileto per favorire gli amici degli amici degli amici."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOC1007_176_MWE2",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "va bene vai avanti"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_270_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "tra meno infinito e più infinito perché io quello che voglio è che la campana vada avanti"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_440_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "in orizzontale andate avanti e c' è zero uno"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_909_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "lì bisogna usare una tabella di diciamo le tabelle non comuni cioè le ca le tablle in cui si va avanti a cinque a sei sigma cioè si va son più lunghe le tabelle che usano lì"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD1005_122_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "mh senza pausa andiamo avanti fino"
+      },
+      {
+        "uid": "CombiNet__combinet_MWE185",
+        "corpus_source": "CombiNet",
+        "sent_text": "_"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "andare bene",
+    "canonical_surface_form": "andava bene",
+    "corpus_sources": [
+      "CombiNet",
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 3,
+    "attestation_count": 58,
+    "uids": [
+      "7000511_34_MWE2",
+      "7000567_33_MWE1",
+      "7000476_13_MWE2",
+      "7000447_9_MWE1",
+      "7000560_10_MWE2",
+      "7000718_5_MWE1",
+      "7000654_5_MWE1",
+      "7000650_11_MWE1",
+      "7000496_19_MWE1",
+      "7000582_1_MWE2",
+      "7000675_2_MWE1",
+      "7000580_12_MWE1",
+      "7000526_36_MWE1",
+      "7000580_24_MWE1",
+      "7000580_24_MWE3",
+      "7000635_2_MWE1",
+      "MWE_Annotation_ITA__BOA1010_294_MWE1",
+      "MWE_Annotation_ITA__BOA1010_341_MWE1",
+      "MWE_Annotation_ITA__BOA1010_410_MWE1",
+      "MWE_Annotation_ITA__BOA1010_417_MWE1",
+      "MWE_Annotation_ITA__BOA1010_451_MWE1",
+      "MWE_Annotation_ITA__BOA1010_464_MWE1",
+      "MWE_Annotation_ITA__BOA1010_552_MWE1",
+      "MWE_Annotation_ITA__BOA1010_554_MWE1",
+      "MWE_Annotation_ITA__BOA1010_558_MWE1",
+      "MWE_Annotation_ITA__BOA1010_588_MWE1",
+      "MWE_Annotation_ITA__BOA1010_589_MWE1",
+      "MWE_Annotation_ITA__BOC1007_7_MWE1",
+      "MWE_Annotation_ITA__BOC1007_37_MWE1",
+      "MWE_Annotation_ITA__BOC1007_176_MWE1",
+      "MWE_Annotation_ITA__BOC1007_571_MWE1",
+      "MWE_Annotation_ITA__BOC1007_572_MWE1",
+      "MWE_Annotation_ITA__BOD1003_57_MWE1",
+      "MWE_Annotation_ITA__BOD1003_479_MWE1",
+      "MWE_Annotation_ITA__BOD1003_489_MWE1",
+      "MWE_Annotation_ITA__BOD1003_922_MWE1",
+      "MWE_Annotation_ITA__BOD1003_927_MWE1",
+      "MWE_Annotation_ITA__BOD2018_450_MWE1",
+      "MWE_Annotation_ITA__TOA1005_381_MWE1",
+      "MWE_Annotation_ITA__TOA1005_422_MWE1",
+      "MWE_Annotation_ITA__TOA1005_495_MWE1",
+      "MWE_Annotation_ITA__TOA1005_697_MWE1",
+      "MWE_Annotation_ITA__TOA3012_79_MWE1",
+      "MWE_Annotation_ITA__TOA3012_91_MWE1",
+      "MWE_Annotation_ITA__TOA3012_91_MWE2",
+      "MWE_Annotation_ITA__TOA3012_122_MWE1",
+      "MWE_Annotation_ITA__TOC1005_8_MWE1",
+      "MWE_Annotation_ITA__TOC1005_286_MWE1",
+      "MWE_Annotation_ITA__TOD1005_81_MWE1",
+      "MWE_Annotation_ITA__TOD1005_120_MWE1",
+      "MWE_Annotation_ITA__TOD1005_189_MWE1",
+      "MWE_Annotation_ITA__TOD1005_226_MWE1",
+      "MWE_Annotation_ITA__TOD1005_242_MWE1",
+      "MWE_Annotation_ITA__TOD1005_452_MWE2",
+      "MWE_Annotation_ITA__TOD1005_1227_MWE1",
+      "MWE_Annotation_ITA__TOD1005_1529_MWE1",
+      "MWE_Annotation_ITA__TOD2005_527_MWE1",
+      "CombiNet__combinet_MWE186"
+    ],
+    "mwe_types": [
+      "MWE",
+      "UNKNOWN",
+      "VID"
+    ],
+    "attestations": [
+      {
+        "uid": "7000511_34_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Ho sempre voluto cambiare, mentre percorrevo la mia strada, quello che incontravo davanti, e che non andava bene per i bisogni reali delle persone; purtroppo oggi più che mai è la politica che causa i veri cambiamenti."
+      },
+      {
+        "uid": "7000567_33_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Mi dicono che ancora, quantunque rari, si diano i cacciatori di questa sorta; che scelgono carabina, cane, ora, stagione e appostamento, pallini di giusto ed efferato calibro, a seconda della vittima prescelta; in mezzo ai volatili animali delle più disparate forme (anche \"delle più disperate forme\" sarebbe andato bene)... il suo occhio trasceglierà (trascegliere è sempre preferibile al più semplice scegliere)... il suo occhio trasceglierà (Siamo in finale di frase, non finire a cazzo come al solito deturpando tutto il periodo!!)... il suo occhio trasceglierà quei trenta grammi di piume da \"disgregare\" d'un colpo netto. (oppure \"d'un sol colpo\")."
+      },
+      {
+        "uid": "7000476_13_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Ora quando finirà il mandato, mandiamolo a casa, lottiamo per un ritorno alle preferenze, mettiamo gente capace che cambi le leggi che non vanno bene."
+      },
+      {
+        "uid": "7000447_9_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Io non ho neanche 30 anni e mi va ancora bene."
+      },
+      {
+        "uid": "7000560_10_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "noi avremmo il vantaggio di essere convenienti perchè area dove la vita costa poco. a proposito: vanno bene i paroloni, ma chi si deve rivolgere alla gente deve parlare come la gente. questo è segno distintivo di umiltà ed intelligenza."
+      },
+      {
+        "uid": "7000718_5_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "In mancanza di questa va bene anche una vecchia camera d'aria."
+      },
+      {
+        "uid": "7000654_5_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Il mondo non ci va bene."
+      },
+      {
+        "uid": "7000650_11_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Invece arriva la nomina di Mainardi che come primo atto dichiara che a lui va bene qualsiasi candidato proponga la Lega."
+      },
+      {
+        "uid": "7000496_19_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Quanta voglia mi fate venire di non essere \"una signora\" ma una che dice alla fine quello che pensa senza veli (a volte i veli non sono ipocrisia, io ipocrita non lo sono di certo e lo sanno tutti, ma semplicemente buona educazione!) Allora a questo punto via libera anche a me e come Adriana, signora o non signora va bene lo stesso!!! ma quante polemiche per nulla!!! ma cosa è successo in fondo? è successo che io ho visto Panetto2 o tre volte, che ho incontrato la sua lista che mi è piaciuta in prima battuta e forse mi piacerà ancora, ma che nel frattempo ho capito che era meglio visto che sempre o quasi mi trovo in sintonia con Luigi (mio fratello), prendere decisioni diverse.tutto qua.Nessuna inimicizia, nessuna disistima, solo una riflessione maturata in una notte certo, ma che era nell'aria.Si ', Caro fabio, anche in riferimento a quanto tu dici, quando mio fratello ti disse che tu potevi anche essere un assessore con l'eventuale gruppo che avesse vinto!!"
+      },
+      {
+        "uid": "7000582_1_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Ieri dopo avere lasciato in sede di un gruppo, credo ma il tempo lo verificherà se sono tali e se non saranno superficiali, di amici... sono andato a trovare alcune vecchie persone di... e insieme siamo andati a vedere il Pò specialmente dove tempo fa hanno tolto le naturali sacche di sabbia che... che serve io da quello che si dice mai diventerò sindaco è vero con delusione di molti di voi ma con molta gioia di tanti altri e dunque dovrei per lo meno \"fregarmene\" e invece continuo a credere che l'imprevisto determini ilcambiamento in questa era che tutto possa incominciare proprio da... ha ragione A... sono un idealista e non va bene per questa era..."
+      },
+      {
+        "uid": "7000675_2_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "a volte va bene a volte. e dipende da chi li fa se è di maggioranza o meno. ma tra gli schieramenti i piaceri ci sono sempre stati."
+      },
+      {
+        "uid": "7000580_12_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Capire che la maggior parte èe obiezione, poiché tutti usano il classico vecchi scheletro dell'ego, dell 'sottuttoio, del sono io il ledear nominato, aclamato, fissato su carta che non va nemmeno bene per... gente che adotta quel modello biunivoco e vano in direzione del classico e vecchio vento che..... hanno causato forse, ma dubito che sia così, involontariamente, ancora quel deleterio modello usaato in passato per accecare la ragione in contraposizione al nostro movimento chè ha la possibilità del cambiamento in contrapposizione del desiderio dell'uomo politico di professione di pretendere, per esperienza o per dovuta gloria lo scetro di un regno senza nessun tesoro... noi non vogliamo essere parte di un insieme di partiti che non sono più interlocutori al nostro profondo bisogno di cambiare radicalmente Adria."
+      },
+      {
+        "uid": "7000526_36_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "E del resto il merito e la colpa di ciò che va bene o male in un paese è anche dei cittadini non solo della pubblica amministrazione!!! Ricordo quando ero vicesindaco quanti problemi a metter d'accordo le varie esigenze!!!"
+      },
+      {
+        "uid": "7000580_24_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Va bene, per altre idee siamo di destra va bene, ma giù le mani dalle nostre idee..."
+      },
+      {
+        "uid": "7000580_24_MWE3",
+        "corpus_source": "PARSEME",
+        "sent_text": "Va bene, per altre idee siamo di destra va bene, ma giù le mani dalle nostre idee..."
+      },
+      {
+        "uid": "7000635_2_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "la vita è quella che vive l'operaio e il pensionato, quelli che vanno a lavorare tutti i giorni e che pagano il mutuo a tasso variabile (perchè improponibile il tasso fisso), o quelli che presentano l'isee per pagare meno l'asilo nido e ti arriva una rata di € 300.00 al mese solo perchè hai la casa intestata (ma che non è tua ancora perchè il mutuo lo devi pagare fino a 50 anni se ti va bene) però il reddito ce l'hai alto secondo loro. questa è la vita... almeno la mia... e non solo la mia."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA1010_294_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "va bene"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA1010_341_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "gli altri va bene insomma"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA1010_410_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "va bene"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA1010_417_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "va bene"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA1010_451_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "va bene"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA1010_464_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "se facciamo adesso oggi il learning e in qualche giorno sappiamo che va bene noi facciamo domanda ai corsi di copenaghen però loro potrebbero anche scriverci che nel frattempo si è riempito il corso"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA1010_552_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "ah okay va bene allora vado x"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA1010_554_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "ah va bene allora"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA1010_558_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "va bene magari glielo chiediamo"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA1010_588_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "va bene"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA1010_589_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "va bene"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOC1007_7_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "ah okay du va beh firmerò dopo io va bene"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOC1007_37_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "va bene senti parliamo un attimo di valutazione"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOC1007_176_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "va bene vai avanti"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOC1007_571_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "va bene"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOC1007_572_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "va bene"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_57_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "va bene detto questo c' è un argomento di fondo su cui ehm"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_479_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "va bene ci vediamo tra un po'"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_489_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "ah va bene okay"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_922_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "che gli va gli va bene le va non bene benissimo non solo se ne trova uno su due una su tre normalmente viaggiano una su venti"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_927_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "va bene comunque a parte questo che dipende dal problema eh mh"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD2018_450_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "va bene me lo ricorderò"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOA1005_381_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "va bene e via"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOA1005_422_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "allora questo cos' è va bene questo ci sta vero"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOA1005_495_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "va bene"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOA1005_697_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "quindi anche senza dubbio etnologia queste cose qua sono cose che vanno bene etnomusicologia"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOA3012_79_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "bello bello va bene ci sta"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOA3012_91_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "sì va bene va bene"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOA3012_91_MWE2",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "sì va bene va bene"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOA3012_122_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "vabbé va bene"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOC1005_8_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "va bene non c' è problema"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOC1005_286_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "va bene ventisei"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD1005_81_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "sì infatti va bene eh"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD1005_120_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "quindi se per voi va bene io"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD1005_189_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "oppure io preferisco parlare di quello che abbiamo fatto in classe va bene tutto"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD1005_226_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "che è un altro manuale come questo va bene"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD1005_242_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "cioè volete sapere tutto della storia dei dimostrativi plurali nei dialetti della transoxiana dal quindicesimo secolo va bene"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD1005_452_MWE2",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "io vi do del tu se va bene a tutti"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD1005_1227_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "una lingua semitica va sempre bene perché l' arabo indubbiamente è"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD1005_1529_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "okay va bene qua vi ho messo"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD2005_527_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "va bene"
+      },
+      {
+        "uid": "CombiNet__combinet_MWE186",
+        "corpus_source": "CombiNet",
+        "sent_text": "_"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "andare in giro",
+    "canonical_surface_form": "vado in giro",
+    "corpus_sources": [
+      "CombiNet",
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 3,
+    "attestation_count": 3,
+    "uids": [
+      "7000859_41_MWE1",
+      "MWE_Annotation_ITA__TOD1005_910_MWE1",
+      "CombiNet__combinet_MWE188"
+    ],
+    "mwe_types": [
+      "MWE",
+      "UNKNOWN",
+      "VID"
+    ],
+    "attestations": [
+      {
+        "uid": "7000859_41_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Come il Presidente del Consiglio, vado in giro persino a spegnere le luci negli uffici (ECCO CHI SPEGNE LE LUCI DEL TRIBUNALE DI VENEZIA ALLORA!) Sono assolutamente in linea con le idee degli italiani sul risparmio del denaro pubblico»."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD1005_910_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "dove qualcuno è andato in giro con un registratore"
+      },
+      {
+        "uid": "CombiNet__combinet_MWE188",
+        "corpus_source": "CombiNet",
+        "sent_text": "_"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "andare via",
+    "canonical_surface_form": "andata via",
+    "corpus_sources": [
+      "CombiNet",
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 3,
+    "attestation_count": 6,
+    "uids": [
+      "0000349_32_MWE1",
+      "6003105_6_MWE1",
+      "7000572_46_MWE1",
+      "MWE_Annotation_ITA__BOA3015_226_MWE1",
+      "MWE_Annotation_ITA__BOA3015_316_MWE1",
+      "CombiNet__combinet_MWE198"
+    ],
+    "mwe_types": [
+      "MWE",
+      "UNKNOWN",
+      "VPC.full"
+    ],
+    "attestations": [
+      {
+        "uid": "0000349_32_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "L'ISA dei processori Intel x86 era originariamente ben poco ortogonale, ed è andata via via migliorando."
+      },
+      {
+        "uid": "6003105_6_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Voleva vincere la 99a Parigi-Tours per dimostrare alla T-Mobile quanto perdesse lasciandolo andare via, per chiudere in bellezza, per confermare ancora una volta, che il problema della T-Mobile non è lui (come ha già dichiarato durante la sopra citata conferenza stampa)."
+      },
+      {
+        "uid": "7000572_46_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Ciò significa che la varietà originaria va via via sparendo per lasciare il posto a quella modificata sulla quale ad ogni semina si dovranno pagare i costi del brevetto."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA3015_226_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "ma adesso devi andare devi andare via"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA3015_316_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "beh domani va via"
+      },
+      {
+        "uid": "CombiNet__combinet_MWE198",
+        "corpus_source": "CombiNet",
+        "sent_text": "_"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "avere bisogno",
+    "canonical_surface_form": "avrà bisogno",
+    "corpus_sources": [
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 2,
+    "attestation_count": 45,
+    "uids": [
+      "7000649_2_MWE2",
+      "7000465_12_MWE1",
+      "7000605_5_MWE3",
+      "7000474_57_MWE1",
+      "7000471_13_MWE1",
+      "7000415_2_MWE2",
+      "0000304_36_MWE1",
+      "7000633_1_MWE1",
+      "7000572_11_MWE1",
+      "7000658_25_MWE1",
+      "7000504_9_MWE1",
+      "7000847_5_MWE2",
+      "7000439_28_MWE2",
+      "7000582_7_MWE1",
+      "7000543_15_MWE10",
+      "0000002_15_MWE1",
+      "7000471_1_MWE4",
+      "7000614_1_MWE1",
+      "7000654_18_MWE1",
+      "0000423_16_MWE2",
+      "7000482_2_MWE1",
+      "0000304_42_MWE1",
+      "7000903_8_MWE1",
+      "7000471_14_MWE1",
+      "7000878_1_MWE1",
+      "0000006_18_MWE1",
+      "7000511_44_MWE3",
+      "7000418_11_MWE1",
+      "0000315_64_MWE1",
+      "6004242_8_MWE1",
+      "0000312_59_MWE1",
+      "7000572_30_MWE1",
+      "MWE_Annotation_ITA__BOC1007_131_MWE1",
+      "MWE_Annotation_ITA__BOD1003_219_MWE1",
+      "MWE_Annotation_ITA__BOD1003_220_MWE1",
+      "MWE_Annotation_ITA__BOD1003_220_MWE2",
+      "MWE_Annotation_ITA__BOD1003_246_MWE1",
+      "MWE_Annotation_ITA__BOD1003_247_MWE1",
+      "MWE_Annotation_ITA__BOD1003_496_MWE1",
+      "MWE_Annotation_ITA__BOD1003_924_MWE2",
+      "MWE_Annotation_ITA__BOD2018_184_MWE1",
+      "MWE_Annotation_ITA__BOD2018_251_MWE1",
+      "MWE_Annotation_ITA__TOD1005_525_MWE1",
+      "MWE_Annotation_ITA__TOD1005_545_MWE1",
+      "MWE_Annotation_ITA__TOD1005_791_MWE1"
+    ],
+    "mwe_types": [
+      "LVC.full",
+      "UNKNOWN"
+    ],
+    "attestations": [
+      {
+        "uid": "7000649_2_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Si, avrei andando contro ogni aspettativa, dato sostegno a Barbuiani visto che ne avrà bisogno specialmente di gente che se ne intende di amministrazione pubblica."
+      },
+      {
+        "uid": "7000465_12_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Così è nata Ca 'Edimar a Padova: l'opera di accoglienza per adolescenti in difficoltà, dove viviamo in due famiglie insieme a 14 ragazzi, che per un certo periodo hanno bisogno di stare lontano da casa."
+      },
+      {
+        "uid": "7000605_5_MWE3",
+        "corpus_source": "PARSEME",
+        "sent_text": "Si dia una mossa!! E la smetta o si documenti meglio, Fa 'anche ridere, E venendo a Bobo, è stato invitato più volte ad un pubblico confronto con Gino sandro, Niente; mi sembra davvero poco corretto verso la cittadinanza che ha bisogno di capire; Pubblico confronto non vuol dire azzannarsi certo, ma discutere insieme su temi importanti per la città e in diretta con la gente, mi pare che si qualifichi da sé, Del resto lui stesso ha meesso la sua \"foto\" in prima linea nella sua vetrina! un bel coniglietto bianco, E sono stata gentile... grazie, Adriana Migliorini"
+      },
+      {
+        "uid": "7000474_57_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "non dimentichiamoci che fino al 1989, c'erano due mondi: il capitalista e il socialista. avevano bisogno entrambi di strategie di tensione, per poter operare nei rispettivi ambiti territoriali a livello economico."
+      },
+      {
+        "uid": "7000471_13_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Benedetto XVI ha ricordato che per sperare «l'essere umano ha bisogno dell'amore incondizionato."
+      },
+      {
+        "uid": "7000415_2_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Ma credono proprio che un investimento che si allunga in 5-6 anni minimo possa dare un contributo alla economia del Veneto e del Polesine, che di contributi ne hanno bisogno nel breve periodo: i prossimi due-tre anni di recessione?"
+      },
+      {
+        "uid": "0000304_36_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Moro, quando affermava che \"di crescita si può anche morire\", voleva esprimere il reale pericolo di una società in crescita rapidissima: il risveglio delle masse creava la nascita di nuovi e più forti componenti popolari (tra cui i giovani, le donne e i lavoratori) che avevano bisogno di integrazione all'interno del sistema democratico."
+      },
+      {
+        "uid": "7000633_1_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "La scelta di stare sul blog con il nome di pennac penso che sia più che lecita, daltronde non offendo nessuno, e mi piacrebbe che la discussione politica tra cittadini rimanesse impersonale, ed invece gente come lei che non riuscendo a mantenere la discussione sul piano della dialettica ha bisogno di una persona in carne ed ossa da offendere."
+      },
+      {
+        "uid": "7000572_11_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "I semi Gm, infatti, crescono anche su terreno duro, hanno bisogno di meno acqua, utilizzano poco o niente antiparassitari, producono di più e meglio anche in termini di biomassa, e garantiscono quel margine di profitto che permette di reinvestire."
+      },
+      {
+        "uid": "7000658_25_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "La minore influenza di Berlusconi sull'America \"non è interamente colpa sua\", afferma una fonte diplomatica consultata da Blitz: oggi in Francia e in Germania ci sono governi più pro-americani rispetto a due anni fa, e dunque gli Usa hanno meno bisogno del sostegno italiano."
+      },
+      {
+        "uid": "7000504_9_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Poi si forma il gusto personale che ha bisogno dei supporti esterni forniti dalla comunità nella quale si vive, dando quindi la possibilità di scegliere, per poi vedere, ascoltare, confrontarsi con tutti i pensieri possibili."
+      },
+      {
+        "uid": "7000847_5_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Ancora adesso parlando con un over 40 vi saprà dire i nomi dei tre moschettieri, da Dino Crepaldi, il conservatore, imperterrito nel modo di giocare, che non voleva adeguarsi ai tempi moderni (anche perché non ne aveva bisogno, vinceva lo stesso) a Gennarino Guzzon, rappresentante di un modo di giocare brioso e spettacolare, frenato a volte proprio dalla sua voglia di creare, ma grande sterminatore di birilli e vincitore di tantissime battaglie, fino ad arrivare a Francesco Passadore (pompo), il più grande in tutti i sensi, il più bravo, il più innovativo, il più talentuoso, l'unico che poteva permettersi di giocare senza allenarsi e battere tutti con naturalezza, amico di tutti e esempio per i giovani."
+      },
+      {
+        "uid": "7000439_28_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Questa non è fantascienza è realtà è già applicata 350 comuni tra la Germania e la Svizzera lo fanno; i comuni si sono comperati la linea elettrica, i comuni le case producono energia, prelevano energia, le case possiamo dimezzare i consumi energetici di casa nostra; se restrutturiamo casa o costruiamo una casa possiamo ridurre fino al 60% dei consumi, le nostre abitazioni buttano via il 60% di riscaldamento e di elettricità, paghiamo per buttarla fuori dalla finestra questa energia, ma tanto ne abbiamo tanti dei soldi da buttare e poi che cosa ci interessa, se abbiamo bisogno di energia apriamo una centrale nucleare."
+      },
+      {
+        "uid": "7000582_7_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Tutti abbiamo bisogno l'uno dell'altro ricordatevelo e i confini sono solo una scusa ma in realtà non sono mai esistiti se non per logiche di potere."
+      },
+      {
+        "uid": "7000543_15_MWE10",
+        "corpus_source": "PARSEME",
+        "sent_text": "(per dargli le notizie, perchè da quando ha compreso che con il suo modo di scrivere... sono io che seguo il blog per suo conto riportando il suo pensiero) perchè mio padre abbia voluto affrontare questa avventura; si, lui che non ha mai amato la vita pubblica, che ha avuto sempre un diniego per la politica rifiutando ben più remunerati incarichi offerti da politici che nemmeno vi immaginate ad adria e il sig Ferrarese lo sa, si lui che... che ha sempre rinnegato in tutti questi anni il cambiamento attraverso la politica, si lui che io vorrei aver più a casa con noi, si lui che diceva che i politici, citando, c quell'aforisma che fin da piccolo sentivo dire e che mi ha perfino nauseato di Oscar wilde \"che fare politica vuol dire l'inizio del fallimento\" si lui che ora vuole fallire come persona perchè non vuole che l'ambiente sia ridotto in rovina, non vuole che altri giovani facciano la fine di sua sorella specie li ad adria si lui che... dice che non sta facendo politica ma che è in missione per conto di dio citando il famoso fil del blus B. si lui che è stanco di quello che stanno facendo questi politici che hanno i soldi per farsi una campagna elettorale da sogli e lui non ha accettato nulla perchè... in tempi di crisi dice che è meglio darli alla gente che ha bisogno."
+      },
+      {
+        "uid": "0000002_15_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Essi avevano bisogno di uno strumento facilmente trasportabile da usare nelle funzioni religiose, e lo trovarono in questo tipo di armonium, grande all'incirca come una fisarmonica, e di funzionamento simile."
+      },
+      {
+        "uid": "7000471_1_MWE4",
+        "corpus_source": "PARSEME",
+        "sent_text": "Quando la realtà ci mette alle strette, la nostra misura non è in grado di offrire il senso di cui abbiamo bisogno per andare avanti."
+      },
+      {
+        "uid": "7000614_1_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Caro Spiffero, io non ho bisogno di andare per il Corso, anche se ci vado ovviamente, spesso, per non annoiarme! Tu sei così simpatico e divertente che mi basta leggerti! Già il nome che hai scelto è segno di simpatia e verve! devi sapere che sono una grande cultrice del senso dello humor! Sono convinta che se uno non ce l'ha, sia carente anche in altre cose! magari non in tutte certo, ma in molte sì!"
+      },
+      {
+        "uid": "7000654_18_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "E ogni uomo ha bisogno di sentirsi parte di qualcosa."
+      },
+      {
+        "uid": "0000423_16_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "L'energia che si libera viene subito utilizzata grazie agli enzimi che coinvogliano questa energia alle reazioni che ne hanno bisogno."
+      },
+      {
+        "uid": "7000482_2_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Bravo, ne avevamo tanto bisogno!"
+      },
+      {
+        "uid": "0000304_42_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Dall'altro lato c'era la necessità di far sopravvivere il sistema politico, che a questo scopo aveva bisogno sia di regole precise, sia di scendere continuamente a compromessi alla ricerca di una forma di tolleranza civile."
+      },
+      {
+        "uid": "7000903_8_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Allora, chiarito questo fondamentale punto, impegnamoci tutti affinchè questi impianti fondamentali per fornirci l'energia che tutti auspichiamo e di cui abbiamo bisogno per mantenere pregevoli condizioni di vita (e cercare di far si che analoghe condizioni siano rese possibili ai miliardi di esseri umani, nostri simili, che hanno la sfortuna di essere nati e vivere in aree diverse dalle nostre: in Africa, Asia ed America del Sud) possano essere realizzati e gestiti nel migliore dei modi che la tecnologia moderna OGGI ci consentono e, parallelamente, finanziamo con ancora maggiori risorse (queste si sane ed utili, se derivanti dai lauti risparmi che possiamo conseguire con l'utilizzo delle fonti e tenologie oggi disponibili), per investirle nella RICERCA (presso le Università ed i Centri Studi) che aiuti a ridurre il lasso temporale che ci divide da possibili scoperte che in un prossimo futuro ci consentiranno di renderle valide, efficaci e non... \"parassitarie\"."
+      },
+      {
+        "uid": "7000471_14_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Ha bisogno di quella certezza che gli fa dire: \"Némorte né vita... potràmai separarci dall'amore di Dio, che è in Cristo Gesù\" (Rm 8,38 -39)."
+      },
+      {
+        "uid": "7000878_1_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "\" La fede non è mai così forte come la ragione ed ha sempre bisogno di migliaia di supporti, puntelli, alibi, conferme."
+      },
+      {
+        "uid": "0000006_18_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Questi tre fattori possono essere messi in una ipotetica scala gerarchica: un edificio ha innanzitutto bisogno di stare in piedi, poi può ricoprire una funzione per la società, infine può essere costruito secondo criteri estetici; ma l'attenzione alla bellezza non può venire prima dell'attribuzione di una destinazione, né qualsiasi uso o decorazione possono essere messo in atto se manca la stabilità strutturale."
+      },
+      {
+        "uid": "7000511_44_MWE3",
+        "corpus_source": "PARSEME",
+        "sent_text": "Può darsi che loro si limitino a tenerme d'occhio senza parlarne ma le vocali e le consonanti vengono collocate in una posizione della scacchiera ben preciso anche se... ma il giorno che per definizione non esiste rimane una questione di diritti di transito, Non è che avrai bisogno di mettere un piede su questa nostra terra, si fra noi esseri normali?"
+      },
+      {
+        "uid": "7000418_11_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Dopo tanto terra a terra, anzi sottoterra vista la crisi, abbiamo bisogno di guradare in alto."
+      },
+      {
+        "uid": "0000315_64_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "L'edificio, che possiede tre campane, due porte oltre alla principale, ha avuto bisogno di recenti e lunghi restauri."
+      },
+      {
+        "uid": "6004242_8_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Per poter cominciarea lavorare, il sistema satellitare avrà bisogno di almeno 4 satelliti in orbita."
+      },
+      {
+        "uid": "0000312_59_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Tutt'oggi riconosciuta è la semplicità d'uso di alcuni programmi di grafica quali DeLuxe Paint che permetteva caratteristiche di tutto rilievo, quali il ritaglio di parti dell'immagine da usare come pennello brush (effetto timbrino di Adobe Photoshop) senza però dover ricorrere necessariamente alla copia in clipboard o aver bisogno di canale alfa."
+      },
+      {
+        "uid": "7000572_30_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Il documento affermava, senza mezzi termini, che: \"Emerge l'esigenza di un contenimento delle nascite per evitare, come accadrebbe rinunciando alla nostra responsabilità verso le generazioni future, l'insorgere di problemi che sarebbero irresolubili.\" Ma sono ben noti il pensiero irresponsabile e la prassi criminale che il Vaticano persegue sulla politica della famiglia avendo bisogno, come tutti i fascismi, di truppe e carne da macello."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOC1007_131_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "in cui ha bisogno magari delle spieg di ulteriori spegazioni ma è deve essere anche utile al eh all' insegnante"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_219_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "se volessimo fare un dado con trecento facce avremmo bisogno di trecento tesserine di carta"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_220_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "se avessimo bisogno come come diceva gauss di infinite cioè aumentate il numero delle facce avremmo bisogno di infinite tesserine"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_220_MWE2",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "se avessimo bisogno come come diceva gauss di infinite cioè aumentate il numero delle facce avremmo bisogno di infinite tesserine"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_246_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "ho bisogno di sapere quanto è larga"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_247_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "perché il mu mi definisce il punto centrale ma ho bisogno di un altro parametro"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_496_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "no no non ho bisogno di questo facciamo a memoria"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_924_MWE2",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "tranne una volta su venti che guarda caso è il cinque per cento lì è tutto ribaltato cioè mentre in aereo voi avete bisogno di probabilità"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD2018_184_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "poi crescendo secondo me hai bisogno anche di avere uno spazio tuo in cui rinchiuderti"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD2018_251_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "socievole cioè mi piace stare con le persone poi ho bisogno dei miei spazi"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD1005_525_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "ogni supereroe ha bisogno del suo arcinemico altrimenti non sarebbe"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD1005_545_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "che ha bisogno di una lingua standard a cui contrapporsi"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD1005_791_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "perché abbiamo bisogno di far funzionare uno stato per esempio"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "avere intenzione",
+    "canonical_surface_form": "ha intenzione",
+    "corpus_sources": [
+      "CombiNet",
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 3,
+    "attestation_count": 10,
+    "uids": [
+      "6002888_8_MWE1",
+      "7000706_30_MWE1",
+      "6002967_5_MWE1",
+      "6001553_8_MWE1",
+      "6004453_10_MWE1",
+      "6003219_7_MWE1",
+      "7000615_2_MWE1",
+      "7000826_2_MWE3",
+      "MWE_Annotation_ITA__TOD1005_104_MWE1",
+      "CombiNet__combinet_MWE263"
+    ],
+    "mwe_types": [
+      "LVC.full",
+      "MWE",
+      "UNKNOWN"
+    ],
+    "attestations": [
+      {
+        "uid": "6002888_8_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "L'associazione Investici informa inoltre che ha intenzione di agire per vie legali nei confronti del provider Aruba, reo di non aver dato comunicazione agli interessati di quanto stesse accadendo presso la propria azienda, preparando un esposto al Garante della Privacy."
+      },
+      {
+        "uid": "7000706_30_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Non ho intenzione dii risponderle ancora, non si può discutere con uno che crede di avere in tasca la verità assoluta di un fatto."
+      },
+      {
+        "uid": "6002967_5_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Montezemolo, presidente della Confindustria, commenta «Le dimissioni del ministro dell'Economia, Siniscalco, sono un ulteriore elemento di grande preoccupazione, ho intenzione di chiamarlo e di parlargli»."
+      },
+      {
+        "uid": "6001553_8_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "L '\"ANSA\" riferisce che l'imprenditore romano, immobiliarista, Stefano Ricucci, che già oggi è il primo azionista di RCS con oltre il 13%, ha intenzione \"«se sarà possibile e se la Bankitalia lo consentirà»\" di aumentare ulteriormente la sua quota."
+      },
+      {
+        "uid": "6004453_10_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "La Polizia sta ora indagando su cosa avesse intenzione di fare della bambina acquistata."
+      },
+      {
+        "uid": "6003219_7_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Matarrese ha annunciato che non ha alcuna intenzione di candidarsi."
+      },
+      {
+        "uid": "7000615_2_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "A tal proposito, mi piacerebbe sapere e sentire cosa il signor BOBO avrebbe intenzione di fare per la città; e spero, per questo, di poter avere presto l'occasione di assistere ad un suo comizio; sperando, tuttavia, che sappia usare modi più gentili e intelligenti di quelli utilizzati, per esempio, dai nomi illustri (Migliorini e Micucci) di RINASCIMENTO ADRIESE."
+      },
+      {
+        "uid": "7000826_2_MWE3",
+        "corpus_source": "PARSEME",
+        "sent_text": "Almeno quando siamo sicuri che i colpevoli sono tali, andiamoci giù pesante con le pene... creiamo degli esempi, dei precedenti che mettano in allarme chi ha qualche intenzione strana... e magari qualcuno ci pensa e ripensa prima di fare qualche bravata se non peggio"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD1005_104_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "avete intenzione di"
+      },
+      {
+        "uid": "CombiNet__combinet_MWE263",
+        "corpus_source": "CombiNet",
+        "sent_text": "_"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "avere modo",
+    "canonical_surface_form": "avuto modo",
+    "corpus_sources": [
+      "CombiNet",
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 3,
+    "attestation_count": 11,
+    "uids": [
+      "7000615_3_MWE1",
+      "7000504_34_MWE1",
+      "0000362_4_MWE1",
+      "7000522_10_MWE1",
+      "7000818_26_MWE1",
+      "7000818_26_MWE2",
+      "7000504_38_MWE2",
+      "6002743_6_MWE3",
+      "7000835_22_MWE1",
+      "MWE_Annotation_ITA__BOD2018_324_MWE1",
+      "CombiNet__combinet_MWE265"
+    ],
+    "mwe_types": [
+      "MWE",
+      "UNKNOWN",
+      "VID"
+    ],
+    "attestations": [
+      {
+        "uid": "7000615_3_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Il 9 Maggio, infatti, ho avuto modo di assistere al loro primo comizio."
+      },
+      {
+        "uid": "7000504_34_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Caro AmicoScarparo: già ho avuto modo di apprezzarti, Sei veramente una persona che avrebbe le caratteristiche giuste per essere candidato Sindaco.Mi piacerebbe essere con te o lottare contro di te.Sembra un controsenso, ma io credo che, quando si ha la mente sgombra da pregiudizi e si vuole solo \"crescere\" al meglio e contribuire a \"far crescere\", anche l'eventuale lotta durante le campagne elettorali e anche dopo, sia stimolante e creativa se fra persone \"giuste\", E quali sono queste persone giuste? ognuno, ovviamente, ha le proprie, è inevitabile che ci siano sintonie diverse, caratteri diversi, storie diverse.Ricordo che quando ero in giunta io e vicesindaco ad adria, io ero (e in fondo sono sempre) liberale, l'unica liberale in giunta, anche col partito comunista.Allora le distinzioni ideologiche e di \"bandiera\" erano più chiare.Qualcuno ebbe a che dire, ma, ti assicuro che è stata un'esperienza molto bella, piena di verve, di scontri anche!! Quante volte minacciai crisi di giunta!"
+      },
+      {
+        "uid": "0000362_4_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Action Directe si poteva dirla allora disorganizzata, ma, nel 1981, con l'elezione di François Mitterrand alla presidenza della Francia, anche i leader del movimento ebbero modo di godere dell'amnistia presidenziale: il movimento entra allora in una fase di intensa attività."
+      },
+      {
+        "uid": "7000522_10_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "ho letto codesto scritto e..... in tutta semplicità tanto per discutere democraticamente le devo dire che se avrà modo di leggere il programma che a quel tempo avevo abbozzato, e che con largo anticipo, ancora prima d'incontrarci, mandai ad un giornalista, perchè lo pubblichi nel mese di aprile, proprio perchè sono a conoscenza che negli ultimi giorni per accaparrarsi gli ultimi voti ci sarà la ressa per... e io. che ho già avuto le mie esperienze su questo fatto conosco bene che in giro ci sono molti ladri di idee che pur di arrivare... vedrà che quasi tutti i punti da lei menzionati ci sono e sono andato molto più avanti di voi ambientalisti."
+      },
+      {
+        "uid": "7000818_26_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "lo sò la mia idea di scuola e futuristica ma su una mia analisi presentata..... scrissi auspicherei una didattica di strada, una didattica che non è didattica ma la capacità dell'ambiente di insegnare... Don Milani si che era forte ed io che ho avuto modo di conoscere alcuni suoi alievi che da semplici montanari sono diventati adirittura insegnati si può capire che c'è qualcosa che non và e non sarà certo l'ora da sesanta minuti a Ricreare la scuola che oggi è non scuola."
+      },
+      {
+        "uid": "7000818_26_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "lo sò la mia idea di scuola e futuristica ma su una mia analisi presentata..... scrissi auspicherei una didattica di strada, una didattica che non è didattica ma la capacità dell'ambiente di insegnare... Don Milani si che era forte ed io che ho avuto modo di conoscere alcuni suoi alievi che da semplici montanari sono diventati adirittura insegnati si può capire che c'è qualcosa che non và e non sarà certo l'ora da sesanta minuti a Ricreare la scuola che oggi è non scuola."
+      },
+      {
+        "uid": "7000504_38_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "E dunque, cara gente nostra di adria, La politica siamo noi tutti, non solo quei poveri spesso bistrattati amministratori od eleggendi che per quanto a volte possano fare anche bene, non è mai troppo ed accontentano l'uno, ma scontentano l'altro!!! Quante volte ebbi modo di dire e di pensare che quella famosa \"sedia\" ha anche i suoi svantaggi! Quanti sarebbero disposti di coloro che si dicono cittadini e che mugugnano sempre, quanti, a mettersi \"in piazza\" ad esprimersi pubblicamente, a prendersi responsabilità, ad andare nei giornali oggetti di critiche spesso pesanti da parte anche dei perdigiorno che non avrebbero mai il coraggio di esporsi!!!?? E allora, suvvia, mettiamoci una bella volta di buon animo tutti per il bene della nostra città che siamo noi e i nostri figli, E comque sia, chiunque alla fine \"vincerà\" non sia una vittoria troppo osannata o troppo disprezzata, Impariamo a volerci un poco più bene!! E continua a pensare, caro amico Scarparo, un poco anche in poesia come hai fatto, ci farà bene un pò a tutti, Ciao, in bocc aal lupo!!!"
+      },
+      {
+        "uid": "6002743_6_MWE3",
+        "corpus_source": "PARSEME",
+        "sent_text": "Solo dopo un pò di tempo si vide un poliziotto che, dopo lunghi, goffi e complicati tentativi, cintò un ulteriore pezzettino, tra l'altro rendendo molto disagevole il pasaggio delle persone che in quella zona si dovessero recare alle abitazioni o ai negozi, e quindi suscitando le perplessità e proteste di queste persone, ma il poliziotto le mandò via senza fornire, a quanto abbiamo avuto modo di sentire, alcuna spiegazione."
+      },
+      {
+        "uid": "7000835_22_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Un ringraziamento anche all'assessore LUCIANO'che in 30 giorni è riuscito a completare le opere dello stadio Bettinazzi affinché questa manifestazione avesse modo di essere realizzata."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD2018_324_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "non c' hai altro modo per andare"
+      },
+      {
+        "uid": "CombiNet__combinet_MWE265",
+        "corpus_source": "CombiNet",
+        "sent_text": "_"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "avere paura",
+    "canonical_surface_form": "hanno paura",
+    "corpus_sources": [
+      "CombiNet",
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 3,
+    "attestation_count": 14,
+    "uids": [
+      "7000548_5_MWE1",
+      "7000474_59_MWE1",
+      "7000449_9_MWE2",
+      "7000680_23_MWE1",
+      "7000680_20_MWE2",
+      "7000529_5_MWE1",
+      "0000426_57_MWE2",
+      "7000512_12_MWE3",
+      "7000567_22_MWE3",
+      "7000512_38_MWE1",
+      "7000526_30_MWE1",
+      "7000543_11_MWE1",
+      "MWE_Annotation_ITA__BOD2018_95_MWE1",
+      "CombiNet__combinet_MWE266"
+    ],
+    "mwe_types": [
+      "LVC.full",
+      "MWE",
+      "UNKNOWN"
+    ],
+    "attestations": [
+      {
+        "uid": "7000548_5_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "il fatto è che ad adria la gente, perfino i giovani, io no, hanno paura di possibili ripercussioni e mio padre non parte rassegnato, è solo che anche come dice lui i giochi sono fatti e spinello è il nuovo sindaco, Mio Padre spera nella gente, negli anziani che sono stufi di questi vecchi politici, sopratutto spera sui giovani e nel buon senso di tutti."
+      },
+      {
+        "uid": "7000474_59_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "leggere ed informarsi: questo ha sempre fatto paura al potere."
+      },
+      {
+        "uid": "7000449_9_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Si vieta il passaggio ai veicoli e buonanotte... così assistiamo quotidianamente la mattina o all'ora di pranzo ad interminabili processioni quasi una \"via crucis\" di veicoli lungo le riviere..... si potrebbe riaprire al traffico (faccio un esempio) lo sbocco di via Pignara in zona \"grattacielo\" (ma avranno paura di turbare i sonni di chi alloggia negli appartamenti del povero defunto arciprete) per alleggerire il flusso di via Carducci... macchè!"
+      },
+      {
+        "uid": "7000680_23_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Uno che non ha paura di nulla è un incosciente."
+      },
+      {
+        "uid": "7000680_20_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "E... ma guarda in faccia chi ami, diglielo e non AVERE PAURA DELL'AMORE."
+      },
+      {
+        "uid": "7000529_5_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Non hanno paura e rispetto per nulla."
+      },
+      {
+        "uid": "0000426_57_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Inoltre, in Hitchcock è sovente presente l'analisi della figura materna, posta in contrapposizione con i figli, presenza incombente e inquietante: emblematiche le figure della madre che ha paura di essere abbandonata dai figli ne \"Gli uccelli\" e della madre di Norman Bates in \"Psycho\" che instaura con il figlio un rapporto parossistico che tanta rilevanza ha nel crudo svolgimento del film."
+      },
+      {
+        "uid": "7000512_12_MWE3",
+        "corpus_source": "PARSEME",
+        "sent_text": "Tutti i fatti che stanno accadendo stanno facendo solamente del male a quegli stranieri regolari comunitari e non che vogliono invece integrarsi e vivere da cittadini italiani senza avere la paura di essere un domani cacciati dal nostro paese per colpa di una minoranza che non ha altro scopo che creare \"brivido, terrore e raccapriccio\"."
+      },
+      {
+        "uid": "7000567_22_MWE3",
+        "corpus_source": "PARSEME",
+        "sent_text": "alcuni progetti comunque sono realizzabili fin da subito serve però persone disponibili che si mettanoin gioco senza paura, invece mio padre vede che cìè tanta omertà ad Adria... Poi desidero puntualizzare una cosa, come previsto dallo statuto della nostro movimento depositato con il simbolo noi non possiamo, e mai prenderemo nessun denaro da nessuno, simo completamente autonomi in questo e mio padre e chi collabora sta investendo soldi di tasca sua senza pretendere nulla. dunque prima di fare di tutta l'erba un fascio s'informi. poi mio padre quando andrà a prommuovere in altri parti quello che voleva fare ad adria, perchè ad Adria avete paura di cambiare e preferite rifugiarvi nei tradizionalismi, andrà gratuitamente anche perchè essendo dipendente della pubblica amministrazione non può avere se non per limitati tempi incarichi esterni."
+      },
+      {
+        "uid": "7000512_38_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Noi non abbiamo paura delle loro intimidazioni, si stanno arrampicando sugli specchi, proponendosi come discriminatori di un confronto politico serio e vero basato sul comune rispetto degli avversari."
+      },
+      {
+        "uid": "7000526_30_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "ho fatto la media dell'eta dei vostri prossimi politici che forse vi governeranno..... si perchè dico che vi governeranno, primo perchè anche se una speranza c'è sono realista; se pensiamo che i voti di alcune sedi storiche del centro città dove ci sono i grossi numeri ed elettoro non tradiranno spinello che secondo me è il vostro futuro sindaco, perchè avete tutti paura di cambiare e gli anziani della politica non vogliono, compreso il mio ex proff. di università, stare dietro lequinte a sostenere quelli come me, e dire che ho sempre creduto nel coinvolgimento fra generazioni... bhe, ho fatto una analisi: mettendo, grosso modo assieme anche i giovani oratares che si sono schierati nei due schieramenti fra liste e listini la media dell'eta dei due schieramenti consiglieri futuiri ecc supera i sessant'anni di eta."
+      },
+      {
+        "uid": "7000543_11_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "è già successo in altre parti, e se intendete con il revisore dei conti a mettere in regime di controllo quello per sanare il buco sapete cosa fa..... ecco... dunque io da parte mia ho lavorato molto per risolvere sti casini e sto veramente pensando di... visto che..., sempre che il mago di oz non... alla fine di tutto. andarmene da questo territorio che ha paura di cambiare, di schierarsi di... e arrangiatevi."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD2018_95_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "io ho preso il patentino e non ho mai preso il motorino perché avevo paura"
+      },
+      {
+        "uid": "CombiNet__combinet_MWE266",
+        "corpus_source": "CombiNet",
+        "sent_text": "_"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "avere ragione",
+    "canonical_surface_form": "ha ragione",
+    "corpus_sources": [
+      "CombiNet",
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 3,
+    "attestation_count": 25,
+    "uids": [
+      "7000873_30_MWE1",
+      "7000496_23_MWE2",
+      "7000859_10_MWE1",
+      "7000406_48_MWE1",
+      "7000472_6_MWE1",
+      "7000599_1_MWE1",
+      "7000859_42_MWE1",
+      "7000873_1_MWE1",
+      "7000504_29_MWE1",
+      "7000424_40_MWE1",
+      "7000706_9_MWE1",
+      "7000634_6_MWE4",
+      "7000582_1_MWE1",
+      "7000397_10_MWE1",
+      "7000504_36_MWE1",
+      "7000714_2_MWE1",
+      "7000511_39_MWE2",
+      "7000714_3_MWE1",
+      "7000472_2_MWE1",
+      "MWE_Annotation_ITA__BOD1003_821_MWE1",
+      "MWE_Annotation_ITA__BOD1003_822_MWE1",
+      "MWE_Annotation_ITA__TOA1005_36_MWE1",
+      "MWE_Annotation_ITA__TOA1005_36_MWE2",
+      "MWE_Annotation_ITA__TOC1005_152_MWE1",
+      "CombiNet__combinet_MWE267"
+    ],
+    "mwe_types": [
+      "LVC.full",
+      "MWE",
+      "UNKNOWN"
+    ],
+    "attestations": [
+      {
+        "uid": "7000873_30_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "La signora Maria ha ragione i Rom ed i zingari in genere sono persone, dopo quello che fanno in giro è cronaca di tutti i giorni."
+      },
+      {
+        "uid": "7000496_23_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "E ancora: chi si mette come candidato non aspira forse a quella sedia? ed ha pienamente ragione, perché, se crede di poter fare qualcosa per la propria città, sa che lo può fare solo se è investito di quella carica!"
+      },
+      {
+        "uid": "7000859_10_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Sig. biasioli l'articolo precedente come questo l'ho letto e non l'ho commentato perche ha ragione in ogni sua parte però vede se questo governo in carica ormai da otto anni perchè 12 mesi di prodi non li conto nemmeno ha ancora più del 50% della cittadinanza a favore cosa serve continuare a spiegare cosa è giusto o sbagliato."
+      },
+      {
+        "uid": "7000406_48_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Hai ragione, la giovane età può permettere di impegnarsi per un traguardo anche a lunga durata."
+      },
+      {
+        "uid": "7000472_6_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Insomma... avranno ragione quelle donne che non vogliono fiori e biglietti per un giorno perchè dicono che ogni giorno bisognerebbe che il loro compagno fosse romantico (vedi gli stessi discorsi sulla festa della donna) ma dal momento che i problemi al giorno d'oggi sono tanti e vari... mi accontento anche solo per un giorno (mi accontenterei) di un bel biglietto e di un pò di romanticismo."
+      },
+      {
+        "uid": "7000599_1_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Forse aveva ragione quel tizio che voleva diventare QUALCUNO e magari a forza di sgomitare a destra e a manca ce la farà, quando ha detto che da qualche parte mi dovevo schierare."
+      },
+      {
+        "uid": "7000859_42_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Salve Gerardo, lei ha perfettamente ragione."
+      },
+      {
+        "uid": "7000873_1_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Signora Maria, lei ha ragione, sono persone anche chi mendica, anche i rom e zingari sono per davvero \"persone\"."
+      },
+      {
+        "uid": "7000504_29_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "cara Anna Maria, forse hai ragione."
+      },
+      {
+        "uid": "7000424_40_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Su una cosa ha ragione scarparo, inutile piangersi addosso (anche parlare solo con i giornali) e visto che siete consiglieri comunali entrambi, perchè non provate ad accedere agli atti cosi poi ci dite il reale stato di fatto e dove siamo bloccati?"
+      },
+      {
+        "uid": "7000706_9_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Panetto ha in parte ragione ed in parte torto."
+      },
+      {
+        "uid": "7000634_6_MWE4",
+        "corpus_source": "PARSEME",
+        "sent_text": "Se questo provvedimento non è frutto di ignoranza (nel senso di non conoscere la materia), allora si deve concludere che l'obiettivo del governo è ben più grave, e che aveva ragione il buon Calamandrei (per approfondimenti cercare \"ipotesi Calamandrei\")."
+      },
+      {
+        "uid": "7000582_1_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Ieri dopo avere lasciato in sede di un gruppo, credo ma il tempo lo verificherà se sono tali e se non saranno superficiali, di amici... sono andato a trovare alcune vecchie persone di... e insieme siamo andati a vedere il Pò specialmente dove tempo fa hanno tolto le naturali sacche di sabbia che... che serve io da quello che si dice mai diventerò sindaco è vero con delusione di molti di voi ma con molta gioia di tanti altri e dunque dovrei per lo meno \"fregarmene\" e invece continuo a credere che l'imprevisto determini ilcambiamento in questa era che tutto possa incominciare proprio da... ha ragione A... sono un idealista e non va bene per questa era..."
+      },
+      {
+        "uid": "7000397_10_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Hai espresso la tua critica e il presidente ha di seguito raccolto sia la tua critica che quella di Pady affermando \"probabilmente avete ragione\"."
+      },
+      {
+        "uid": "7000504_36_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Tu, hai perfettamente ragione quando più su, dici che è il tempo degli \"elettori\" o meglio lo sarebbe!"
+      },
+      {
+        "uid": "7000714_2_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Io, non vengo nel blog per beccarme i tuoi sermoni, vengo per discutere alle volte ho ragione alle volte ho torto...... succede."
+      },
+      {
+        "uid": "7000511_39_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "M'accorgo che PRC in parte ha ragione anche se non ne posso più nemmeno io specie quando mi capita che... lasciamo stare che è meglio."
+      },
+      {
+        "uid": "7000714_3_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Ora il tuo non è un ruolo da semplice frequentatore del blog ma in teoria dovresti stimolare la discussione in maniete \"neutrale\", invece hai sempre ragione."
+      },
+      {
+        "uid": "7000472_2_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Hai ragione Gerardo... solo sms... e scritti pure male."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_821_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "avete ragione"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_822_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "avete ragione"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOA1005_36_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "ha ragione ha ragione"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOA1005_36_MWE2",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "ha ragione ha ragione"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOC1005_152_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "in invece quindi questo è un ordine lei ha ragione però è un ordine dal contenuto predeterminato ordino che venga fatto comparire di fronte a me un soggetto privato della libertà perché io possa verificare"
+      },
+      {
+        "uid": "CombiNet__combinet_MWE267",
+        "corpus_source": "CombiNet",
+        "sent_text": "_"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "avere senso",
+    "canonical_surface_form": "ha poco senso",
+    "corpus_sources": [
+      "CombiNet",
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 3,
+    "attestation_count": 6,
+    "uids": [
+      "0000461_76_MWE1",
+      "MWE_Annotation_ITA__BOA3015_71_MWE1",
+      "MWE_Annotation_ITA__TOA1005_83_MWE1",
+      "MWE_Annotation_ITA__TOD1005_1295_MWE1",
+      "MWE_Annotation_ITA__TOD1005_1302_MWE1",
+      "CombiNet__combinet_MWE268"
+    ],
+    "mwe_types": [
+      "LVC.full",
+      "MWE",
+      "UNKNOWN"
+    ],
+    "attestations": [
+      {
+        "uid": "0000461_76_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Perciò la classica suddivisione stagionale, pur mantenuta per omogeneità di confronti, nella realtà ha poco senso: nell'Area interiore fredda e nel Nucleo centrale freddo, che inglobano circa la metà della superficie continentale, si può parlare di un bimestre estivo (dicembre e gennaio), preceduto e seguito da due stagioni di transizione (seconda metà di ottobre e novembre, febbraio e prima metà di marzo), i restanti sette mesi (dalla metà di marzo a metà ottobre) sono quelli invernali."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA3015_71_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "ha senso"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOA1005_83_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "ha ha più senso fare una parte più legata"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD1005_1295_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "qual è il dialetto più simile allo standard è una domanda che non ha senso perché tutti i dialetti hanno degli elementi"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD1005_1302_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "n n non ha particolarmente senso secondo me"
+      },
+      {
+        "uid": "CombiNet__combinet_MWE268",
+        "corpus_source": "CombiNet",
+        "sent_text": "_"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "ben venire",
+    "canonical_surface_form": "ben venga",
+    "corpus_sources": [
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 2,
+    "attestation_count": 5,
+    "uids": [
+      "7000721_13_MWE1",
+      "7000580_28_MWE2",
+      "7000505_9_MWE1",
+      "7000580_27_MWE1",
+      "MWE_Annotation_ITA__TOA3012_123_MWE1"
+    ],
+    "mwe_types": [
+      "UNKNOWN",
+      "VID"
+    ],
+    "attestations": [
+      {
+        "uid": "7000721_13_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Già volontari vengono utilizzati come custodi dei passaggi pedonali nei pressi di edifici scolastici o in punti nevralgici della città, e se poi una convenzione con una possibile cooperativa di servizi formata da anziani, può favorire l'integrazione di una misera pensione, ben venga per le tasche sia dei nonni che del Comune."
+      },
+      {
+        "uid": "7000580_28_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Vuol dire essere di destra Ben venga, ma tutto questo vuole essere contrapposizione alle attuale condizioni che il liberismo ha causato nella nostra società dove i grandi hanno fatto quello che hanno voluto a danno dei soliti."
+      },
+      {
+        "uid": "7000505_9_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Ripeto ho visto la stessa cosa nella città di Lampherteim in Germania e, posso assicurare che è stao un gran bello spettacolo floreale, ben vengano secondo me le iniziative per abbellire la splendida città di Adria."
+      },
+      {
+        "uid": "7000580_27_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Ben venga!"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOA3012_123_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "ben venga"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "dare fastidio",
+    "canonical_surface_form": "dargli nessun fastidio",
+    "corpus_sources": [
+      "CombiNet",
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 3,
+    "attestation_count": 5,
+    "uids": [
+      "7000840_3_MWE1",
+      "7000456_13_MWE2",
+      "7000490_21_MWE3",
+      "MWE_Annotation_ITA__TOA3012_387_MWE1",
+      "CombiNet__combinet_MWE460"
+    ],
+    "mwe_types": [
+      "LVC.cause",
+      "MWE",
+      "UNKNOWN"
+    ],
+    "attestations": [
+      {
+        "uid": "7000840_3_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Premesso che se uno è ateo, o meglio \"agnostico\" non credendo in Dio quel crocifisso non dovrebbe dargli nessun fastidio... visto che è appeso li come un comunissimo quadro o attaccapanni."
+      },
+      {
+        "uid": "7000456_13_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Mi rendo conto anche che poteva dare fastidio, tanto che avevo chiesto alla redazione di valutare se era il caso di pubblicarlo."
+      },
+      {
+        "uid": "7000490_21_MWE3",
+        "corpus_source": "PARSEME",
+        "sent_text": "Per quanto criticato Panetto fa parlare di sè, dando numeri e dati, facendo forti provocazioni e dando qualche piccolo fastidio a quanti lo snobbano."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOA3012_387_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "e iniziano a dar fastidio a noi però capito quelle cose che ti rompono il cazzo e così"
+      },
+      {
+        "uid": "CombiNet__combinet_MWE460",
+        "corpus_source": "CombiNet",
+        "sent_text": "_"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "dare il via",
+    "canonical_surface_form": "dato il via",
+    "corpus_sources": [
+      "CombiNet",
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 3,
+    "attestation_count": 6,
+    "uids": [
+      "6003783_3_MWE1",
+      "6001491_8_MWE1",
+      "6004242_1_MWE1",
+      "MWE_Annotation_ITA__TOC1005_29_MWE1",
+      "MWE_Annotation_ITA__TOC1005_251_MWE2",
+      "CombiNet__combinet_MWE464"
+    ],
+    "mwe_types": [
+      "MWE",
+      "UNKNOWN",
+      "VID"
+    ],
+    "attestations": [
+      {
+        "uid": "6003783_3_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Con questa riforma, il Parlamento ha dato il via libera alla modifica di una cinquantina di articoli della Costituzione Italiana e ha permesso, nonostante le spaccature all'interno della maggioranza, la realizzazione del progetto politico basato sul federalismo, voluto dalla Lega Nord, e sul \"premierato forte\", modificando profondamente le istituzioni repubblicane e l'equilibrio dei poteri."
+      },
+      {
+        "uid": "6001491_8_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "A dare il via alla causa dovrà essere il cardinale vicario, Camillo Ruini, che ne investirà il tribunale, dal momento che le cause di beatificazione devono essere iniziate nella diocesi in cui è morta la persona in esame."
+      },
+      {
+        "uid": "6004242_1_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Dato il via al sistema satellitare Galileo 2005."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOC1005_29_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "a tutela del sogge del eh mh del eh del fiducia cioè di colui che eh aveva mh dato il via al trust cioè del eh del trustier"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOC1005_251_MWE2",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "o oppure no e in quasto caso thibaut ehm si ri si rivelò essere mosso da un profondo sentimento diciamo così patriottico ma si può dire che in realtà questo non era supportato da delle basi poli cioè diciamo da una struttura politica non eh non c' erano le basi appunto per dare il via ad una codificazione"
+      },
+      {
+        "uid": "CombiNet__combinet_MWE464",
+        "corpus_source": "CombiNet",
+        "sent_text": "_"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "dare per scontato",
+    "canonical_surface_form": "diamo per scontato",
+    "corpus_sources": [
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 2,
+    "attestation_count": 2,
+    "uids": [
+      "7000656_17_MWE1",
+      "MWE_Annotation_ITA__TOD2005_531_MWE1"
+    ],
+    "mwe_types": [
+      "UNKNOWN",
+      "VID"
+    ],
+    "attestations": [
+      {
+        "uid": "7000656_17_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Pertanto, al 3° quesito il \"Sì\" lo diamo per scontato per mettere fine alla vocazione maggioritaria cesarista dell'ubiquità alla casta, quella delle candidature multiple, anche se questa non sarà la soluzione per permetterci minimamente di poter cambiare le cose e che faranno sparire il vizio di propinarci liste blindate precludendoci ogni possibilità di scelta!"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD2005_531_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "è un fatto che prima non davo tanto per scontato"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "essere il caso",
+    "canonical_surface_form": "sarebbe il caso",
+    "corpus_sources": [
+      "CombiNet",
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 3,
+    "attestation_count": 7,
+    "uids": [
+      "7000508_29_MWE4",
+      "7000831_37_MWE2",
+      "0000301_17_MWE1",
+      "7000456_13_MWE3",
+      "7000456_22_MWE1",
+      "MWE_Annotation_ITA__BOA3015_347_MWE1",
+      "CombiNet__combinet_MWE637"
+    ],
+    "mwe_types": [
+      "MWE",
+      "UNKNOWN",
+      "VID"
+    ],
+    "attestations": [
+      {
+        "uid": "7000508_29_MWE4",
+        "corpus_source": "PARSEME",
+        "sent_text": "Se lei facesse lo sforzo di svestire i panni di pescatore di siluri e di occuparsi seriamente di ambiente forse capirebbe anche lei la necessità di interventi rivolti al contenimento, ma sarebbe il caso di parlare di eliminazione, della specie."
+      },
+      {
+        "uid": "7000831_37_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Nature, che, a differenza di quanto accade nel nostro Paese, dove la memoria viene considerata ingombrante, ricorda che gli scandali nel nostro Ministero della Salute abbiano origini lontane risalendo ai tempi dei De Lorenzo, dei Poggiolini, ecc. \"Il Governo\", conclude Nature \"dovrebbe pensare due volte se può essere il caso di riaprire la porta che è stata sbarrata dopo il caso Poggiolini\"."
+      },
+      {
+        "uid": "0000301_17_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "È il caso, ad esempio, del berbero, in cui quasi tutti i nomi (e aggettivi) maschili singolari iniziano per \"a -\" e quelli femminili per \"ta -\": qui l'uso dell'acronimo condurrebbe a infiniti omofoni."
+      },
+      {
+        "uid": "7000456_13_MWE3",
+        "corpus_source": "PARSEME",
+        "sent_text": "Mi rendo conto anche che poteva dare fastidio, tanto che avevo chiesto alla redazione di valutare se era il caso di pubblicarlo."
+      },
+      {
+        "uid": "7000456_22_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Penso che sarebbe il caso di aprire le finestre e fare entrare un pò d'aria fresca, di uscire anche dai soliti luoghi comuni."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA3015_347_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "boh sì perché comunque avevano magari non era il caso di andare se erano appena conosciuti non è che lo portava a casa sua"
+      },
+      {
+        "uid": "CombiNet__combinet_MWE637",
+        "corpus_source": "CombiNet",
+        "sent_text": "_"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "essere parte",
+    "canonical_surface_form": "è già parte",
+    "corpus_sources": [
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 2,
+    "attestation_count": 9,
+    "uids": [
+      "7000506_23_MWE1",
+      "7000576_35_MWE1",
+      "7000894_11_MWE1",
+      "7000638_3_MWE1",
+      "7000580_12_MWE3",
+      "7000409_6_MWE1",
+      "0000315_46_MWE1",
+      "0000461_23_MWE1",
+      "MWE_Annotation_ITA__BOA1010_391_MWE1"
+    ],
+    "mwe_types": [
+      "UNKNOWN",
+      "VID"
+    ],
+    "attestations": [
+      {
+        "uid": "7000506_23_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "lei con questo attegiamento sta facendo confusione e poi non c'è nulla di male a dire che se una persona afferma anche pubblicamente che vuole fare completamente il comune ecologico non servono programmi scritti perchè è già parte di un programma e sappiamo sa, tutti noi cosa vuol dire. e se non lo fa ci rimette la facci."
+      },
+      {
+        "uid": "7000576_35_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Un'ipotesi ragionevole la tua, dove trovi la mia approvazione al tuo dire.Spiacente di non esser parte di un progetto Che ci vedrebbe coinvolti voi con bandiere rosse e noi con il nostro cuore rosso che abbiamo sul simbolo: vedremo nel futuro chissà. tu conosci, anzi forse varolo, la fredda motivazione, non è aprossissia, quello che mi conduce a risponderti cosi freddamente per resistere alle ansietà di una vita spesa per il..."
+      },
+      {
+        "uid": "7000894_11_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Sul caso è intervenuta Carmela Palumbo, dirigente scolastica del Veneto: «Essere parte di un ordine religioso non cancella i diritti civili – spiega Palumbo – chi ha i requisiti può partecipare ai concorsi e vincerli: non è vietato."
+      },
+      {
+        "uid": "7000638_3_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Nuovissime le coreografie e le evoluzioni, non solo latine, che saranno presentate nel corso del tour da alcuni dei ragazzi del corso principianti, intermedio ed avanzato, il tutto sotto la costante regia dei maestri Marika, Pamela, Rossano e Marco che sicuramente saranno parte integrante del nuovissimo spettacolo. - Tra le varie date in programma si parte con la data \"zero\" il 01 giugno da Polesine Camerini, che esattamente come lo scorso anno da il via alle danze, si passa poi il 07 a Gavello, il 09 a Massafiscaglia (FE), il 12 a Lama Polesine, il 13 a Santa Maria in Punta, ecc..."
+      },
+      {
+        "uid": "7000580_12_MWE3",
+        "corpus_source": "PARSEME",
+        "sent_text": "Capire che la maggior parte èe obiezione, poiché tutti usano il classico vecchi scheletro dell'ego, dell 'sottuttoio, del sono io il ledear nominato, aclamato, fissato su carta che non va nemmeno bene per... gente che adotta quel modello biunivoco e vano in direzione del classico e vecchio vento che..... hanno causato forse, ma dubito che sia così, involontariamente, ancora quel deleterio modello usaato in passato per accecare la ragione in contraposizione al nostro movimento chè ha la possibilità del cambiamento in contrapposizione del desiderio dell'uomo politico di professione di pretendere, per esperienza o per dovuta gloria lo scetro di un regno senza nessun tesoro... noi non vogliamo essere parte di un insieme di partiti che non sono più interlocutori al nostro profondo bisogno di cambiare radicalmente Adria."
+      },
+      {
+        "uid": "7000409_6_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Ma è un'utopia bella e buona: la sofferenza e il limite sono parte della realtà e se li rifiuti, rifiuti un pezzo di vita >>."
+      },
+      {
+        "uid": "0000315_46_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "La porta è parte integrante della cinta muraria, costruita in pietra locale e composta da un braccio meridionale e da un braccio settentrionale che si imperniano sul Castello e si concludono sullo strapiombo della \"Rupe\" che costituiva difesa naturale dagli invasori."
+      },
+      {
+        "uid": "0000461_23_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Ancora nel tardo XVII secolo, dopo che gli esploratori avevano scoperto che il Sud America e l'Australia non erano parte del mitico \"Antartide\", i geografi credevano che il continente fosse molto più vasto rispetto alla sua dimensione reale."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA1010_391_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "eh io ho inserito anche la tesi perché è parte del del curriculum"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "fare attenzione",
+    "canonical_surface_form": "faccio attenzione",
+    "corpus_sources": [
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 2,
+    "attestation_count": 3,
+    "uids": [
+      "7000859_40_MWE1",
+      "MWE_Annotation_ITA__TOD2005_262_MWE2",
+      "MWE_Annotation_ITA__TOD2005_264_MWE1"
+    ],
+    "mwe_types": [
+      "LVC.full",
+      "UNKNOWN"
+    ],
+    "attestations": [
+      {
+        "uid": "7000859_40_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Non sono mai salito su un aereo di Stato, uso pochissimo l'auto di servizio, sono parsimonioso col denaro pubblico e faccio attenzione anche alle spese minute."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD2005_262_MWE2",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "sì alla fine bisogna anche fare attenzione a queste cose perché magari la spagnola lo faceva per gentilezza ma l' altra si è sentita proprio tipo invasa eh ha sentito i suoi spazi la sua privacy"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD2005_264_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "invasi dall' altra quindi bisogna anche fare attenzione a queste cose"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "fare conto",
+    "canonical_surface_form": "fare conto",
+    "corpus_sources": [
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 2,
+    "attestation_count": 3,
+    "uids": [
+      "0000442_31_MWE1",
+      "MWE_Annotation_ITA__BOD1003_24_MWE1",
+      "MWE_Annotation_ITA__BOD1003_28_MWE1"
+    ],
+    "mwe_types": [
+      "UNKNOWN",
+      "VID"
+    ],
+    "attestations": [
+      {
+        "uid": "0000442_31_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "La data certa dell'estinzione di questi grossi uccelli è incerta e per ricavarla non si può fare conto sul folklore locale, nel quale le storie su questi animali si sono propagate per secoli dopo la loro scomparsa."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_24_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "allora fate conto che questo space engine"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_28_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "ma fate conto che è talmente perfetto come costruzione che gli astronomi gli astrofisici lo usano come base di ricerca cioè"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "fare domanda",
+    "canonical_surface_form": "fatto anch'io una domanda",
+    "corpus_sources": [
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 2,
+    "attestation_count": 9,
+    "uids": [
+      "7000870_27_MWE1",
+      "7000458_7_MWE1",
+      "7000624_16_MWE1",
+      "7000589_1_MWE1",
+      "MWE_Annotation_ITA__BOA1010_50_MWE2",
+      "MWE_Annotation_ITA__BOA1010_103_MWE1",
+      "MWE_Annotation_ITA__BOA1010_227_MWE1",
+      "MWE_Annotation_ITA__BOA1010_442_MWE1",
+      "MWE_Annotation_ITA__BOA1010_464_MWE2"
+    ],
+    "mwe_types": [
+      "LVC.full",
+      "UNKNOWN"
+    ],
+    "attestations": [
+      {
+        "uid": "7000870_27_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Da infiltrato, ho fatto anch'io una domanda, sulla possibilità di finanziamento di opere legate a progetti economici di origine e finanziamento prevalentemente privato su ambiti di interesse pubblico."
+      },
+      {
+        "uid": "7000458_7_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Tra sessant'anni si faranno la stessa domanda a proposito della nostra indifferenza verso la vita dei deboli, dei malati, degli esclusi."
+      },
+      {
+        "uid": "7000624_16_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Allora il Ministero intravedendo degli spazi nelle scuole Elementari e Materne, nell'anno scolastico 2000/01, aprì le suddette graduatorie e riversò migliaia di persone, in scuole per le quali non avevano fatto domanda e senza nemmeno un'ora di servizio all'attivo, non considerando che in quelle scuole eravamo presenti già noi Lsu da 5 anni e avevamo maturato il diritto sacrosanto alla stabilizzazione."
+      },
+      {
+        "uid": "7000589_1_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "però devo farti alcune domande che proponi per i nostri disoccupati?"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA1010_50_MWE2",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "in realtà eh mh quando abbiamo fatto domanda direttamente a loro"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA1010_103_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "non lo so dovrei scrivere a loro io pensavo di metter cioè pensavo di scrivere una mail a loro e chiedergli se perché io non ho fatto domanda per il dipartimento di antropologia"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA1010_227_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "sì il problema credo che sia presso l' università di copenaghen che una volta fatta domanda e s e essere una volta che siamo state ammesse a questi corsi"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA1010_442_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "eh quindi comunque rientriamo nei tempi se facciamo domanda per il learning agreement tra oggi e domani"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA1010_464_MWE2",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "se facciamo adesso oggi il learning e in qualche giorno sappiamo che va bene noi facciamo domanda ai corsi di copenaghen però loro potrebbero anche scriverci che nel frattempo si è riempito il corso"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "fare fatica",
+    "canonical_surface_form": "fare fatica",
+    "corpus_sources": [
+      "CombiNet",
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 3,
+    "attestation_count": 8,
+    "uids": [
+      "7000888_13_MWE1",
+      "7000712_2_MWE1",
+      "6002977_84_MWE1",
+      "7000447_10_MWE1",
+      "MWE_Annotation_ITA__TOA1005_660_MWE1",
+      "MWE_Annotation_ITA__TOD1005_1207_MWE1",
+      "MWE_Annotation_ITA__TOD2005_514_MWE1",
+      "CombiNet__combinet_MWE705"
+    ],
+    "mwe_types": [
+      "LVC.full",
+      "MWE",
+      "UNKNOWN"
+    ],
+    "attestations": [
+      {
+        "uid": "7000888_13_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Secondo Nomisma, almeno una famiglia in locazione su due è in ginocchio per il pagamento.Mentre sul versante mutui a fare fatica è una su quattro."
+      },
+      {
+        "uid": "7000712_2_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Si farà fatica a trovare qualcosa da fare... io da quando sono stato licenziato dalla Aijnomoto mi sono destreggiato di qua e di là ma se non mi veniva in mente questo lavoro da gelataio sarei nella tua stessa situazione."
+      },
+      {
+        "uid": "6002977_84_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Il Chievo torna a volare, non è il Chievo dei miracoli, fa fatica a segnare, ma è molto più attento in difesa."
+      },
+      {
+        "uid": "7000447_10_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Ma mia mamma che ha 57 farà molta più fatica a ricominciare, se il suo ristorante chiude."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOA1005_660_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "se fa fatica con a trovare piano"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD1005_1207_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "facciamo fatica a capire a capirci"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD2005_514_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "fatto fatica a riadattarti"
+      },
+      {
+        "uid": "CombiNet__combinet_MWE705",
+        "corpus_source": "CombiNet",
+        "sent_text": "_"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "fare fuori",
+    "canonical_surface_form": "fa fuori",
+    "corpus_sources": [
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 2,
+    "attestation_count": 2,
+    "uids": [
+      "7000894_38_MWE1",
+      "MWE_Annotation_ITA__BOA1010_266_MWE1"
+    ],
+    "mwe_types": [
+      "UNKNOWN",
+      "VPC.full"
+    ],
+    "attestations": [
+      {
+        "uid": "7000894_38_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "In nome dell'illuminismo giacobino fa fuori l'illuminismo ragionevole, e con esso si uccide, lasciando spazio a una tranquilla invasione islamica."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA1010_266_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "a me ne servirebbero sei però se io con questo esame riesco a farne fuori tra virgolette due qui cioè fare tutto il blocco degli esami a scelta che ho qui"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "fare leva",
+    "canonical_surface_form": "Fare leva",
+    "corpus_sources": [
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 2,
+    "attestation_count": 3,
+    "uids": [
+      "7000817_7_MWE1",
+      "7000597_10_MWE1",
+      "MWE_Annotation_ITA__BOC1007_483_MWE1"
+    ],
+    "mwe_types": [
+      "UNKNOWN",
+      "VID"
+    ],
+    "attestations": [
+      {
+        "uid": "7000817_7_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Fare leva sulle menti deboli è da despota e allora è importante proibire che sia fatto del male agli innocenti."
+      },
+      {
+        "uid": "7000597_10_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "L'intesa permetterà a Enel di collaborare nelle attività di ricerca e sviluppo finalizzate a promuovere l'utilizzo di clean coal technologies in Cina facendo leva sull'esperienza già maturata in Italia nell'impianto di Torrevaldaliga Nord e sui progetti dimostrativi oggi in corso sull'implementazione delle tecniche di cattura e stoccaggio delle emissioni di CO2."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOC1007_483_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "si si fa molta leva sulla multimedialità"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "fare parte",
+    "canonical_surface_form": "far parte",
+    "corpus_sources": [
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 2,
+    "attestation_count": 57,
+    "uids": [
+      "7000904_62_MWE2",
+      "6004242_5_MWE3",
+      "0000367_5_MWE1",
+      "0000141_14_MWE1",
+      "0000141_14_MWE3",
+      "0000141_13_MWE2",
+      "0000141_13_MWE3",
+      "7000904_57_MWE2",
+      "7000535_35_MWE2",
+      "0000386_54_MWE1",
+      "6003222_4_MWE1",
+      "6003372_24_MWE1",
+      "0000386_238_MWE1",
+      "6001600_2_MWE1",
+      "7000605_1_MWE3",
+      "0000140_35_MWE2",
+      "6003192_5_MWE1",
+      "0000386_86_MWE1",
+      "0000141_36_MWE1",
+      "0000141_36_MWE2",
+      "7000405_2_MWE2",
+      "0000141_33_MWE1",
+      "0000140_24_MWE1",
+      "0000285_18_MWE2",
+      "7000695_3_MWE1",
+      "6004242_3_MWE1",
+      "6001296_9_MWE2",
+      "0000304_51_MWE2",
+      "0000352_23_MWE1",
+      "0000396_7_MWE1",
+      "0000336_31_MWE2",
+      "0000298_2_MWE1",
+      "0000286_6_MWE1",
+      "0000303_28_MWE1",
+      "0000336_28_MWE2",
+      "7000505_12_MWE1",
+      "7000656_3_MWE1",
+      "0000275_3_MWE1",
+      "0000275_3_MWE2",
+      "7000682_52_MWE1",
+      "7000904_70_MWE1",
+      "0000304_19_MWE2",
+      "0000273_83_MWE2",
+      "0000459_19_MWE1",
+      "0000352_21_MWE1",
+      "0000009_20_MWE1",
+      "7000624_23_MWE1",
+      "6002241_2_MWE1",
+      "0000286_75_MWE1",
+      "0000337_29_MWE1",
+      "7000904_74_MWE1",
+      "0000141_4_MWE1",
+      "MWE_Annotation_ITA__BOA1010_89_MWE2",
+      "MWE_Annotation_ITA__BOA1010_109_MWE1",
+      "MWE_Annotation_ITA__BOA1010_253_MWE1",
+      "MWE_Annotation_ITA__BOC1007_387_MWE2",
+      "MWE_Annotation_ITA__BOD2018_38_MWE1"
+    ],
+    "mwe_types": [
+      "LVC.full",
+      "UNKNOWN",
+      "VID"
+    ],
+    "attestations": [
+      {
+        "uid": "7000904_62_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "entrato a far parte del Consiglio della"
+      },
+      {
+        "uid": "6004242_5_MWE3",
+        "corpus_source": "PARSEME",
+        "sent_text": "Al primo satellite in orbita è stato dato il nome di \"Giove-A\" (GSTB-V2/A), dato che fa parte dal programma di prova GIOVE (Galileo In-Orbit Validation Element)."
+      },
+      {
+        "uid": "0000367_5_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Il 14 luglio 2006 ha festeggiato il suo primo cinquantenario come comune autonomo (precedentemente faceva parte di Tortoreto)."
+      },
+      {
+        "uid": "0000141_14_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Con l'approvazione del referendum del 5 giugno 2005, anche la Svizzera, che non fa parte dell'Unione europea, entra a far parte dell'area Schengen (il 12 dicembre 2008)."
+      },
+      {
+        "uid": "0000141_14_MWE3",
+        "corpus_source": "PARSEME",
+        "sent_text": "Con l'approvazione del referendum del 5 giugno 2005, anche la Svizzera, che non fa parte dell'Unione europea, entra a far parte dell'area Schengen (il 12 dicembre 2008)."
+      },
+      {
+        "uid": "0000141_13_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Dal 19 dicembre 1996 i contenuti degli accordi vengono applicati anche a due Stati (Norvegia e Islanda) non facente parte dell'Unione europea, in quanto questi facevano parte dell'Unione nordica che prevedeva norme simili per i paesi scandinavi, tre dei quali facevano ormai parte dell'Unione europea."
+      },
+      {
+        "uid": "0000141_13_MWE3",
+        "corpus_source": "PARSEME",
+        "sent_text": "Dal 19 dicembre 1996 i contenuti degli accordi vengono applicati anche a due Stati (Norvegia e Islanda) non facente parte dell'Unione europea, in quanto questi facevano parte dell'Unione nordica che prevedeva norme simili per i paesi scandinavi, tre dei quali facevano ormai parte dell'Unione europea."
+      },
+      {
+        "uid": "7000904_57_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "La sola India ha 1455 progetti CDM in atto, per un valore di $33 miliardi (20 miliardi di sterline), molti dei quali sono stati facilitati da Tata – e forse non sorprenderà il fatto che il dott. Pachauri faccia parte anche del Consiglio della Borsa del Clima di Chicago, la più grande e lucrosa borsa di scambi di diritti di emissioni del mondo, che fu anche assistita da TERI nel fondare la borsa di scambi della stessa India."
+      },
+      {
+        "uid": "7000535_35_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "è anche vero che l'INPS considera tutti gli infortuni superiori ai 3 giorni e credetemi quando vai al pronto soccorso per un pelo incarnito ti danno almeno 7 giorni... per cui ogni piccolo incidente (dal taglietto sul dito, al ditone nero per la martellata, o altre cavolate) entri a far parte dell'imprenditore carogna che sfrutta i lavoratori."
+      },
+      {
+        "uid": "0000386_54_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Dopo la guerra gotico-bizantina fu tra i possessi dell'Impero Romano d'Oriente e dopo l'arrivo in Italia dei Longobardi rimase ancora bizantina, e fece parte della Pentapoli marittima assieme alle città di Senigallia, Fano, Pesaro e Rimini."
+      },
+      {
+        "uid": "6003222_4_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "La nuova nave fa parte del rinnovamento della Marina italiana ed andrà a sostituire le unità della classe Audace."
+      },
+      {
+        "uid": "6003372_24_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Non rispondo a questa cosiddetta corte, con tutto il rispetto per chi ne fa parte."
+      },
+      {
+        "uid": "0000386_238_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "In città si usano tradizionalmente le carte da gioco piacentine, e ciò è dovuto al fatto che nello Stato della Chiesa, del quale Ancona fece parte dal 1532 al 1860, la città di Piacenza aveva l'esclusiva per la fabbricazione delle carte."
+      },
+      {
+        "uid": "6001600_2_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Romano Prodi ha lanciato quest'oggi, dal suo sito web, la richiesta di un confronto, di una discussione sulla leadership della coalizione di cui fa parte, dopo lo strappo di qualche giorno fa da parte del leader della Margherita, Francesco Rutelli."
+      },
+      {
+        "uid": "7000605_1_MWE3",
+        "corpus_source": "PARSEME",
+        "sent_text": "Carissimi: lasciate che vi racconti brevemente un flash accadutomi ier l'altro a Roma.Ero a cena tra gente appunto di Roma, se pur amici, quand'ecco che, in via di discorso, qualcuno mi disse che avrebbe capito se io fossi avvilita di vivere ad adria, A me venne subito, ma non per reazione, ve lo assicuro, bensì per naturale e immediato sentire, mi venne subito da pensare e da dire che ad adria ci stavo benissimo, che compiagevo loro che se ne stanno in città grandi dove più o meno tutti sono livellati anche nel linguaggio (dicono tutti assolutamente sì o come dire), vestono nello stesso modo e non escono dal rigo di un perbenismo che azzera le individualità, Pensai ad adria con nostalgia anche se solo da 2 giorni ero lontana e sapevo che sarei ripartita il giorno dopo cioè oggi.Mi venne e mi viene questa riflessione: ma è proprio vero che Adria cioè noi, si è tanto messi male?? Per quel che riguarda fabbriche ed economia purtroppo, si sa, la crisi è generale, Ed Adria non può essere un'isola felice a se stante, ma quante altre cose belle abbiamo che sonno nate e respirate con noi e fanno parte intrinseca di noi!!!"
+      },
+      {
+        "uid": "0000140_35_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Nonostante ciò, dopo il collasso del comunismo, in Europa Orientale, l'Austria venne sempre più coinvolta nelle questioni europee, e, nel 1995, entrò a far parte dell'Unione europea, e, nel 1999, della zona dell'Euro."
+      },
+      {
+        "uid": "6003192_5_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "I festeggiamenti fanno parte delle celebrazioni dell'Anno Cassiniano, dedicato all'astronomo seicentesco Gian Domenico Cassini, a cui è intitolato il telescopio loianese."
+      },
+      {
+        "uid": "0000386_86_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Alla fine dell'epoca napoleonica tornò a far parte dello Stato Pontificio, nel 1815, ma il dominio francese aveva lasciato nella città le idee rivoluzionarie di libertà, che permisero la diffusione della Carboneria; rimase a lungo nella città Massimo d'Azeglio."
+      },
+      {
+        "uid": "0000141_36_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Islanda e Norvegia non fanno parte dell'Unione Europea, ma insieme a Danimarca, Finlandia e Svezia fanno parte dell'Unione nordica dei passaporti che aderisce allo spazio Schengen."
+      },
+      {
+        "uid": "0000141_36_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Islanda e Norvegia non fanno parte dell'Unione Europea, ma insieme a Danimarca, Finlandia e Svezia fanno parte dell'Unione nordica dei passaporti che aderisce allo spazio Schengen."
+      },
+      {
+        "uid": "7000405_2_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Quando si fa parte di un gruppo, uno qualsiasi, che sia di volontari, di politici o sportivi, ma anche quando si amministra un blog per passione, si diventa volenti o no persone pubbliche e il proprio lavoro viene valutato e lodato ma più spesso criticato, come dire \"non si può accontentare tutti o piacere a tutti\"."
+      },
+      {
+        "uid": "0000141_33_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "La Svizzera, che non fa parte dell'Unione Europea, ha aderito al trattato nel 2004 e, dopo ripetuti rinvii, è entrato in vigore il 12 dicembre 2008 (per i confini terrestri) e il 29 marzo 2009 (per gli aeroporti)."
+      },
+      {
+        "uid": "0000140_24_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Fu conquistata da Romani e per secoli fece parte dell'Impero Romano."
+      },
+      {
+        "uid": "0000285_18_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Il 12 ottobre 1926 entra a far parte, come pilota di linea commerciale, del personale navigante delle mitiche linee aeree Latécoère (poi \"Aéropostale\"): cinquemila chilometri per trasportare la posta, da Tolosa-Casablanca-Dakar, sorvolando la Spagna, il Marocco, il Sahara, la Mauritania, il Senegal."
+      },
+      {
+        "uid": "7000695_3_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Ha inoltre fatto parte del mitico gruppo dei \"4+4 di Nora Orlandi\"."
+      },
+      {
+        "uid": "6004242_3_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Dal poligono russo di Baykonur è stato messo in orbita il primo satellite dei 30 che faranno parte del sistema satellitare del progetto Galileo."
+      },
+      {
+        "uid": "6001296_9_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Sempre giovedì 14 è stata definitivamente terminata la preparazione, e quindi definitivamente chiuso, il modulo logistico Raffaello, costruito dall'Agenzia Spaziale Italiana, che sarà portato con questa missione a far parte della Stazione Spaziale Internazionale."
+      },
+      {
+        "uid": "0000304_51_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Questo fatto rese Moro oggetto di aspre critiche, che lo accusavano di volersi rendere artefice di un secondo \"compromesso storico\", più clamoroso del primo in quanto prevedeva una collaborazione di governo con il Partito Comunista di Berlinguer, che ancora faceva parte della sfera d'influenza sovietica."
+      },
+      {
+        "uid": "0000352_23_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Dall '8 settembre 1943 fa parte della Zona d'Operazione delle Prealpi - Operationszone Alpenvorland."
+      },
+      {
+        "uid": "0000396_7_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "L'atletica leggera venne inserita nei Giochi olimpici fin dall'edizione del 1896, e da allora fa parte del programma olimpico."
+      },
+      {
+        "uid": "0000336_31_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Si lega in particolare con Arrigo Boito ma non farà mai parte di quella corrente che, per quanto confusa e velleitaria, appariva troppo ribelle ai suoi occhi di borghese conservatore e intimamente conformista."
+      },
+      {
+        "uid": "0000298_2_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Sono definiti Animali '\" (o \" 'Metazoi '\") tutti gli organismi eucarioti, con differenziazione cellulare, eterotrofi e mobili durante almeno uno stadio della loro vita, e quindi anche la specie umana ne fa parte."
+      },
+      {
+        "uid": "0000286_6_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Della zona air-side fanno parte la pista di atterraggio, generalmente in asfalto, eventualmente con testate rigide pavimentate in calcestruzzo, un piazzale di sosta per gli aeromobili, uno o più raccordi che collegano il piazzale alla pista di volo, la torre di controllo e, talvolta, una o più vie di rullaggio."
+      },
+      {
+        "uid": "0000303_28_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Fanno parte del fitoplancton, hanno quindi un ruolo basilare come produttori nelle catene alimentari, da cui dipende la vita degli animali acquatici."
+      },
+      {
+        "uid": "0000336_28_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "I due giovani si sposarono a Vicenza il 31 luglio 1866, poche settimane dopo che il Veneto, a seguito della terza guerra di indipendenza, era entrato a far parte del Regno d'Italia."
+      },
+      {
+        "uid": "7000505_12_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Ti ringrazio Luca del bel commento alle mie foto, io sono entrato da poco in questo blog, faccio parte del Fotoclub di Adria, ho la passione per la fotografia, che mi piace condividerla con gli altri e ultimamente metterla a disposizione nel meglio possibile in questa meravigliosa pagina di Adria, da luglio 2008 ho iniziato con una mia mostra personale di fotografia intitolata \"ADRIABELLA\", e da poco inserisco le foto della città, ho ricevuto complimenti da diverse persone e questo mi don gioia e soddisfazione."
+      },
+      {
+        "uid": "7000656_3_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Diversi esponenti del Pdl, tra l'altro, fanno parte del comitato promotore del referendum."
+      },
+      {
+        "uid": "0000275_3_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Di essi fanno parte solo gli abeti in senso stretto, non ne fanno parte l'abete rosso o peccio (\"Picea abies\") e l'abete di Douglas o douglasia (\"Pseudotsuga menziesii\") che in italiano sono pure spesso chiamati comunemente \"abeti\"."
+      },
+      {
+        "uid": "0000275_3_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Di essi fanno parte solo gli abeti in senso stretto, non ne fanno parte l'abete rosso o peccio (\"Picea abies\") e l'abete di Douglas o douglasia (\"Pseudotsuga menziesii\") che in italiano sono pure spesso chiamati comunemente \"abeti\"."
+      },
+      {
+        "uid": "7000682_52_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Dal 2004 gli stati Baltici (Lituania, Estonia e Lettonia) fanno parte della UE e la particolarità è che in Estonia e Lettonia esiste la tolleranza zero per la giuda in stato di ebbrezza con test frequenti."
+      },
+      {
+        "uid": "7000904_70_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Fa parte del Consiglio sul Cambiamento climatico della Deutsche Bank."
+      },
+      {
+        "uid": "0000304_19_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Nel 1946 fu vicepresidente della Democrazia Cristiana e fu eletto all'Assemblea Costituente, dove entrò a far parte della Commissione che si occupò di redigere il testo costituzionale."
+      },
+      {
+        "uid": "0000273_83_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Si trova nella stessa placca tettonica (la Placca nordamericana) e fa parte geograficamente del Nord America."
+      },
+      {
+        "uid": "0000459_19_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Dopo la dedizione del 29 ottobre 1379 il conte Amedeo VI di Savoia divenne proprietario del castello e lo affidò a Giovanni Duco di Moncalieri, a Giraudo de Cresto, Francescino Tua di Mongrando, Sibueto Rivoire, Bonifacio de Strada de Vallice, e dopo la morte di questi ai suoi diretti familiari e fece parte del mandamento di Biella."
+      },
+      {
+        "uid": "0000352_21_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Dopo la sconfitta di Napoleone (1813) il Dipartimento dell'Alto Adige viene riunito al Tirolo e così Appiano torna a far parte dell'Austria."
+      },
+      {
+        "uid": "0000009_20_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Durante il Medioevo, nel mondo occidentale l'astronomia faceva parte del corso ordinario di studi (nel cosiddetto quadrivio): si vedano, ad esempio, le notevoli conoscenze astronomiche che esprime un poeta come Dante, nella Divina Commedia."
+      },
+      {
+        "uid": "7000624_23_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Il nostro obiettivo rimane quello della stabilizzazione nella scuola, dove lavoriamo da più di 13 anni e abbiamo professionalità sufficiente per far parte a pieni diritti, del personale Ata."
+      },
+      {
+        "uid": "6002241_2_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "La Cina sgancia lo yuan dalla valuta statunitense e lo lega ad un paniere di valute estere diverse, anche se la People 's Bank of China non ha ancora annunciato le valute che ne faranno parte."
+      },
+      {
+        "uid": "0000286_75_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Fa parte inoltre dell'ECAC, omologo europeo dell'ENAC, e di Eurocontrol, l'organizzazione dei formitori di servizi al traffico aereo europei."
+      },
+      {
+        "uid": "0000337_29_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Le Alpi fanno parte delle catene alpine peritetidee, formatesi durante il Mesozoico e il Cenozoico e sono la catena montuosa più giovane d'Europa."
+      },
+      {
+        "uid": "7000904_74_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Nel frattempo, a casa sua in India, fa parte anche di una serie di organismi governativi importanti, compresa la Consulta economica del Primo Ministro, oltre a occupare varie posizioni accademiche."
+      },
+      {
+        "uid": "0000141_4_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Gli stati membri che non fanno parte dell '\"area Schengen\" (nome con cui i paesi membri del trattato in questione indicano l'insieme dei territori su cui il trattato stesso è applicato) sono il Regno Unito e l'Irlanda, in base a una clausola di \"opt-out\"."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA1010_89_MWE2",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "eh questo credo di non poterlo dare perché in realtà l' avevo messo però eh probabilmente non riesc non potrò darlo perché antropologia fa parte di un altro dipartimento"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA1010_109_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "un mh un esame che non fa parte del dipartimento a cui sono iscritta fondamentalmente"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA1010_253_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "perché fa parte di quella lista però non è nel dipartimento di german and romance studies"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOC1007_387_MWE2",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "è diventato proprio un uno strumento esso stesso facente parte della della glottodidattica"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD2018_38_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "si cioè diciamo che io ho sempre vissuto fin da piccola con loro perché fan parte della mia famiglia non sono paren cioè non è una parentela di primo grado ma comunque di secron di secondo grado quindi i figli"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "fare piacere",
+    "canonical_surface_form": "fa veramente piacere",
+    "corpus_sources": [
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 2,
+    "attestation_count": 5,
+    "uids": [
+      "7000851_4_MWE1",
+      "0000336_123_MWE1",
+      "7000543_17_MWE1",
+      "7115463_23_MWE5",
+      "MWE_Annotation_ITA__BOA3015_380_MWE1"
+    ],
+    "mwe_types": [
+      "UNKNOWN",
+      "VID"
+    ],
+    "attestations": [
+      {
+        "uid": "7000851_4_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Mi fa veramente piacere – ha continuato l'autore – che una scuola, soprattutto prestigiosa come l'Istituto Alberghiero \"Cipriani\", si avvalga degli studi e delle conoscenze di micro-storia che il mio libro propone; conoscenze che ci permettono non solo di capire il nostro territorio e di riscoprilo, ma, di riflesso, estendere questa conoscenza alla storia dell'umanità»."
+      },
+      {
+        "uid": "0000336_123_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Ho finalmente capito, leggendo quei libri, quello che Semeria mi disse anni sono: \"bisogna conoscere la critica biblica\"» e alla contessa Caterina Colleoni: «ora ho per le mani due libri nuovi dell'abate Loisy: \"L'Evangile et l'Eglise\" è una confutazione di Harnack che mi fa particolarmente piacere, perché Harnack col suo cristianesimo depurato (\"Das Wesen des Christenthums\") mi pare abbia sedotto molti»."
+      },
+      {
+        "uid": "7000543_17_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Carissimo nicola: mi ha fatto molto molto piacere aver letto quanto ha scritto, perché, fra l'altro, quando si dicono cose tipo quelle che ho detto io, si rischia di diventare \"impopolari\", Tuttavia a me questo francamnete poco importa.Quello che a me interessa e credo anche a molti di noi (per fortuna), e0 cercare di \"esistere\" e noin lasciarsi vivere, Credo che questo succeda quando non ci sono vincoli dentro di noi di ascese al cosidetto potere o i famosi scheletri neell'armadio, Solo un'onestà di base che ci porta ad esprimerci direi con il cuore oltre che con un pò di cervello, Questi giovani (non tutti certo) a cui ti avvicini magari per spronarli a d un discorso politico utile per il proprio apese (quali che siano le scelte) ti guardano come se proponessi loro cose losche.Spesso sento dire: la politica è sporca!"
+      },
+      {
+        "uid": "7115463_23_MWE5",
+        "corpus_source": "PARSEME",
+        "sent_text": "Caro Paginazero volevo spiegarti che io ho votato contro a Ribbeck, perché non ha mantenuto la sua promessa (grave), ma poi ha fatto tutto il contrario di ciò che aveva promesso (gravissimo), e un insulto alla mia persona, e Ribbeck mi ha deluso profondamente dandome una coltellata alle spalle visto che lo consideravo un carissimo amico, poi non l'ho votato contro solo per questo ma anche perché a mio parere la prima cosa che farebbe quando è admin troverebbe una scusa per bloccare Flavio cosa che non mi fa piacere visto che sono il suo tutore, e poi non mi è piaciuta la campagna anti Brandani che lui ha fatto, tutti mezzi in lui in potere li ha usati per bloccare Flavio, la cosa non mi è piaciuta, e Ribbeck in questo ha dimostrato che almeno in questa occasione non ha avuto un minimo di onore, e chi è senza onore a mio parere non merita la mia fiducia, la mia votazione è già bruciata, ma mi basterebbe solo il gesto di Ribbeck, e io cambierei voto però sottolineando che non mi è piaciuto ciò che ha fatto con Flavio e che se abusrà dei suoi poterini contro Flavio, non sarò dalla sua parte e mi troverà contro totalmente."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA3015_380_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "e mi fa lo vedo spesso ma mi fa piacere c' è non so perché me l' ha detto"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "fare riferimento",
+    "canonical_surface_form": "facendo riferimento",
+    "corpus_sources": [
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 2,
+    "attestation_count": 9,
+    "uids": [
+      "0000277_39_MWE1",
+      "0000016_5_MWE1",
+      "7000693_4_MWE1",
+      "7000413_25_MWE1",
+      "0000141_2_MWE1",
+      "6004453_8_MWE2",
+      "0000273_118_MWE1",
+      "MWE_Annotation_ITA__TOC1005_103_MWE2",
+      "MWE_Annotation_ITA__TOC1005_233_MWE1"
+    ],
+    "mwe_types": [
+      "LVC.full",
+      "UNKNOWN"
+    ],
+    "attestations": [
+      {
+        "uid": "0000277_39_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Il riferimento generico all'abete rosso va specificato facendo riferimento piuttosto all'abete rosso \"di risonanza\"."
+      },
+      {
+        "uid": "0000016_5_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Il termine deriva dal nome del matematico persiano Muhammad ibn Mūsa 'l-Khwārizmī, che si ritiene essere uno dei primi autori ad aver fatto riferimento esplicitamente a questo concetto, nel libro \"Kitāb al-djabr wa 'l-muqābala\" (\"Libro sulla ricomposizione e sulla riduzione\"), dal quale tra l'altro prende anche le origini la parola algebra."
+      },
+      {
+        "uid": "7000693_4_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Caro Pennac, ritengo che Lei non abbia ben inteso il senso del mio intervento, non ho fatto alcun riferimento alla presidenza dell'ATER, ho addirittura specificato che non ha senso far critica a priori solo per gli orientamenti politici."
+      },
+      {
+        "uid": "7000413_25_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Ma sono sempre convinto che c'è qualcosa da innovare in questa nostra società e che essa può essere innovata; dire cosa mi è difficile, ma facendo riferimento alla mia esperienza, di quando la ribellione la si cercava in modo meno traumatico e soprattutto con conseguenze più umane: le conseguenze come quelle denunciate appartenevano ai figli dei ricchi borghesi mentre noi nemmeno sapevamo cosa fosse la droga, credo di poter dire che è venuta meno la dignità del lavoro, la serietà della scuola, esempi di etica che tradiscono il menefreghismo sociale."
+      },
+      {
+        "uid": "0000141_2_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Con gli accordi di Schengen '\" si fa riferimento a un trattato che coinvolge sia alcuni Stati membri dell'Unione europea sia stati terzi."
+      },
+      {
+        "uid": "6004453_8_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Qualche giorno dopo, la Costova si presenta in questura, dicendo di voler regolarizzare la propria posizione in Italia, in quanto ora ha una casa e un marito italiano, facendo riferimento a Milano."
+      },
+      {
+        "uid": "0000273_118_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Il concetto di Nord America è altresì utilizzato per fare riferimento ai paesi e ai territori più settentrionali: il Canada, gli Stati Uniti, la Groenlandia, Bermuda, e Saint Pierre e Miquelon."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOC1005_103_MWE2",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "gli impone di co anche nel caso in cui ad esempio il eh mh si faceva anche riferimento al caso in cui questo questo s trustee vendesse il bene"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOC1005_233_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "però la s quando si parla di scuola storica si fa riferimento a eh quel eh momento del pensiero giuridico tedesco che è segnato dalla personalità di von savigny"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "prendere bene",
+    "canonical_surface_form": "prese bene",
+    "corpus_sources": [
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 2,
+    "attestation_count": 4,
+    "uids": [
+      "0000020_23_MWE1",
+      "7000678_9_MWE1",
+      "MWE_Annotation_ITA__BOA3015_190_MWE1",
+      "MWE_Annotation_ITA__BOA3015_289_MWE1"
+    ],
+    "mwe_types": [
+      "UNKNOWN",
+      "VID"
+    ],
+    "attestations": [
+      {
+        "uid": "0000020_23_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Il chitarrista degli Who Pete Townshend non prese bene l'interruzione dell'esibizione del suo gruppo, ebbe un breve ma duro scambio di parole con Hoffman ed infine lo colpì con la sua chitarra."
+      },
+      {
+        "uid": "7000678_9_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "In primo luogo, perché c'è gente che davvero non l'ha presa bene."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA3015_190_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "magari la gente è un po' più presa bene non so"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA3015_289_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "e poi super coinvolgente presa bene"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "rivolgere la parola",
+    "canonical_surface_form": "rivolgeva a questa la parola",
+    "corpus_sources": [
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 2,
+    "attestation_count": 3,
+    "uids": [
+      "7000506_12_MWE1",
+      "MWE_Annotation_ITA__TOD2005_220_MWE1",
+      "MWE_Annotation_ITA__TOD2005_225_MWE1"
+    ],
+    "mwe_types": [
+      "LVC.full",
+      "UNKNOWN"
+    ],
+    "attestations": [
+      {
+        "uid": "7000506_12_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Il fiore presuntuoso raramente rivolgeva a questa la parola; e, quando lo faceva, era solo per dirle con aria di superiorità: \" Non riesco proprio a capire perché ti chiamino regina."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD2005_220_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "però sono anche molto diffidenti quindi prima di parlarti cioè loro non rivolgo la parola agli sconosciuti per strada"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD2005_225_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "rivolgi la parola a una persona"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "tenere conto",
+    "canonical_surface_form": "tiene conto",
+    "corpus_sources": [
+      "CombiNet",
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 3,
+    "attestation_count": 9,
+    "uids": [
+      "7000894_13_MWE1",
+      "7000530_36_MWE1",
+      "6004267_12_MWE3",
+      "0000286_11_MWE1",
+      "7000842_2_MWE1",
+      "7000530_31_MWE1",
+      "0000322_7_MWE1",
+      "MWE_Annotation_ITA__BOA1010_220_MWE1",
+      "CombiNet__combinet_MWE1581"
+    ],
+    "mwe_types": [
+      "MWE",
+      "UNKNOWN",
+      "VID"
+    ],
+    "attestations": [
+      {
+        "uid": "7000894_13_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "La preside della scuola romana Maria Matilde Filippini, che pure si professsa atea, parla rivolta ai genitori di «laicismo di carta, che non tiene conto della vera laicità: il rispetto della persona."
+      },
+      {
+        "uid": "7000530_36_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Ad esempio, dovrebbero essere specificati i dati ottici, termici e meccanici per diverse posizione del modulo: verticale, a 45° e orizzontale, tenendo cosi conto dell'integrazione architettonica."
+      },
+      {
+        "uid": "6004267_12_MWE3",
+        "corpus_source": "PARSEME",
+        "sent_text": "Kiev afferma che il prezzo in Europa si basa sui costi e sui salari di quei paesi, in ugual misura si deve attuare un prezzo che tenga conto dei costi energetici in Ucraina e, ovviamente, dei salari medi erogati in Ucraina."
+      },
+      {
+        "uid": "0000286_11_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Le moderne piste degli aeroporti hanno una sovrastruttura semirigida, attentamente studiata nel suo orientamento per tener conto della presenza di eventuali ostacoli naturali, della direzione dei venti preponderanti nella zona e della posizione del sole lungo l'arco della giornata."
+      },
+      {
+        "uid": "7000842_2_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "La prenotazione terrà conto delle categorie di rischio di appartenenza del richiedente e dei periodi che la Regione Veneto ha individuato per la vaccinazione di ciascuna categoria:"
+      },
+      {
+        "uid": "7000530_31_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Nel caso di un'integrazione in un edificio nuovo, al fine di ottenere i migliori risultati estetici, energetici ed economici è necessario tener conto dell'installazione dell'impianto sin dalla fase di progetto."
+      },
+      {
+        "uid": "0000322_7_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Un risultato sorprendente, se teniamo conto dei mezzi di cui disponeva all'epoca."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOA1010_220_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "poi tenete conto che voi potete adesso inviate preparate un un learning un learning agreement che può essere parzialmente modificato quando siete lì e avete visto"
+      },
+      {
+        "uid": "CombiNet__combinet_MWE1581",
+        "corpus_source": "CombiNet",
+        "sent_text": "_"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "tenere in considerazione",
+    "canonical_surface_form": "tenendo in considerazione",
+    "corpus_sources": [
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 2,
+    "attestation_count": 4,
+    "uids": [
+      "0000315_92_MWE1",
+      "6002841_6_MWE2",
+      "7000530_30_MWE1",
+      "MWE_Annotation_ITA__TOD1005_1195_MWE1"
+    ],
+    "mwe_types": [
+      "LVC.full",
+      "UNKNOWN"
+    ],
+    "attestations": [
+      {
+        "uid": "0000315_92_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Il prestigioso riconoscimento, viene assegnato ogni anno dalla FEE alle località costiere europee che soddisfano criteri di qualità delle acque, qualità della costa, servizi offerti, misure di sicurezza, ed educazione ambientale, tenendo in considerazione ad esempio anche la pulizia delle spiagge e degli approdi turistici."
+      },
+      {
+        "uid": "6002841_6_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "La squadra ha girato bene, funzionano schemi e scambi, ma deve essere tenuta in considerazione la pochezza dimostrata dagli avversari."
+      },
+      {
+        "uid": "7000530_30_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Altri aspetti importanti da tenere in considerazione riguardano i requisiti di sicurezza e le caratteristiche fisiche ed energetiche dello stabile."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD1005_1195_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "è un' idea da tenere in considerazione soprattutto quando ci occupiamo di"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "tenere presente",
+    "canonical_surface_form": "tenere presente",
+    "corpus_sources": [
+      "CombiNet",
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 3,
+    "attestation_count": 8,
+    "uids": [
+      "6003220_10_MWE1",
+      "6002731_7_MWE1",
+      "MWE_Annotation_ITA__BOD1003_85_MWE1",
+      "MWE_Annotation_ITA__BOD1003_287_MWE1",
+      "MWE_Annotation_ITA__BOD1003_829_MWE1",
+      "MWE_Annotation_ITA__TOD1005_278_MWE1",
+      "MWE_Annotation_ITA__TOD1005_1202_MWE1",
+      "CombiNet__combinet_MWE1587"
+    ],
+    "mwe_types": [
+      "MWE",
+      "UNKNOWN",
+      "VID"
+    ],
+    "attestations": [
+      {
+        "uid": "6003220_10_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Occorre comunque tenere presente, che le vittime sono tutte in paesi con organizzazioni sanitarie deficitarie."
+      },
+      {
+        "uid": "6002731_7_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "Bisogna tenere presente che prima della cerimonia erano stati esplosi dei colpi di mortaio sulla folla uccidendo almeno 16 persone."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_85_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "allora tenete presente questo"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_287_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "tenete presente che il g il ricondurre qualsiasi esperimento o qualsiasi operazione di media che uno può fare indipendentemente dalla distribuzione di partenza"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_829_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "e quella è la grandezza che noi ci aspettiamo però tenete presente che"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD1005_278_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "tenendo presente queste cose"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__TOD1005_1202_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "quindi questa idea tenetela presente"
+      },
+      {
+        "uid": "CombiNet__combinet_MWE1587",
+        "corpus_source": "CombiNet",
+        "sent_text": "_"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "tornare indietro",
+    "canonical_surface_form": "tornare indietro",
+    "corpus_sources": [
+      "CombiNet",
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 3,
+    "attestation_count": 4,
+    "uids": [
+      "7000560_13_MWE1",
+      "7000511_47_MWE1",
+      "MWE_Annotation_ITA__BOD1003_834_MWE1",
+      "CombiNet__combinet_MWE1603"
+    ],
+    "mwe_types": [
+      "MWE",
+      "UNKNOWN",
+      "VPC.semi"
+    ],
+    "attestations": [
+      {
+        "uid": "7000560_13_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "non so cosa farà socoterm, ma se non collabora e delocalizza, potrebbe finire come tante aziende che poi, per mancanza di maestranze specializzate ha dovuto tornare indietro."
+      },
+      {
+        "uid": "7000511_47_MWE1",
+        "corpus_source": "PARSEME",
+        "sent_text": "E se fosse una potenza futura?? Le ipotesi si accumulano e la Città comincia a difendersi da tutto; disseppellisce i morti e li brucia, importa treni di esorcisti, si dà un calendario segreto ed enigmatico per disorientare gli attacchi dal passato e del futuro, si ricostituisce un finto stile antico, per tornare indietro a prima che i morti morissero, non so più che cazzo io mai stia dicendo, insomma in breve cade in forma di demenza della gerarchia."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_834_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "voi prendete i dati li traducete in zeta poi da zeta guardate la tabella e poi tornate indietro e fate il confronto finale"
+      },
+      {
+        "uid": "CombiNet__combinet_MWE1603",
+        "corpus_source": "CombiNet",
+        "sent_text": "_"
+      }
+    ]
+  },
+  {
+    "canonical_lemma_sequence": "venire fuori",
+    "canonical_surface_form": "venuto fuori",
+    "corpus_sources": [
+      "CombiNet",
+      "MWE_Annotation_ITA",
+      "PARSEME"
+    ],
+    "source_count": 3,
+    "attestation_count": 5,
+    "uids": [
+      "7000582_14_MWE2",
+      "MWE_Annotation_ITA__BOD1003_41_MWE1",
+      "MWE_Annotation_ITA__BOD1003_162_MWE1",
+      "MWE_Annotation_ITA__BOD1003_590_MWE1",
+      "CombiNet__combinet_MWE1645"
+    ],
+    "mwe_types": [
+      "MWE",
+      "UNKNOWN",
+      "VPC.full"
+    ],
+    "attestations": [
+      {
+        "uid": "7000582_14_MWE2",
+        "corpus_source": "PARSEME",
+        "sent_text": "Perchè i sbagli servono a crescere e a capire dove migliorare - Credo che dovete incominciare per promuovere veramente, se lo desiderate ardentemente, il cambiamento a mentire meno a voi stessi e a gettare via le vostre paure, insomma ad ammettere che se sono nate tutte queste liste dopo che sono venuto fuori io era solamente per voglia di protagonismo di individualismo di andare a sottrarre quello che in fondo non avrete mai, anche se andrete a schernire o a raccontare i meriti o i demeriti di questo o quello per avere qualche consenso in più."
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_41_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "eh non so se sapete ogni tanto vengon fuori delle cose stranissime tipo un bambino di dieci anni"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_162_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "li può prendere in mano e quindi prender un cubetto lo tira vede cosa viene fuori su una faccia"
+      },
+      {
+        "uid": "MWE_Annotation_ITA__BOD1003_590_MWE1",
+        "corpus_source": "MWE_Annotation_ITA",
+        "sent_text": "automaticamente vi viene fuori che c' avete il novantacinque per cento x o il cento per cento"
+      },
+      {
+        "uid": "CombiNet__combinet_MWE1645",
+        "corpus_source": "CombiNet",
+        "sent_text": "_"
+      }
+    ]
+  }
+]
